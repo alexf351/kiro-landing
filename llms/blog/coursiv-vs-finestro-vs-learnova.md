@@ -25,7 +25,7 @@ pillar: "ai-learning-apps"
 **Reading time:** ~8 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
-## Key takeaways
+## TL;DR
 
 - These are not three different products so much as three versions of one format: a quiz funnel, a cheap first week, then a much larger recurring charge.
 - Coursiv's money-back guarantee is conditional on using the app. On the 4-week and 12-week plans you must finish 4 guides or 80% of modules to qualify, and supply screenshots of your progress.

@@ -24,7 +24,7 @@ pillar: "ai-tools"
 **Reading time:** ~7 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
-## Key takeaways
+## TL;DR
 
 - Claude Opus 5 rolled out on 24 July 2026 at $5 per million input tokens and $25 per million output: the same price as Opus 4.8, and half the input price of Anthropic's flagship Fable 5.
 - The pitch is near-flagship capability at mid-tier cost, not a new capability ceiling: Anthropic positions it as approaching Fable 5 in many categories for half the money.

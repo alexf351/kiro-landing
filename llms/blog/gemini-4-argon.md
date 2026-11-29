@@ -24,7 +24,7 @@ pillar: "ai-tools"
 **Reading time:** ~7 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
-## Key takeaways
+## TL;DR
 
 - Gemini 4 Argon is Google's new top model and the first of the Gemini 4 family. It was announced on 30 September 2026 for vetted cyber defenders and became generally available on 13 October 2026.
 - In the Gemini app, Argon is only for Google AI Pro and Ultra subscribers. Free accounts and Google AI Plus don't get it, according to Google's own help center.

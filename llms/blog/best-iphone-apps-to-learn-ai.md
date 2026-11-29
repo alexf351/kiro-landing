@@ -25,7 +25,7 @@ pillar: "ai-learning-apps"
 **Reading time:** ~7 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
-## Key takeaways
+## TL;DR
 
 - Iro AI is built for daily prompting practice: five-minute lessons where you write and fix real prompts and get feedback.
 - Learn AI by Sololearn and Synapse also have you practice prompts on iPhone; Brilliant teaches how models work rather than how to use them.

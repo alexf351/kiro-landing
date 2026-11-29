@@ -25,7 +25,7 @@ pillar: "ai-comparisons"
 **Reading time:** ~8 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
-## Key takeaways
+## TL;DR
 
 - ChatGPT, Claude, and Gemini are the three leading general-purpose AI assistants in 2026, and the best one depends on the task.
 - Claude is often preferred for writing, long documents, and coding; ChatGPT for its ecosystem and tools; Gemini for Google integration and research.

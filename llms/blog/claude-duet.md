@@ -24,7 +24,7 @@ pillar: "ai-agents"
 **Reading time:** ~7 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
-## Key takeaways
+## TL;DR
 
 - Claude Duet is a separate Anthropic app, opened as a research preview on 21 October 2026, in which Claude works as a proactive agent across your connected apps instead of waiting for you to open a chat.
 - Access is by waitlist, starting with Claude Pro and Max subscribers in the US. Team and Enterprise plans aren't included yet, and Duet shares your plan's usage limits, background checks included.

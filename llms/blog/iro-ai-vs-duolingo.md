@@ -25,7 +25,7 @@ pillar: "ai-learning-apps"
 **Reading time:** ~6 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
-## Key takeaways
+## TL;DR
 
 - Duolingo teaches languages; Iro AI applies the same gamified, five-minute-a-day method to learning AI tools.
 - They are not substitutes. Choose by subject: Duolingo for a language, Iro AI for AI fluency.

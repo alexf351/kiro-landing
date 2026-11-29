@@ -25,7 +25,7 @@ pillar: "ai-learning-apps"
 **Reading time:** ~6 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
-## Key takeaways
+## TL;DR
 
 - Duolingo works because of four things (active recall, daily streaks, bite-size lessons, and instant feedback), and the same loop applies cleanly to AI skills.
 - The closest thing to a Duolingo for AI today is Iro AI: streaks, XP, 16 ranks, head-to-head duels, and 5-minute lessons where you write real prompts and get feedback.

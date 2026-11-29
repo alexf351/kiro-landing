@@ -24,7 +24,7 @@ pillar: "prompt-engineering"
 **Reading time:** ~9 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
-## Key takeaways
+## TL;DR
 
 - Each exercise practices one habit: naming the task, adding context, setting constraints, showing an example, asking for a format, or checking the output.
 - Write your own version before you look at the model answer, then run both in the same AI tool and compare the outputs.

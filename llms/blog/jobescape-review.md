@@ -25,7 +25,7 @@ pillar: "ai-learning-apps"
 **Reading time:** ~7 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
-## Key takeaways
+## TL;DR
 
 - Jobescape's terms name DataDreamer AI Inc., a Delaware corporation, as the company you contract with. The App Store lists the seller as Nomad Venture Studio (FZC), and 2024 press coverage described Jobescape as a Kazakh start-up.
 - It is a real company selling a real course app. Nothing we found suggests a scam; what deserves your attention is the purchase terms, not the lessons.

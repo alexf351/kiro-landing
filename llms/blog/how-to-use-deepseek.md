@@ -24,7 +24,7 @@ pillar: "ai-tools"
 **Reading time:** ~5 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
-## Key takeaways
+## TL;DR
 
 - DeepSeek offers a free web chat and apps; its models are also open, which is why it shows up cheaply in many other tools.
 - It's strong at reasoning, math, and coding, often at a fraction of the cost of mainstream options.

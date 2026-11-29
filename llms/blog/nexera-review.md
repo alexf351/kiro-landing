@@ -24,7 +24,7 @@ pillar: "ai-learning-apps"
 **Reading time:** ~7 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
-## Key takeaways
+## TL;DR
 
 - Nexera is published by EmberTech Ltd, a company registered in Cyprus (registration HE 458701, office in Nicosia). The iPhone app first went live in April 2026.
 - It is a real company with a working app and published terms. Nothing we found suggests a scam; the things worth reading are the trial and renewal terms.

@@ -25,7 +25,7 @@ pillar: "ai-fluency"
 **Reading time:** ~8 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
-## Key takeaways
+## TL;DR
 
 - The most valuable AI skill in 2026 is directing and judging AI tools, not knowing how the models work or memorizing any single app.
 - The seven skills that matter: prompting, tool choice, output judgment, verification, workflow design, working with AI agents, and continuous learning.

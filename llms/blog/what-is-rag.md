@@ -25,7 +25,7 @@ pillar: "ai-fluency"
 **Reading time:** ~6 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
-## Key takeaways
+## TL;DR
 
 - RAG (retrieval-augmented generation) connects an AI model to a real source of information so it retrieves facts before generating an answer.
 - It reduces hallucinations and lets the AI cite sources and use up-to-date or private data the base model never saw.

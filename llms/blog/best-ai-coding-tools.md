@@ -24,7 +24,7 @@ pillar: "ai-comparisons"
 **Reading time:** ~7 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
-## Key takeaways
+## TL;DR
 
 - The leaders are GitHub Copilot, Cursor, Claude (and Claude Code), ChatGPT, and Gemini — each strong in a slightly different niche.
 - Cursor and Copilot live in your editor for inline, in-context help; Claude and ChatGPT shine for reasoning, refactors, and explanations.

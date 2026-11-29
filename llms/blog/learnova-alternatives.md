@@ -25,7 +25,7 @@ pillar: "ai-learning-apps"
 **Reading time:** ~6 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
-## Key takeaways
+## TL;DR
 
 - The best Learnova alternative depends on your style: Iro AI for game-like active practice, Brilliant or Khan Academy for foundations, DataCamp for data skills.
 - Iro AI is the closest practice-first alternative: drills, streaks, and rank tiers instead of step-by-step courses.

@@ -24,7 +24,7 @@ pillar: "ai-learning-apps"
 **Reading time:** ~6 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
-## Key takeaways
+## TL;DR
 
 - Cosmo covers 200+ skills across GenAI, business, coding and data. Iro AI covers one: using ChatGPT, Claude, Gemini and other AI tools well.
 - Both start free with a daily limit: Cosmo's energy, Iro's battery.

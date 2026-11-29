@@ -25,7 +25,7 @@ pillar: "ai-comparisons"
 **Reading time:** ~7 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
-## Key takeaways
+## TL;DR
 
 - The best AI tools for students are general assistants (ChatGPT, Claude, Gemini) plus Perplexity for sourced research.
 - Use AI to understand, quiz, and check your work, not to write it for you, which is cheating and teaches you nothing.

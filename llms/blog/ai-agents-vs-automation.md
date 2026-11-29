@@ -25,7 +25,7 @@ pillar: "ai-agents"
 **Reading time:** ~7 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
-## Key takeaways
+## TL;DR
 
 - Automation follows fixed, predefined rules ('if X, do Y') and is predictable; an AI agent uses an LLM to decide its own steps toward a goal and can adapt.
 - Use automation for repeatable, well-defined tasks where you want reliability; use an agent for fuzzy, multi-step tasks that need judgment.

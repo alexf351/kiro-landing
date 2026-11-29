@@ -25,7 +25,7 @@ pillar: "ai-learning-apps"
 **Reading time:** ~6 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
-## Key takeaways
+## TL;DR
 
 - The best Finestro alternative depends on how you learn: Iro AI for active, gamified practice, Brilliant or Khan Academy for foundations, DataCamp for data skills.
 - Finestro: AI Tools Mastery runs roughly $10 for a one-week paid trial, then about $49.99 a month.

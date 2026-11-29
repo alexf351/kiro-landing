@@ -24,7 +24,7 @@ pillar: "ai-agents"
 **Reading time:** ~7 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
-## Key takeaways
+## TL;DR
 
 - MCP (Model Context Protocol) is an open standard for connecting AI models to tools and data: one common plug instead of a custom integration for every pairing.
 - It has crossed 400 million monthly SDK downloads, which makes it the de facto way AI assistants reach the outside world.

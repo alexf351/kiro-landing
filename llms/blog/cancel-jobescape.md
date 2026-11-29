@@ -24,7 +24,7 @@ pillar: "ai-learning-apps"
 **Reading time:** ~6 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
-## Key takeaways
+## TL;DR
 
 - Where you paid decides where you cancel: the Jobescape website for web purchases, iPhone Settings for App Store purchases, the Play Store for Android.
 - On the web: log in, open the Menu, go to Account settings, then Plan Management, and turn off auto-renewal. Jobescape's help center says the confirm button reads "Cancel my Jobescape subscription and lose my progress".

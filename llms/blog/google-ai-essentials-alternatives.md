@@ -25,7 +25,7 @@ pillar: "ai-learning-apps"
 **Reading time:** ~7 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
-## Key takeaways
+## TL;DR
 
 - Coursera's own page says Google AI Essentials cannot be taken for free: in the US and Canada it is $49 a month after a 7-day trial.
 - If you want a free certificate-style course, OpenAI Academy and Anthropic's AI Fluency course are both free and short.

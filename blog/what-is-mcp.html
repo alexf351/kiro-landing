@@ -12,7 +12,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes"/>
 <meta name="msapplication-TileColor" content="#0A0E1A"/>
 <meta name="msapplication-TileImage" content="/assets/kiro-app-icon-256.png"/>
-<meta name="author" content="Iro AI"/>
+<meta name="author" content="Alex Furukawa"/>
 <meta name="publisher" content="Iro AI"/>
 <meta name="copyright" content="© 2026 Iro AI"/>
 <meta name="rating" content="general"/>
@@ -154,11 +154,11 @@
 <p class="eyebrow">Iro AI Blog</p>
 <h1>What is MCP? The protocol quietly wiring AI into everything</h1>
 <p class="lede">Model Context Protocol passed 400 million monthly SDK downloads and shipped its biggest spec update yet today. Here's what it actually is, in plain terms.</p>
-<p class="meta"><span>By <a href="https://tryiro.com/about" rel="author" target="_blank">Alex Furukawa</a></span><span><time datetime="2026-07-28">Published 2026-07-28</time></span><span>~7 min read</span><span><a href="/blog/ai-agents">AI Agents</a></span></p>
+<p class="meta"><span>By <a href="https://tryiro.com/about" rel="author" target="_blank">Alex Furukawa</a></span><span>Last updated <time datetime="2026-07-28">Jul 28, 2026</time></span><span>~7 min read</span><span><a href="/blog/ai-agents">AI Agents</a></span></p>
 <img class="hero-img" src="/assets/og/what-is-mcp.png" alt="What is MCP? The protocol quietly wiring AI into everything" width="1200" height="630"/>
 </article>
 <div class="content">
-<aside class="key-takeaways" aria-label="Key takeaways"><h2>Key takeaways</h2><ul><li>MCP (Model Context Protocol) is an open standard for connecting AI models to tools and data: one common plug instead of a custom integration for every pairing.</li><li>It has crossed 400 million monthly SDK downloads, which makes it the de facto way AI assistants reach the outside world.</li><li>Today's 2026-07-28 release, the fifth spec version, moves MCP to a stateless request/response core, so servers can run on serverless and edge infrastructure.</li><li>It also graduates extensions (MCP Apps and Tasks) into a versioned framework and hardens authorization, with the Enterprise-Managed Authorization extension now stable.</li></ul></aside>
+<aside class="key-takeaways" aria-label="TL;DR"><h2>TL;DR</h2><ul><li>MCP (Model Context Protocol) is an open standard for connecting AI models to tools and data: one common plug instead of a custom integration for every pairing.</li><li>It has crossed 400 million monthly SDK downloads, which makes it the de facto way AI assistants reach the outside world.</li><li>Today's 2026-07-28 release, the fifth spec version, moves MCP to a stateless request/response core, so servers can run on serverless and edge infrastructure.</li><li>It also graduates extensions (MCP Apps and Tasks) into a versioned framework and hardens authorization, with the Enterprise-Managed Authorization extension now stable.</li></ul></aside>
 <div class="toc"><strong>In this post</strong><a href="#answer">The short answer</a><a href="#problem">The problem it solves</a><a href="#new">What today's release changes</a><a href="#matters">Why it matters to you</a><a href="#care">How much should you care?</a></div>
 <h2 id="answer">The short answer</h2>
 <p><strong>MCP (Model Context Protocol) is an open standard that lets AI models talk to outside tools and data through one common interface, instead of every app building a bespoke integration for every model.</strong> It is the plumbing behind an assistant that can read your files, query a database, or take an action in another product.</p><p>The reason to pay attention now: MCP has passed <strong>400 million monthly SDK downloads</strong>, and today's <strong>2026-07-28 specification</strong> (its fifth release) is the largest structural change since launch, moving the protocol to a stateless core.</p><p class="note">Details reflect the specification published 28 July 2026.</p>

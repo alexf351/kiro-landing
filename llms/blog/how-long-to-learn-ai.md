@@ -24,7 +24,7 @@ pillar: "ai-fluency"
 **Reading time:** ~6 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
-## Key takeaways
+## TL;DR
 
 - Learning to use AI tools well takes about two to three weeks of short daily practice to reach genuine usefulness, and a few months for confidence.
 - The timeline depends entirely on your goal: using AI is fast; building or fine-tuning AI models takes years of technical study.

@@ -24,7 +24,7 @@ pillar: "ai-agents"
 **Reading time:** ~8 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
-## Key takeaways
+## TL;DR
 
 - A personal AI agent works on your behalf between conversations: it watches the apps you connect, does tasks on its own cloud computer, and messages you when it needs a decision.
 - Muse is the easiest to get: Meta launched it in the US on 8 September 2026 with a free tier, paid plans at $20 and $100 a month, and WhatsApp access.

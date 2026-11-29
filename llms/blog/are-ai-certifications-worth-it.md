@@ -25,7 +25,7 @@ pillar: "ai-fluency"
 **Reading time:** ~8 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
-## Key takeaways
+## TL;DR
 
 - Search this question and nearly every result is a certification provider, a bootcamp, or an exam-prep site. Read the salary and hiring statistics in those articles with that in mind.
 - A certificate is worth it in two situations: your employer pays for it, or you need a credential to clear an HR filter. Outside those, it mostly buys you a structured syllabus.

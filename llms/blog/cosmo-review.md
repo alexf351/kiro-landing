@@ -25,7 +25,7 @@ pillar: "ai-learning-apps"
 **Reading time:** ~7 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
-## Key takeaways
+## TL;DR
 
 - Cosmo is made by CodeSignal, Inc., the San Francisco company behind the CodeSignal technical hiring assessments. It launched in August 2025 on iPhone, with Android following a week later.
 - Every course is free. What you pay for is Cosmo+, which removes the energy limit on how much you can practise in a day.

@@ -24,7 +24,7 @@ pillar: "ai-agents"
 **Reading time:** ~7 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
-## Key takeaways
+## TL;DR
 
 - OpenAI upgraded GPT-6 Pro in ChatGPT on 16 October 2026 with faster responses, better use of plugins and tools, and multiple agents that work on different parts of one task in parallel.
 - It's a Pro feature in the Chat tab. OpenAI's help center lists GPT-6 Pro for Pro, Business and Enterprise plans, and Plus isn't included.

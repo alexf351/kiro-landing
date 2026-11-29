@@ -25,7 +25,7 @@ pillar: "ai-comparisons"
 **Reading time:** ~7 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
-## Key takeaways
+## TL;DR
 
 - ChatGPT is the more versatile all-rounder with the biggest ecosystem; Gemini is the better pick if you live in Google Docs, Gmail, and Sheets.
 - Both have generous free tiers and strong multimodal features: for most people either one is good enough.

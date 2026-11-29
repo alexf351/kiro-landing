@@ -24,7 +24,7 @@ pillar: "ai-tools"
 **Reading time:** ~6 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
-## Key takeaways
+## TL;DR
 
 - Your parents will use ChatGPT in the free official ChatGPT app; check the developer is OpenAI to avoid copycats.
 - The voice button is the easiest way in for many older adults.

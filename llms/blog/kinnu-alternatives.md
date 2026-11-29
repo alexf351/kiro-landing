@@ -24,7 +24,7 @@ pillar: "ai-learning-apps"
 **Reading time:** ~6 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
-## Key takeaways
+## TL;DR
 
 - Work out which Kinnu you mean first. The general-knowledge app and the exam-prep platform are different products with different alternatives.
 - Leaving the general-knowledge app: pick by subject. Iro AI for using AI tools, Brilliant for maths and logic, Khan Academy for academic foundations.

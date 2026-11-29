@@ -24,7 +24,7 @@ pillar: "ai-fluency"
 **Reading time:** ~5 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
-## Key takeaways
+## TL;DR
 
 - A token is a chunk of text, often a word or part of a word. AI models read and write in tokens, not letters or whole sentences.
 - A rough rule of thumb: about 0.75 words per token, or ~1,000 tokens per 750 words of English.

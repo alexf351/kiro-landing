@@ -25,7 +25,7 @@ pillar: "ai-fluency"
 **Reading time:** ~6 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
-## Key takeaways
+## TL;DR
 
 - An AI hallucination is a confident, plausible-sounding answer that is actually false.
 - The biggest risk areas are specific facts, citations, numbers, quotes, and recent events.

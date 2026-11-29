@@ -24,7 +24,7 @@ pillar: "ai-learning-apps"
 **Reading time:** ~6 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
-## Key takeaways
+## TL;DR
 
 - The entire first page of results for microlearning roundups is app-owned blogs ranking their own products. Chunks publishes them, we publish them, and so does nearly everyone else in the category.
 - Three tells separate a useful conflicted roundup from a useless one: does it disclose, does it ever recommend against itself, and does it cite sources you can check.

@@ -24,7 +24,7 @@ pillar: "ai-learning-apps"
 **Reading time:** ~7 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
-## Key takeaways
+## TL;DR
 
 - The best Jobescape alternative depends on what you want: Iro AI for daily hands-on practice, Google AI Essentials for a recognised certificate, OpenAI Academy or Elements of AI if you want it free.
 - Jobescape's App Store Premium is $29.99 a month or $117.99 a year. Its website sells plans after a quiz, and its terms say intro offers renew at the full price automatically.

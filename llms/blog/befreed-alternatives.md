@@ -24,7 +24,7 @@ pillar: "ai-learning-apps"
 **Reading time:** ~6 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
-## Key takeaways
+## TL;DR
 
 - BeFreed's distinguishing move is personalisation: you state a goal and it builds a plan from summaries, podcasts, video explainers and flashcards, in 10, 20 or 40-minute sessions.
 - If you want the same job done differently, Blinkist and Headway are the direct swaps — the choice comes down to library, interface and current pricing rather than approach.

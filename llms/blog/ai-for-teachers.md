@@ -25,7 +25,7 @@ pillar: "ai-at-work"
 **Reading time:** ~6 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
-## Key takeaways
+## TL;DR
 
 - AI is good at first drafts of things you can evaluate quickly. If you would have to research the answer to check it, that is the wrong task to delegate.
 - Differentiation is the highest-leverage use and the most underused, because doing it by hand is genuinely slow.

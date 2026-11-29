@@ -24,7 +24,7 @@ pillar: "ai-learning-apps"
 **Reading time:** ~6 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
-## Key takeaways
+## TL;DR
 
 - Ignore feature lists. Four checks decide whether a microlearning app works for you: what a session asks of you, how the content is made, what the free tier actually unlocks, and how it behaves on the day you miss.
 - Generated content is the right answer for breadth and the wrong one for depth. If you want to get good at a specific thing, curated beats generated.

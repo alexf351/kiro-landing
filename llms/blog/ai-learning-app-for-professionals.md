@@ -25,7 +25,7 @@ pillar: "ai-learning-apps"
 **Reading time:** ~6 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
-## Key takeaways
+## TL;DR
 
 - Working professionals don't need a computer science degree or a long course. They need job-relevant AI tool skills (ChatGPT, Claude, and the rest) they can use on real work.
 - The learning has to survive a busy schedule: 5-minute daily reps beat weekend marathons you keep skipping.

@@ -25,7 +25,7 @@ pillar: "ai-learning-apps"
 **Reading time:** ~7 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
-## Key takeaways
+## TL;DR
 
 - Coursiv and Learnova are more alike than their ads suggest: both are course-style apps that teach AI tools in short, guided daily lessons.
 - The formats differ: Coursiv leans on a 28-day challenge format, while Learnova is a tiered course library with quizzes and a practice playground.

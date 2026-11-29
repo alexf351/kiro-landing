@@ -25,7 +25,7 @@ pillar: "ai-learning-apps"
 **Reading time:** ~7 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
-## Key takeaways
+## TL;DR
 
 - Most people choose an AI learning app by ad or price, then quit in week two: the app was never matched to how they actually learn.
 - Six things predict whether you'll stick with it: active practice, tool coverage, honest pricing (what it renews at), the right level, daily-habit design, and proof it works.

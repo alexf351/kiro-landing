@@ -24,7 +24,7 @@ pillar: "ai-at-work"
 **Reading time:** ~7 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
-## Key takeaways
+## TL;DR
 
 - In Mata v. Avianca (S.D.N.Y., June 2023), two lawyers and their firm were fined $5,000 for filing six court decisions that ChatGPT had invented, and had to write to every judge falsely named as an author.
 - Using AI is not the violation. Signing a filing without reading the cited authority is, and courts have sanctioned co-signers who never touched the tool.

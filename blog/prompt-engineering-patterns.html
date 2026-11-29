@@ -12,7 +12,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes"/>
 <meta name="msapplication-TileColor" content="#0A0E1A"/>
 <meta name="msapplication-TileImage" content="/assets/kiro-app-icon-256.png"/>
-<meta name="author" content="Iro AI"/>
+<meta name="author" content="Alex Furukawa"/>
 <meta name="publisher" content="Iro AI"/>
 <meta name="copyright" content="© 2026 Iro AI"/>
 <meta name="rating" content="general"/>
@@ -164,11 +164,11 @@
 <p class="eyebrow">Iro AI Blog</p>
 <h1>The 7 prompt patterns that work everywhere</h1>
 <p class="lede">Transferable structures for ChatGPT, Claude, Gemini, and Perplexity.</p>
-<p class="meta"><span>By <a href="https://tryiro.com/about" rel="author" target="_blank">Alex Furukawa</a></span><span><time datetime="2026-05-24">Published 2026-05-24</time></span><span><time datetime="2026-09-01">Updated 2026-09-01</time></span><span>~4 min read</span><span><a href="/blog/prompt-engineering">Prompt Engineering</a></span></p>
+<p class="meta"><span>By <a href="https://tryiro.com/about" rel="author" target="_blank">Alex Furukawa</a></span><span>Published <time datetime="2026-05-24">May 24, 2026</time></span><span>Last updated <time datetime="2026-09-01">Sep 1, 2026</time></span><span>~4 min read</span><span><a href="/blog/prompt-engineering">Prompt Engineering</a></span></p>
 <img class="hero-img" src="/assets/og/prompt-engineering-patterns.png" alt="The 7 prompt patterns that work everywhere" width="1200" height="630"/>
 </article>
 <div class="content">
-<aside class="key-takeaways" aria-label="Key takeaways"><h2>Key takeaways</h2><ul><li>Most prompting problems are solved by a few repeatable patterns: role, context, examples, and step-by-step instructions.</li><li>The single biggest upgrade is giving the model context and a clear goal before asking for output.</li><li>Few-shot examples (showing one to three samples) reliably improve format and quality.</li><li>Treat the first output as a draft and refine it with specific feedback.</li></ul></aside>
+<aside class="key-takeaways" aria-label="TL;DR"><h2>TL;DR</h2><ul><li>Most prompting problems are solved by a few repeatable patterns: role, context, examples, and step-by-step instructions.</li><li>The single biggest upgrade is giving the model context and a clear goal before asking for output.</li><li>Few-shot examples (showing one to three samples) reliably improve format and quality.</li><li>Treat the first output as a draft and refine it with specific feedback.</li></ul></aside>
 <div class="toc"><strong>In this post</strong><a href="#p1">1. The Role-Goal-Constraints frame</a><a href="#p2">2. Few-shot with anchors</a><a href="#p3">3. Output format contract</a><a href="#p4">4. Self-critique loop</a><a href="#p5">5. Decomposition</a><a href="#p6">6. Comparison prompt</a><a href="#p7">7. Verify-then-trust</a><a href="#combine">Putting them together</a></div>
 <h2 id="intro">Why patterns beat prompts</h2>
 <p>People share prompts the way restaurants share recipes. Copy, paste, eat. Then the model updates and the prompt stops working.</p><p>Patterns are different. A pattern is a <em>structure</em>, a way of organising information for an AI model that survives whatever the model does next. Master the patterns and you can write a prompt for any model, any task, any version.</p><p>These seven are the ones that show up over and over in real work. They're what Iro AI's <a href="/prompt-engineering-app">Prompt Lab</a> drills.</p>

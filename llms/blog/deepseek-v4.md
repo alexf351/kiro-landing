@@ -24,7 +24,7 @@ pillar: "ai-tools"
 **Reading time:** ~7 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
-## Key takeaways
+## TL;DR
 
 - DeepSeek V4 comes in two sizes, both MIT licensed with weights on Hugging Face: V4-Pro at 1.6T total parameters with 49B active, and V4-Flash at 284B total with 13B active. Both support a 1M-token context window.
 - MIT licensing is the genuinely unusual part. You can download it, run it, modify it and use it commercially with essentially no strings — which is not true of most models people call 'open'.

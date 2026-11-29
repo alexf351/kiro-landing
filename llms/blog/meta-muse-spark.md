@@ -24,7 +24,7 @@ pillar: "ai-tools"
 **Reading time:** ~6 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
-## Key takeaways
+## TL;DR
 
 - Muse Spark is the first model from Meta Superintelligence Labs, launched April 2026 and updated to version 1.1 on 9 July 2026 with a focus on multimodal reasoning for agentic tasks.
 - It is not a Llama iteration: internally codenamed 'Avocado', it was a ground-up rebuild of Meta's architecture, infrastructure, and data pipelines.

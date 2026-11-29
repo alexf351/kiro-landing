@@ -25,7 +25,7 @@ pillar: "prompt-engineering"
 **Reading time:** ~7 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
-## Key takeaways
+## TL;DR
 
 - Most weak AI results come from vague prompts, not weak models. The fix is clearer input.
 - Add context, specify the audience and format, and give an example of what good looks like.

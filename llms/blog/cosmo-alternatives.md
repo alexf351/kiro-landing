@@ -24,7 +24,7 @@ pillar: "ai-learning-apps"
 **Reading time:** ~7 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
-## Key takeaways
+## TL;DR
 
 - Cosmo's courses are free, and Cosmo+ removes the energy limit. The US App Store lists Unlimited Access at $24.99, $12.99, $149.99 and $78.00 without naming the periods.
 - For learning to use AI tools specifically, Iro AI (ours) is the focused pick: five-minute practice lessons, free to start, then $9.99 a month or $49.99 a year.

@@ -25,7 +25,7 @@ pillar: "ai-agents"
 **Reading time:** ~4 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
-## Key takeaways
+## TL;DR
 
 - An AI agent is software that uses a large language model to plan and take multi-step actions toward a goal, not just answer a single prompt.
 - Agents differ from chatbots by their ability to use tools, call APIs, and loop until a task is finished.

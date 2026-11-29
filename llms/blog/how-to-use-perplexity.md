@@ -25,7 +25,7 @@ pillar: "ai-tools"
 **Reading time:** ~6 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
-## Key takeaways
+## TL;DR
 
 - Perplexity is an AI answer engine: it searches the live web and answers your question with inline citations you can verify.
 - It's free to start at perplexity.ai. Ask a question in plain language and click the sources to check them.

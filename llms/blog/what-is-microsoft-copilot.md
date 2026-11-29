@@ -24,7 +24,7 @@ pillar: "ai-tools"
 **Reading time:** ~7 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
-## Key takeaways
+## TL;DR
 
 - Copilot is not one product. The free assistant, the consumer version bundled into Microsoft 365, and the work version grounded in your company's data are different things with the same name.
 - For individuals, Copilot now arrives through Microsoft 365 Premium at $19.99 a month. The standalone Copilot Pro plan was retired and folded into it.

@@ -24,7 +24,7 @@ pillar: "ai-learning-apps"
 **Reading time:** ~6 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
-## Key takeaways
+## TL;DR
 
 - The best NerdSip alternative depends on what you want generated versus taught: Iro AI for AI skills specifically, Kinnu for general knowledge, Brilliant or Khan Academy for foundations, Duolingo for languages.
 - NerdSip's strength is breadth. Type any topic and it builds a course, which nothing on this list does as openly.

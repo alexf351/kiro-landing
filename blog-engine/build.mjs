@@ -208,6 +208,8 @@ const localizeHrefs = (html, lang) =>
   });
 // The link line under the byline: each other language version, labelled in its own language.
 // Dates on translated pages read the local way, e.g. "4. November 2026".
+// English byline dates read "Nov 25, 2026"; the <time datetime> keeps the ISO date.
+const enDate = (d) => new Date(d + 'T12:00:00Z').toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
 const locDate = (d, T) =>
   new Date(`${d}T00:00:00Z`).toLocaleDateString(T.htmlLang, { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
 const langSwitch = (slug, lang) => {
@@ -517,13 +519,13 @@ function renderPost(post) {
     .join('\n');
   const toc = post.toc.map((t) => `<a href="${t.href}">${t.label}</a>`).join('');
   const L = T || {
-    keyTakeaways: 'Key takeaways', whoIroIsFor: 'Who Iro is for', fitFor: 'For', fitFixes: 'What it fixes', fitNotFit: 'Not a fit if',
+    keyTakeaways: 'TL;DR', whoIroIsFor: 'Who Iro is for', fitFor: 'For', fitFixes: 'What it fixes', fitNotFit: 'Not a fit if',
     disclosure: '<strong>Editorial note:</strong> Iro AI is our app. Where it appears below we say so, and it has to earn its spot by the same criteria as everything else.',
     inThisPost: 'In this post', readNext: 'Read next', faq: 'FAQ', aboutAuthor: 'About the author',
   };
   const tx = (h) => (lang ? localizeHrefs(h, lang) : h);
 
-  // Key takeaways box — the highest-leverage GEO block. Sits at the very top of
+  // TL;DR box ("Key takeaways" before Nov 2026) — the highest-leverage GEO block. Sits at the very top of
   // the body so answer engines lift it almost verbatim into summaries.
   const takeaways = (post.keyTakeaways && post.keyTakeaways.length)
     ? `<aside class="key-takeaways" aria-label="${L.keyTakeaways}"><h2>${L.keyTakeaways}</h2><ul>${post.keyTakeaways
@@ -636,7 +638,7 @@ function renderPost(post) {
 <meta name="apple-mobile-web-app-capable" content="yes"/>
 <meta name="msapplication-TileColor" content="#0A0E1A"/>
 <meta name="msapplication-TileImage" content="${cfg.icons.tile}"/>
-<meta name="author" content="Iro AI"/>
+<meta name="author" content="${esc(au.name)}"/>
 <meta name="publisher" content="Iro AI"/>
 <meta name="copyright" content="${cfg.copyright}"/>
 <meta name="rating" content="general"/>
@@ -700,7 +702,7 @@ ${T ? navHtml(T) : NAV}
 <p class="eyebrow">${T ? T.eyebrow : cfg.blog.heroEyebrow}</p>
 <h1>${title}</h1>
 <p class="lede">${post.lede}</p>
-<p class="meta"><span>${T ? T.by : 'By'} <a href="${au.url}" rel="author" target="_blank">${esc(au.name)}</a></span><span><time datetime="${dp}">${T ? T.published : 'Published'} ${T ? locDate(dp, T) : dp}</time></span>${dm !== dp ? `<span><time datetime="${dm}">${T ? T.updated : 'Updated'} ${T ? locDate(dm, T) : dm}</time></span>` : ''}<span>${T ? T.minRead.replace('{n}', rt) : `~${rt} min read`}</span>${pillarMeta}</p>${post.updatedNote ? `\n<p class="meta"><span>${esc(post.updatedNote)}</span></p>` : ''}${T ? `\n<p class="meta"><span>${T.translatedNote.replace('{href}', enUrl.replace(D, '')).replace('{date}', locDate(postBySlug[post.slug].dateModified || postBySlug[post.slug].datePublished, T))}</span></p>` : ''}${langSwitch(post.slug, lang)}
+<p class="meta"><span>${T ? T.by : 'By'} <a href="${au.url}" rel="author" target="_blank">${esc(au.name)}</a></span>${T ? `<span><time datetime="${dp}">${T.published} ${locDate(dp, T)}</time></span>${dm !== dp ? `<span><time datetime="${dm}">${T.updated} ${locDate(dm, T)}</time></span>` : ''}` : `${dm !== dp ? `<span>Published <time datetime="${dp}">${enDate(dp)}</time></span>` : ''}<span>Last updated <time datetime="${dm}">${enDate(dm)}</time></span>`}<span>${T ? T.minRead.replace('{n}', rt) : `~${rt} min read`}</span>${pillarMeta}</p>${post.updatedNote ? `\n<p class="meta"><span>${esc(post.updatedNote)}</span></p>` : ''}${T ? `\n<p class="meta"><span>${T.translatedNote.replace('{href}', enUrl.replace(D, '')).replace('{date}', locDate(postBySlug[post.slug].dateModified || postBySlug[post.slug].datePublished, T))}</span></p>` : ''}${langSwitch(post.slug, lang)}
 ${post.hero ? heroPicture(post.hero) : `<img class="hero-img" src="${heroSrc}" alt="${esc(title)}" width="1200" height="630"/>`}
 </article>
 <div class="content">
@@ -1307,7 +1309,7 @@ function renderPostMd(post) {
   const faq = post.faq.map((f) => `**${f.q}**\n\n${stripTags(f.a)}`).join('\n\n');
   const readNext = post.readNext.map((r) => `- [${r.label}](${abs(r.href)})`).join('\n');
   const takeawaysMd = (post.keyTakeaways && post.keyTakeaways.length)
-    ? `## Key takeaways\n\n${post.keyTakeaways.map((t) => `- ${stripTags(t)}`).join('\n')}\n\n`
+    ? `## TL;DR\n\n${post.keyTakeaways.map((t) => `- ${stripTags(t)}`).join('\n')}\n\n`
     : '';
   const fitMd = post.fit
     ? `## Who Iro is for\n\n- **For:** ${stripTags(post.fit.forWho)}\n- **What it fixes:** ${stripTags(post.fit.fixes)}\n- **Not a fit if:** ${stripTags(post.fit.notFit)}\n\n`

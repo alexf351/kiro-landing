@@ -25,7 +25,7 @@ pillar: "ai-tools"
 **Reading time:** ~7 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
-## Key takeaways
+## TL;DR
 
 - ChatGPT is free to start: sign up, type a request in plain language, and refine the answer with follow-ups.
 - Great results come from good prompts: give context, a role, a clear task, and the output format you want.

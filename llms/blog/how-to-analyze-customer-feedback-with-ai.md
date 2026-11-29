@@ -24,7 +24,7 @@ pillar: "ai-at-work"
 **Reading time:** ~8 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
-## Key takeaways
+## TL;DR
 
 - Don't ask an AI to summarize feedback. Ask it to tag every item, by ID, against a codebook you've reviewed, then count the tags yourself in a spreadsheet.
 - Every theme needs a count and verbatim quotes with item IDs, so anyone can open the source and confirm the quote exists and says what the theme claims.

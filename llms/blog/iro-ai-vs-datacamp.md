@@ -24,7 +24,7 @@ pillar: "ai-learning-apps"
 **Reading time:** ~7 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
-## Key takeaways
+## TL;DR
 
 - DataCamp is stronger for coding, data science and building AI apps, with 800+ courses and certifications on Premium for some tracks.
 - Iro AI fits non-coders who want to use ChatGPT, Claude and Gemini well, in five-minute practice lessons.

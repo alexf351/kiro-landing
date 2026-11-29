@@ -25,7 +25,7 @@ pillar: "ai-learning-apps"
 **Reading time:** ~6 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
-## Key takeaways
+## TL;DR
 
 - If you want book summaries and just want a different app, Blinkist is the direct equivalent and the choice comes down to interface and library.
 - If summaries stopped translating into anything you actually do, the format is the issue and switching summary apps will not fix it.

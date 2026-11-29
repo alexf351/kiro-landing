@@ -24,7 +24,7 @@ pillar: "ai-learning-apps"
 **Reading time:** ~4 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
-## Key takeaways
+## TL;DR
 
 - Iro plays any lesson as a 2 to 3 minute podcast episode, with two hosts, Sam and Ava, talking it through.
 - Each episode sits next to a five-minute hands-on lesson, so you listen first and then practise.

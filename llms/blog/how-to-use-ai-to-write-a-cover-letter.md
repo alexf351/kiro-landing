@@ -24,7 +24,7 @@ pillar: "ai-at-work"
 **Reading time:** ~6 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
-## Key takeaways
+## TL;DR
 
 - AI writes a great first draft of a cover letter, but only if you give it the job description, your real achievements, and a sense of your voice.
 - Pasting "write me a cover letter" produces generic mush that hiring managers recognize and bin.

@@ -24,7 +24,7 @@ pillar: "ai-learning-apps"
 **Reading time:** ~6 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
-## Key takeaways
+## TL;DR
 
 - Finestro teaches with guided video lessons, tasks and reading. Iro is practice-first: you write and fix real prompts and get them graded.
 - In the US App Store, Finestro is $8.99 a month or $59.99 a year; Iro Pro is $9.99 a month or $49.99 a year. Finestro is a dollar cheaper monthly, Iro is $10 cheaper yearly.

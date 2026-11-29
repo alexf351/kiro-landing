@@ -25,7 +25,7 @@ pillar: "ai-learning-apps"
 **Reading time:** ~6 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
-## Key takeaways
+## TL;DR
 
 - The best Coursiv alternative depends on how you want to learn: Iro AI for active, gamified practice; Brilliant or Khan Academy for foundations; DataCamp for data skills.
 - Iro AI is the closest active-practice alternative: you write real prompts and get feedback instead of watching guided lessons. Every path is open on the free plan.

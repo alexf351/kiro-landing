@@ -25,7 +25,7 @@ pillar: "ai-comparisons"
 **Reading time:** ~7 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
-## Key takeaways
+## TL;DR
 
 - There's no single best AI app. Match the app to the job: ChatGPT (all-round), Claude (writing/code), Gemini (Google), Perplexity (research).
 - Most people only need one general assistant plus, optionally, a research tool.

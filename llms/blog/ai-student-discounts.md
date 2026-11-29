@@ -25,7 +25,7 @@ pillar: "ai-comparisons"
 **Reading time:** ~6 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
-## Key takeaways
+## TL;DR
 
 - The biggest real offer: verified US college students get up to 12 months of Google AI Pro free (Gemini 3.1 Pro-level access, premium NotebookLM, and 2TB of storage), verified through SheerID.
 - ChatGPT has no student discount in 2026. The 2025 promotion ended and OpenAI has not replaced it.

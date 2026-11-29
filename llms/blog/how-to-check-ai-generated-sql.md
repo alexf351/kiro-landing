@@ -24,7 +24,7 @@ pillar: "ai-at-work"
 **Reading time:** ~8 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
-## Key takeaways
+## TL;DR
 
 - AI-written SQL usually runs without errors. The common failure is a query that runs cleanly and answers a slightly different question from the one you asked.
 - Seven mistakes cause most wrong numbers: the wrong join type, fan-out joins that duplicate rows, NULL handling, date and time-zone boundaries, a GROUP BY that changes the grain, dialect differences, and a filter in WHERE that belonged in ON.

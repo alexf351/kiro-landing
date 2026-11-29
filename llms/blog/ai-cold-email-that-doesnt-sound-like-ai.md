@@ -24,7 +24,7 @@ pillar: "prompt-engineering"
 **Reading time:** ~7 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
-## Key takeaways
+## TL;DR
 
 - AI cold emails sound like AI for five reasons: generic flattery, the same predictable shape, filler phrases, personalization that only repeats a name and a job title, and a misleading subject line.
 - The fix starts before the prompt. Give the model research you've read yourself and one specific reason you're writing to this person, not to this kind of person.

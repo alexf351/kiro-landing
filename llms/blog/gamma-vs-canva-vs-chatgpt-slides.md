@@ -24,7 +24,7 @@ pillar: "ai-comparisons"
 **Reading time:** ~7 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
-## Key takeaways
+## TL;DR
 
 - Gamma makes the most complete first draft: in Gamma 5 an agent asks about your goal and audience, shows you a plan, then writes and designs the whole deck.
 - Canva is the pick when a deck must match your brand, thanks to its Brand Kit and full drag-and-drop editor. Its AI drafts an outline you can edit before it generates.

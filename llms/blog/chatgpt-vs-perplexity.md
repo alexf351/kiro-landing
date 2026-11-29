@@ -25,7 +25,7 @@ pillar: "ai-comparisons"
 **Reading time:** ~6 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
-## Key takeaways
+## TL;DR
 
 - ChatGPT is a versatile assistant best for creating, drafting, and general tasks; Perplexity is an answer engine best for research with verifiable citations.
 - Perplexity searches the live web and shows sources by default; ChatGPT is stronger for open-ended creation and reasoning.

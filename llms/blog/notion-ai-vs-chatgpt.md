@@ -24,7 +24,7 @@ pillar: "ai-comparisons"
 **Reading time:** ~6 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
-## Key takeaways
+## TL;DR
 
 - Use Notion AI when the answer lives in your Notion pages, meetings and databases; use ChatGPT for drafting from scratch, research on the open web, and work kept outside Notion.
 - Since May 2025, Notion AI comes with the Business and Enterprise plans. Free and Plus get a limited trial, and Notion's pricing page doesn't offer a separate AI add-on.

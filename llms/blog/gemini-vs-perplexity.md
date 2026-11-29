@@ -25,7 +25,7 @@ pillar: "ai-comparisons"
 **Reading time:** ~6 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
-## Key takeaways
+## TL;DR
 
 - Gemini is a versatile AI assistant that's strongest inside Google apps; Perplexity is an answer engine best for research with citations.
 - Use Gemini to create, draft, and work in Google Docs/Gmail/Sheets; use Perplexity to research and verify facts.

@@ -24,7 +24,7 @@ pillar: "ai-agents"
 **Reading time:** ~7 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
-## Key takeaways
+## TL;DR
 
 - Grok Bot is not a chatbot. Each Bot runs on its own cloud computer, logs in to your existing tools, and completes multi-step jobs without being watched.
 - It works by driving software the way you do rather than through API integrations, which is why it can reach tools that never built an AI connector.

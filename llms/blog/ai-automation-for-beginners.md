@@ -25,7 +25,7 @@ pillar: "ai-agents"
 **Reading time:** ~5 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
-## Key takeaways
+## TL;DR
 
 - AI automation chains AI steps into a workflow that runs with little or no human input, turning a 30-minute task into a two-minute review.
 - Start by automating boring, repeatable work: email drafting, summarizing, data cleanup, and report generation.

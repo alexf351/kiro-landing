@@ -25,7 +25,7 @@ pillar: "ai-fluency"
 **Reading time:** ~8 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
-## Key takeaways
+## TL;DR
 
 - AI fluency is the practical ability to use, direct, and evaluate AI tools to get reliably better results, not knowing how the models work under the hood.
 - It has four layers: using the tools, prompting them well, judging their output, and applying them to real work.

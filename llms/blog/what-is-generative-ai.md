@@ -25,7 +25,7 @@ pillar: "ai-fluency"
 **Reading time:** ~7 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
-## Key takeaways
+## TL;DR
 
 - Generative AI is AI that creates new content (text, images, audio, video, code) from a prompt, rather than just classifying or predicting from data.
 - It works by learning patterns from huge datasets, then generating the most plausible new output. Large language models like ChatGPT are one major type.

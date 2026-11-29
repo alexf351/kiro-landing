@@ -24,7 +24,7 @@ pillar: "ai-at-work"
 **Reading time:** ~6 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
-## Key takeaways
+## TL;DR
 
 - AI is great for tailoring your resume to a job, rewriting weak bullet points into strong ones, and matching keywords from the job description.
 - Feed it your real experience. Never let AI invent jobs, titles, dates, or achievements.

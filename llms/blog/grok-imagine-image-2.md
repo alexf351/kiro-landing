@@ -24,7 +24,7 @@ pillar: "ai-tools"
 **Reading time:** ~6 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
-## Key takeaways
+## TL;DR
 
 - Grok Imagine Image 2.0 shipped 7 August 2026 as Quality Mode on grok.com/imagine and in the Grok iOS and Android apps. A dedicated API is listed as coming soon.
 - The real upgrade is editing, not generation: a magic wand that changes only the region you point at, segmentation for precise areas, and background removal that exports a subject with transparency.

@@ -25,7 +25,7 @@ pillar: "ai-fluency"
 **Reading time:** ~7 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
-## Key takeaways
+## TL;DR
 
 - You don't need to code to learn AI. Using tools like ChatGPT, Claude, and Gemini is a language-and-judgment skill, not a programming one.
 - Coding only matters if you want to build or fine-tune AI models: a separate, far more technical path most people never need.

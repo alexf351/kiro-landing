@@ -24,7 +24,7 @@ pillar: "ai-tools"
 **Reading time:** ~7 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
-## Key takeaways
+## TL;DR
 
 - ElevenLabs is a voice AI platform: text to speech, voice cloning, dubbing into other languages, and sound effects.
 - Billing runs on credits rather than minutes, at roughly one credit per two characters, and unused credits do not roll over.

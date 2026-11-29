@@ -24,7 +24,7 @@ pillar: "ai-learning-apps"
 **Reading time:** ~6 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
-## Key takeaways
+## TL;DR
 
 - Iro is practice-first: you write and fix real prompts and get them graded. Jobescape is course-first: role-based lessons you read or listen to, with AI tools built in.
 - Price: Iro Pro is $9.99 a month or $49.99 a year, free to start. Jobescape's App Store Premium is $29.99 a month or $117.99 a year, and its website prices plans at checkout after a quiz.

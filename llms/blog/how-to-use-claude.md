@@ -25,7 +25,7 @@ pillar: "ai-tools"
 **Reading time:** ~6 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
-## Key takeaways
+## TL;DR
 
 - Claude (by Anthropic) is an AI assistant best for writing, careful reasoning, long documents, and code.
 - It's free to start at claude.ai. Type a request in plain language and refine the answer.

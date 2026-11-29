@@ -24,7 +24,7 @@ pillar: "ai-fluency"
 **Reading time:** ~7 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
-## Key takeaways
+## TL;DR
 
 - The big 2026 shifts: AI agents that take action, multimodal AI across text/image/voice, AI built into everyday apps, and stronger reasoning models.
 - AI fluency is becoming a baseline workplace skill: the gap is now between people who use AI well and those who don't.

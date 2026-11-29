@@ -24,7 +24,7 @@ pillar: "ai-at-work"
 **Reading time:** ~7 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
-## Key takeaways
+## TL;DR
 
 - In Moffatt v. Air Canada (2024 BCCRT 149, decided 14 February 2024), British Columbia's Civil Resolution Tribunal ordered Air Canada to pay $812.02 after its website chatbot said a bereavement fare could be claimed within 90 days, even after travel.
 - The airline's own "Bereavement travel" page said the policy doesn't apply to requests made after travel is completed, and the chatbot's reply linked to that very page.

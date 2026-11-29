@@ -25,7 +25,7 @@ pillar: "ai-fluency"
 **Reading time:** ~6 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
-## Key takeaways
+## TL;DR
 
 - AI is the broad field of making machines do tasks that seem intelligent; machine learning is the dominant method for achieving it.
 - Machine learning means systems that learn patterns from data instead of being explicitly programmed with rules.

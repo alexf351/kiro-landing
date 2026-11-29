@@ -24,7 +24,7 @@ pillar: "ai-comparisons"
 **Reading time:** ~6 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
-## Key takeaways
+## TL;DR
 
 - There's no single best AI app for iPhone. ChatGPT is the safest everyday default, Claude is stronger on long writing and documents, and Gemini or Copilot win if your work lives in Google or Microsoft apps.
 - Perplexity is the pick for research because every answer comes with sources you can open, though a cited answer still needs checking.
