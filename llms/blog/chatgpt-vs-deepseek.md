@@ -25,7 +25,7 @@ pillar: "ai-comparisons"
 **Reading time:** ~6 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
-## Key takeaways
+## TL;DR
 
 - ChatGPT is the more polished, versatile all-rounder; DeepSeek's appeal is strong reasoning and coding at low or no cost, with several open models.
 - Both are free to start; ChatGPT has the larger ecosystem (voice, image gen, custom GPTs), DeepSeek has cost efficiency and openness.

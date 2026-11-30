@@ -25,7 +25,7 @@ pillar: "ai-comparisons"
 **Reading time:** ~6 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
-## Key takeaways
+## TL;DR
 
 - ChatGPT is the more versatile general assistant; Microsoft Copilot is AI woven into Microsoft 365 apps.
 - Copilot wins when your work lives in Word, Excel, Outlook, and Teams; ChatGPT wins for open-ended, all-purpose use.

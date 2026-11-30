@@ -12,7 +12,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes"/>
 <meta name="msapplication-TileColor" content="#0A0E1A"/>
 <meta name="msapplication-TileImage" content="/assets/kiro-app-icon-256.png"/>
-<meta name="author" content="Iro AI"/>
+<meta name="author" content="Alex Furukawa"/>
 <meta name="publisher" content="Iro AI"/>
 <meta name="copyright" content="© 2026 Iro AI"/>
 <meta name="rating" content="general"/>
@@ -154,11 +154,11 @@
 <p class="eyebrow">Iro AI Blog</p>
 <h1>Kimi K3: the biggest open-weight model ever, and who can actually run it</h1>
 <p class="lede">Moonshot AI released the weights to a 2.8-trillion-parameter model today. Here's what that means, what it costs to run, and why 'open weights' isn't the same as 'you can use it'.</p>
-<p class="meta"><span>By <a href="https://tryiro.com/about" rel="author" target="_blank">Alex Furukawa</a></span><span><time datetime="2026-07-27">Published 2026-07-27</time></span><span>~7 min read</span><span><a href="/blog/ai-tools">AI Tools</a></span></p>
+<p class="meta"><span>By <a href="https://tryiro.com/about" rel="author" target="_blank">Alex Furukawa</a></span><span>Last updated <time datetime="2026-07-27">Jul 27, 2026</time></span><span>~7 min read</span><span><a href="/blog/ai-tools">AI Tools</a></span></p>
 <img class="hero-img" src="/assets/og/kimi-k3.png" alt="Kimi K3: the biggest open-weight model ever, and who can actually run it" width="1200" height="630"/>
 </article>
 <div class="content">
-<aside class="key-takeaways" aria-label="Key takeaways"><h2>Key takeaways</h2><ul><li>Kimi K3's weights shipped on 27 July 2026 under a Modified MIT license. At roughly 2.8 trillion parameters, it is the largest open-weight model released to date.</li><li>You almost certainly cannot run it locally: it needs about 594GB of VRAM at BF16 and ~350GB even at 4-bit, so a minimum of 8x H100 80GB cards. A single RTX 4090 or a maxed-out Mac Studio cannot do it.</li><li>The API is the realistic route at $3 per million input tokens and $15 per million output — cheaper than most frontier models, with $0.30 per million on cache hits.</li><li>Treat the benchmarks carefully: as of the weights release, essentially every published K3 result is vendor-run in Moonshot's own environment, with independent evaluation still pending.</li></ul></aside>
+<aside class="key-takeaways" aria-label="TL;DR"><h2>TL;DR</h2><ul><li>Kimi K3's weights shipped on 27 July 2026 under a Modified MIT license. At roughly 2.8 trillion parameters, it is the largest open-weight model released to date.</li><li>You almost certainly cannot run it locally: it needs about 594GB of VRAM at BF16 and ~350GB even at 4-bit, so a minimum of 8x H100 80GB cards. A single RTX 4090 or a maxed-out Mac Studio cannot do it.</li><li>The API is the realistic route at $3 per million input tokens and $15 per million output — cheaper than most frontier models, with $0.30 per million on cache hits.</li><li>Treat the benchmarks carefully: as of the weights release, essentially every published K3 result is vendor-run in Moonshot's own environment, with independent evaluation still pending.</li></ul></aside>
 <div class="toc"><strong>In this post</strong><a href="#answer">The short answer</a><a href="#what">What Kimi K3 is</a><a href="#run">Can you run it locally?</a><a href="#benchmarks">How good is it, really?</a><a href="#matters">Why open weights matter</a></div>
 <h2 id="answer">The short answer</h2>
 <p><strong>Kimi K3 is a 2.8-trillion-parameter open-weight model from Moonshot AI whose weights were published on 27 July 2026 under a Modified MIT license, the largest open-weight release so far.</strong> The API went live earlier, on 16 July; today's news is that anyone can now download and modify the model itself.</p><p>The practical catch is hardware. Running K3 yourself takes roughly 594GB of VRAM at full precision, or about 350GB heavily quantized. That is an 8x H100 cluster, not a desktop. For almost everyone, "open weights" here means the freedom for companies and researchers to self-host and audit it, not a model you will run on your own machine.</p><p class="note">Figures reflect Moonshot's published specifications and reporting as of 27 July 2026.</p>

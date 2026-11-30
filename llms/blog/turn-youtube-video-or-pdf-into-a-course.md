@@ -24,7 +24,7 @@ pillar: "ai-learning-apps"
 **Reading time:** ~4 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
-## Key takeaways
+## TL;DR
 
 - Iro's Custom Paths turn a YouTube link, a PDF up to 10MB, a web page, a TikTok or Reddit link, or up to 4 screenshots into a short course.
 - You pick the depth (3, 5 or 7 lessons) and your starting level.

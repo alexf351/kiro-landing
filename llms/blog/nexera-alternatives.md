@@ -24,7 +24,7 @@ pillar: "ai-learning-apps"
 **Reading time:** ~6 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
-## Key takeaways
+## TL;DR
 
 - Iro AI is the closest like-for-like alternative: short daily AI lessons built on practice with feedback, one price billed by Apple, and a free tier.
 - Khan Academy and Elements of AI are free. Coursera, Google AI Essentials, Sololearn and Brilliant suit certificates, coding and foundations.

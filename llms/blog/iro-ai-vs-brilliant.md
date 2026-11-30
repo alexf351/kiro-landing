@@ -25,7 +25,7 @@ pillar: "ai-learning-apps"
 **Reading time:** ~7 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
-## Key takeaways
+## TL;DR
 
 - Brilliant teaches the math and concepts behind AI; Iro AI teaches you to use AI tools like ChatGPT and Claude for real work.
 - They are complements, not competitors: Brilliant builds understanding, Iro builds applied fluency.

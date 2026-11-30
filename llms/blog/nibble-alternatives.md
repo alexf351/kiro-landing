@@ -25,7 +25,7 @@ pillar: "ai-learning-apps"
 **Reading time:** ~6 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
-## Key takeaways
+## TL;DR
 
 - Five minutes a day is about thirty hours a year. That is enough to get genuinely good at something narrow, and nowhere near enough to get good at everything.
 - Which is why the subject you choose matters more than the app you choose. Spread thirty hours across twelve topics and you get thirty hours of trivia.

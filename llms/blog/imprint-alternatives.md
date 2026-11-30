@@ -24,7 +24,7 @@ pillar: "ai-learning-apps"
 **Reading time:** ~6 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
-## Key takeaways
+## TL;DR
 
 - Visual explanation is genuinely the fastest route to understanding an idea. It is also the format most likely to leave you confident about something you cannot yet do.
 - That confidence gap has a name in the research literature: the illusion of fluency. Clear presentation gets mistaken for durable learning.

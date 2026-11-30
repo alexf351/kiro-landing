@@ -25,7 +25,7 @@ pillar: "ai-fluency"
 **Reading time:** ~7 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
-## Key takeaways
+## TL;DR
 
 - A large language model (LLM) is an AI system trained on vast amounts of text to predict the next word, which lets it understand and generate human language.
 - ChatGPT, Claude, Gemini, and Perplexity are all powered by LLMs. When you chat with them, you're using an LLM.

@@ -25,7 +25,7 @@ pillar: "ai-comparisons"
 **Reading time:** ~8 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
-## Key takeaways
+## TL;DR
 
 - A paid tier buys you exactly two things: more volume, and access to a model that thinks longer. Everything else on the comparison chart follows from those.
 - ChatGPT Go at $8 runs the same base model as the free tier. You are buying roughly 10x the limits, not better answers.

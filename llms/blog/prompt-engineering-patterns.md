@@ -25,7 +25,7 @@ pillar: "prompt-engineering"
 **Reading time:** ~4 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
-## Key takeaways
+## TL;DR
 
 - Most prompting problems are solved by a few repeatable patterns: role, context, examples, and step-by-step instructions.
 - The single biggest upgrade is giving the model context and a clear goal before asking for output.

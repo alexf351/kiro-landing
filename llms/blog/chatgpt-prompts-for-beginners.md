@@ -25,7 +25,7 @@ pillar: "prompt-engineering"
 **Reading time:** ~7 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
-## Key takeaways
+## TL;DR
 
 - Good beginner prompts share a structure: give context, a role, a clear task, and the format you want.
 - Copy-paste these 15 prompts for work, learning, and everyday life, then swap in your own details.

@@ -24,7 +24,7 @@ pillar: "ai-tools"
 **Reading time:** ~7 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
-## Key takeaways
+## TL;DR
 
 - Kimi K3's weights shipped on 27 July 2026 under a Modified MIT license. At roughly 2.8 trillion parameters, it is the largest open-weight model released to date.
 - You almost certainly cannot run it locally: it needs about 594GB of VRAM at BF16 and ~350GB even at 4-bit, so a minimum of 8x H100 80GB cards. A single RTX 4090 or a maxed-out Mac Studio cannot do it.

@@ -25,7 +25,7 @@ pillar: "ai-comparisons"
 **Reading time:** ~7 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
-## Key takeaways
+## TL;DR
 
 - Claude (Anthropic) is best for long-form writing, careful reasoning, and code; Gemini (Google) is best inside Google apps and for generous free multimodal use.
 - Both handle large inputs well: Claude is known for natural prose and instruction-following, Gemini for native Docs/Gmail integration.

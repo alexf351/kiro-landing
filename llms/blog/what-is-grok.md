@@ -25,7 +25,7 @@ pillar: "ai-tools"
 **Reading time:** ~6 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
-## Key takeaways
+## TL;DR
 
 - Grok is an AI assistant made by SpaceXAI (Elon Musk's company, renamed from xAI in July 2026), integrated into X and available on its own app and site.
 - Its standout features are real-time access to X/web information and a more casual, irreverent personality.

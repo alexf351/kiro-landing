@@ -24,7 +24,7 @@ pillar: "ai-at-work"
 **Reading time:** ~6 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
-## Key takeaways
+## TL;DR
 
 - The fast version: upload or paste the document, then ask for a specific summary shape (five bullets plus the key decisions), not just "summarize this."
 - Tell the AI the purpose (executive summary, action items, or study notes) and the format (bullets, a table, or TL;DR plus detail) so the summary is actually usable.

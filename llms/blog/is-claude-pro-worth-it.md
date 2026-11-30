@@ -24,7 +24,7 @@ pillar: "ai-comparisons"
 **Reading time:** ~7 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
-## Key takeaways
+## TL;DR
 
 - Claude Pro is about $20 a month, or roughly $17 billed annually, and gives around 5x the free tier's capacity plus Claude Code.
 - Max is a usage upgrade, not a capability one: about $100 a month for roughly 5x Pro, and about $200 for roughly 20x.

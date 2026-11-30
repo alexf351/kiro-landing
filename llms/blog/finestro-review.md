@@ -24,7 +24,7 @@ pillar: "ai-learning-apps"
 **Reading time:** ~7 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
-## Key takeaways
+## TL;DR
 
 - Finestro is legit in the sense that matters: a real, working app with published terms, rated 4.7 on both the App Store and Google Play and 4.5 on Trustpilot.
 - Where you buy changes the price. The US App Store lists $8.99 a month or $59.99 a year. Users who bought on the website report a one-week trial of about $10, then about $49.99 a month.

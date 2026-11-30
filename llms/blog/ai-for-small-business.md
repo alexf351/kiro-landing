@@ -25,7 +25,7 @@ pillar: "ai-at-work"
 **Reading time:** ~7 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
-## Key takeaways
+## TL;DR
 
 - Small businesses can get real value from AI now without a technical team: start with marketing, customer service, admin, and analysis.
 - Begin with one repetitive, low-risk task, use a free tool, and expand from there.

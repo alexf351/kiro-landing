@@ -24,7 +24,7 @@ pillar: "prompt-engineering"
 **Reading time:** ~7 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
-## Key takeaways
+## TL;DR
 
 - Best structured course for beginners: Google Prompting Essentials on Coursera (under 10 hours, $49 a month after a 7-day trial in the US).
 - Best deep course: Vanderbilt's Prompt Engineering for ChatGPT on Coursera (about 18 hours, free to enroll, certificate is paid).

@@ -25,7 +25,7 @@ pillar: "ai-learning-apps"
 **Reading time:** ~7 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
-## Key takeaways
+## TL;DR
 
 - Skilario is run by Cherry Entertainment Ltd, a Cyprus company registered in August 2025 that also publishes a short-drama streaming app. The iPhone app first went live on 24 July 2026.
 - It is a real company selling a real course app. Nothing we found suggests a scam; what deserves your attention is the purchase terms, not the lessons.

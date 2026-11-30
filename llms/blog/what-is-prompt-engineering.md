@@ -25,7 +25,7 @@ pillar: "prompt-engineering"
 **Reading time:** ~8 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
-## Key takeaways
+## TL;DR
 
 - Prompt engineering is writing and structuring AI instructions so the model reliably produces the output you want.
 - It works because models respond to context, specificity, and structure. Vague prompts get vague answers.

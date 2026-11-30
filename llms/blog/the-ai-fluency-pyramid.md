@@ -24,7 +24,7 @@ pillar: "ai-fluency"
 **Reading time:** ~8 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
-## Key takeaways
+## TL;DR
 
 - The AI Fluency Pyramid has five levels: Access, Operation, Direction, Judgment, and Leverage.
 - Most people plateau at Level 2 (basic operation) and assume AI is overhyped. The value lives at Levels 3–5.

@@ -25,7 +25,7 @@ pillar: "ai-comparisons"
 **Reading time:** ~7 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
-## Key takeaways
+## TL;DR
 
 - The best free AI tools in 2026 cover chat (ChatGPT, Claude, Gemini), search (Perplexity), images, and coding, most with capable free tiers.
 - For everyday questions and writing, the ChatGPT, Claude, and Gemini free tiers are enough for most people.

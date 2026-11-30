@@ -25,7 +25,7 @@ pillar: "ai-fluency"
 **Reading time:** ~6 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
-## Key takeaways
+## TL;DR
 
 - Across 196 people (April 1 to October 8, 2026, first attempt each): median 7/10, average 6.91, with scores spanning 0 to 10.
 - 33% scored 9 or higher (about 1 in 3), and only 14% got a perfect 10 (about 1 in 7).

@@ -25,7 +25,7 @@ pillar: "ai-comparisons"
 **Reading time:** ~7 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
-## Key takeaways
+## TL;DR
 
 - There's no single best AI image generator. Match the tool to the job: Midjourney for quality, ChatGPT/DALL·E for ease, Adobe Firefly for commercial-safe use.
 - Most can turn a text prompt into an image; the differences are style, control, ease, and licensing.

@@ -24,7 +24,7 @@ pillar: "ai-at-work"
 **Reading time:** ~6 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
-## Key takeaways
+## TL;DR
 
 - Use AI to structure your own notes, tighten wording and flag vague or biased language. Never use it to invent accomplishments or to decide how well someone performed.
 - Start every prompt from evidence: notes, metrics, shipped work and feedback received. A prompt that starts from a blank page produces a review that could describe anyone.

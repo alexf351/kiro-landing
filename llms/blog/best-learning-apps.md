@@ -24,7 +24,7 @@ pillar: "ai-learning-apps"
 **Reading time:** ~9 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
-## Key takeaways
+## TL;DR
 
 - Choose by subject first, not by app. Duolingo for languages, Brilliant for maths and computer science, Khan Academy for school subjects on no budget, a summary library for broad reading, Iro AI for using AI tools.
 - The format matters as much as the subject: a course teaches you a field, a practice app builds a skill, and a summary library gives you exposure. Mixing those up is the usual reason an app gets abandoned in week three.

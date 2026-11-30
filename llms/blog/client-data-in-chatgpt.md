@@ -24,7 +24,7 @@ pillar: "ai-at-work"
 **Reading time:** ~7 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
-## Key takeaways
+## TL;DR
 
 - On personal ChatGPT plans (Free, Go, Plus and Pro), your conversations can be used to train OpenAI's models by default. Turning off Improve the model for everyone in Data controls stops that for new chats.
 - Opting out is not a confidentiality guarantee. Rating a response can still send the whole conversation for training, and a deleted chat can take up to 30 days to be purged, longer under a legal hold.

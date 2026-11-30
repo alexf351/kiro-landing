@@ -25,7 +25,7 @@ pillar: "ai-tools"
 **Reading time:** ~7 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
-## Key takeaways
+## TL;DR
 
 - The fastest way to learn ChatGPT is to use it on your own real tasks daily, not to watch tutorials.
 - Master four moves first: give context, assign a role, show an example, and iterate on the output.

@@ -24,7 +24,7 @@ pillar: "prompt-engineering"
 **Reading time:** ~7 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
-## Key takeaways
+## TL;DR
 
 - An AI mood board is for exploring visual directions quickly, not for making final art. Every generated image on it is reference, not a deliverable.
 - Write a one-screen brief before you prompt: what it's for, who it's for, three words it should be, three it shouldn't, fixed constraints and the open question.

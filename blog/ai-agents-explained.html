@@ -12,7 +12,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes"/>
 <meta name="msapplication-TileColor" content="#0A0E1A"/>
 <meta name="msapplication-TileImage" content="/assets/kiro-app-icon-256.png"/>
-<meta name="author" content="Iro AI"/>
+<meta name="author" content="Alex Furukawa"/>
 <meta name="publisher" content="Iro AI"/>
 <meta name="copyright" content="© 2026 Iro AI"/>
 <meta name="rating" content="general"/>
@@ -160,11 +160,11 @@
 <p class="eyebrow">Iro AI Blog</p>
 <h1>AI agents, explained without the jargon</h1>
 <p class="lede">What agents actually are, when to use them, and where they fail.</p>
-<p class="meta"><span>By <a href="https://tryiro.com/about" rel="author" target="_blank">Alex Furukawa</a></span><span><time datetime="2026-05-24">Published 2026-05-24</time></span><span><time datetime="2026-09-01">Updated 2026-09-01</time></span><span>~4 min read</span><span><a href="/blog/ai-agents">AI Agents</a></span></p>
+<p class="meta"><span>By <a href="https://tryiro.com/about" rel="author" target="_blank">Alex Furukawa</a></span><span>Published <time datetime="2026-05-24">May 24, 2026</time></span><span>Last updated <time datetime="2026-09-01">Sep 1, 2026</time></span><span>~4 min read</span><span><a href="/blog/ai-agents">AI Agents</a></span></p>
 <img class="hero-img" src="/assets/og/ai-agents-explained.png" alt="AI agents, explained without the jargon" width="1200" height="630"/>
 </article>
 <div class="content">
-<aside class="key-takeaways" aria-label="Key takeaways"><h2>Key takeaways</h2><ul><li>An AI agent is software that uses a large language model to plan and take multi-step actions toward a goal, not just answer a single prompt.</li><li>Agents differ from chatbots by their ability to use tools, call APIs, and loop until a task is finished.</li><li>Agents are worth it for repetitive, multi-step workflows like research, data entry, and scheduling; they are overkill for one-off questions.</li><li>As of 2026, most agents still need human oversight: reliability drops as tasks get longer and more open-ended.</li></ul></aside>
+<aside class="key-takeaways" aria-label="TL;DR"><h2>TL;DR</h2><ul><li>An AI agent is software that uses a large language model to plan and take multi-step actions toward a goal, not just answer a single prompt.</li><li>Agents differ from chatbots by their ability to use tools, call APIs, and loop until a task is finished.</li><li>Agents are worth it for repetitive, multi-step workflows like research, data entry, and scheduling; they are overkill for one-off questions.</li><li>As of 2026, most agents still need human oversight: reliability drops as tasks get longer and more open-ended.</li></ul></aside>
 <div class="toc"><strong>In this post</strong><a href="#definition">The plain definition</a><a href="#categories">Workflow vs agent vs assistant</a><a href="#when">When agents are worth it</a><a href="#fail">Where they predictably fail</a><a href="#design">Designing a safer agent</a></div>
 <h2 id="definition">The plain definition</h2>
 <p>An AI agent is a system that pursues a goal across multiple steps, usually by calling tools or APIs along the way. That's it.</p><p>Stripped of marketing, an agent is: a loop that calls a language model, the model decides what to do next, executes something (search, read a file, send an email, run code), reads the result, decides the next step, and so on until it's done.</p><p>Everything else ("autonomous," "agentic," "reasoning") is decoration. The core is: model + tools + loop + termination condition.</p><p>Two of those parts are less bespoke than they sound. The model swaps out as the frontier moves (we track <a href="/blog/new-ai-models-2026">every major 2026 release</a>), and the tools half has largely standardized: in practice, most 2026 agents reach their tools through the <a href="/blog/what-is-mcp">Model Context Protocol</a>, an open standard that lets one agent connect to many tools without a custom integration for each pair.</p>

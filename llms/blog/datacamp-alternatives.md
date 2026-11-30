@@ -24,7 +24,7 @@ pillar: "ai-learning-apps"
 **Reading time:** ~8 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
-## Key takeaways
+## TL;DR
 
 - DataCamp is strongest at coding and data: Python, SQL, R, machine learning and building AI apps. It also has a nine-hour, no-code AI Fundamentals track for beginners.
 - If you want to use AI tools rather than build them, a practice app or a free course fits better. Iro AI (ours) is free to start, then $9.99 a month or $49.99 a year.

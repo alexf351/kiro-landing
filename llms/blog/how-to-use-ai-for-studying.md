@@ -24,7 +24,7 @@ pillar: "ai-at-work"
 **Reading time:** ~7 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
-## Key takeaways
+## TL;DR
 
 - AI is a study multiplier when it makes you think more, not less. Use it to explain, quiz, and plan, not to hand you answers you copy.
 - The five highest-value study moves: explain a concept simply, test yourself, summarize your notes, build a study plan, and generate practice problems.

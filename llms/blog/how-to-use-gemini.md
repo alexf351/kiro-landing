@@ -25,7 +25,7 @@ pillar: "ai-tools"
 **Reading time:** ~6 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
-## Key takeaways
+## TL;DR
 
 - Gemini (by Google) is an AI assistant that works on its own and directly inside Google apps like Docs, Gmail, and Sheets.
 - It's free to start at gemini.google.com. Type a request in plain language and refine it.

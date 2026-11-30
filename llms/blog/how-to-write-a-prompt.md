@@ -25,7 +25,7 @@ pillar: "prompt-engineering"
 **Reading time:** ~7 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
-## Key takeaways
+## TL;DR
 
 - A good prompt has four parts: context (background), role (who the AI should act as), task (what to do), and format (how you want the answer).
 - The biggest upgrade to a weak answer is usually more context and a specific format, not a 'magic' phrase.

@@ -25,7 +25,7 @@ pillar: "ai-learning-apps"
 **Reading time:** ~6 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
-## Key takeaways
+## TL;DR
 
 - Cancelling and refunding are two different processes. Cancel first, because it is instant and cannot be refused, then pursue the refund.
 - If you subscribed inside the app, Finestro cannot cancel it for you and neither can emailing them. Apple or Google holds the subscription.

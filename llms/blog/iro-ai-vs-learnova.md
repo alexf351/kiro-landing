@@ -25,7 +25,7 @@ pillar: "ai-learning-apps"
 **Reading time:** ~7 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
-## Key takeaways
+## TL;DR
 
 - Iro AI and Learnova both teach AI through a mobile app, but Iro emphasizes hands-on practice and gamified duels.
 - Iro AI offers a free tier and a transparent annual price; verify Learnova’s current pricing before committing.

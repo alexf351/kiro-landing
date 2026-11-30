@@ -25,7 +25,7 @@ pillar: "prompt-engineering"
 **Reading time:** ~6 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
-## Key takeaways
+## TL;DR
 
 - Prompt engineering for everyday work is a writing and thinking skill, so you don't need to code to learn it.
 - Practice beats reading: rewrite one real prompt a day and compare the outputs side by side.

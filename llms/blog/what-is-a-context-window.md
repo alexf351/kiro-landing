@@ -24,7 +24,7 @@ pillar: "ai-fluency"
 **Reading time:** ~5 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
-## Key takeaways
+## TL;DR
 
 - A context window is the maximum amount of text (measured in tokens) a model can consider at one time (input plus its own response).
 - Everything competes for that space: your instructions, pasted documents, and the running conversation history.

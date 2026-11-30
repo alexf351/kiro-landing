@@ -24,7 +24,7 @@ pillar: "ai-agents"
 **Reading time:** ~7 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
-## Key takeaways
+## TL;DR
 
 - Agentic AI is AI that takes goal-directed action on its own, planning multiple steps, using tools, and reacting to results, rather than answering a single prompt.
 - It builds on generative AI (the language model is the 'brain') but adds autonomy, memory, and the ability to use tools.

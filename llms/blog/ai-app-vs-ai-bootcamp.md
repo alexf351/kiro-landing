@@ -24,7 +24,7 @@ pillar: "ai-learning-apps"
 **Reading time:** ~7 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
-## Key takeaways
+## TL;DR
 
 - An AI bootcamp is an intensive, cohort-based program that can cost thousands of dollars and run for weeks or months, usually aimed at changing careers into a technical role.
 - An AI learning app is cheap and self-paced: a five-minute daily habit that builds practical fluency with everyday AI tools like ChatGPT.

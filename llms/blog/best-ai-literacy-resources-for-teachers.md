@@ -24,7 +24,7 @@ pillar: "ai-at-work"
 **Reading time:** ~6 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
-## Key takeaways
+## TL;DR
 
 - Split the question in two: tools that help you plan (Khanmigo, MagicSchool) and curricula that teach students AI literacy. Most lists mix them up.
 - For a ready-to-teach unit, the strongest free options are Code.org's How AI Works (grades 6–12), Day of AI (pre-K–12), Experience AI (ages 8–16) and Common Sense Education's lessons.

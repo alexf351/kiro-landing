@@ -24,7 +24,7 @@ pillar: "ai-tools"
 **Reading time:** ~5 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
-## Key takeaways
+## TL;DR
 
 - A benchmark score measures a model plus the software wrapped around it. Change the wrapper and the number changes, sometimes enormously, with no change to the model itself.
 - GPT-6 Astra scored 99.9% on ARC-AGI-3 in OpenAI's own harness and 62.7% in the benchmark's provider-neutral one. Both numbers are honest; only one compares across labs.

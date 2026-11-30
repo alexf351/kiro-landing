@@ -25,7 +25,7 @@ pillar: "ai-at-work"
 **Reading time:** ~5 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
-## Key takeaways
+## TL;DR
 
 - Start with high-value, low-risk tasks: drafting, summarizing, brainstorming, and first-pass research, not high-stakes decisions.
 - Always verify anything important and never paste confidential or personal data into tools your company hasn't approved.

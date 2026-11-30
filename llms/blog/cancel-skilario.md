@@ -24,7 +24,7 @@ pillar: "ai-learning-apps"
 **Reading time:** ~6 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
-## Key takeaways
+## TL;DR
 
 - Cancel first, then ask for money back. Nobody can refuse a cancellation; a refund is somebody else's decision.
 - Who bills you decides where you cancel. Website subscriptions are cancelled in Skilario's Web Profile; App Store and Google Play ones in your phone's settings.

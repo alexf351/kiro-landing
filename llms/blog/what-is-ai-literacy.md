@@ -25,7 +25,7 @@ pillar: "ai-fluency"
 **Reading time:** ~7 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
-## Key takeaways
+## TL;DR
 
 - AI literacy is understanding what AI is, how it works at a basic level, what it can and can't do, and how to use it responsibly.
 - It differs from AI fluency: literacy is understanding (awareness), fluency is being able to use AI well (capability). You want both.

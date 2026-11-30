@@ -25,7 +25,7 @@ pillar: "ai-tools"
 **Reading time:** ~7 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
-## Key takeaways
+## TL;DR
 
 - GPT-5.6 launched on 9 July 2026 in three tiers: Luna ($1/$6 per million tokens), Terra ($2.50/$15), and Sol ($5/$30).
 - Sol is the flagship for frontier reasoning and long-horizon agentic work, and the only tier with Max reasoning effort and Ultra mode.

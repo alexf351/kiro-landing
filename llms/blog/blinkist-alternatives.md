@@ -24,7 +24,7 @@ pillar: "ai-learning-apps"
 **Reading time:** ~6 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
-## Key takeaways
+## TL;DR
 
 - The honest answer depends on which job you are hiring the app for: Headway if you want book summaries with a different interface, Iro AI if you want a skill you can use on Monday, Brilliant or Khan Academy for foundations.
 - A summary is a knowledge product. Reading one gives you the argument of a book, which is real value, but it is not the same as practising something until you can do it.

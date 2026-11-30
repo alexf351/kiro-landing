@@ -1,8 +1,13 @@
 name: IndexNow ping
 
 # Notifies Bing (+ Yandex, Seznam, Naver) that pages changed, so they re-crawl
-# without waiting. Runs automatically when content changes on master, and can
-# be run on demand from the Actions tab. Google and Brave don't use IndexNow.
+# without waiting. Bing's index also feeds ChatGPT search. Google and Brave don't
+# use IndexNow.
+#
+# On a push to master it sends only the pages that push added or changed (each
+# changed HTML file's canonical URL). Run it from the Actions tab to send every
+# page instead; that run first refreshes sitemap.xml the way the Vercel build
+# does, so pages missing from the committed copy are included.
 
 on:
   push:
@@ -22,12 +27,33 @@ concurrency:
 jobs:
   ping:
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      deployments: read  # to see when Vercel has published this commit
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0  # needs the previous commit to see what this push changed
 
       - uses: actions/setup-node@v4
         with:
           node-version: 20
+
+      # Ping only once Vercel has published this commit to production, so Bing
+      # crawls the new version of each page, not the old one (up to ~10 min).
+      - name: Wait for Vercel to publish this commit
+        if: github.event_name == 'push'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for i in $(seq 1 40); do
+            STATE=$(gh api "repos/${{ github.repository }}/deployments?sha=${{ github.sha }}&environment=Production" \
+              --jq '.[0].statuses_url // empty' | xargs -r gh api --jq '.[0].state // empty' 2>/dev/null || true)
+            if [ "$STATE" = "success" ]; then echo "Production deploy is live."; exit 0; fi
+            if [ "$STATE" = "failure" ] || [ "$STATE" = "error" ]; then echo "::warning::Deploy ${STATE}; pinging anyway."; exit 0; fi
+            echo "Deploy state: ${STATE:-not started} (attempt ${i}/40)"; sleep 15
+          done
+          echo "::warning::No successful production deploy seen after ~10 min; pinging anyway."
 
       # IndexNow validates by fetching the key file from the live site, so wait
       # for the Vercel deploy to publish before pinging (up to ~5 min).
@@ -43,4 +69,16 @@ jobs:
           echo "::warning::Key file not confirmed live after ~5 min; pinging anyway."
 
       - name: Submit URLs to IndexNow
-        run: node growth/indexnow-ping.mjs
+        env:
+          BEFORE: ${{ github.event.before }}
+          AFTER: ${{ github.sha }}
+          EVENT: ${{ github.event_name }}
+        run: |
+          if [ "$EVENT" = "push" ] && [ -n "$BEFORE" ] && [ "$BEFORE" != "0000000000000000000000000000000000000000" ] && git cat-file -e "$BEFORE^{commit}" 2>/dev/null; then
+            git diff --name-only --diff-filter=AMR "$BEFORE" "$AFTER" -- '*.html' > changed.txt
+            echo "$(wc -l < changed.txt) HTML file(s) changed in this push."
+            xargs -a changed.txt -d '\n' node growth/indexnow-ping.mjs --files
+          else
+            node scripts/seo-indexes.mjs || true
+            node growth/indexnow-ping.mjs
+          fi

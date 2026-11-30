@@ -25,7 +25,7 @@ pillar: "ai-at-work"
 **Reading time:** ~7 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
-## Key takeaways
+## TL;DR
 
 - AI is more likely to change your job than to eliminate it outright: it automates tasks, not usually whole roles.
 - The real risk isn't 'AI takes your job'; it's that someone who uses AI well does the same work faster and better than you.

@@ -24,7 +24,7 @@ pillar: "ai-learning-apps"
 **Reading time:** ~6 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
-## Key takeaways
+## TL;DR
 
 - Best Brilliant alternative for learning to use AI tools: Iro AI, short gamified daily practice on iPhone and the web.
 - Best free alternative: Khan Academy, with the Khanmigo tutor.

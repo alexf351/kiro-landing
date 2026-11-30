@@ -24,7 +24,7 @@ pillar: "ai-learning-apps"
 **Reading time:** ~7 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
-## Key takeaways
+## TL;DR
 
 - Wondering's strength is breadth on any subject. Its format is not the differentiator it looks like, since Iro also builds from links, screenshots and PDFs and uses lesson visuals.
 - For getting good at AI specifically, a single-subject app that grades your work beats a general one that explains well.

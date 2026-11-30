@@ -24,7 +24,7 @@ pillar: "ai-tools"
 **Reading time:** ~7 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
-## Key takeaways
+## TL;DR
 
 - There are two Copilots. The free one at copilot.microsoft.com is a web chatbot. Copilot inside Word, Excel, PowerPoint and Outlook needs a paid Microsoft 365 subscription — Personal, Family or Premium.
 - Almost every 'Copilot doesn't work in Word' complaint is someone using the free web version. Nothing is broken; they have the other product.

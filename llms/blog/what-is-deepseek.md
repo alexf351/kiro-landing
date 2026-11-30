@@ -24,7 +24,7 @@ pillar: "ai-tools"
 **Reading time:** ~6 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
-## Key takeaways
+## TL;DR
 
 - DeepSeek is an AI company (based in China) known for capable, cost-efficient models, including strong reasoning and coding models.
 - Many of its models are openly available, and it's free to try via the DeepSeek app and website.

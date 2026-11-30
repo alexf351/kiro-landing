@@ -6,10 +6,18 @@
 // Usage:
 //   node growth/indexnow-ping.mjs                 # ping every URL in the sitemaps
 //   node growth/indexnow-ping.mjs <url> [url...]  # ping only the URLs you name
+//   node growth/indexnow-ping.mjs --files a.html blog/b.html
+//                                                 # ping only these pages (what CI
+//                                                 # does on each push: the HTML
+//                                                 # files that push added or changed)
 //   node growth/indexnow-ping.mjs --dry-run       # print the list, send nothing
 //
-// The URL list is read from the local sitemap files, so it stays in sync with
-// what's actually deployed — drop a page from the sitemap and it stops pinging.
+// The full URL list is read from the local sitemap files, so it stays in sync
+// with what's deployed: drop a page from the sitemap and it stops pinging.
+// With --files, each file's own <link rel="canonical"> is the URL, and a page
+// with no canonical on tryiro.com or with robots noindex is skipped, the same
+// test scripts/seo-indexes.mjs uses for the sitemap. Pinging only what changed
+// keeps Bing's crawl budget on new and edited pages instead of all ~250 each time.
 //
 // Run it AFTER a deploy is live (IndexNow verifies each URL resolves).
 
@@ -47,6 +55,24 @@ function urlsFromSitemaps() {
   return [...found];
 }
 
+function urlsFromFiles(files) {
+  const found = new Set();
+  for (const f of files) {
+    if (!f.endsWith('.html')) continue;
+    let html;
+    try {
+      html = readFileSync(join(root, f), 'utf8');
+    } catch {
+      continue; // deleted in this push
+    }
+    if (/<meta[^>]+name=["']robots["'][^>]*noindex/i.test(html)) continue;
+    const m = html.match(/<link[^>]+rel=["']canonical["'][^>]*href=["']([^"']+)["']/i) ||
+      html.match(/<link[^>]+href=["']([^"']+)["'][^>]*rel=["']canonical["']/i);
+    if (m && m[1].startsWith(`https://${HOST}`)) found.add(m[1]);
+  }
+  return [...found];
+}
+
 async function ping(urlList) {
   const body = JSON.stringify({ host: HOST, key: KEY, keyLocation: KEY_LOCATION, urlList });
   const res = await fetch(ENDPOINT, {
@@ -62,8 +88,14 @@ async function main() {
   const args = process.argv.slice(2);
   const dryRun = args.includes('--dry-run');
   const explicit = args.filter((a) => a.startsWith('http'));
+  const filesMode = args.includes('--files');
+  const files = filesMode ? args.filter((a) => !a.startsWith('--') && !a.startsWith('http')) : [];
 
-  const urls = explicit.length ? explicit : urlsFromSitemaps();
+  const urls = explicit.length ? explicit : filesMode ? urlsFromFiles(files) : urlsFromSitemaps();
+  if (filesMode && !urls.length) {
+    console.log(`No indexable pages among ${files.length} changed file(s); nothing to ping.`);
+    return;
+  }
   if (!urls.length) {
     console.error('No URLs to submit. Check the sitemap files or pass URLs as arguments.');
     process.exit(1);

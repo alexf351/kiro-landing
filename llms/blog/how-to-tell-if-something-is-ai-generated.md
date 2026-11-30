@@ -24,7 +24,7 @@ pillar: "ai-fluency"
 **Reading time:** ~7 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
-## Key takeaways
+## TL;DR
 
 - No detector is 100% reliable: AI-detection tools produce false positives and are easily fooled, so use judgment, not just a tool.
 - Text tells: generic, hedge-heavy phrasing, confident factual errors, repetition, and unusually smooth but empty structure.

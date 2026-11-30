@@ -24,7 +24,7 @@ pillar: "ai-comparisons"
 **Reading time:** ~7 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
-## Key takeaways
+## TL;DR
 
 - Google Veo 3.1 is the quality leader: true 4K at up to 60fps with native 48kHz audio, but clips cap at about 8 seconds.
 - Kling 3.0 is the value pick at roughly $0.10 per second (4–7x cheaper than rivals) and is strongest on motion and human performance.

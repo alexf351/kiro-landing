@@ -24,7 +24,7 @@ pillar: "ai-learning-apps"
 **Reading time:** ~5 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
-## Key takeaways
+## TL;DR
 
 - No. Duolingo does not teach AI. Its courses cover languages, plus Math and Music, not how to use AI tools.
 - Duolingo uses AI internally (to help build lessons and power roleplay), but using AI is not the same as teaching you to use it.

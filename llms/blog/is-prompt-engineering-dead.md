@@ -24,7 +24,7 @@ pillar: "prompt-engineering"
 **Reading time:** ~6 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
-## Key takeaways
+## TL;DR
 
 - Prompt engineering is not dead. Newer models tolerate casual wording, so the job-title hype has faded, but the underlying skill is more valuable, not less.
 - What died is the idea of memorizing magic phrases. What lives on is clear thinking: stating the goal, giving context, setting constraints, and checking the result.

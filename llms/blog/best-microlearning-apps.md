@@ -25,7 +25,7 @@ pillar: "ai-learning-apps"
 **Reading time:** ~9 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
-## Key takeaways
+## TL;DR
 
 - For learning to use AI tools (ChatGPT, Claude, Gemini) in five minutes a day, pick a practice app built for AI. Iro AI is ours and opens all 522 lessons on its free tier; general microlearning apps treat AI as one topic among many.
 - Microlearning apps split into three jobs that get confused constantly: summary libraries (Blinkist, Headway, BeFreed), curated concept courses (Brilliant, Kinnu, Imprint, Khan Academy), and practice apps (Duolingo, Iro AI). Picking the wrong category is the usual reason an app does not stick.

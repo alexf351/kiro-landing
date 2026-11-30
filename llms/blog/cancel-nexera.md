@@ -24,7 +24,7 @@ pillar: "ai-learning-apps"
 **Reading time:** ~5 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
-## Key takeaways
+## TL;DR
 
 - Cancel first, then ask for a refund. A cancellation cannot be refused; a refund is a request.
 - Who bills you decides where you cancel: website subscriptions in your Nexera account profile, App Store and Google Play ones in your phone's settings.

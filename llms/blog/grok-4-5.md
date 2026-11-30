@@ -25,7 +25,7 @@ pillar: "ai-tools"
 **Reading time:** ~6 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
-## Key takeaways
+## TL;DR
 
 - Grok 4.5 launched on 8 July 2026 at $2 per million input tokens and $6 per million output, roughly a fifth of what the top-ranked models cost.
 - It is SpaceXAI's first model built specifically for coding and agentic work, trained using real developer session data rather than general web text.

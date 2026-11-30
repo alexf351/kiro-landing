@@ -25,7 +25,7 @@ pillar: "ai-comparisons"
 **Reading time:** ~8 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
-## Key takeaways
+## TL;DR
 
 - There is no universal winner. Claude Opus 5 leads Artificial Analysis's Agentic Index (55.3), GPT-5.6 Sol leads the Coding Agent Index (80) and SWE-bench Verified (96.2%), and Grok 4.5 wins on cost and speed.
 - Claude Fable 5 remains the frontier flagship for hard problems; Claude Opus 5 is the value pick at $5/$25 per million tokens, roughly half Fable 5's input price.

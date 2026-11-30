@@ -24,7 +24,7 @@ pillar: "ai-at-work"
 **Reading time:** ~7 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
-## Key takeaways
+## TL;DR
 
 - Agents can use AI to draft listings and marketing, follow up with leads, summarize market data, and cut admin time.
 - Always fact-check property details and follow fair-housing and advertising rules: AI can produce non-compliant or inaccurate copy.

@@ -25,7 +25,7 @@ pillar: "ai-tools"
 **Reading time:** ~5 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
-## Key takeaways
+## TL;DR
 
 - Grok is available inside X and through its own app and website; access depends on your plan.
 - Its edge is real-time information from X and the web, plus a more casual, conversational style.

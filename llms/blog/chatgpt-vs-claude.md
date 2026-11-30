@@ -25,7 +25,7 @@ pillar: "ai-comparisons"
 **Reading time:** ~7 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
-## Key takeaways
+## TL;DR
 
 - ChatGPT is the best all-rounder: the widest ecosystem (voice, image generation, custom GPTs), the biggest free tier, and the most third-party integrations.
 - Claude is the favorite for writing, long documents, and coding: it handles big context carefully and tends to follow nuanced instructions closely.

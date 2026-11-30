@@ -25,7 +25,7 @@ pillar: "ai-learning-apps"
 **Reading time:** ~7 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
-## Key takeaways
+## TL;DR
 
 - Cancel first, then chase the refund. Cancelling is instant and cannot be refused; a refund is a decision somebody else makes.
 - Where you signed up decides who can cancel it. An in-app subscription is held by Apple or Google, and emailing Coursiv will not stop it.

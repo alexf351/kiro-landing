@@ -25,7 +25,7 @@ pillar: "ai-learning-apps"
 **Reading time:** ~7 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
-## Key takeaways
+## TL;DR
 
 - Wondering is Duolingo for anything. Iro AI is Duolingo for AI. What separates them is curated depth on one subject and whether your own work gets graded, not the lesson format.
 - The formats are closer than they look. Both build courses from your own links, screenshots and PDFs, both use lesson visuals, and both have audio versions of lessons.

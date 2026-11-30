@@ -24,7 +24,7 @@ pillar: "ai-at-work"
 **Reading time:** ~9 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
-## Key takeaways
+## TL;DR
 
 - Teach judgment, not tools. Specific products change every few months; the skill of checking whether an answer is trustworthy does not.
 - Sequence it: how these systems work, then prompting, then verification, then the limits, then ethics. Verification is the unit that does the most work.

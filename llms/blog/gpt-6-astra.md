@@ -24,7 +24,7 @@ pillar: "ai-tools"
 **Reading time:** ~6 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
-## Key takeaways
+## TL;DR
 
 - GPT-6 Astra launched on 3 September 2026. It did not replace anything: GPT-5.6 Sol remains the default model on paid ChatGPT plans, so nothing you used last week has changed.
 - Where you can reach it depends on your plan, and Plus is the surprise. Reporting through mid-September has Plus access confined to ChatGPT Work and Codex rather than the ordinary chat model picker.

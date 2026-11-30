@@ -24,7 +24,7 @@ pillar: "ai-tools"
 **Reading time:** ~6 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
-## Key takeaways
+## TL;DR
 
 - Gemini 3.7 Flash arrived on 13 August 2026, three weeks after 3.6 Flash, at an introductory $0.75 per million input tokens and $3.75 per million output — half what 3.6 Flash cost. Introductory pricing runs to 31 December 2026, then doubles to $1.50 and $7.50.
 - The gains Google leads with are coding and agents: higher first-pass accuracy on debugging and issue resolution, and more feature-complete web layouts in fewer prompts.

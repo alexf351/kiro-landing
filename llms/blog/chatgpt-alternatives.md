@@ -25,7 +25,7 @@ pillar: "ai-comparisons"
 **Reading time:** ~7 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
-## Key takeaways
+## TL;DR
 
 - The top ChatGPT alternatives are Claude, Gemini, Perplexity, and Microsoft Copilot. Each wins for a specific job.
 - Claude is best for writing and code, Gemini for Google apps, Perplexity for sourced research, Copilot for Microsoft 365.

@@ -25,7 +25,7 @@ pillar: "ai-comparisons"
 **Reading time:** ~7 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
-## Key takeaways
+## TL;DR
 
 - Claude Fable 5 is the strongest model for prose quality. It is Anthropic's purpose-built creative model and holds the highest Arena Elo of any tracked model at 1508 as of July 2026.
 - The GPT-5.6 family is the better generalist for the messy early stages: brainstorming, alternate angles, dialogue variants, and turning rough notes into draftable material.

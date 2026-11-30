@@ -25,7 +25,7 @@ pillar: "ai-fluency"
 **Reading time:** ~7 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
-## Key takeaways
+## TL;DR
 
 - You can build real AI fluency in about five minutes a day over 30 days, with no technical background required.
 - Week 1 covers the basics of ChatGPT and Claude; weeks 2 to 4 add prompting, fact-checking, and applying AI to your own work.

@@ -25,7 +25,7 @@ pillar: "ai-tools"
 **Reading time:** ~9 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
-## Key takeaways
+## TL;DR
 
 - Google's Gemini 4 Argon (13 October 2026) is the newest frontier flagship, and on 7 October GPT-6 replaced GPT-5.6 Sol as ChatGPT's default: GPT-6 Sol on paid plans, GPT-6 Luna on Free and Go.
 - Five labs shipped frontier models in July 2026 alone: Anthropic (Claude Opus 5 on 24 July), OpenAI (the GPT-5.6 family on 9 July), SpaceXAI (Grok 4.5 on 8 July), Moonshot AI (Kimi K3, weights 27 July), and Meta (Muse Spark 1.1 on 9 July).

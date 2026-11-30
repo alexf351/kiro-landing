@@ -24,7 +24,7 @@ pillar: "ai-tools"
 **Reading time:** ~8 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
-## Key takeaways
+## TL;DR
 
 - Suno generates complete songs with vocals from a prompt, and since v5 it renders in separate layers you can edit rather than one flat mix.
 - Billing is credits, not songs: the free tier gets a daily allowance, and paid plans run roughly $10 and $30 a month with annual billing cheaper.

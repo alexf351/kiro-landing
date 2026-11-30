@@ -24,7 +24,7 @@ pillar: "ai-tools"
 **Reading time:** ~7 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
-## Key takeaways
+## TL;DR
 
 - Claude Fable 5.2 is Anthropic's top publicly available model, released on 9 November 2026. It replaces Fable 5.1, which came out on 1 September and is now a legacy model.
 - On the API it costs $8 per million input tokens and $40 per million output tokens, down from $10 and $50 for Fable 5.1. It has a 1M-token context window and up to 128K tokens of output.

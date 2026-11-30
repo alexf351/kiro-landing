@@ -25,7 +25,7 @@ pillar: "ai-learning-apps"
 **Reading time:** ~9 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
-## Key takeaways
+## TL;DR
 
 - Iro AI and Coursiv both teach AI in short daily lessons but differ in teaching style and pricing.
 - Iro AI is practice-first: drills, duels, and instant feedback rather than passive video lessons.

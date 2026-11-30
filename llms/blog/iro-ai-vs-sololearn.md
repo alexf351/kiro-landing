@@ -24,7 +24,7 @@ pillar: "ai-learning-apps"
 **Reading time:** ~6 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
-## Key takeaways
+## TL;DR
 
 - Sololearn's Learn AI app and Iro AI both teach prompting and AI tools through short lessons with practice, not coding.
 - Iro AI has a larger AI-only curriculum (34 paths, 522 lessons) and a web app; Sololearn's Learn AI is an iOS app with a built-in prompting playground.

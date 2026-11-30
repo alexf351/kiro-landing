@@ -24,7 +24,7 @@ pillar: "ai-learning-apps"
 **Reading time:** ~5 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
-## Key takeaways
+## TL;DR
 
 - Iro AI is the closest like-for-like alternative: short daily AI lessons, built on practice with feedback, at about half Skilario's App Store monthly price.
 - Khan Academy is the free option. Brilliant, DataCamp and Coursera suit foundations, data skills and certificates.
