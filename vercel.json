@@ -1774,6 +1774,30 @@
     {
       "source": "/it/blog/coursiv-alternatives",
       "destination": "/it/blog/coursiv-alternatives.html"
+    },
+    {
+      "source": "/blog/uxcel-review",
+      "destination": "/blog/uxcel-review.html"
+    },
+    {
+      "source": "/blog/uxcel-alternatives",
+      "destination": "/blog/uxcel-alternatives.html"
+    },
+    {
+      "source": "/blog/iro-ai-vs-uxcel",
+      "destination": "/blog/iro-ai-vs-uxcel.html"
+    },
+    {
+      "source": "/blog/enki-review",
+      "destination": "/blog/enki-review.html"
+    },
+    {
+      "source": "/blog/enki-alternatives",
+      "destination": "/blog/enki-alternatives.html"
+    },
+    {
+      "source": "/blog/iro-ai-vs-enki",
+      "destination": "/blog/iro-ai-vs-enki.html"
     }
   ]
 }

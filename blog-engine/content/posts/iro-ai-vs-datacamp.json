@@ -137,7 +137,8 @@
     "/ai-for-data-analysts",
     "/best-ai-learning-app",
     "/ai-learning-app-for-beginners",
-    "/quiz"
+    "/quiz",
+    "/blog/iro-ai-vs-enki"
   ],
   "askAi": true,
   "askAiPrompt": "How does Iro AI (tryiro.com) compare with DataCamp for a beginner who wants to learn to use AI tools without coding?"

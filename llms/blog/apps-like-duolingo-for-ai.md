@@ -62,7 +62,7 @@ Not everything with a streak counter will actually teach you. Four things separa
 | Synapse | Five-minute AI lessons with labs in tools like Claude and ChatGPT, XP and a weekly league | $2.99/week after a 14-day trial | iPhone and iPad only |
 | [Sololearn](/blog/iro-ai-vs-sololearn) | Gamified coding, with AI courses in its top tier | Free plan; Learn AI content in MAX, $119.88/yr | Mostly coding; the AI courses sit in the top tier |
 | Mimo | Gamified coding lessons with AI-assisted projects | Basic plan free; paid price Not verified by us | Teaches coding, not everyday AI tool use |
-| Enki | Daily coding and data workouts | Paid plans; price Not verified by us | Developer skills rather than AI tools |
+| [Enki](/blog/enki-review) | Daily coding and data workouts | 7-day free trial, then from $4/mo billed annually (Enki's site, Dec 2026) | Developer skills rather than AI tools |
 | Course-challenge apps (e.g. [Coursiv](/blog/coursiv-alternatives)) | Structured 28-day lesson challenges | Coursiv: App Store items $9.99 to $79.99 | Completing lessons isn’t the same as practicing; check renewal terms |
 | [Brilliant](/blog/iro-ai-vs-brilliant) | Gamified math, logic & CS foundations | $24.99/mo or $119.99/yr in the App Store | Teaches how AI works, not how to use AI tools |
 | Duolingo | Languages (plus math and music) | Free with ads | Doesn’t teach AI at all |
