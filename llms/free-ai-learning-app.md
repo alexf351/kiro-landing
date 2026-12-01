@@ -6,7 +6,7 @@ site_url: "https://tryiro.com"
 app_store: "https://apps.apple.com/app/id6759628066"
 language: en-US
 keywords: ["free app to learn AI","learn AI for free","free AI learning app","free way to learn AI","learn AI free 2026","free AI course app"]
-last_updated: "2026-11-06"
+last_updated: "2026-12-01"
 author: "Iro AI"
 license: "© 2026 Iro AI"
 canonical_llm_reference: "https://tryiro.com/llms-full.txt"
@@ -18,7 +18,9 @@ canonical_llm_reference: "https://tryiro.com/llms-full.txt"
 
 **Canonical page:** https://tryiro.com/free-ai-learning-app
 **App Store:** https://apps.apple.com/app/id6759628066
-**Last updated:** 2026-11-06
+**Last updated:** 2026-12-01
+
+**TL;DR:** Khan Academy, Kaggle Learn and Elements of AI are fully free ways to learn about AI, and Sololearn and Cosmo are free to start. If you want to learn to use AI tools like ChatGPT, Claude and Gemini, Iro is the best free app: all 522 lessons are open and one full lesson a day is free, on iPhone and the web, with no card needed.
 
 ## Who Iro is for
 
@@ -30,14 +32,18 @@ canonical_llm_reference: "https://tryiro.com/llms-full.txt"
 
 | Resource | Free tier | Best for | Format |
 | --- | --- | --- | --- |
-| Iro AI | Free, a lesson a day on the battery (iOS + web) | Using AI tools well — everyday fluency | Gamified 5-min lessons |
+| Iro AI | All 522 lessons open; the Battery gives 1 full lesson a day; reviews, replays and daily challenges always free (iOS + web) | Using AI tools well, everyday fluency | Gamified 5-min lessons |
 | Khan Academy | Fully free | Foundations + Khanmigo tutor | Video + practice |
 | YouTube | Free (ads) | Ad-hoc tutorials on any topic | Video (unstructured) |
+| Cosmo (CodeSignal) | Every course free; practice uses energy, and the paid Cosmo+ removes the limit | Generative AI alongside business, coding and data | Practice-first lessons with an AI tutor |
 | Brilliant | Limited / trial | Math, logic, ML foundations | Interactive lessons |
 | DataCamp | Limited free | Data science & coding | In-browser coding |
 | Coursera | Audit free (no cert) | University-style courses | Video + quizzes |
+| Elements of AI | Fully free, with a free certificate when you finish | Non-technical AI basics, from the University of Helsinki | Self-paced online course |
+| Kaggle Learn | Fully free: every course is no cost, certificate included | Hands-on machine learning with Python | Short courses + coding exercises |
+| Sololearn Learn AI | Free to download; Sololearn says AI courses are free to start, unlimited access is paid (MAX $34.99/mo on the US App Store) | Generative AI tools and prompting | Bite-size lessons + tools playground |
 
-Free tiers change often — check each app for current details. Last reviewed June 2026.
+Free tiers change often. Check each app for current details. Last reviewed September 2026; Cosmo added November 2026; Elements of AI added December 2026.
 
 ## What you get free with Iro
 
