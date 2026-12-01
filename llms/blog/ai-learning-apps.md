@@ -4,7 +4,7 @@ canonical_url: "https://tryiro.com/blog/ai-learning-apps"
 site: "Iro AI"
 site_url: "https://tryiro.com"
 language: en-US
-last_updated: "2026-11-25"
+last_updated: "2026-12-01"
 keywords: ["AI learning apps", "best app to learn AI", "AI learning app reviews", "Coursiv alternatives", "how to cancel Coursiv", "Duolingo for AI", "AI app subscription refund", "how to choose an AI learning app"]
 author: "Iro AI"
 license: "© 2026 Iro AI"
@@ -16,7 +16,7 @@ type: "content-pillar"
 > Honest reviews and head-to-heads for apps like Coursiv, Brilliant and Duolingo, plus how to cancel, get a refund, and pick an app that actually teaches you AI.
 
 **Canonical:** https://tryiro.com/blog/ai-learning-apps
-**Last updated:** 2026-11-25
+**Last updated:** 2026-12-01
 
 This hub collects everything we've written about AI learning apps: honest reviews, alternatives pages, head-to-head comparisons, and step-by-step guides to cancelling and getting refunds from apps like Coursiv, Finestro and Skilario.
 
@@ -184,6 +184,12 @@ For direct comparisons, see Iro AI vs [Coursiv](/blog/iro-ai-vs-coursiv), [Learn
 - [Iro vs Finestro: which AI learning app should you pick?](https://tryiro.com/blog/iro-ai-vs-finestro) — Iro vs Finestro compared honestly: how each teaches AI, App Store vs web pricing, cancelling and refunds, and where Finestro is the better pick.
 - [Is there an app that teaches AI skills as short podcast episodes?](https://tryiro.com/blog/app-that-teaches-ai-as-podcasts) — Yes: Iro turns any AI lesson into a 2 to 3 minute podcast episode with two hosts, then has you practise it. On iPhone and the web. How it works and what it costs.
 - [Is there an app that turns a YouTube video or PDF into a short course?](https://tryiro.com/blog/turn-youtube-video-or-pdf-into-a-course) — Yes: Iro's Custom Paths turn a YouTube video, PDF or web page into a short course of 3 to 7 lessons, on iPhone and the web. What it reads and what it costs.
+- [Uxcel review: what its AI courses teach, what Pro costs, refund terms](https://tryiro.com/blog/uxcel-review) — Is Uxcel worth it for learning AI? Who makes it, what its AI courses teach, Uxcel Pro prices, refund terms, ratings and who it suits best.
+- [The best Uxcel alternatives in 2026](https://tryiro.com/blog/uxcel-alternatives) — Looking for a Uxcel alternative? Compare Iro AI, Interaction Design Foundation, Coursera, Cosmo, Enki and Elements of AI by what they teach and cost.
+- [Iro AI vs Uxcel: which app should you use to learn AI?](https://tryiro.com/blog/iro-ai-vs-uxcel) — Iro AI vs Uxcel compared: what each app teaches about AI, how lessons work, Uxcel Pro vs Iro Pro pricing, platforms and which to pick.
+- [Enki review: what it teaches, what it costs, and its AI coach](https://tryiro.com/blog/enki-review) — Is Enki worth it? Our Enki app review covers what it teaches, its AI coach, generative AI content, prices, free trial and who it suits.
+- [The best Enki alternatives in 2026](https://tryiro.com/blog/enki-alternatives) — Looking for an Enki alternative? Compare Iro AI, Sololearn, Mimo, Codecademy, DataCamp, Brilliant and freeCodeCamp by what they teach and cost.
+- [Iro AI vs Enki: which app should you use to learn AI?](https://tryiro.com/blog/iro-ai-vs-enki) — Iro AI vs Enki compared: what each app teaches, coding vs AI tools, lesson format, Enki vs Iro Pro pricing, platforms and which to pick.
 
 ## FAQ
 

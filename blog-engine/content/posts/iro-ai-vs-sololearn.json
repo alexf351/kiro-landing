@@ -120,7 +120,8 @@
     "/blog/iro-ai-vs-duolingo",
     "/blog/how-to-choose-an-ai-learning-app",
     "/prompt-engineering-app",
-    "/quiz"
+    "/quiz",
+    "/blog/iro-ai-vs-enki"
   ],
   "askAi": true,
   "askAiPrompt": "Iro AI vs Sololearn Learn AI: which is better for learning to use AI tools like ChatGPT? Compare what each teaches, the platforms and what each costs."

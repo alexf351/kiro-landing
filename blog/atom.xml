@@ -5,7 +5,7 @@
   <link rel="self" href="https://tryiro.com/blog/atom.xml" type="application/atom+xml"/>
   <link rel="alternate" href="https://tryiro.com/blog" type="text/html"/>
   <id>https://tryiro.com/blog/atom.xml</id>
-  <updated>2026-11-25T00:00:00Z</updated>
+  <updated>2026-12-01T00:00:00Z</updated>
   <rights>© 2026 Iro AI</rights>
   <author><name>Iro AI</name><uri>https://tryiro.com</uri></author>
   <icon>https://tryiro.com/assets/favicon-64.png</icon>
@@ -1589,5 +1589,65 @@
     <author><name>Iro AI</name></author>
     <category term="AI learning apps"/>
     <summary>Yes. Iro's Custom Paths turn a YouTube link, a PDF or any web page into a short course of three to seven lessons. Here's what it reads, how long the courses are, and what it costs.</summary>
+  </entry>
+  <entry>
+    <title>Uxcel review: what its AI courses teach, what Pro costs, refund terms</title>
+    <id>https://tryiro.com/blog/uxcel-review</id>
+    <link href="https://tryiro.com/blog/uxcel-review"/>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <published>2026-12-01T00:00:00Z</published>
+    <author><name>Iro AI</name></author>
+    <category term="AI learning apps"/>
+    <summary>Short answer: Uxcel is a real, well-made learning app from Uxcel, Inc., and its AI courses are built for designers and product managers. What to check before you pay is which Pro price you are shown and how refunds work, because the listing and the site don't line up.</summary>
+  </entry>
+  <entry>
+    <title>The best Uxcel alternatives in 2026</title>
+    <id>https://tryiro.com/blog/uxcel-alternatives</id>
+    <link href="https://tryiro.com/blog/uxcel-alternatives"/>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <published>2026-12-01T00:00:00Z</published>
+    <author><name>Iro AI</name></author>
+    <category term="AI learning apps"/>
+    <summary>People look past Uxcel for one of three reasons: the paywall comes early, the Pro price is hard to pin down, or they want AI skills for work outside design. Here are the alternatives that answer each one.</summary>
+  </entry>
+  <entry>
+    <title>Iro AI vs Uxcel: which app should you use to learn AI?</title>
+    <id>https://tryiro.com/blog/iro-ai-vs-uxcel</id>
+    <link href="https://tryiro.com/blog/iro-ai-vs-uxcel"/>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <published>2026-12-01T00:00:00Z</published>
+    <author><name>Iro AI</name></author>
+    <category term="AI learning apps"/>
+    <summary>Uxcel teaches AI through UX design and product work. Iro AI teaches the AI tools themselves, for any job. Here is how they compare on what you learn, how you practise, what they cost and who each one suits.</summary>
+  </entry>
+  <entry>
+    <title>Enki review: what it teaches, what it costs, and its AI coach</title>
+    <id>https://tryiro.com/blog/enki-review</id>
+    <link href="https://tryiro.com/blog/enki-review"/>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <published>2026-12-01T00:00:00Z</published>
+    <author><name>Iro AI</name></author>
+    <category term="AI learning apps"/>
+    <summary>Short answer: Enki is a real, well-rated app from Enki Labs for learning to code and work with data in short daily workouts, with an AI coach and a generative AI skill. It is a coding and data app first; if your goal is using AI tools well, that part is a small slice of it.</summary>
+  </entry>
+  <entry>
+    <title>The best Enki alternatives in 2026</title>
+    <id>https://tryiro.com/blog/enki-alternatives</id>
+    <link href="https://tryiro.com/blog/enki-alternatives"/>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <published>2026-12-01T00:00:00Z</published>
+    <author><name>Iro AI</name></author>
+    <category term="AI learning apps"/>
+    <summary>People look past Enki when they want more depth than five-minute workouts, a clearer price, or AI skills rather than code. Here are the alternatives that answer each one.</summary>
+  </entry>
+  <entry>
+    <title>Iro AI vs Enki: which app should you use to learn AI?</title>
+    <id>https://tryiro.com/blog/iro-ai-vs-enki</id>
+    <link href="https://tryiro.com/blog/iro-ai-vs-enki"/>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <published>2026-12-01T00:00:00Z</published>
+    <author><name>Iro AI</name></author>
+    <category term="AI learning apps"/>
+    <summary>Enki teaches coding and data in five-minute workouts, with an AI coach and a generative AI skill. Iro AI teaches one thing: using AI tools well. Here is how they compare on what you learn, how you practise and what they cost.</summary>
   </entry>
 </feed>
