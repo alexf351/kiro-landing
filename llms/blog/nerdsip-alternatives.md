@@ -7,7 +7,7 @@ app_store: "https://apps.apple.com/app/id6759628066"
 language: en-US
 keywords: ["NerdSip alternatives", "NerdSip alternative", "apps like NerdSip", "NerdSip vs", "better than NerdSip", "AI course generator app", "is NerdSip free"]
 date_published: "2026-08-18"
-date_modified: "2026-08-18"
+date_modified: "2026-12-01"
 reading_time_minutes: 6
 author: "Alex Furukawa"
 license: "© 2026 Iro AI"
@@ -21,6 +21,7 @@ pillar: "ai-learning-apps"
 
 **Canonical:** https://tryiro.com/blog/nerdsip-alternatives
 **Published:** 2026-08-18
+**Updated:** 2026-12-01
 **Reading time:** ~6 min
 **Author:** Alex Furukawa — Founder of Iro AI
 

@@ -7,7 +7,7 @@ app_store: "https://apps.apple.com/app/id6759628066"
 language: en-US
 keywords: ["Skilario alternatives", "Skilario alternative", "apps like Skilario", "Skilario vs", "better than Skilario", "alternative to Skilario"]
 date_published: "2026-09-28"
-date_modified: "2026-09-28"
+date_modified: "2026-12-01"
 reading_time_minutes: 5
 author: "Alex Furukawa"
 license: "© 2026 Iro AI"
@@ -21,6 +21,7 @@ pillar: "ai-learning-apps"
 
 **Canonical:** https://tryiro.com/blog/skilario-alternatives
 **Published:** 2026-09-28
+**Updated:** 2026-12-01
 **Reading time:** ~5 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
@@ -73,7 +74,7 @@ On the three reasons above:
 
 ## A note on Coursiv
 
-Coursiv comes up in every search for apps like Skilario, and it covers similar ground. It also sells the same way: a web funnel with an intro offer that renews at a higher recurring price, and a money-back guarantee that pays out only if you used the app enough. If billing is why you are leaving Skilario, Coursiv does not fix it. The details are in [how to cancel Coursiv](/blog/cancel-coursiv), and there is a head-to-head in [Iro AI vs Coursiv](/blog/iro-ai-vs-coursiv).
+Coursiv comes up in every search for apps like Skilario, and it covers similar ground. It also sells the same way: a web funnel with an intro offer that renews at a higher recurring price, and a refund rule that, since October 2026, covers only a plan you have not used, within 14 days. If billing is why you are leaving Skilario, Coursiv does not fix it. The details are in [how to cancel Coursiv](/blog/cancel-coursiv), and there is a head-to-head in [Iro AI vs Coursiv](/blog/iro-ai-vs-coursiv).
 
 ## How to choose
 
@@ -101,7 +102,7 @@ On the App Store, yes. Iro Pro is $9.99 a month or $49.99 a year, with a 7-day f
 
 **Is Coursiv a good alternative to Skilario?**
 
-It covers similar ground, but it sells the same way: a web funnel with an intro offer that renews at a higher recurring price, and a money-back guarantee that depends on how much you used the app. If billing is why you are leaving Skilario, Coursiv does not fix that.
+It covers similar ground, but it sells the same way: a web funnel with an intro offer that renews at a higher recurring price, and a refund rule that, since October 2026, covers only a plan you have not used, within 14 days. If billing is why you are leaving Skilario, Coursiv does not fix that.
 
 ## Read next
 

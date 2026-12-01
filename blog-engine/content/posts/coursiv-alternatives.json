@@ -15,7 +15,7 @@
     "fixes": "Lessons you finish but don't retain. Iro grades what you write, and the free tier lets you try every path before paying anything.",
     "notFit": "you liked Coursiv's guided format and only want a cheaper copy of it, you need data science or coding skills (DataCamp fits better), or you need an accredited certificate."
   },
-  "description": "Coursiv alternatives compared: Iro AI, Cosmo and Khan Academy are free to start; Brilliant, DataCamp and Coursera offer limited free access.",
+  "description": "Coursiv now refunds only unused plans, within 14 days. 6 alternatives compared: Iro AI, Cosmo and Khan Academy are free to start; Brilliant, DataCamp, Coursera.",
   "disclosure": true,
   "keywords": [
     "Coursiv alternatives",
@@ -29,7 +29,7 @@
     "Coursiv vs Cosmo"
   ],
   "datePublished": "2026-06-13",
-  "dateModified": "2026-11-06",
+  "dateModified": "2026-12-01",
   "readingTime": 6,
   "articleSection": "AI fluency",
   "feedCategory": "AI fluency",
@@ -84,7 +84,7 @@
     {
       "id": "free",
       "heading": "What are the free Coursiv alternatives?",
-      "html": "<p>If price is the reason you're looking, three options cost nothing to start:</p><ul><li><strong>Iro AI.</strong> Every one of its 34 paths is open on the free plan, paced by a battery that gives you a full lesson a day and recharges overnight. It runs on iPhone and as a free web app with no signup. Here is <a href=\"/free-ai-learning-app\">what the free plan includes</a>.</li><li><strong>Cosmo, from CodeSignal.</strong> Every course is free. Practice uses energy, and the paid Cosmo+ removes that limit. Generative AI was about a third of its catalogue at launch, alongside business, coding and data. See our <a href=\"/blog/cosmo-review\">Cosmo review</a>.</li><li><strong>Khan Academy.</strong> A non-profit with no paid tier, better for foundations than for using AI tools day to day.</li></ul><p>Already paying for Coursiv and want out first? See <a href=\"/blog/cancel-coursiv\">how to cancel Coursiv and get your money back</a>, which walks through its usage-based guarantee.</p>"
+      "html": "<p>If price is the reason you're looking, three options cost nothing to start:</p><ul><li><strong>Iro AI.</strong> Every one of its 34 paths is open on the free plan, paced by a battery that gives you a full lesson a day and recharges overnight. It runs on iPhone and as a free web app with no signup. Here is <a href=\"/free-ai-learning-app\">what the free plan includes</a>.</li><li><strong>Cosmo, from CodeSignal.</strong> Every course is free. Practice uses energy, and the paid Cosmo+ removes that limit. Generative AI was about a third of its catalogue at launch, alongside business, coding and data. See our <a href=\"/blog/cosmo-review\">Cosmo review</a>.</li><li><strong>Khan Academy.</strong> A non-profit with no paid tier, better for foundations than for using AI tools day to day.</li></ul><p>Already paying for Coursiv and want out first? See <a href=\"/blog/cancel-coursiv\">how to cancel Coursiv and get your money back</a>, which covers its 14-day, unused-only refund rule.</p>"
     },
     {
       "id": "iro",
