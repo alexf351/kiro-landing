@@ -456,7 +456,7 @@ Human-readable version of this section: https://tryiro.com/editorial-policy
 - [Learn Claude](https://tryiro.com/learn-claude): Practice Claude alongside other AI tools.
 - [Learn Gemini](https://tryiro.com/learn-gemini): Gemini-focused lessons inside the broader Iro path system.
 - [Learn Perplexity](https://tryiro.com/learn-perplexity): Use Perplexity for grounded, citation-rich answers.
-- [Prompt engineering app](https://tryiro.com/prompt-engineering-app): Hands-on prompt engineering with Prompt Lab.
+- [Prompt engineering app](https://tryiro.com/prompt-engineering-app): Best app to learn AI prompting by practice: a 30-lesson path plus Prompt Lab, which grades the prompts you write; compares AiQ, CoddyKit and Learn Prompting.
 - [AI agents course](https://tryiro.com/ai-agents-course): Plain-language agents and workflow automation.
 - [AI automation course](https://tryiro.com/ai-automation-course): Practical AI automation patterns.
 - [AI image generation course](https://tryiro.com/ai-image-generation-course): Midjourney, DALL·E, Stable Diffusion, Imagen, Flux.
