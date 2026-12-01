@@ -5,9 +5,9 @@ site: "Iro AI"
 site_url: "https://tryiro.com"
 app_store: "https://apps.apple.com/app/id6759628066"
 language: en-US
-keywords: ["Nibble alternatives", "Nibble alternative", "apps like Nibble", "Nibble app", "microlearning apps", "best bite-size learning apps", "free apps like Nibble", "Nibble free alternative"]
+keywords: ["Nibble alternatives", "Nibble alternative", "apps like Nibble", "Nibble app", "microlearning apps", "best bite-size learning apps", "free apps like Nibble", "Nibble free alternative", "Nibble app price", "is Nibble free", "Nibble subscription"]
 date_published: "2026-08-18"
-date_modified: "2026-11-17"
+date_modified: "2026-12-01"
 reading_time_minutes: 6
 author: "Alex Furukawa"
 license: "© 2026 Iro AI"
@@ -17,16 +17,18 @@ pillar: "ai-learning-apps"
 
 # The best Nibble alternatives in 2026
 
-> Nibble is a microlearning app built on the same promise as the rest of the category: five minutes a day, and in a year you will know something. The promise is real, but it is doing a lot of hidden work, because five minutes of reading and five minutes of practice compound into very different things.
+> The best Nibble alternatives are Khan Academy if you want it free, Iro AI if the subject is AI, and Brilliant if it is maths. Nibble itself is a paid app after a free trial, so here is what each alternative costs, where it wins, and what five minutes a day really buys you.
 
 **Canonical:** https://tryiro.com/blog/nibble-alternatives
 **Published:** 2026-08-18
-**Updated:** 2026-11-17
+**Updated:** 2026-12-01
 **Reading time:** ~6 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
 ## TL;DR
 
+- Short answer: Khan Academy is the free Nibble alternative, Iro AI is the pick for learning AI tools (free to start), and Brilliant is the pick for maths and logic.
+- Nibble is a paid app: the App Store lists $19.99 a month, with annual plans between $12.99 and $89.99, after a free trial. It is rated 4.3 from about 47,000 ratings.
 - Five minutes a day is about thirty hours a year. That is enough to get genuinely good at something narrow, and nowhere near enough to get good at everything.
 - Which is why the subject you choose matters more than the app you choose. Spread thirty hours across twelve topics and you get thirty hours of trivia.
 - Reading-shaped and doing-shaped sessions compound differently. Practice with feedback is what converts time into capability.
@@ -37,6 +39,8 @@ pillar: "ai-learning-apps"
 **Choose the subject first, then the app.** Every microlearning app runs the same loop, and the loop works. What decides whether you get anything out of a year of it is what you pointed it at.
 
 If the subject is using AI tools well, **Iro AI**. If it is maths, logic or computer science, **Brilliant**. If it is academic foundations and you would rather not pay, **Khan Academy**. If you want a curated catalogue to graze for pleasure rather than capability, pick on whose writing you enjoy reading &mdash; that is what a general microlearning app sells.
+
+Looking for _The Nibble_, the gourmet food magazine? This page is about Nibble, the microlearning app (&ldquo;Nibble: Daily Learning & Quiz&rdquo;).
 
 ## What five minutes a day actually buys you
 
@@ -67,7 +71,7 @@ What we could verify, and an honest blank where we could not.
 
 | App | Best for | What you get | Free tier | Platforms |
 | --- | --- | --- | --- | --- |
-| Nibble | Bite-size general knowledge | Short microlearning sessions across topics | Not verified by us | Not verified by us |
+| Nibble | Bite-size general knowledge | About 10-minute lessons and quizzes across maths, science, art and history | Free trial, then paid: $19.99 a month, annual plans $12.99 to $89.99 (App Store) | iOS (App Store rating 4.3 from about 47K) |
 | Iro AI _(ours)_ | Using AI tools well | 34 curated paths, 522 lessons, 3,000+ exercises across 23 exercise types | Every path open, paced by a Battery that gives a lesson a day and recharges overnight | iOS and a free web app with no signup. Android in development. |
 | Brilliant | Maths, logic, CS foundations | Curated interactive problem sets | Not verified by us | iOS, Android, web |
 | Khan Academy | Academic foundations | Curated courses and exercises, from a non-profit | Free, with no paid tier | iOS, Android, web |
@@ -75,6 +79,8 @@ What we could verify, and an honest blank where we could not.
 
 
 **About the blank cells.** Anything marked "not verified by us" is something we could not confirm from the company's own store listing or website at the time of writing. Most comparison pages fill those cells from affiliate sites, which is how a wrong price ends up repeated on twenty pages. We would rather leave a gap and send you to the listing. Check the renewal price and the cancel path before you enter a card, on any app here, including ours.
+
+Nibble figures are from its US App Store listing, checked December 1, 2026. Its seller is Kremital Limited, and Headway Inc. lists Nibble among its products.
 
 ## Where Iro AI fits, and where it does not
 

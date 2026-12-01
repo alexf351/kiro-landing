@@ -7,7 +7,7 @@ app_store: "https://apps.apple.com/app/id6759628066"
 language: en-US
 keywords: ["Coursiv alternatives", "Coursiv alternative", "apps like Coursiv", "Coursiv vs", "better than Coursiv", "alternative to Coursiv", "Coursiv alternative free", "free Coursiv alternative", "Coursiv vs Cosmo"]
 date_published: "2026-06-13"
-date_modified: "2026-11-06"
+date_modified: "2026-12-01"
 reading_time_minutes: 6
 author: "Alex Furukawa"
 license: "© 2026 Iro AI"
@@ -21,7 +21,7 @@ pillar: "ai-learning-apps"
 
 **Canonical:** https://tryiro.com/blog/coursiv-alternatives
 **Published:** 2026-06-13
-**Updated:** 2026-11-06
+**Updated:** 2026-12-01
 **Reading time:** ~6 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
@@ -74,7 +74,7 @@ If price is the reason you're looking, three options cost nothing to start:
 - **Cosmo, from CodeSignal.** Every course is free. Practice uses energy, and the paid Cosmo+ removes that limit. Generative AI was about a third of its catalogue at launch, alongside business, coding and data. See our [Cosmo review](/blog/cosmo-review).
 - **Khan Academy.** A non-profit with no paid tier, better for foundations than for using AI tools day to day.
 
-Already paying for Coursiv and want out first? See [how to cancel Coursiv and get your money back](/blog/cancel-coursiv), which walks through its usage-based guarantee.
+Already paying for Coursiv and want out first? See [how to cancel Coursiv and get your money back](/blog/cancel-coursiv), which covers its 14-day, unused-only refund rule.
 
 ## Why is Iro AI the closest Coursiv alternative?
 

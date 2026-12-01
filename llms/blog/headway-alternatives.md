@@ -5,9 +5,9 @@ site: "Iro AI"
 site_url: "https://tryiro.com"
 app_store: "https://apps.apple.com/app/id6759628066"
 language: en-US
-keywords: ["Headway alternatives", "Headway alternative", "apps like Headway", "Headway vs Blinkist", "better than Headway", "alternative to Headway", "apps like Headway but free", "Headway free alternative"]
+keywords: ["Headway alternatives", "Headway alternative", "apps like Headway", "Headway vs Blinkist", "better than Headway", "alternative to Headway", "apps like Headway but free", "Headway free alternative", "Headway app price", "is Headway free", "Headway Premium"]
 date_published: "2026-08-18"
-date_modified: "2026-11-17"
+date_modified: "2026-12-01"
 reading_time_minutes: 6
 author: "Alex Furukawa"
 license: "© 2026 Iro AI"
@@ -21,12 +21,13 @@ pillar: "ai-learning-apps"
 
 **Canonical:** https://tryiro.com/blog/headway-alternatives
 **Published:** 2026-08-18
-**Updated:** 2026-11-17
+**Updated:** 2026-12-01
 **Reading time:** ~6 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
 ## TL;DR
 
+- Headway (now listed as "Headway - Daily Micro Learning") is rated 4.6 from about 117,000 ratings on the US App Store. After a free trial, Premium plans run from $12.99 to $89.99.
 - If you want book summaries and just want a different app, Blinkist is the direct equivalent and the choice comes down to interface and library.
 - If summaries stopped translating into anything you actually do, the format is the issue and switching summary apps will not fix it.
 - Iro AI is the alternative if the skill you want is using AI well: five-minute sessions built around exercises rather than chapters.
@@ -40,7 +41,7 @@ The more useful fork is the second one. If you have a shelf of finished summarie
 
 ## Is there a free app like Headway?
 
-**Yes: Khan Academy is entirely free, with no paid tier.** Iro AI is free to start with every path open, paced by a Battery that gives you a lesson a day, and it runs as a free web app at app.tryiro.com with no signup. Neither is a summary app, so for book summaries, check Blinkist&rsquo;s current free tier.
+**Yes: Khan Academy is entirely free, with no paid tier.** Iro AI is free to start with every path open, paced by a Battery that gives you a lesson a day, and it runs as a free web app at app.tryiro.com with no signup. Neither is a summary app. For book summaries at no cost, Blinkist&rsquo;s free Basic plan gives you one hand-picked title a day.
 
 ## Why people look for a Headway alternative
 
@@ -56,14 +57,15 @@ Grouped by job. The first row is a like-for-like swap; the rest are different pr
 
 | App | Best for | What you get | Free tier | Platforms |
 | --- | --- | --- | --- | --- |
-| Blinkist | The same job as Headway | Book summaries in text and audio | Not verified by us | Not verified by us |
+| Headway _(for reference)_ | Book ideas in about 15 minutes | Book summaries in text and audio | Free trial, then Premium $12.99 to $89.99 (App Store) | iOS (rated 4.6 from 117K), Android |
+| Blinkist | The same job as Headway | 9,000+ book summaries in text and audio, about 15 minutes each | One hand-picked title a day free; Premium about $80 to $100 a year | iOS (rated 4.8 from 159K), Android, web |
 | Iro AI _(ours)_ | Using AI tools well | 34 curated paths, 522 lessons, 3,000+ exercises across 23 exercise types. Any lesson also plays as a 2&ndash;3 minute podcast (Pro) | Every path open, paced by a Battery that gives a lesson a day and recharges overnight | iOS and a free web app with no signup. Android in development. |
 | Brilliant | Maths, logic, CS foundations | Curated interactive problem sets | Not verified by us | iOS, Android, web |
 | Khan Academy | Academic foundations on no budget | Curated courses and exercises, from a non-profit | Free, with no paid tier | iOS, Android, web |
 
 
 
-**About the blank cells.** Anything marked "not verified by us" is something we could not confirm from the company's own store listing or website at the time of writing. Most comparison pages fill those cells from affiliate sites, which is how a wrong price ends up repeated on twenty pages. We would rather leave a gap and send you to the listing. Check the renewal price and the cancel path before you enter a card, on any app here, including ours.
+Blinkist, Headway and BeFreed figures are from their US App Store listings and Blinkist's own site, checked December 1, 2026. **About the blank cells.** Anything marked "not verified by us" is something we could not confirm from the company's own store listing or website at the time of writing. Most comparison pages fill those cells from affiliate sites, which is how a wrong price ends up repeated on twenty pages. We would rather leave a gap and send you to the listing. Check the renewal price and the cancel path before you enter a card, on any app here, including ours.
 
 ## Where Iro AI fits, and where it does not
 

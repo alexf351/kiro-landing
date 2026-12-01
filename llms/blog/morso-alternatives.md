@@ -7,7 +7,7 @@ app_store: "https://apps.apple.com/app/id6759628066"
 language: en-US
 keywords: ["Morso alternatives", "Morso alternative", "apps like Morso", "Morso app", "microlearning app alternatives", "best microlearning apps", "Morso.app alternatives"]
 date_published: "2026-08-18"
-date_modified: "2026-08-18"
+date_modified: "2026-12-01"
 reading_time_minutes: 6
 author: "Alex Furukawa"
 license: "© 2026 Iro AI"
@@ -17,10 +17,11 @@ pillar: "ai-learning-apps"
 
 # The best Morso alternatives in 2026
 
-> Morso is a microlearning and AI-course app, and if you are looking for an alternative you will find a dozen pages listing the same eight names with confident feature tables. We are going to do something more useful: give you the four checks that separate a microlearning app you will still be using in March from one you will delete in a week.
+> Morso is a free AI learning app: pick any topic and it teaches it in three-to-five-minute lessons with quizzes. If you want an alternative, it is usually because you want depth on one subject rather than breadth on every subject. Here are three picks, and the four checks that separate a microlearning app you will still use in March from one you will delete in a week.
 
 **Canonical:** https://tryiro.com/blog/morso-alternatives
 **Published:** 2026-08-18
+**Updated:** 2026-12-01
 **Reading time:** ~6 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
@@ -36,6 +37,8 @@ pillar: "ai-learning-apps"
 **Pick by subject, not by app.** Microlearning is a format, not a category, and the format is roughly the same everywhere: short daily sessions, a streak, a progress bar. What actually differs is what you are learning and whether the session makes you do something.
 
 So: **Iro AI** if the subject is using AI tools well. **Brilliant** for maths, logic and computer science. **Khan Academy** if you want academic foundations and no bill. And if what you liked about Morso was generating a course on any topic you can name, the closest thing on that specific axis is [NerdSip](/blog/nerdsip-alternatives), which we have written about separately.
+
+Searching for _Morsa_ (morsa.ai)? That is a different product, an AI operations tool for manufacturing plants, not a learning app. This page is about Morso (morso.app).
 
 ## Why people look for a Morso alternative
 
@@ -63,7 +66,7 @@ Same discipline as the rest of this site: we publish what we could verify and ma
 
 | App | Best for | What you get | Free tier | Platforms |
 | --- | --- | --- | --- | --- |
-| Morso | Microlearning across topics | Microlearning and AI-generated courses | Not verified by us | Not verified by us |
+| Morso | Any topic you name | AI-generated 3 to 5 minute lessons with quizzes | Free, according to morso.app | Not verified by us |
 | Iro AI _(ours)_ | Using AI tools well | 34 curated paths, 522 lessons, 3,000+ exercises across 23 exercise types | Every path open, paced by a Battery that gives a lesson a day and recharges overnight | iOS and a free web app with no signup. Android in development. |
 | Brilliant | Maths, logic, CS foundations | Curated interactive problem sets | Not verified by us | iOS, Android, web |
 | Khan Academy | Academic foundations | Curated courses and exercises, from a non-profit | Free, with no paid tier | iOS, Android, web |

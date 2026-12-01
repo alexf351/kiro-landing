@@ -7,7 +7,7 @@ app_store: "https://apps.apple.com/app/id6759628066"
 language: en-US
 keywords: ["Coursiv vs Finestro", "Finestro vs Learnova", "Coursiv vs Learnova vs Finestro", "is Coursiv legit", "is Finestro legit", "best AI learning app 2026", "AI learning app refund policy"]
 date_published: "2026-08-03"
-date_modified: "2026-11-04"
+date_modified: "2026-12-01"
 reading_time_minutes: 8
 author: "Alex Furukawa"
 license: "© 2026 Iro AI"
@@ -21,14 +21,14 @@ pillar: "ai-learning-apps"
 
 **Canonical:** https://tryiro.com/blog/coursiv-vs-finestro-vs-learnova
 **Published:** 2026-08-03
-**Updated:** 2026-11-04
+**Updated:** 2026-12-01
 **Reading time:** ~8 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
 ## TL;DR
 
 - These are not three different products so much as three versions of one format: a quiz funnel, a cheap first week, then a much larger recurring charge.
-- Coursiv's money-back guarantee is conditional on using the app. On the 4-week and 12-week plans you must finish 4 guides or 80% of modules to qualify, and supply screenshots of your progress.
+- Coursiv rewrote its refund policy on 18 October 2026: a web purchase is refundable within 14 days, and only if you have made no progress beyond onboarding. The old usage-based guarantee is gone.
 - Finestro rewrote its refund policy on 29 October 2026 to decide refunds case by case; the earlier version ruled out forgetting to cancel. It runs about $10 for a week, then roughly $49.99 a month.
 - Finestro and Learnova ship under near-identical names, both built on 'AI Tools Mastery', from two unrelated developers.
 - Judge any of them, ours included, on three things you can check in under a minute: the renewal price, the renewal date, and where the cancel button is.
@@ -56,15 +56,9 @@ That matters for how you read reviews. You are not choosing between three compan
 
 Everything below comes from each company's own published policy or its store listing. Where something is a user account rather than a documented fact, it says so.
 
-Coursiv advertises a money-back guarantee, and it is real, but it is **conditional on how much of the app you used**. From its published refund policy, to qualify you must have:
+Coursiv's refund policy was rewritten on **October 18, 2026**, and it is now much narrower than the old money-back guarantee. It offers a **14-day non-usage refund**: a full refund within 14 days of purchase, but only if you have **not interacted with the product**, meaning no progress in your course and no activity beyond the initial onboarding. Refunds are typically for the **first payment only**, and Coursiv reserves the right to decline requests unless the law requires otherwise.
 
-- **1-week plan:** used the app at least 3 days, and completed 2 guides or 70% of modules
-- **4-week plan:** used the app at least 7 days, and completed 4 guides or 80% of modules
-- **12-week plan:** used the app at least 10 days, and completed 4 guides or 80% of modules
-
-Requests go to support within 30 days of purchase, with screenshots showing your progress. The policy states that dissatisfaction on its own, or a billing complaint without meeting the usage criteria, is not covered.
-
-Read that again in practical terms. If you subscribe, dislike it on day two and stop opening it, you have disqualified yourself from the guarantee by not using it enough. The people most likely to want a refund are the people least likely to qualify for one. That is not hidden and it is not illegal. It is just the opposite of what most people hear in the phrase 'money-back guarantee'. If you are already subscribed, see [how to cancel Coursiv and get your money back](/blog/cancel-coursiv).
+Read that in practical terms. If you subscribe, try a lesson on day two and decide it is not for you, you have already used it, so the policy as written does not cover you. The earlier version at least paid out to people who used the app enough; the current one pays out only to people who did not use it at all. That is not hidden and it is not illegal, but it is narrower than most people expect from a subscription refund. If you are already subscribed, see [how to cancel Coursiv and get your money back](/blog/cancel-coursiv).
 
 Finestro runs about **$10 for a one-week trial, then roughly $49.99 a month**. Finestro's refund policy was rewritten on 29 October 2026. It now says refund requests are **reviewed case by case** and may be granted in full or in part, and it treats a charge **taken after a proper cancellation** as a billing error to be refunded or credited. The earlier version listed forgetting to cancel and not knowing about auto-renewal as reasons that did not qualify, and the new subscription terms still say a trial converts to a paid plan automatically unless you cancel before it ends. The trial deadline is still yours to track.
 
@@ -78,14 +72,14 @@ We are not going to invent numbers to fill the row. If you are considering Learn
 
 | App | Pricing shape | What the refund policy requires | How you learn |
 | --- | --- | --- | --- |
-| **Coursiv** | Cheap intro, then weekly or multi-week plans | Usage thresholds: up to 80% of modules, plus progress screenshots, within 30 days | Guided lessons, packaged as a challenge |
+| **Coursiv** | Cheap intro, then weekly or multi-week plans | Full refund within 14 days only if unused (since 18 October 2026), usually first payment only | Guided lessons, packaged as a challenge |
 | **Finestro** | About $10 for a week, then about $49.99 a month | Case by case since a 29 October 2026 rewrite; charges after a proper cancellation are refunded | Guided lessons and readable modules |
 | **Learnova** | Not publicly documented | Not publicly documented | Course-style lessons, quizzes, a playground |
 | **Iro AI** (ours) | Free to start; $49.99 a year or $9.99 a month | Billed by Apple, so Apple's refund process applies | Active practice, drills, ranks, an AI coach |
 
 
 
-Every plan here changes without notice, ours included. Check current terms in the App Store listing before you subscribe. Last reviewed August 2026.
+Every plan here changes without notice, ours included. Check current terms in the App Store listing before you subscribe. Coursiv's policy checked December 1, 2026.
 
 ## Are any of them scams?
 
@@ -124,11 +118,11 @@ If you subscribed to something through the App Store and want out, that is a dif
 
 **Which is better, Coursiv, Finestro or Learnova?**
 
-On content they are close enough that the choice rarely comes down to lessons. Finestro publishes the clearest pricing of the three, at roughly $10 for a week then about $49.99 a month. Coursiv publishes the most detailed refund policy, though it requires you to have completed up to 80% of modules to qualify. Learnova publishes the least, with no verifiable pricing and too few ratings to show an overview.
+On content they are close enough that the choice rarely comes down to lessons. Finestro publishes the clearest pricing of the three, at roughly $10 for a week then about $49.99 a month. Coursiv's refund policy is the narrowest: since October 2026 it refunds only an unused purchase within 14 days. Learnova publishes the least, with no verifiable pricing and too few ratings to show an overview.
 
-**Is Coursiv's money-back guarantee real?**
+**What is Coursiv's refund policy?**
 
-Yes, but it is conditional on usage. Coursiv's published policy requires that you used the app at least 3 days and completed 2 guides or 70% of modules on the 1-week plan, or at least 7 to 10 days and 4 guides or 80% of modules on the longer plans, and that you request the refund within 30 days with screenshots of your progress. Dissatisfaction alone, without meeting the usage criteria, is not covered.
+Since 18 October 2026, Coursiv offers a 14-day non-usage refund: a full refund within 14 days of purchase, only if you have made no progress in your course beyond the initial onboarding, usually for the first payment only. Coursiv says it can decline requests unless the law requires otherwise. The older guarantee, which paid out once you had completed enough of the plan, no longer appears in its policy.
 
 **Is Finestro or Coursiv a scam?**
 
