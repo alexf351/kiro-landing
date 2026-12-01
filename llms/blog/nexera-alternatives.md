@@ -7,7 +7,7 @@ app_store: "https://apps.apple.com/app/id6759628066"
 language: en-US
 keywords: ["Nexera alternatives", "Nexera alternative", "apps like Nexera", "Nexera vs", "better than Nexera", "alternative to Nexera", "Nexera competitors", "apps similar to Nexera"]
 date_published: "2026-11-21"
-date_modified: "2026-11-21"
+date_modified: "2026-12-01"
 reading_time_minutes: 6
 author: "Alex Furukawa"
 license: "© 2026 Iro AI"
@@ -21,6 +21,7 @@ pillar: "ai-learning-apps"
 
 **Canonical:** https://tryiro.com/blog/nexera-alternatives
 **Published:** 2026-11-21
+**Updated:** 2026-12-01
 **Reading time:** ~6 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
@@ -93,7 +94,7 @@ Interactive math, logic and computer-science lessons. **Pick it if** you want th
 
 **Coursiv**, **Skilario** and **Jobescape** come up in every search for apps like Nexera, and they cover similar ground. They also sell the same way as Nexera's website: a quiz-style web funnel, an intro offer or trial, and a renewal at a higher recurring price. If billing is why you are leaving Nexera, switching to one of them does not fix it, and their refund terms are mostly stricter than Nexera's 28-day guarantee.
 
-- [Coursiv](/blog/coursiv-alternatives): its money-back guarantee pays out only if you used the app enough. See [how to cancel Coursiv](/blog/cancel-coursiv).
+- [Coursiv](/blog/coursiv-alternatives): since October 2026 it refunds only a purchase you have not used, within 14 days. See [how to cancel Coursiv](/blog/cancel-coursiv).
 - [Skilario](/blog/skilario-review): its terms refuse refunds for a change of mind or an unused subscription.
 - [Jobescape](/blog/jobescape-review): read what its refund terms ask of you before you pay.
 

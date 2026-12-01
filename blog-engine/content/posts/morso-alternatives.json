@@ -1,7 +1,7 @@
 {
   "pillar": "ai-learning-apps",
   "datePublished": "2026-08-18",
-  "dateModified": "2026-08-18",
+  "dateModified": "2026-12-01",
   "readingTime": 6,
   "articleSection": "AI fluency",
   "feedCategory": "AI fluency",
@@ -15,15 +15,15 @@
   "askAi": true,
   "order": 101,
   "title": "The best Morso alternatives in 2026",
-  "metaTitle": "Morso.app Alternatives 2026: 3 Picks, 4 Checks",
-  "lede": "Morso is a microlearning and AI-course app, and if you are looking for an alternative you will find a dozen pages listing the same eight names with confident feature tables. We are going to do something more useful: give you the four checks that separate a microlearning app you will still be using in March from one you will delete in a week.",
+  "metaTitle": "Morso App Alternatives 2026: 3 Picks for More Depth",
+  "lede": "Morso is a free AI learning app: pick any topic and it teaches it in three-to-five-minute lessons with quizzes. If you want an alternative, it is usually because you want depth on one subject rather than breadth on every subject. Here are three picks, and the four checks that separate a microlearning app you will still use in March from one you will delete in a week.",
   "keyTakeaways": [
     "Ignore feature lists. Four checks decide whether a microlearning app works for you: what a session asks of you, how the content is made, what the free tier actually unlocks, and how it behaves on the day you miss.",
     "Generated content is the right answer for breadth and the wrong one for depth. If you want to get good at a specific thing, curated beats generated.",
     "The strongest signal is whether the session is reading-shaped or doing-shaped. Everything else follows from that.",
     "Iro AI is the pick if the specific thing is using AI: 34 curated paths, 522 lessons and 3,000+ hands-on exercises, five minutes a day."
   ],
-  "description": "Leaving Morso.app? Four checks that decide if a microlearning app sticks, then three picks: Iro AI for AI skills, Brilliant, and free Khan Academy.",
+  "description": "Morso.app is a free AI learning app for any topic. If you want depth on one subject instead: Iro AI for AI skills, Brilliant for maths, free Khan Academy.",
   "keywords": [
     "Morso alternatives",
     "Morso alternative",
@@ -60,7 +60,7 @@
     {
       "id": "short",
       "heading": "The short answer",
-      "html": "<p><strong>Pick by subject, not by app.</strong> Microlearning is a format, not a category, and the format is roughly the same everywhere: short daily sessions, a streak, a progress bar. What actually differs is what you are learning and whether the session makes you do something.</p><p>So: <strong>Iro AI</strong> if the subject is using AI tools well. <strong>Brilliant</strong> for maths, logic and computer science. <strong>Khan Academy</strong> if you want academic foundations and no bill. And if what you liked about Morso was generating a course on any topic you can name, the closest thing on that specific axis is <a href=\"/blog/nerdsip-alternatives\">NerdSip</a>, which we have written about separately.</p>"
+      "html": "<p><strong>Pick by subject, not by app.</strong> Microlearning is a format, not a category, and the format is roughly the same everywhere: short daily sessions, a streak, a progress bar. What actually differs is what you are learning and whether the session makes you do something.</p><p>So: <strong>Iro AI</strong> if the subject is using AI tools well. <strong>Brilliant</strong> for maths, logic and computer science. <strong>Khan Academy</strong> if you want academic foundations and no bill. And if what you liked about Morso was generating a course on any topic you can name, the closest thing on that specific axis is <a href=\"/blog/nerdsip-alternatives\">NerdSip</a>, which we have written about separately.</p><p class=\"note\">Searching for <em>Morsa</em> (morsa.ai)? That is a different product, an AI operations tool for manufacturing plants, not a learning app. This page is about Morso (morso.app).</p>"
     },
     {
       "id": "why",
@@ -75,7 +75,7 @@
     {
       "id": "compared",
       "heading": "The alternatives, compared",
-      "html": "<p>Same discipline as the rest of this site: we publish what we could verify and mark what we could not.</p><div class=\"cmp-wrap\"><table class=\"cmp-table\"><thead><tr><th>App</th><th>Best for</th><th>What you get</th><th>Free tier</th><th>Platforms</th></tr></thead><tbody><tr><th>Morso</th><td>Microlearning across topics</td><td>Microlearning and AI-generated courses</td><td><span class=\"unv\">Not verified by us</span></td><td><span class=\"unv\">Not verified by us</span></td></tr><tr><th>Iro AI <em>(ours)</em></th><td>Using AI tools well</td><td>34 curated paths, 522 lessons, 3,000+ exercises across 23 exercise types</td><td>Every path open, paced by a Battery that gives a lesson a day and recharges overnight</td><td>iOS and a free web app with no signup. Android in development.</td></tr><tr><th>Brilliant</th><td>Maths, logic, CS foundations</td><td>Curated interactive problem sets</td><td><span class=\"unv\">Not verified by us</span></td><td>iOS, Android, web</td></tr><tr><th>Khan Academy</th><td>Academic foundations</td><td>Curated courses and exercises, from a non-profit</td><td>Free, with no paid tier</td><td>iOS, Android, web</td></tr></tbody></table></div><p class=\"note\"><strong>About the blank cells.</strong> Anything marked \"not verified by us\" is something we could not confirm from the company's own store listing or website at the time of writing. Most comparison pages fill those cells from affiliate sites, which is how a wrong price ends up repeated on twenty pages. We would rather leave a gap and send you to the listing. Check the renewal price and the cancel path before you enter a card, on any app here, including ours.</p>"
+      "html": "<p>Same discipline as the rest of this site: we publish what we could verify and mark what we could not.</p><div class=\"cmp-wrap\"><table class=\"cmp-table\"><thead><tr><th>App</th><th>Best for</th><th>What you get</th><th>Free tier</th><th>Platforms</th></tr></thead><tbody><tr><th>Morso</th><td>Any topic you name</td><td>AI-generated 3 to 5 minute lessons with quizzes</td><td>Free, according to morso.app</td><td><span class=\"unv\">Not verified by us</span></td></tr><tr><th>Iro AI <em>(ours)</em></th><td>Using AI tools well</td><td>34 curated paths, 522 lessons, 3,000+ exercises across 23 exercise types</td><td>Every path open, paced by a Battery that gives a lesson a day and recharges overnight</td><td>iOS and a free web app with no signup. Android in development.</td></tr><tr><th>Brilliant</th><td>Maths, logic, CS foundations</td><td>Curated interactive problem sets</td><td><span class=\"unv\">Not verified by us</span></td><td>iOS, Android, web</td></tr><tr><th>Khan Academy</th><td>Academic foundations</td><td>Curated courses and exercises, from a non-profit</td><td>Free, with no paid tier</td><td>iOS, Android, web</td></tr></tbody></table></div><p class=\"note\"><strong>About the blank cells.</strong> Anything marked \"not verified by us\" is something we could not confirm from the company's own store listing or website at the time of writing. Most comparison pages fill those cells from affiliate sites, which is how a wrong price ends up repeated on twenty pages. We would rather leave a gap and send you to the listing. Check the renewal price and the cancel path before you enter a card, on any app here, including ours.</p>"
     },
     {
       "id": "iro",

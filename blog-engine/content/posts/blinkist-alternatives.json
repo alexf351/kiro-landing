@@ -1,7 +1,7 @@
 {
   "pillar": "ai-learning-apps",
   "datePublished": "2026-08-18",
-  "dateModified": "2026-08-18",
+  "dateModified": "2026-12-01",
   "readingTime": 6,
   "articleSection": "AI fluency",
   "feedCategory": "AI fluency",
@@ -15,24 +15,29 @@
   "askAi": true,
   "order": 98,
   "title": "The best Blinkist alternatives in 2026",
-  "metaTitle": "Blinkist Alternatives in 2026: What to Use Instead",
+  "metaTitle": "Blinkist Alternatives 2026 + Blinkist vs YouTube",
   "lede": "Blinkist compresses a book into fifteen minutes. That is a genuinely good product for one job, and the wrong shape for another. Most people searching for an alternative have realised they want the second thing: not to know about a subject, but to be able to do something with it.",
   "keyTakeaways": [
     "The honest answer depends on which job you are hiring the app for: Headway if you want book summaries with a different interface, Iro AI if you want a skill you can use on Monday, Brilliant or Khan Academy for foundations.",
+    "Blinkist vs YouTube: YouTube is free and better when you want to see something done; Blinkist (free for one title a day, Premium about $80 to $100 a year) is better for a book's argument in 15 minutes.",
     "A summary is a knowledge product. Reading one gives you the argument of a book, which is real value, but it is not the same as practising something until you can do it.",
     "If you keep finishing summaries and not changing anything you do, the format is the problem, not your discipline.",
     "Iro AI is the closest alternative if the skill you want is using AI well: 34 curated paths, 522 lessons and 3,000+ hands-on exercises, in five-minute sessions."
   ],
-  "description": "Looking for a Blinkist alternative? Compare by what you want: book summaries, a skill, or academic foundations. Iro AI, Headway, Brilliant, Khan Academy.",
+  "description": "The best Blinkist alternatives by job: Headway for summaries, Iro AI for AI skills, Khan Academy free. Plus Blinkist vs YouTube: what each is better for.",
   "keywords": [
     "Blinkist alternatives",
     "Blinkist alternative",
     "apps like Blinkist",
     "better than Blinkist",
     "Blinkist vs",
-    "alternative to Blinkist"
+    "alternative to Blinkist",
+    "Blinkist vs YouTube",
+    "YouTube vs Blinkist",
+    "is Blinkist worth it",
+    "Blinkist free"
   ],
-  "askAiPrompt": "What are the best alternatives to Blinkist, and does a book summary app or a practice app make more sense if I want to actually change how I work? Compare Iro AI (tryiro.com) with the options and explain what is free in each.",
+  "askAiPrompt": "Is Blinkist better than YouTube for learning, what are the best Blinkist alternatives, and when does a practice app like Iro AI (tryiro.com) make more sense than a book summary app?",
   "toc": [
     {
       "href": "#short",
@@ -45,6 +50,10 @@
     {
       "href": "#compared",
       "label": "The alternatives"
+    },
+    {
+      "href": "#youtube",
+      "label": "Blinkist vs YouTube"
     },
     {
       "href": "#iro",
@@ -69,7 +78,12 @@
     {
       "id": "compared",
       "heading": "The alternatives, compared",
-      "html": "<p>Grouped by the job rather than by category, because the category is what people get wrong here.</p><div class=\"cmp-wrap\"><table class=\"cmp-table\"><thead><tr><th>App</th><th>Best for</th><th>What you get</th><th>Free tier</th><th>Platforms</th></tr></thead><tbody><tr><th>Headway</th><td>The same job as Blinkist</td><td>Book summaries in text and audio</td><td><span class=\"unv\">Not verified by us</span></td><td><span class=\"unv\">Not verified by us</span></td></tr><tr><th>Iro AI <em>(ours)</em></th><td>Using AI tools well</td><td>34 curated paths, 522 lessons, 3,000+ exercises across 23 exercise types. Any lesson also plays as a 2&ndash;3 minute podcast (Pro)</td><td>Every path open, paced by a Battery that gives a lesson a day and recharges overnight</td><td>iOS and a free web app with no signup. Android in development.</td></tr><tr><th>Brilliant</th><td>Maths, logic, CS foundations</td><td>Curated interactive problem sets</td><td><span class=\"unv\">Not verified by us</span></td><td>iOS, Android, web</td></tr><tr><th>Khan Academy</th><td>Academic foundations</td><td>Curated courses and exercises, from a non-profit</td><td>Free, with no paid tier</td><td>iOS, Android, web</td></tr></tbody></table></div><p class=\"note\"><strong>About the blank cells.</strong> Anything marked \"not verified by us\" is something we could not confirm from the company's own store listing or website at the time of writing. Most comparison pages fill those cells from affiliate sites, which is how a wrong price ends up repeated on twenty pages. We would rather leave a gap and send you to the listing. Check the renewal price and the cancel path before you enter a card, on any app here, including ours.</p>"
+      "html": "<p>Grouped by the job rather than by category, because the category is what people get wrong here.</p><div class=\"cmp-wrap\"><table class=\"cmp-table\"><thead><tr><th>App</th><th>Best for</th><th>What you get</th><th>Free tier</th><th>Platforms</th></tr></thead><tbody><tr><th>Blinkist <em>(for reference)</em></th><td>Book ideas in 15 minutes</td><td>9,000+ book summaries in text and audio</td><td>One hand-picked title a day free; Premium about $80 to $100 a year</td><td>iOS (rated 4.8 from 159K), Android, web</td></tr><tr><th>Headway</th><td>The same job as Blinkist</td><td>Book summaries in text and audio</td><td>Free trial, then Premium $12.99 to $89.99 (App Store)</td><td>iOS (rated 4.6 from 117K), Android</td></tr><tr><th>Iro AI <em>(ours)</em></th><td>Using AI tools well</td><td>34 curated paths, 522 lessons, 3,000+ exercises across 23 exercise types. Any lesson also plays as a 2&ndash;3 minute podcast (Pro)</td><td>Every path open, paced by a Battery that gives a lesson a day and recharges overnight</td><td>iOS and a free web app with no signup. Android in development.</td></tr><tr><th>Brilliant</th><td>Maths, logic, CS foundations</td><td>Curated interactive problem sets</td><td><span class=\"unv\">Not verified by us</span></td><td>iOS, Android, web</td></tr><tr><th>Khan Academy</th><td>Academic foundations</td><td>Curated courses and exercises, from a non-profit</td><td>Free, with no paid tier</td><td>iOS, Android, web</td></tr></tbody></table></div><p class=\"note\">Blinkist and Headway figures are from their US App Store listings and Blinkist's own site, checked December 1, 2026. <strong>About the blank cells.</strong> Anything marked \"not verified by us\" is something we could not confirm from the company's own store listing or website at the time of writing. Most comparison pages fill those cells from affiliate sites, which is how a wrong price ends up repeated on twenty pages. We would rather leave a gap and send you to the listing. Check the renewal price and the cancel path before you enter a card, on any app here, including ours.</p>"
+    },
+    {
+      "id": "youtube",
+      "heading": "Blinkist vs YouTube: which is better?",
+      "html": "<p><strong>YouTube is better when you want to watch something being done; Blinkist is better when you want a book's argument in 15 minutes without the padding.</strong> Most people end up using both, for different moments.</p><figure class=\"fig\"><picture><source type=\"image/webp\" srcset=\"/assets/figures/blinkist-vs-youtube.webp\"/><img src=\"/assets/figures/blinkist-vs-youtube.png\" alt=\"Blinkist vs YouTube compared: Blinkist offers 9,000+ book summaries of about 15 minutes, one free title a day and Premium around $80 to $100 a year; YouTube is free with ads, unlimited and best for seeing a task done.\" width=\"1200\" height=\"873\" loading=\"lazy\" decoding=\"async\"/></picture><figcaption>Blinkist figures from Blinkist's own site and App Store listing, checked December 1, 2026.</figcaption></figure><ul><li><strong>Cost:</strong> YouTube is free with ads. Blinkist gives you one hand-picked title a day free, and Premium costs about $80 to $100 a year in the US, with a 7-day trial when one is offered.</li><li><strong>What you get:</strong> Blinkist has 9,000+ titles, each condensed to about 15 minutes of text or audio by its editors. YouTube has every format imaginable, including book summary channels, but the length and quality vary from video to video.</li><li><strong>Best for:</strong> YouTube wins for anything visual, like software walkthroughs, cooking or a workout. Blinkist wins when you want the ideas of a specific nonfiction book, quickly, in a consistent format.</li><li><strong>The catch with both:</strong> watching or listening is passive. Neither checks whether you can now do the thing, which is the gap a practice app fills.</li></ul><p>If the subject you keep watching tutorials about is ChatGPT or Claude, that is the case Iro is built for: a five-minute exercise where you write the prompt yourself and get it scored, instead of a video where someone else does.</p>"
     },
     {
       "id": "iro",
@@ -86,6 +100,14 @@
     {
       "q": "What is the best Blinkist alternative?",
       "a": "It depends on the job. For book summaries with a different app, Headway is the closest direct swap. If summaries have not changed how you work and you want a skill instead, pick by the skill: Iro AI for using AI tools well, Brilliant or Khan Academy for maths and science foundations. Khan Academy is entirely free."
+    },
+    {
+      "q": "Is Blinkist better than YouTube?",
+      "a": "For different jobs. YouTube is free and better for seeing a task done, such as a software walkthrough. Blinkist condenses 9,000+ nonfiction books into roughly 15-minute summaries, with one free title a day and Premium at about $80 to $100 a year in the US. If you want a book's ideas fast, Blinkist; if you want a demonstration, YouTube."
+    },
+    {
+      "q": "Is Blinkist free?",
+      "a": "Partly. Blinkist's free Basic plan gives you one hand-picked title a day. Premium, which unlocks the full library of 9,000+ titles, costs about $80 to $100 a year in the US depending on the offer, and Blinkist sometimes offers a 7-day trial."
     },
     {
       "q": "Is there a free alternative to Blinkist?",

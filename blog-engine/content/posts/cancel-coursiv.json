@@ -3,15 +3,15 @@
   "order": 78,
   "pillar": "ai-learning-apps",
   "title": "How to cancel Coursiv and get your money back",
-  "lede": "Cancelling takes about two minutes once you know who holds your subscription. The refund is the harder part, because Coursiv's guarantee asks more of you than most people expect. Here is both, in the right order.",
+  "lede": "Cancelling takes about two minutes once you know who holds your subscription. The refund is the harder part: since October 2026 Coursiv refunds a web purchase only within 14 days, and only if you never started a course. Here is both, in the right order.",
   "keyTakeaways": [
     "Cancel first, then chase the refund. Cancelling is instant and cannot be refused; a refund is a decision somebody else makes.",
     "Where you signed up decides who can cancel it. An in-app subscription is held by Apple or Google, and emailing Coursiv will not stop it.",
-    "Coursiv's money-back guarantee is real but conditional on usage. On the 4-week and 12-week plans you must have completed 4 guides or 80% of modules, with screenshots, inside 30 days.",
-    "That means the people most likely to want a refund, the ones who paid and stopped opening it, are the least likely to qualify.",
+    "Coursiv's refund policy changed on October 18, 2026. The old 30-day guarantee is gone: a web purchase is now refundable within 14 days, and only if you have zero progress beyond onboarding.",
+    "It usually covers the first payment only, and Coursiv says it can decline a request unless the law requires otherwise.",
     "For an App Store charge, Apple decides refunds independently of Coursiv's policy, so reportaproblem.apple.com is usually the better route."
   ],
-  "description": "How to cancel a Coursiv subscription on the web, iPhone or Android, what the 30-day money-back guarantee really requires, and how to get a refund.",
+  "description": "How to cancel a Coursiv subscription on the web, iPhone or Android, and the refund rule since October 2026: 14 days, only if you never used it.",
   "disclosure": true,
   "keywords": [
     "cancel Coursiv",
@@ -22,10 +22,12 @@
     "Coursiv money back guarantee",
     "Coursiv unsubscribe",
     "how to cancel Coursiv subscription",
-    "Coursiv 30 day money back guarantee"
+    "Coursiv 30 day money back guarantee",
+    "Coursiv refund policy",
+    "Coursiv 14 day refund"
   ],
   "datePublished": "2026-08-03",
-  "dateModified": "2026-11-17",
+  "dateModified": "2026-12-01",
   "readingTime": 7,
   "articleSection": "AI fluency",
   "feedCategory": "AI fluency",
@@ -61,7 +63,7 @@
     },
     {
       "href": "#guarantee",
-      "label": "The guarantee, read closely"
+      "label": "The refund rule, read closely"
     },
     {
       "href": "#refund",
@@ -100,13 +102,13 @@
     },
     {
       "id": "guarantee",
-      "heading": "Does Coursiv’s 30-day money-back guarantee work?",
-      "html": "<p>Coursiv advertises a money-back guarantee and it is real. It is also <strong>conditional on how much of the app you used</strong>, which is the part almost nobody reads at signup. From its published refund policy, to qualify you must have:</p><ul><li><strong>1-week plan:</strong> used the app at least 3 days, and completed 2 guides or 70% of modules</li><li><strong>4-week plan:</strong> used the app at least 7 days, and completed 4 guides or 80% of modules</li><li><strong>12-week plan:</strong> used the app at least 10 days, and completed 4 guides or 80% of modules</li></ul><p>Requests go to <strong>support@coursiv.io</strong> within <strong>30 days</strong> of purchase, with screenshots showing your progress. The policy states that dissatisfaction on its own, or a billing complaint without meeting the usage criteria, is not covered.</p><p>Now read that as a filter rather than a promise. If you subscribed, opened it twice, decided it was not for you and stopped, you have disqualified yourself by not using it enough. <strong>The people most likely to want a refund are the least likely to qualify for one.</strong> Nothing about that is hidden or illegal. It is simply the opposite of what most people hear in the phrase money-back guarantee, and it is worth knowing before you spend a week writing emails.</p><p>Two other things worth knowing while you are working out what you agreed to. Coursiv's pricing runs through a quiz-based funnel, and the intro offer commonly lands somewhere around $6 to $20 before recurring charges reported at roughly <strong>$19.95 for the first four weeks and about $39.95 every four weeks after</strong>, so the number you remember agreeing to may not be the number on your statement. And the guarantee described above applies to subscriptions bought on the website. An App Store or Play Store purchase runs on Apple's or Google's rules instead, which is good news, as the next section explains.</p><p class=\"note\">Third-party prices and ratings here are US figures at the time of writing and change without notice. Last reviewed August 2026.</p>"
+      "heading": "What is Coursiv's refund policy now?",
+      "html": "<p><strong>Coursiv's refund policy was rewritten on October 18, 2026, and it is now much narrower.</strong> If you remember a 30-day money-back guarantee that paid out once you had used the app enough, that version is gone. The current policy on Coursiv's legal site offers a <strong>14-day non-usage refund</strong>:</p><ul><li><strong>14 days.</strong> You must ask within 14 days of the purchase date.</li><li><strong>Zero usage.</strong> You qualify only if you have not interacted with the product: no progress in your chosen course and no activity beyond the initial onboarding.</li><li><strong>First payment only.</strong> Refunds are typically processed for the initial payment, not later renewals.</li><li><strong>At Coursiv's discretion.</strong> The policy says Coursiv reserves the right to decline refund requests unless the law requires otherwise.</li></ul><p>Requests go to <strong>support@coursiv.io</strong>. EU residents keep their statutory withdrawal rights, and the policy has a separate section for Australian consumer law.</p><p>Read that as a filter. If you subscribed, opened one lesson and decided it was not for you, you have already used the product, so the policy as written does not cover you. Anyone who has not touched it yet should ask now rather than later, because the window is two weeks, not a month. An older Coursiv help-centre article still describes a 31-day guarantee tied to following the plan; the dated legal page is the current one, so quote that if you write in.</p><p>Two other things worth knowing while you are working out what you agreed to. Coursiv's pricing runs through a quiz-based funnel, and the intro offer commonly lands somewhere around $6 to $20 before recurring charges reported at roughly <strong>$19.95 for the first four weeks and about $39.95 every four weeks after</strong>, so the number you remember agreeing to may not be the number on your statement. And the policy above applies to subscriptions bought on the website. An App Store or Play Store purchase runs on Apple's or Google's rules instead, which is good news, as the next section explains.</p><p class=\"note\">Policy details are from Coursiv's refund policy page (last updated October 18, 2026), checked December 1, 2026. Third-party prices are US figures at the time of writing and change without notice.</p>"
     },
     {
       "id": "refund",
       "heading": "How do I get a refund from Coursiv?",
-      "html": "<p>Ask whoever actually took the payment. The three routes are not equally good.</p><h3>Charged through the App Store</h3><p>Go to <strong>reportaproblem.apple.com</strong>, sign in with your Apple ID, find the charge and choose <strong>Request a refund</strong>. Pick the reason that is true, usually that you did not intend to buy the subscription or did not realise it would renew.</p><p>This matters more than it looks: <strong>Apple decides this, and Apple is not bound by Coursiv's usage thresholds.</strong> None of the 80% of modules requirement applies. For an App Store charge this is the better route and it costs nothing to try.</p><h3>Charged through Google Play</h3><p>Open <strong>play.google.com/store/account/subscriptions</strong>, find the order and request a refund. Google's own window is short, so do this today rather than at the weekend. After it closes, Google sends you back to the developer.</p><h3>Charged on the website</h3><p>Email <strong>support@coursiv.io</strong> within 30 days. Include the charge date, the amount, the last four digits of the card and the account email, and attach the progress screenshots the policy asks for if you have them. Ask for a specific outcome, a refund of a specific amount, rather than an explanation.</p><p>If you do not meet the usage thresholds, say so and ask anyway, then move on quickly rather than escalating over weeks. Some users have reported duplicate charges being refunded promptly. Others, including people filing complaints against Coursiv Limited with the Better Business Bureau, report charges continuing after cancellation and refunds refused. Those are user accounts rather than findings, and both outcomes clearly happen.</p><h3>If you are refused</h3><p>Contact your card issuer for a chargeback, using your cancellation screenshot, the charge date and the amount. Chargebacks are a normal consumer protection and they work best when you can show you asked the merchant first. You can also file with the <a href=\"https://reportfraud.ftc.gov\" rel=\"nofollow noopener\" target=\"_blank\">FTC</a> and the BBB in the US, Citizens Advice in the UK, or your national consumer authority in the EU. Those rarely recover your specific charge quickly, but they build the record that changes how a company bills.</p><p>One quirk worth knowing if you are searching for answers: the support site for <strong>Edulagoon</strong> publishes the same refund policy, word for word, at the same article address, names Coursiv in the text, and directs refund requests to the same support@coursiv.io address. If you subscribed to something that felt like a different brand and the support pages look familiar, that is why.</p>"
+      "html": "<p>Ask whoever actually took the payment. The three routes are not equally good.</p><h3>Charged through the App Store</h3><p>Go to <strong>reportaproblem.apple.com</strong>, sign in with your Apple ID, find the charge and choose <strong>Request a refund</strong>. Pick the reason that is true, usually that you did not intend to buy the subscription or did not realise it would renew.</p><p>This matters more than it looks: <strong>Apple decides this, and Apple is not bound by Coursiv's 14-day, zero-usage rule.</strong> For an App Store charge this is the better route and it costs nothing to try.</p><h3>Charged through Google Play</h3><p>Open <strong>play.google.com/store/account/subscriptions</strong>, find the order and request a refund. Google's own window is short, so do this today rather than at the weekend. After it closes, Google sends you back to the developer.</p><h3>Charged on the website</h3><p>Email <strong>support@coursiv.io</strong>, inside the 14-day window if you can. Include the charge date, the amount, the last four digits of the card and the account email, and say whether you have used the course. Ask for a specific outcome, a refund of a specific amount, rather than an explanation.</p><p>If you are outside 14 days or have already started a course, say so and ask anyway, then move on quickly rather than escalating over weeks. Some users have reported duplicate charges being refunded promptly. Others, including people filing complaints against Coursiv Limited with the Better Business Bureau, report charges continuing after cancellation and refunds refused. Those are user accounts rather than findings, and both outcomes clearly happen.</p><h3>If you are refused</h3><p>Contact your card issuer for a chargeback, using your cancellation screenshot, the charge date and the amount. Chargebacks are a normal consumer protection and they work best when you can show you asked the merchant first. You can also file with the <a href=\"https://reportfraud.ftc.gov\" rel=\"nofollow noopener\" target=\"_blank\">FTC</a> and the BBB in the US, Citizens Advice in the UK, or your national consumer authority in the EU. Those rarely recover your specific charge quickly, but they build the record that changes how a company bills.</p><p>One name you may see on a statement or in the terms: Coursiv's current terms and refund policy name <strong>Edulagoon Digital Corporation</strong>, a US company in Las Vegas, alongside Coursiv Limited in Cyprus. Edulagoon announced in 2025 that it is the exclusive US distributor of Coursiv's platforms, so a charge or support page under that name is Coursiv.</p>"
     },
     {
       "id": "next",
@@ -120,8 +122,8 @@
       "a": "It depends where you signed up. On the website, log in at coursiv.io, open your account settings, go to Subscriptions or Payment and choose Cancel Subscription, at least 24 hours before your cycle ends. On iPhone, open Settings, tap your name, tap Subscriptions, tap Coursiv and Cancel Subscription. On Android, open the Play Store, tap your profile icon, then Payments and subscriptions, then Subscriptions, choose Coursiv and cancel."
     },
     {
-      "q": "Is Coursiv's money-back guarantee real?",
-      "a": "Yes, but it is conditional on usage. Coursiv's published policy requires that you used the app at least 3 days and completed 2 guides or 70% of modules on the 1-week plan, or at least 7 to 10 days and 4 guides or 80% of modules on the 4-week and 12-week plans, and that you request the refund within 30 days with screenshots of your progress. Dissatisfaction alone, without meeting those usage criteria, is not covered."
+      "q": "What is Coursiv's refund policy?",
+      "a": "Since October 18, 2026, Coursiv offers a 14-day non-usage refund on web purchases: a full refund within 14 days of purchase, only if you have made no progress in your course beyond the initial onboarding, usually for the first payment only. Coursiv says it can decline requests unless the law requires otherwise. The older 30-day guarantee tied to completing the plan no longer appears in its policy. App Store and Google Play purchases are refunded by Apple or Google under their own rules."
     },
     {
       "q": "Coursiv charged me after I cancelled. What do I do?",
@@ -137,11 +139,11 @@
     },
     {
       "q": "Is Coursiv a scam?",
-      "a": "No. Coursiv Limited is a real company shipping a real product with working support, and plenty of people finish the challenge and are happy with it. The recurring complaint is about subscription mechanics rather than the content: a quiz funnel that sets your price, an intro rate that converts to a higher recurring one, and a money-back guarantee that requires substantial completion before it applies."
+      "a": "No. Coursiv Limited is a real company shipping a real product with working support, and plenty of people finish the challenge and are happy with it. The recurring complaint is about subscription mechanics rather than the content: a quiz funnel that sets your price, an intro rate that converts to a higher recurring one, and a refund policy that only covers a purchase you have not used yet, within 14 days."
     },
     {
-      "q": "Why does Edulagoon's support site show Coursiv's refund policy?",
-      "a": "The Edulagoon support portal publishes the same refund policy article, word for word, at the same article address as Coursiv's, refers to Coursiv by name in the text, and directs refund requests to support@coursiv.io. Whatever the corporate relationship, the two share support infrastructure and the same published terms."
+      "q": "Who is Edulagoon, and is it Coursiv?",
+      "a": "Edulagoon Digital Corporation is a US company named in Coursiv's current terms and refund policy alongside Coursiv Limited of Cyprus. Edulagoon announced in 2025 that it is the exclusive US distributor of Coursiv's learning platforms, so a charge or support page under the Edulagoon name relates to Coursiv. Refund requests still go to support@coursiv.io."
     }
   ],
   "readNext": [
@@ -168,6 +170,6 @@
     "/quiz"
   ],
   "askAi": true,
-  "askAiPrompt": "What does Coursiv's money-back guarantee actually require, and how does Iro AI (tryiro.com) compare on pricing and cancellation?",
-  "metaTitle": "How to Cancel a Coursiv Subscription (+ Refund)"
+  "askAiPrompt": "What is Coursiv's current refund policy, and how does Iro AI (tryiro.com) compare on pricing and cancellation?",
+  "metaTitle": "How to Cancel Coursiv + the 14-Day Refund Rule"
 }
