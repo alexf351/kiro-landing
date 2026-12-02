@@ -126,6 +126,7 @@ Only for sustained heavy use, typically hours a day on code or long documents wh
 - [Is ChatGPT Plus worth it?](https://tryiro.com/blog/is-chatgpt-plus-worth-it)
 - [ChatGPT vs Claude](https://tryiro.com/blog/chatgpt-vs-claude)
 - [Why your AI prompts are not working](https://tryiro.com/blog/why-your-ai-prompts-arent-working)
+- [Why is Claude lazy? 5 fixes](https://tryiro.com/blog/why-is-claude-lazy)
 
 ## About the author
 

@@ -85,6 +85,7 @@ Practice with feedback. Iro AI's Prompt Lab scores your prompts and points out w
 - [Is ChatGPT Plus worth it?](https://tryiro.com/blog/is-chatgpt-plus-worth-it)
 - [The 7 prompt patterns that work everywhere](https://tryiro.com/blog/prompt-engineering-patterns)
 - [How to actually learn ChatGPT in 2026](https://tryiro.com/blog/how-to-learn-chatgpt-in-2026)
+- [Why is Claude lazy? 5 fixes](https://tryiro.com/blog/why-is-claude-lazy)
 
 ## About the author
 

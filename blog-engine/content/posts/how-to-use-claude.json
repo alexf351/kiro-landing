@@ -70,7 +70,7 @@
     {
       "id": "prompts",
       "heading": "How to prompt Claude well",
-      "html": "<p>The same recipe that works everywhere works with Claude: give <strong>context</strong>, assign a <strong>role</strong>, state the <strong>task</strong>, and specify the <strong>format</strong>. Claude rewards detail: it follows nuanced instructions closely, so spelling out exactly what you want (and what to avoid) gets sharp results. Full walkthrough: <a href=\"/blog/how-to-write-a-prompt\">how to write a good AI prompt</a>. And as with any model, <a href=\"/blog/spot-ai-hallucinations\">verify important claims</a>.</p>"
+      "html": "<p>The same recipe that works everywhere works with Claude: give <strong>context</strong>, assign a <strong>role</strong>, state the <strong>task</strong>, and specify the <strong>format</strong>. Claude rewards detail: it follows nuanced instructions closely, so spelling out exactly what you want (and what to avoid) gets sharp results. Full walkthrough: <a href=\"/blog/how-to-write-a-prompt\">how to write a good AI prompt</a>. If Claude gives you short or half-finished answers, give it a finish line: <a href=\"/blog/why-is-claude-lazy\">why Claude seems lazy and how to fix it</a>. And as with any model, <a href=\"/blog/spot-ai-hallucinations\">verify important claims</a>.</p>"
     },
     {
       "id": "vs",
@@ -90,6 +90,10 @@
     {
       "href": "/blog/how-to-write-a-prompt",
       "label": "How to write a good AI prompt"
+    },
+    {
+      "href": "/blog/why-is-claude-lazy",
+      "label": "Why is Claude lazy? 5 fixes"
     }
   ],
   "faq": [
@@ -124,6 +128,7 @@
     "/how-to-learn-ai",
     "/quiz",
     "/learn-ai-in-5-minutes-a-day",
-    "/become-ai-fluent"
+    "/become-ai-fluent",
+    "/blog/why-is-claude-lazy"
   ]
 }

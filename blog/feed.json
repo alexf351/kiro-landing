@@ -1913,6 +1913,17 @@
         "AI learning apps",
         "AI fluency"
       ]
+    },
+    {
+      "id": "https://tryiro.com/blog/why-is-claude-lazy",
+      "url": "https://tryiro.com/blog/why-is-claude-lazy",
+      "title": "Why is Claude lazy? 5 fixes for short, unfinished answers",
+      "summary": "Claude cutting corners, leaving placeholders or stopping halfway usually means the request never said what “finished” looks like. Here's how to fix it in about a minute.",
+      "date_published": "2026-12-02T00:00:00Z",
+      "tags": [
+        "Prompt engineering",
+        "Claude"
+      ]
     }
   ]
 }

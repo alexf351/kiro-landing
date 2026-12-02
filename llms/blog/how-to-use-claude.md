@@ -55,7 +55,7 @@ Dig deeper at [learn Claude](/learn-claude).
 
 ## How to prompt Claude well
 
-The same recipe that works everywhere works with Claude: give **context**, assign a **role**, state the **task**, and specify the **format**. Claude rewards detail: it follows nuanced instructions closely, so spelling out exactly what you want (and what to avoid) gets sharp results. Full walkthrough: [how to write a good AI prompt](/blog/how-to-write-a-prompt). And as with any model, [verify important claims](/blog/spot-ai-hallucinations).
+The same recipe that works everywhere works with Claude: give **context**, assign a **role**, state the **task**, and specify the **format**. Claude rewards detail: it follows nuanced instructions closely, so spelling out exactly what you want (and what to avoid) gets sharp results. Full walkthrough: [how to write a good AI prompt](/blog/how-to-write-a-prompt). If Claude gives you short or half-finished answers, give it a finish line: [why Claude seems lazy and how to fix it](/blog/why-is-claude-lazy). And as with any model, [verify important claims](/blog/spot-ai-hallucinations).
 
 ## Claude vs ChatGPT: which should you use?
 
@@ -88,6 +88,7 @@ Use it daily on real work and practice writing clear, constrained prompts. A few
 - [Is Claude Pro worth it?](https://tryiro.com/blog/is-claude-pro-worth-it)
 - [ChatGPT vs Claude](https://tryiro.com/blog/chatgpt-vs-claude)
 - [How to write a good AI prompt](https://tryiro.com/blog/how-to-write-a-prompt)
+- [Why is Claude lazy? 5 fixes](https://tryiro.com/blog/why-is-claude-lazy)
 
 ## About the author
 

@@ -1,0 +1,173 @@
+{
+  "slug": "why-is-claude-lazy",
+  "order": 175,
+  "pillar": "prompt-engineering",
+  "title": "Why is Claude lazy? 5 fixes for short, unfinished answers",
+  "metaTitle": "Why is Claude lazy? 5 fixes for short, unfinished answers",
+  "lede": "Claude cutting corners, leaving placeholders or stopping halfway usually means the request never said what “finished” looks like. Here's how to fix it in about a minute.",
+  "keyTakeaways": [
+    "Claude usually gives a short or unfinished answer because the request never said what “finished” looks like, so it picks the safe, short version.",
+    "Give it the full material, a clear finish line (3 to 5 checks the answer must pass), and the length and format you want.",
+    "Ask it to mark each check Met, Missed or Not checked at the end, so it can't quietly skip one.",
+    "Split very big jobs into batches, and start a fresh chat when a conversation has run long.",
+    "To make it stick, save the finish-line rule in Claude's account-wide instructions so every chat starts with it."
+  ],
+  "description": "Claude cutting corners, leaving placeholders or stopping halfway? Here's why it happens and the copy-paste prompt that makes it finish the whole job.",
+  "keywords": [
+    "why is claude lazy",
+    "claude giving short answers",
+    "claude not finishing tasks",
+    "claude placeholders",
+    "how to make claude give longer answers",
+    "claude stops halfway",
+    "claude would you like me to continue"
+  ],
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "readingTime": 6,
+  "articleSection": "Prompt engineering",
+  "feedCategory": "Prompt engineering",
+  "feedTags": [
+    "Prompt engineering",
+    "Claude"
+  ],
+  "inlineCtaAfter": 2,
+  "howToName": "How to stop Claude giving short, unfinished answers",
+  "howToStepIds": [
+    "fix-length",
+    "fix-finish-line",
+    "fix-material",
+    "fix-split",
+    "fix-fresh"
+  ],
+  "toc": [
+    {
+      "href": "#answer",
+      "label": "The short answer"
+    },
+    {
+      "href": "#reasons",
+      "label": "4 reasons it stops short"
+    },
+    {
+      "href": "#fix-length",
+      "label": "5 fixes"
+    },
+    {
+      "href": "#template",
+      "label": "Copy-paste template"
+    },
+    {
+      "href": "#second-opinion",
+      "label": "Get a second opinion"
+    },
+    {
+      "href": "#practice",
+      "label": "Practice it"
+    }
+  ],
+  "sections": [
+    {
+      "id": "answer",
+      "heading": "The short answer",
+      "html": "<p>You ask Claude for a full landing page and get three sections and a “[add testimonial here]”. You ask it to clean a list of 200 rows and it does 20, then offers to “continue if you'd like”. It feels lazy. It isn't, quite: <strong>Claude is guessing how much you want, and short is the safe guess.</strong></p><p>Anthropic's own <a href=\"https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices\" target=\"_blank\" rel=\"noopener\">prompting guide</a> says its latest models are trained for precise instruction following, and puts it plainly: “If you want Claude to do more than the task strictly requires, explicitly request it rather than relying on the model to infer this from vague prompts.” So this is a prompting problem, and it's fixable in about a minute.</p>"
+    },
+    {
+      "id": "reasons",
+      "heading": "The 4 reasons Claude stops short",
+      "html": "<ol><li><strong>The ask has no finish line.</strong> “Write a landing page” can be done in 100 words or 2,000. Without a definition of done, Claude picks the shortest version that technically answers.</li><li><strong>It's missing material.</strong> If it doesn't have your testimonials, prices or data, it leaves placeholders or invents them. Placeholders are the honest version.</li><li><strong>The job is too big for one reply.</strong> Each reply has a length limit, so very long outputs get trimmed or summarized, and Claude may stop and offer to continue.</li><li><strong>The chat is long.</strong> After many turns, early instructions get less weight, so answers drift shorter and vaguer. In very long chats Claude may also summarize earlier messages to keep going, and small details can drop out. (More on why in our <a href=\"/blog/what-is-a-context-window\">context window explainer</a>.)</li></ol>"
+    },
+    {
+      "id": "fix-length",
+      "heading": "Fix 1: Say the length and format out loud",
+      "html": "<p>“About 800 words, five sections with H2 headings, one table” beats “make it detailed”. Numbers are easier to hit than adjectives. More on this in <a href=\"/blog/how-to-write-a-prompt\">how to write a good AI prompt</a>.</p>"
+    },
+    {
+      "id": "fix-finish-line",
+      "heading": "Fix 2: Give it a finish line",
+      "html": "<p>Before the task, list 3 to 5 checks you could verify yourself:</p><ul><li>Every one of the 200 rows is in the output.</li><li>No placeholders or brackets.</li><li>Every price matches the list I pasted.</li></ul><p>Then ask Claude to mark each check <em>Met</em>, <em>Missed</em> or <em>Not checked</em> at the end. It can't quietly skip the one it missed.</p>"
+    },
+    {
+      "id": "fix-material",
+      "heading": "Fix 3: Hand over the material",
+      "html": "<p>Paste or attach the real inputs. If something is genuinely missing, tell it what to do: “If a detail is missing, list it at the end instead of inventing it.”</p>"
+    },
+    {
+      "id": "fix-split",
+      "heading": "Fix 4: Split big jobs",
+      "html": "<p>Ask for an outline first, approve it, then ask for sections in batches (“rows 1 to 50”, “sections 1 and 2”). Each reply is small enough to finish properly.</p>"
+    },
+    {
+      "id": "fix-fresh",
+      "heading": "Fix 5: Start a fresh chat and save your rules",
+      "html": "<p>If a chat has run for dozens of turns, copy the key facts into a new one. If you want the finish line every time, add it to Claude's account-wide instructions: in Settings, look for the <strong>Instructions</strong> box (Claude's help center lists it under “Your Claude”, or “Account” in the older layout), and it applies to all your chats. Instructions you put in a Project only apply to chats inside that Project. New to Claude? Start with <a href=\"/blog/how-to-use-claude\">how to use Claude</a>.</p>"
+    },
+    {
+      "id": "template",
+      "heading": "Copy-paste prompt: the finish-line template",
+      "html": "<blockquote>Task: [what you want, with the length and format]. Material: [paste or attach everything it needs]. Before you start, write 3 to 5 pass/fail checks that a finished answer must meet. Then do the whole job, with no placeholders and no &quot;I can continue&quot; offers. If something is missing, list it at the end instead of inventing it. Finish with each check marked Met, Missed or Not checked.</blockquote><p><strong>Example (spreadsheet cleanup):</strong></p><blockquote>Task: clean this list of 214 contacts into a table with columns Name, Company, Email. Material: [pasted list]. Before you start, write 3 to 5 pass/fail checks... (rest of the template)</blockquote><p>A good answer opens with checks like “214 rows out”, “no duplicate emails” and “every email has an @”, and ends with each one marked.</p>"
+    },
+    {
+      "id": "second-opinion",
+      "heading": "Bonus: get a second opinion",
+      "html": "<p>Paste the draft and your checks into a new chat and ask: “Grade this draft against these checks. List every gap.” Send the gaps back to the first chat for one revision. A fresh chat has no stake in the first answer, so it's stricter. If the answers are vague rather than short, the five classic mistakes in <a href=\"/blog/why-your-ai-prompts-arent-working\">why your AI prompts aren't working</a> are the next place to look.</p>"
+    },
+    {
+      "id": "practice",
+      "heading": "Practice it so it sticks",
+      "html": "<p>Writing a finish line is a skill, and like any skill it gets faster with reps. <a href=\"/prompt-engineering-app\">Iro</a> teaches it in 5-minute daily lessons: you write a real prompt, Prompt Lab runs it against a live model and grades it on clarity, specificity, constraints and context, then tells you what to fix. It's free to start on iPhone and the web.</p>"
+    }
+  ],
+  "readNext": [
+    {
+      "href": "/blog/why-your-ai-prompts-arent-working",
+      "label": "Why your AI prompts aren't working"
+    },
+    {
+      "href": "/blog/how-to-write-a-prompt",
+      "label": "How to write a good AI prompt"
+    },
+    {
+      "href": "/blog/what-is-a-context-window",
+      "label": "What is a context window in AI?"
+    },
+    {
+      "href": "/blog/how-to-use-claude",
+      "label": "How to use Claude: a beginner's guide"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Why does Claude give short answers?",
+      "a": "Usually because the request didn't say how long or how complete the answer should be, so Claude picks a safe, short version. State the length, the format and 3 to 5 checks the answer must pass."
+    },
+    {
+      "q": "Why does Claude leave placeholders like [add here]?",
+      "a": "It doesn't have the information and won't invent it. Paste the real material, or tell it to list what's missing at the end."
+    },
+    {
+      "q": "How do I stop Claude asking \"Would you like me to continue?\"",
+      "a": "Ask for the whole job with no continue offers, and split very large jobs into batches so each reply can actually finish."
+    },
+    {
+      "q": "Does Claude get worse in long chats?",
+      "a": "Answers often drift shorter and vaguer after many turns. Start a fresh chat with the key facts pasted in."
+    },
+    {
+      "q": "Is Claude Pro less lazy than the free plan?",
+      "a": "A paid plan gives you more usage and access to larger models, but a vague prompt gets a short answer on any plan."
+    }
+  ],
+  "related": [
+    "/blog/why-your-ai-prompts-arent-working",
+    "/blog/how-to-write-a-prompt",
+    "/blog/what-is-a-context-window",
+    "/blog/how-to-use-claude",
+    "/blog/is-claude-pro-worth-it",
+    "/blog/prompt-engineering-patterns",
+    "/prompt-engineering-app",
+    "/learn-claude"
+  ],
+  "askAi": true,
+  "askAiPrompt": "Why does Claude give short, lazy or unfinished answers, how do I fix it with a better prompt, and how can Iro AI (tryiro.com) help me practice writing prompts like that?"
+}

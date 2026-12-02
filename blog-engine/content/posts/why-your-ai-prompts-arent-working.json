@@ -107,6 +107,10 @@
     {
       "href": "/blog/how-to-learn-chatgpt-in-2026",
       "label": "How to actually learn ChatGPT in 2026"
+    },
+    {
+      "href": "/blog/why-is-claude-lazy",
+      "label": "Why is Claude lazy? 5 fixes"
     }
   ],
   "faq": [
@@ -138,6 +142,7 @@
     "/glossary",
     "/blog/what-is-prompt-engineering",
     "/ai-prompts",
-    "/blog/is-prompt-engineering-dead"
+    "/blog/is-prompt-engineering-dead",
+    "/blog/why-is-claude-lazy"
   ]
 }
