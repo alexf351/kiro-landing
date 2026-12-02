@@ -578,15 +578,6 @@
     "it": "Codice QR: inquadralo con la fotocamera dell’iPhone per scaricare Iro dall’App Store",
     "zh-hans": "二维码：用 iPhone 相机扫描，在 App Store 获取 Iro"
    },
-   "qrHead": {
-    "en": "On a laptop?",
-    "es": "¿Estás en el ordenador?",
-    "fr": "Sur ordinateur ?",
-    "de": "Am Laptop?",
-    "pt-br": "No computador?",
-    "it": "Sei al computer?",
-    "zh-hans": "在用电脑？"
-   },
    "qrText": {
     "en": "Scan to get Iro on your iPhone",
     "es": "Escanea para tener Iro en tu iPhone",
