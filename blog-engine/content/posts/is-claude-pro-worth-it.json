@@ -126,6 +126,10 @@
     {
       "href": "/blog/why-your-ai-prompts-arent-working",
       "label": "Why your AI prompts are not working"
+    },
+    {
+      "href": "/blog/why-is-claude-lazy",
+      "label": "Why is Claude lazy? 5 fixes"
     }
   ],
   "related": [
@@ -134,6 +138,7 @@
     "/blog/how-to-use-claude",
     "/blog/chatgpt-vs-claude-vs-gemini",
     "/learn-claude",
-    "/quiz"
+    "/quiz",
+    "/blog/why-is-claude-lazy"
   ]
 }

@@ -86,6 +86,10 @@
     {
       "href": "/quiz",
       "label": "Take the free AI IQ test"
+    },
+    {
+      "href": "/blog/why-is-claude-lazy",
+      "label": "Why is Claude lazy? 5 fixes"
     }
   ],
   "faq": [
@@ -112,6 +116,7 @@
     "/blog/spot-ai-hallucinations",
     "/learn-llms",
     "/become-ai-fluent",
-    "/quiz"
+    "/quiz",
+    "/blog/why-is-claude-lazy"
   ]
 }

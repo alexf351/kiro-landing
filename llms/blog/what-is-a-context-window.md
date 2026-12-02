@@ -76,6 +76,7 @@ Context windows are measured in tokens, the small chunks of text models process.
 - [What is an LLM?](https://tryiro.com/blog/what-is-an-llm)
 - [How to become AI fluent](https://tryiro.com/become-ai-fluent)
 - [Take the free AI IQ test](https://tryiro.com/quiz)
+- [Why is Claude lazy? 5 fixes](https://tryiro.com/blog/why-is-claude-lazy)
 
 ## About the author
 
