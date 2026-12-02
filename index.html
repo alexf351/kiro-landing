@@ -998,16 +998,16 @@ main>section{border-top:1px solid var(--line)}
 .hero-v3 .hero-actions{animation-delay:.2s}
 .hero-shot{animation:hero-rise 1s var(--ease-out) .25s both}
 
-/* QR card over the phone, desktop with a mouse only */
+/* QR beside the phone (never over it): desktop with a mouse, and only where the
+   gutter between the copy and the phone is wide enough to hold it */
 .hero-shot{position:relative}
 .hero-qr{display:none}
-@media (min-width:901px) and (hover:hover){
-  .hero-qr{display:flex;align-items:center;gap:14px;position:absolute;left:0;bottom:36px;z-index:2;
-    padding:12px 18px 12px 12px;background:var(--card);border:1px solid var(--card-line);border-radius:16px;
-    box-shadow:0 18px 40px rgba(0,0,0,.5);animation:hero-rise .9s var(--ease-out) .45s both}
-  .hero-qr img{display:block;width:88px;height:88px;padding:6px;background:#fff;border-radius:10px;image-rendering:pixelated}
-  .hero-qr p{margin:0;display:flex;flex-direction:column;gap:2px;font-size:14px;line-height:1.35;color:var(--ink-2);max-width:9.5em}
-  .hero-qr b{color:var(--ink);font-weight:700;font-size:15px}
+@media (min-width:1200px) and (hover:hover){
+  .hero-qr{display:flex;flex-direction:column;align-items:center;gap:10px;width:112px;
+    position:absolute;right:calc(50% + 165px + 24px);bottom:44px;z-index:2;
+    animation:hero-rise .9s var(--ease-out) .45s both}
+  .hero-qr img{display:block;width:84px;height:84px;padding:5px;background:#fff;border-radius:10px;image-rendering:pixelated}
+  .hero-qr p{margin:0;font-size:12.5px;line-height:1.35;color:var(--ink-3);text-align:center}
 }
 @media (prefers-reduced-motion:reduce){.hero-qr{animation:none}}
 
@@ -1251,7 +1251,7 @@ nav.open .nav-links{background:var(--bg)}  /* opaque: the hero headline showed t
            Points at /download, which redirects by device (vercel.json); ct= tags it in App Store Connect. -->
       <div class="hero-qr">
         <img src="assets/qr/download-iphone.svg" alt="QR code: scan with your iPhone camera to get Iro on the App Store" width="88" height="88" decoding="async"/>
-        <p><b>On a laptop?</b><span>Scan to get Iro on your iPhone</span></p>
+        <p>Scan to get Iro on your iPhone</p>
       </div>
     </div>
   </div>
