@@ -7,7 +7,7 @@ app_store: "https://apps.apple.com/app/id6759628066"
 language: en-US
 keywords: ["best microlearning apps", "best microlearning apps 2026", "microlearning apps", "best micro learning app", "apps like Duolingo", "short daily lesson apps"]
 date_published: "2026-08-21"
-date_modified: "2026-11-23"
+date_modified: "2026-12-03"
 reading_time_minutes: 9
 author: "Alex Furukawa"
 license: "© 2026 Iro AI"
@@ -21,7 +21,7 @@ pillar: "ai-learning-apps"
 
 **Canonical:** https://tryiro.com/blog/best-microlearning-apps
 **Published:** 2026-08-21
-**Updated:** 2026-11-23
+**Updated:** 2026-12-03
 **Reading time:** ~9 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
@@ -88,7 +88,7 @@ We included consumer apps built around short daily sessions that you can use on 
 | [Imprint](/blog/imprint-alternatives) | Concept course | Visually taught big ideas from non-fiction. | Varies; see app | Varies; see app | iPhone, iPad, Mac, Android |
 | [Blinkist](/blog/blinkist-alternatives) | Summary library | Broad non-fiction exposure, text and audio. | One free summary a day (Blinkist Basic) | Varies; see app | iOS, Android, web |
 | [Headway](/blog/headway-alternatives) | Summary library | The same job as Blinkist; choose on library and interface. | One summary a day, text and audio | Varies; see app | iOS, Android, web |
-| [BeFreed](/blog/befreed-alternatives) | Summary library, personalised | Goal-led plans that assemble summaries, AI-narrated podcasts and flashcards. 10, 20 or 40-minute sessions. | Free to start; some features need a subscription | Varies; see app | iOS, Android |
+| [BeFreed](/blog/befreed-alternatives) | Summary library, personalised | Goal-led plans that assemble summaries, AI-narrated podcasts and flashcards. Now closing and no longer open to new users: see [BeFreed is shutting down](/blog/befreed-shutting-down). | Free to start; some features need a subscription | Varies; see app | iOS, Android |
 
 
 

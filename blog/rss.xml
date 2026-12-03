@@ -9,7 +9,7 @@
     <description>Short, practical writing on AI fluency, prompting, AI tools, and the active-practice method that beats endless video courses.</description>
     <language>en-US</language>
     <atom:link href="https://tryiro.com/blog/rss.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Wed, 02 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 00:00:00 GMT</lastBuildDate>
     <generator>tryiro.com</generator>
     <copyright>© 2026 Iro AI</copyright>
     <image>
@@ -990,13 +990,13 @@
       <description>The best microlearning apps in 2026 with prices: Iro AI for learning AI, Duolingo, Brilliant, Blinkist, Headway, Nibble, Chunks, NerdSip and more.</description>
     </item>
     <item>
-      <title>The best BeFreed alternatives in 2026</title>
+      <title>The best BeFreed alternatives in 2026, now that BeFreed is closing</title>
       <link>https://tryiro.com/blog/befreed-alternatives</link>
       <guid isPermaLink="true">https://tryiro.com/blog/befreed-alternatives</guid>
       <pubDate>Fri, 21 Aug 2026 00:00:00 GMT</pubDate>
       <dc:creator>Iro AI</dc:creator>
       <category>AI fluency</category>
-      <description>BeFreed costs $12.99 a month or $89.99 a year after a trial. Cheaper and free apps like BeFreed: Blinkist, Headway, Iro AI for AI skills, free Khan Academy.</description>
+      <description>BeFreed is closing and no longer takes new users. The best BeFreed alternatives: Blinkist, Headway, free Khan Academy, and Iro AI for AI skills.</description>
     </item>
     <item>
       <title>How to use Microsoft Copilot (and why it seems broken)</title>
@@ -1501,6 +1501,15 @@
       <dc:creator>Iro AI</dc:creator>
       <category>Prompt engineering</category>
       <description>Claude cutting corners, leaving placeholders or stopping halfway? Here's why it happens and the copy-paste prompt that makes it finish the whole job.</description>
+    </item>
+    <item>
+      <title>Is BeFreed shutting down? Key dates, saving your data, and what to use instead</title>
+      <link>https://tryiro.com/blog/befreed-shutting-down</link>
+      <guid isPermaLink="true">https://tryiro.com/blog/befreed-shutting-down</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+      <dc:creator>Iro AI</dc:creator>
+      <category>AI learning apps</category>
+      <description>BeFreed is closing. Key dates (accounts close from Jan 13, 2027), how to export your data, what happens to paid plans, and the best BeFreed alternatives.</description>
     </item>
   </channel>
 </rss>

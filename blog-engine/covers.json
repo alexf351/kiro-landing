@@ -56,6 +56,11 @@
         "google",
         "claude"
       ]
+    },
+    "befreed-shutting-down": {
+      "eyebrow": "Shutdown guide",
+      "title": "BeFreed is shutting down",
+      "sub": "Key dates, saving your data, and what to use instead"
     }
   },
   "brands": {

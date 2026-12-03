@@ -1,7 +1,7 @@
 {
   "pillar": "ai-learning-apps",
   "datePublished": "2026-08-18",
-  "dateModified": "2026-12-01",
+  "dateModified": "2026-12-03",
   "readingTime": 6,
   "articleSection": "AI fluency",
   "feedCategory": "AI fluency",
@@ -68,7 +68,7 @@
     {
       "id": "short",
       "heading": "The best Blinkist alternatives",
-      "html": "<p><strong>Start by naming the job.</strong> If you want book summaries and simply want a different app doing it, Headway is the obvious swap. If you have realised that summaries are not changing what you do, you want a practice product instead, and which one depends on the skill: Iro AI for using AI tools, Brilliant or Khan Academy for maths and science foundations.</p><p>What you give up by leaving is coverage. A summary library spans thousands of titles across every subject, and no skills app comes close to that range. The trade is depth on one thing against breadth across everything.</p>"
+      "html": "<p><strong>Start by naming the job.</strong> If you want book summaries and simply want a different app doing it, Headway is the obvious swap. If you have realised that summaries are not changing what you do, you want a practice product instead, and which one depends on the skill: Iro AI for using AI tools, Brilliant or Khan Academy for maths and science foundations.</p><p>What you give up by leaving is coverage. A summary library spans thousands of titles across every subject, and no skills app comes close to that range. The trade is depth on one thing against breadth across everything.</p><p>Coming from BeFreed? It is closing and no longer takes new users, so the same advice applies. The dates and how to save your notes are in <a href=\"/blog/befreed-shutting-down\">BeFreed is shutting down</a>.</p>"
     },
     {
       "id": "why",
@@ -144,7 +144,8 @@
     "/best-ai-learning-app",
     "/blog/headway-alternatives",
     "/blog/how-to-choose-an-ai-learning-app",
-    "/free-ai-learning-app"
+    "/free-ai-learning-app",
+    "/blog/befreed-shutting-down"
   ],
   "slug": "blinkist-alternatives"
 }
