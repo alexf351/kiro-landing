@@ -7,7 +7,7 @@ app_store: "https://apps.apple.com/app/id6759628066"
 language: en-US
 keywords: ["best apps to learn", "best learning apps", "best learning apps 2026", "best apps to learn something new", "best self education apps", "best apps for learning new skills"]
 date_published: "2026-08-21"
-date_modified: "2026-08-21"
+date_modified: "2026-12-03"
 reading_time_minutes: 9
 author: "Alex Furukawa"
 license: "© 2026 Iro AI"
@@ -21,6 +21,7 @@ pillar: "ai-learning-apps"
 
 **Canonical:** https://tryiro.com/blog/best-learning-apps
 **Published:** 2026-08-21
+**Updated:** 2026-12-03
 **Reading time:** ~9 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
@@ -57,7 +58,7 @@ Learning apps are not interchangeable products competing on quality. They are sp
 
 **Kinnu** builds structured paths across a wide catalogue and has a real free tier. Good when you want a proper mental map of a subject rather than trivia.
 
-**Blinkist**, **Headway** and **BeFreed** all compress long-form into short sessions; BeFreed adds goal-led plans and AI-narrated podcasts. These are exposure products and they are good at it. Just be clear-eyed that a summary transfers an argument, not a skill — if you have finished thirty and changed nothing, that is the format working as designed.
+**Blinkist**, **Headway** and **BeFreed** all compress long-form into short sessions; BeFreed added goal-led plans and AI-narrated podcasts, but it is closing and no longer takes new users (see [BeFreed is shutting down](/blog/befreed-shutting-down)). These are exposure products and they are good at it. Just be clear-eyed that a summary transfers an argument, not a skill — if you have finished thirty and changed nothing, that is the format working as designed.
 
 **Iro AI** is ours, so weigh accordingly. It is a practice app for one subject: prompting, tool choice, spotting AI mistakes, agents. More on where it does not fit below.
 

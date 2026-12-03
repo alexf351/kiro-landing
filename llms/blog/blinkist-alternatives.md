@@ -7,7 +7,7 @@ app_store: "https://apps.apple.com/app/id6759628066"
 language: en-US
 keywords: ["Blinkist alternatives", "Blinkist alternative", "apps like Blinkist", "better than Blinkist", "Blinkist vs", "alternative to Blinkist", "Blinkist vs YouTube", "YouTube vs Blinkist", "is Blinkist worth it", "Blinkist free"]
 date_published: "2026-08-18"
-date_modified: "2026-12-01"
+date_modified: "2026-12-03"
 reading_time_minutes: 6
 author: "Alex Furukawa"
 license: "© 2026 Iro AI"
@@ -21,7 +21,7 @@ pillar: "ai-learning-apps"
 
 **Canonical:** https://tryiro.com/blog/blinkist-alternatives
 **Published:** 2026-08-18
-**Updated:** 2026-12-01
+**Updated:** 2026-12-03
 **Reading time:** ~6 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
@@ -38,6 +38,8 @@ pillar: "ai-learning-apps"
 **Start by naming the job.** If you want book summaries and simply want a different app doing it, Headway is the obvious swap. If you have realised that summaries are not changing what you do, you want a practice product instead, and which one depends on the skill: Iro AI for using AI tools, Brilliant or Khan Academy for maths and science foundations.
 
 What you give up by leaving is coverage. A summary library spans thousands of titles across every subject, and no skills app comes close to that range. The trade is depth on one thing against breadth across everything.
+
+Coming from BeFreed? It is closing and no longer takes new users, so the same advice applies. The dates and how to save your notes are in [BeFreed is shutting down](/blog/befreed-shutting-down).
 
 ## Why people look for a Blinkist alternative
 

@@ -5,78 +5,6 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
-    <loc>https://tryiro.com/blog/uxcel-review</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Iro AI</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T00:00:00Z</news:publication_date>
-      <news:title>Uxcel review: what its AI courses teach, what Pro costs, refund terms</news:title>
-      <news:keywords>Uxcel review, Uxcel reviews, is Uxcel worth it, is Uxcel legit, Uxcel Pro price, Uxcel pricing, Uxcel AI courses, Uxcel Learn AI Skills, Uxcel app review, Uxcel refund, Uxcel free plan, what is Uxcel</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://tryiro.com/blog/uxcel-alternatives</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Iro AI</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T00:00:00Z</news:publication_date>
-      <news:title>The best Uxcel alternatives in 2026</news:title>
-      <news:keywords>Uxcel alternatives, Uxcel alternative, apps like Uxcel, Uxcel vs, Uxcel competitors, sites like Uxcel, alternative to Uxcel, Uxcel Pro alternative</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://tryiro.com/blog/iro-ai-vs-uxcel</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Iro AI</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T00:00:00Z</news:publication_date>
-      <news:title>Iro AI vs Uxcel: which app should you use to learn AI?</news:title>
-      <news:keywords>Iro AI vs Uxcel, Uxcel vs Iro, Uxcel vs Iro AI, Uxcel comparison, best app to learn AI, Uxcel Pro vs Iro Pro</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://tryiro.com/blog/enki-review</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Iro AI</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T00:00:00Z</news:publication_date>
-      <news:title>Enki review: what it teaches, what it costs, and its AI coach</news:title>
-      <news:keywords>Enki review, Enki app review, is Enki worth it, is Enki legit, Enki price, Enki pricing, Enki AI coach, Enki learn coding, Enki generative AI, Enki Pro, Enki free trial, what is Enki app</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://tryiro.com/blog/enki-alternatives</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Iro AI</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T00:00:00Z</news:publication_date>
-      <news:title>The best Enki alternatives in 2026</news:title>
-      <news:keywords>Enki alternatives, Enki alternative, apps like Enki, Enki vs, Enki competitors, alternative to Enki app, apps similar to Enki</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://tryiro.com/blog/iro-ai-vs-enki</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Iro AI</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T00:00:00Z</news:publication_date>
-      <news:title>Iro AI vs Enki: which app should you use to learn AI?</news:title>
-      <news:keywords>Iro AI vs Enki, Enki vs Iro, Enki vs Iro AI, Enki app comparison, best app to learn AI, Enki Pro vs Iro Pro</news:keywords>
-    </news:news>
-  </url>
-  <url>
     <loc>https://tryiro.com/blog/why-is-claude-lazy</loc>
     <news:news>
       <news:publication>
@@ -86,6 +14,18 @@
       <news:publication_date>2026-12-02T00:00:00Z</news:publication_date>
       <news:title>Why is Claude lazy? 5 fixes for short, unfinished answers</news:title>
       <news:keywords>why is claude lazy, claude giving short answers, claude not finishing tasks, claude placeholders, how to make claude give longer answers, claude stops halfway, claude would you like me to continue</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://tryiro.com/blog/befreed-shutting-down</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Iro AI</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T00:00:00Z</news:publication_date>
+      <news:title>Is BeFreed shutting down? Key dates, saving your data, and what to use instead</news:title>
+      <news:keywords>BeFreed shutting down, is BeFreed shutting down, BeFreed closing, BeFreed closed, BeFreed shut down, BeFreed export data, BeFreed refund, BeFreed not on App Store, BeFreed review, is BeFreed worth it, BeFreed alternatives, what happened to BeFreed</news:keywords>
     </news:news>
   </url>
 </urlset>

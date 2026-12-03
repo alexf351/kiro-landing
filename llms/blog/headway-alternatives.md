@@ -7,7 +7,7 @@ app_store: "https://apps.apple.com/app/id6759628066"
 language: en-US
 keywords: ["Headway alternatives", "Headway alternative", "apps like Headway", "Headway vs Blinkist", "better than Headway", "alternative to Headway", "apps like Headway but free", "Headway free alternative", "Headway app price", "is Headway free", "Headway Premium"]
 date_published: "2026-08-18"
-date_modified: "2026-12-01"
+date_modified: "2026-12-03"
 reading_time_minutes: 6
 author: "Alex Furukawa"
 license: "© 2026 Iro AI"
@@ -21,7 +21,7 @@ pillar: "ai-learning-apps"
 
 **Canonical:** https://tryiro.com/blog/headway-alternatives
 **Published:** 2026-08-18
-**Updated:** 2026-12-01
+**Updated:** 2026-12-03
 **Reading time:** ~6 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
@@ -65,7 +65,7 @@ Grouped by job. The first row is a like-for-like swap; the rest are different pr
 
 
 
-Blinkist, Headway and BeFreed figures are from their US App Store listings and Blinkist's own site, checked December 1, 2026. **About the blank cells.** Anything marked "not verified by us" is something we could not confirm from the company's own store listing or website at the time of writing. Most comparison pages fill those cells from affiliate sites, which is how a wrong price ends up repeated on twenty pages. We would rather leave a gap and send you to the listing. Check the renewal price and the cancel path before you enter a card, on any app here, including ours.
+Blinkist and Headway figures are from their US App Store listings and Blinkist's own site, checked December 1, 2026; Headway's rating rechecked December 3, 2026. BeFreed, another summary app, is closing: see [BeFreed is shutting down](/blog/befreed-shutting-down). **About the blank cells.** Anything marked "not verified by us" is something we could not confirm from the company's own store listing or website at the time of writing. Most comparison pages fill those cells from affiliate sites, which is how a wrong price ends up repeated on twenty pages. We would rather leave a gap and send you to the listing. Check the renewal price and the cancel path before you enter a card, on any app here, including ours.
 
 ## Where Iro AI fits, and where it does not
 
@@ -87,6 +87,10 @@ If it is "I will have read about twenty more things," a summary app delivers tha
 Then check the free tier properly. Not whether it exists, but whether it lets you do the real activity. A free tier that only shows you a tour tells you nothing about whether you will still be using the app in March.
 
 ## FAQ
+
+**Is there a free app like Headway?**
+
+Yes: Khan Academy is fully free, and Blinkist gives one free title a day.
 
 **What is the best Headway alternative?**
 

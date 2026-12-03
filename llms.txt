@@ -276,7 +276,7 @@ Human-readable version of this section: https://tryiro.com/editorial-policy
 
 ## Every blog post, by topic
 
-165 posts in 7 topic hubs, newest first within each hub. Generated from the published pages on every deploy (scripts/seo-indexes.mjs).
+166 posts in 7 topic hubs, newest first within each hub. Generated from the published pages on every deploy (scripts/seo-indexes.mjs).
 
 ### [Learn AI from scratch](https://tryiro.com/blog/ai-fluency)
 - [Are AI certifications worth it in 2026?](https://tryiro.com/blog/are-ai-certifications-worth-it): What AI certifications actually cost, the two situations where they pay off, why the salary stats you see are unreliable, and what employers check instead.
@@ -299,6 +299,7 @@ Human-readable version of this section: https://tryiro.com/editorial-policy
 - [How to spot AI hallucinations in 5 seconds](https://tryiro.com/blog/spot-ai-hallucinations): AI invents facts, citations and numbers. The five-second checks that catch most hallucinations, plus an app to practice spotting them every day.
 
 ### [AI learning apps](https://tryiro.com/blog/ai-learning-apps)
+- [Is BeFreed shutting down? Key dates, saving your data, and what to use instead](https://tryiro.com/blog/befreed-shutting-down): BeFreed is closing. Key dates (accounts close from Jan 13, 2027), how to export your data, what happens to paid plans, and the best BeFreed alternatives.
 - [The best Enki alternatives in 2026](https://tryiro.com/blog/enki-alternatives): Looking for an Enki alternative? Compare Iro AI, Sololearn, Mimo, Codecademy, DataCamp, Brilliant and freeCodeCamp by what they teach and cost.
 - [Enki review: what it teaches, what it costs, and its AI coach](https://tryiro.com/blog/enki-review): Is Enki worth it? Our Enki app review covers what it teaches, its AI coach, generative AI content, prices, free trial and who it suits.
 - [Iro AI vs Enki: which app should you use to learn AI?](https://tryiro.com/blog/iro-ai-vs-enki): Iro AI vs Enki compared: what each app teaches, coding vs AI tools, lesson format, Enki vs Iro Pro pricing, platforms and which to pick.
@@ -328,7 +329,7 @@ Human-readable version of this section: https://tryiro.com/editorial-policy
 - [How to cancel Skilario and try to get your money back](https://tryiro.com/blog/cancel-skilario): Cancel Skilario on the web, iPhone or Android before the 24-hour cutoff, then the routes to a refund when its terms exclude unused plans. Step by step.
 - [The best Skilario alternatives in 2026](https://tryiro.com/blog/skilario-alternatives): Looking for a Skilario alternative? Compare Iro AI, Coursiv, Brilliant, Khan Academy, DataCamp and Coursera by how they teach, what is free and how you pay.
 - [Is Skilario legit? An honest review of the price, refunds and reviews](https://tryiro.com/blog/skilario-review): Is Skilario (Skilaro) legit? Yes, a real AI course app from Cyprus, rated 4.2 on Trustpilot. But its terms refuse refunds on unused plans. Price and complaints.
-- [The best BeFreed alternatives in 2026](https://tryiro.com/blog/befreed-alternatives): BeFreed costs $12.99 a month or $89.99 a year after a trial. Cheaper and free apps like BeFreed: Blinkist, Headway, Iro AI for AI skills, free Khan Academy.
+- [The best BeFreed alternatives in 2026, now that BeFreed is closing](https://tryiro.com/blog/befreed-alternatives): BeFreed is closing and no longer takes new users. The best BeFreed alternatives: Blinkist, Headway, free Khan Academy, and Iro AI for AI skills.
 - [The best apps to learn something new in 2026](https://tryiro.com/blog/best-learning-apps): Duolingo, Brilliant, Khan Academy, Kinnu, Blinkist and Iro compared by what each teaches best, plus a two-question test for picking the one you will stick with.
 - [The best microlearning apps in 2026](https://tryiro.com/blog/best-microlearning-apps): The best microlearning apps in 2026 with prices: Iro AI for learning AI, Duolingo, Brilliant, Blinkist, Headway, Nibble, Chunks, NerdSip and more.
 - [The best Blinkist alternatives in 2026](https://tryiro.com/blog/blinkist-alternatives): The best Blinkist alternatives by job: Headway for summaries, Iro AI for AI skills, Khan Academy free. Plus Blinkist vs YouTube: what each is better for.

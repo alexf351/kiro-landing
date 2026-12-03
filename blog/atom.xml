@@ -5,7 +5,7 @@
   <link rel="self" href="https://tryiro.com/blog/atom.xml" type="application/atom+xml"/>
   <link rel="alternate" href="https://tryiro.com/blog" type="text/html"/>
   <id>https://tryiro.com/blog/atom.xml</id>
-  <updated>2026-12-02T00:00:00Z</updated>
+  <updated>2026-12-03T00:00:00Z</updated>
   <rights>© 2026 Iro AI</rights>
   <author><name>Iro AI</name><uri>https://tryiro.com</uri></author>
   <icon>https://tryiro.com/assets/favicon-64.png</icon>
@@ -904,7 +904,7 @@
     <title>The best Blinkist alternatives in 2026</title>
     <id>https://tryiro.com/blog/blinkist-alternatives</id>
     <link href="https://tryiro.com/blog/blinkist-alternatives"/>
-    <updated>2026-12-01T00:00:00Z</updated>
+    <updated>2026-12-03T00:00:00Z</updated>
     <published>2026-08-18T00:00:00Z</published>
     <author><name>Iro AI</name></author>
     <category term="AI fluency"/>
@@ -964,7 +964,7 @@
     <title>The best Headway alternatives in 2026</title>
     <id>https://tryiro.com/blog/headway-alternatives</id>
     <link href="https://tryiro.com/blog/headway-alternatives"/>
-    <updated>2026-12-01T00:00:00Z</updated>
+    <updated>2026-12-03T00:00:00Z</updated>
     <published>2026-08-18T00:00:00Z</published>
     <author><name>Iro AI</name></author>
     <category term="AI fluency"/>
@@ -1084,21 +1084,21 @@
     <title>The best microlearning apps in 2026</title>
     <id>https://tryiro.com/blog/best-microlearning-apps</id>
     <link href="https://tryiro.com/blog/best-microlearning-apps"/>
-    <updated>2026-11-23T00:00:00Z</updated>
+    <updated>2026-12-03T00:00:00Z</updated>
     <published>2026-08-21T00:00:00Z</published>
     <author><name>Iro AI</name></author>
     <category term="AI fluency"/>
     <summary>Every roundup of microlearning apps is written by one of the apps in it. This one is too — so here is the test you can run yourself in ten minutes, and an honest read on where each app actually wins.</summary>
   </entry>
   <entry>
-    <title>The best BeFreed alternatives in 2026</title>
+    <title>The best BeFreed alternatives in 2026, now that BeFreed is closing</title>
     <id>https://tryiro.com/blog/befreed-alternatives</id>
     <link href="https://tryiro.com/blog/befreed-alternatives"/>
-    <updated>2026-12-01T00:00:00Z</updated>
+    <updated>2026-12-03T00:00:00Z</updated>
     <published>2026-08-21T00:00:00Z</published>
     <author><name>Iro AI</name></author>
     <category term="AI fluency"/>
-    <summary>BeFreed assembles books, talks and research into a personalised plan of summaries, AI-narrated podcasts and flashcards. If you are looking for an alternative, the question worth asking first is whether you want that job done better — or a different job entirely.</summary>
+    <summary>BeFreed is closing: it no longer takes new users, and free and expired accounts start closing on January 13, 2027. It assembled books, talks and research into a personalised plan of summaries, AI-narrated podcasts and flashcards. Before you pick a replacement, the question worth asking is whether you want that job done again, or a different job entirely.</summary>
   </entry>
   <entry>
     <title>How to use Microsoft Copilot (and why it seems broken)</title>
@@ -1114,7 +1114,7 @@
     <title>The best apps to learn something new in 2026</title>
     <id>https://tryiro.com/blog/best-learning-apps</id>
     <link href="https://tryiro.com/blog/best-learning-apps"/>
-    <updated>2026-08-21T00:00:00Z</updated>
+    <updated>2026-12-03T00:00:00Z</updated>
     <published>2026-08-21T00:00:00Z</published>
     <author><name>Iro AI</name></author>
     <category term="AI fluency"/>
@@ -1659,5 +1659,15 @@
     <author><name>Iro AI</name></author>
     <category term="Prompt engineering"/>
     <summary>Claude cutting corners, leaving placeholders or stopping halfway usually means the request never said what “finished” looks like. Here's how to fix it in about a minute.</summary>
+  </entry>
+  <entry>
+    <title>Is BeFreed shutting down? Key dates, saving your data, and what to use instead</title>
+    <id>https://tryiro.com/blog/befreed-shutting-down</id>
+    <link href="https://tryiro.com/blog/befreed-shutting-down"/>
+    <updated>2026-12-03T00:00:00Z</updated>
+    <published>2026-12-03T00:00:00Z</published>
+    <author><name>Iro AI</name></author>
+    <category term="AI learning apps"/>
+    <summary>Yes. BeFreed has announced that it is closing. It no longer takes new users on the App Store or Google Play, and free and expired accounts start closing on January 13, 2027. Here is what that means for your account, how to save your notes and history before the deadline, and what to switch to.</summary>
   </entry>
 </feed>
