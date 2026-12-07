@@ -9,6 +9,10 @@
 assets/new app pics 7.21/
 assets/app pics 8.12/
 
+# Iro 4.0 full-size marketing masters (App Store screenshots, raw captures, headers).
+# Kept in the repo for marketing and future site work; web copies go in assets/screens/.
+assets/iro-4.0/
+
 # Design handoff snapshots (frozen prototypes, intentionally stale).
 # Glob, not a list: two newer handoff folders (daily_loop, reviews_rank_quiz)
 # were deploying because they were added after this list was written.
