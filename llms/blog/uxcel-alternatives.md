@@ -70,7 +70,7 @@ On the three reasons above:
 
 - **Paywall.** Every path is open on the free tier, and a battery gives you a full lesson every day, so you can finish a path without paying.
 - **Price.** One price: **$9.99 a month or $49.99 a year**, with a 7-day free trial on the annual plan. Apple bills it, so you cancel in Settings.
-- **Focus.** **34 learning paths, 522 lessons and 3,000+ exercises across 23 exercise types**, built around everyday work. It runs on iPhone and the web and is rated 4.6 stars from 92 reviews.
+- **Focus.** **34 learning paths, 522 lessons and 3,000+ exercises across 23 exercise types**, built around everyday work. It runs on iPhone and the web and is rated 4.8 on the US App Store, with 100+ ratings worldwide.
 
 Iro does not teach UX design or offer design certifications. If those are what you want, stay with Uxcel or one of the UX options below. Head-to-head: [Iro AI vs Uxcel](/blog/iro-ai-vs-uxcel).
 

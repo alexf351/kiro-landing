@@ -78,7 +78,11 @@ downloaded into `assets/badges/`. The folder contains:
   `bronze-wave`, `bronze-cheer`, `gold-proud`), `assets/ranks/` (rank crests), `assets/world/` (the hero plate
   `hero-world.webp` + `-1100`, the Train map `academy.webp` with its animated waterfall/torch sprites, the three
   building interiors `studio-*.webp`, `covers/` path cover art, `skills/` Operator icons). The same script rewrites the
-  app icon files and the homepage social card `assets/og/index.png`.
+  app icon files, the homepage social card `assets/og/index.png` and the sitewide fallback card `assets/og-card.png`
+  (the same image; used by pages with no card of their own and by `iro.json`).
+- `assets/ui/stopwatch.webp`: the mint-and-gold stopwatch on the first hero chip. Site-only art made in the 4.0
+  style, because the app has no time asset; the other two chip icons are real app art (`assets/ranks/gold.webp`,
+  `assets/iro/brand-mark.webp`). The importer does not touch this folder.
 - Legacy mascot images for 6 rank tiers (`*-kiro*.png|webp`, the chrome robot penguin). No page uses them any more
   (the quiz moved to `assets/iro/` too); some older social cards still show that mascot. New work uses `assets/iro/`.
 - App icon in multiple sizes (256, 512, favicon, apple-touch-icon)
@@ -105,10 +109,15 @@ app's screenshot-panel labels like `de-01-learn.png`, or `<locale>-<name>`) with
 (the app's own capture tool, all 8 scenes x 7 languages, then import + generator).
 
 **Social proof and "free" claims:** the star rating shown is the US App Store's (4.8); the ratings count (100+) is
-worldwide; learners are 2,000+. Keep the US rating and the worldwide count as separate statements. The daily free
-lesson is the iPhone app's free tier and the web app's free allowance can differ, so sitewide copy says "free to
-start", and anything more specific names the iPhone app. The shared banner line lives in
-`blog-engine/partials/bottom-banner.mjs`.
+worldwide; learners are 2,000+. Keep the US rating and the worldwide count as separate statements. **Internal flag:
+"2,000+ learners" is the approved wording (owner call, 2026-12-08), but the number behind it is App Store
+downloads, not verified unique learners.** Keep the wording as it is, never dress it up as active or verified users,
+and check with the owner before using it anywhere new. The daily free lesson is the iPhone app's free tier. **The
+web app is running a web-only hard-paywall experiment**: the first onboarding lesson stays free (no signup needed),
+and after it a new web account can need Pro. So sitewide copy says "free to start", a daily free lesson is always
+attributed to the iPhone app, the web is described as "your first lesson is free", and nothing promises a free
+lesson every day in the browser or calls the web app "free" outright. The shared banner line and headlines live in
+`blog-engine/partials/bottom-banner.mjs` (the old "no trial trap" headline was retired for the same reason).
 
 OG/Twitter meta images use the absolute URL `https://www.tryiro.com/assets/...` for social preview cards.
 

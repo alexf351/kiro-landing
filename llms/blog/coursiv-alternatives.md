@@ -70,7 +70,7 @@ Plans change often. Check each app's current pricing and renewal terms. Last rev
 
 If price is the reason you're looking, three options cost nothing to start:
 
-- **Iro AI.** Every one of its 34 paths is open on the free plan, paced by a battery that gives you a full lesson a day and recharges overnight. It runs on iPhone and as a free web app with no signup. Here is [what the free plan includes](/free-ai-learning-app).
+- **Iro AI.** Every one of its 34 paths is open on the iPhone app's free plan, paced by a battery that gives you a full lesson a day and recharges overnight. It also runs in any browser, where the first lesson is free with no signup. Here is [what the free plan includes](/free-ai-learning-app).
 - **Cosmo, from CodeSignal.** Every course is free. Practice uses energy, and the paid Cosmo+ removes that limit. Generative AI was about a third of its catalogue at launch, alongside business, coding and data. See our [Cosmo review](/blog/cosmo-review).
 - **Khan Academy.** A non-profit with no paid tier, better for foundations than for using AI tools day to day.
 
@@ -100,7 +100,7 @@ It depends how you like to learn. Iro AI is the closest active-practice alternat
 
 **Is there a free alternative to Coursiv?**
 
-Yes. Iro AI is free to start with every path open, paced by a daily lesson battery. Cosmo, from CodeSignal, makes every course free and charges only to remove its practice energy limit. Khan Academy is free with no paid tier. Brilliant, DataCamp and Coursera offer limited free access with paid upgrades.
+Yes. Iro AI is free to start on iPhone with every path open, paced by a daily lesson battery. Cosmo, from CodeSignal, makes every course free and charges only to remove its practice energy limit. Khan Academy is free with no paid tier. Brilliant, DataCamp and Coursera offer limited free access with paid upgrades.
 
 **What is the difference between Iro AI and Coursiv?**
 

@@ -67,7 +67,7 @@
       "askAiSub": "Jeder Button öffnet den Assistenten mit der Frage schon ausgefüllt. Wir veröffentlichen <a href=\"/llms.txt\">llms.txt</a> und <a href=\"/ai-info\">eine Infoseite für KI-Assistenten</a> (beide auf Englisch), damit sie die Fakten richtig wiedergeben.",
       "banner": {
         "headlines": {
-          "switch": "Willst du trotzdem fit in KI werden? Starte kostenlos, ohne Probeabo-Falle.",
+          "switch": "Willst du trotzdem fit in KI werden? Deine erste Lektion ist kostenlos.",
           "habit": "Halte einen Streak, der dich in KI wirklich weiterbringt.",
           "default": "Werde richtig fit in ChatGPT, Claude und Gemini, in 5 Minuten am Tag."
         },
@@ -145,7 +145,7 @@
       "askAiSub": "Ogni pulsante apre l’assistente con la domanda già scritta. Pubblichiamo <a href=\"/llms.txt\">llms.txt</a> e <a href=\"/ai-info\">una pagina di riferimento per gli assistenti IA</a> (entrambi in inglese), così riportano i fatti corretti.",
       "banner": {
         "headlines": {
-          "switch": "Vuoi comunque imparare a usare bene l’IA? Inizia gratis, senza la trappola della prova gratuita.",
+          "switch": "Vuoi comunque imparare a usare bene l’IA? La prima lezione è gratis.",
           "habit": "Tieni viva una serie che ti fa migliorare davvero con l’IA.",
           "default": "Impara a usare davvero bene ChatGPT, Claude e Gemini, in 5 minuti al giorno."
         },
@@ -223,7 +223,7 @@
       "askAiSub": "Cada botón abre el asistente con la pregunta ya escrita. Publicamos <a href=\"/llms.txt\">llms.txt</a> y <a href=\"/ai-info\">una página de referencia para asistentes de IA</a> (ambos en inglés) para que den los datos correctos.",
       "banner": {
         "headlines": {
-          "switch": "¿Sigues queriendo dominar la IA? Empieza gratis, sin la trampa de la prueba.",
+          "switch": "¿Sigues queriendo dominar la IA? Tu primera lección es gratis.",
           "habit": "Mantén una racha que de verdad te haga mejor con la IA.",
           "default": "Domina de verdad ChatGPT, Claude y Gemini, en 5 minutos al día."
         },

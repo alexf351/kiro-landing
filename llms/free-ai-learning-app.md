@@ -20,11 +20,11 @@ canonical_llm_reference: "https://tryiro.com/llms-full.txt"
 **App Store:** https://apps.apple.com/app/id6759628066
 **Last updated:** 2026-12-01
 
-**TL;DR:** Khan Academy, Kaggle Learn and Elements of AI are fully free ways to learn about AI, and Sololearn and Cosmo are free to start. If you want to learn to use AI tools like ChatGPT, Claude and Gemini, Iro is the best free app: all 522 lessons are open and one full lesson a day is free, on iPhone and the web, with no card needed.
+**TL;DR:** Khan Academy, Kaggle Learn and Elements of AI are fully free ways to learn about AI, and Sololearn and Cosmo are free to start. If you want to learn to use AI tools like ChatGPT, Claude and Gemini, Iro is the best free app: all 522 lessons are open and one full lesson a day is free on iPhone, with no card needed, and your first lesson is free in any browser.
 
 ## Who Iro is for
 
-- **For:** people who want to start learning to use AI without paying. All 34 paths are open on the free tier, with one new lesson a day, on iPhone or in any browser.
+- **For:** people who want to start learning to use AI without paying. All 34 paths are open on the iPhone app's free tier, with one new lesson a day. In any browser, your first lesson is free.
 - **What it fixes:** not knowing where to start. You get a five-minute daily lesson with real practice, plus the free AI IQ test to find your weak spots.
 - **Not a fit if:** you want many new lessons a day for free (the free tier adds one a day, plus extras you earn), you want Prompt Lab or duels (those are Pro), or you want to learn coding or the math behind AI.
 

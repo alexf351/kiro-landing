@@ -62,7 +62,7 @@ We publish what we could verify from a company's own listing and mark the rest a
 | App | Best for | What you get | Free tier | Platforms |
 | --- | --- | --- | --- | --- |
 | Imprint | Understanding big ideas quickly | Illustrated lessons, described on its own listing as learning visually | Not verified by us | iOS confirmed. Check the store for your platform. |
-| Iro AI _(ours)_ | Using AI tools well | 34 curated paths, 522 lessons, 3,000+ exercises across 23 exercise types | Every path open, paced by a Battery that gives a lesson a day and recharges overnight | iOS and a free web app with no signup. Android in development. |
+| Iro AI _(ours)_ | Using AI tools well | 34 curated paths, 522 lessons, 3,000+ exercises across 23 exercise types | Every path open, paced by a Battery that gives a lesson a day and recharges overnight | iOS, plus a web app where the first lesson is free with no signup. Android in development. |
 | Brilliant | Maths, logic, CS foundations | Curated interactive problem sets | Not verified by us | iOS, Android, web |
 | Khan Academy | Academic foundations | Curated courses and exercises, from a non-profit | Free, with no paid tier | iOS, Android, web |
 
@@ -103,7 +103,7 @@ Iro's curated library is about using AI tools well, and its sessions end with so
 
 **Is there a free alternative to Imprint?**
 
-Khan Academy is free with no paid tier. Iro AI is free to start with every learning path open, paced by a Battery that gives you a lesson a day and recharges overnight, and it runs as a free web app at app.tryiro.com with no signup at all. Compare what each free tier lets you finish, including the feedback, rather than whether one exists.
+Khan Academy is free with no paid tier. Iro AI is free to start on iPhone with every learning path open, paced by a Battery that gives you a lesson a day and recharges overnight, and it runs in any browser at app.tryiro.com, where the first lesson is free with no signup. Compare what each free tier lets you finish, including the feedback, rather than whether one exists.
 
 ## Read next
 

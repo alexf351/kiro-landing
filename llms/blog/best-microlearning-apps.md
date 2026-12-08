@@ -77,13 +77,13 @@ We included consumer apps built around short daily sessions that you can use on 
 
 | App | Job it does | Best for | Free tier | Price (US) | Platforms |
 | --- | --- | --- | --- | --- | --- |
-| Iro AI _(ours)_ | Practice | Using AI tools well: ChatGPT, Claude, Gemini, Perplexity, prompting, agents. See [the best AI learning apps](/best-ai-learning-app). | All 34 paths and 522 lessons open, paced by a Battery giving a lesson a day | $49.99/yr or $9.99/mo; 7-day free trial | iOS and a free web app, no signup. Android in development. |
+| Iro AI _(ours)_ | Practice | Using AI tools well: ChatGPT, Claude, Gemini, Perplexity, prompting, agents. See [the best AI learning apps](/best-ai-learning-app). | All 34 paths and 522 lessons open, paced by a Battery giving a lesson a day | $49.99/yr or $9.99/mo; 7-day free trial | iOS, plus a web app where the first lesson is free with no signup. Android in development. |
 | [Duolingo](/blog/does-duolingo-teach-ai) | Practice | Languages, plus maths and music. The benchmark for habit design. | Full courses with ads | Varies; see app (Super Duolingo has a 14-day free trial) | iOS, Android, web |
 | [Brilliant](/blog/iro-ai-vs-brilliant) | Concept course | Maths, logic, computer science. The strongest interactive teaching in this list. | Free with daily limits | $24.99/mo or $119.99/yr in the App Store | iOS, Android, web |
 | Khan Academy | Concept course | Academic foundations on no budget. Non-profit. | Entirely free, no paid tier | Free | iOS, Android, web |
 | [NerdSip](/blog/nerdsip-alternatives) | Concept course, generated | Short AI-generated courses on topics you pick. See [NerdSip's own microlearning roundup](https://nerdsip.com/blog/best-microlearning-apps-2026-nerdsip). | One course a day; 7-day Gold trial | Gold $7.99/mo or $49.99/yr | iPhone, Android |
 | [Nibble](/blog/nibble-alternatives) | Concept course | Short daily lessons and quizzes on general knowledge. | Varies; see app | Varies; see app | iPhone (site also lists Android and web) |
-| [Chunks](/blog/chunks-alternatives) | Concept course | Short illustrated lessons on big ideas. | Some free stories | $9.99/mo or $49.99/yr | iPhone, iPad, Android |
+| [Chunks](https://chunks.app) | Concept course | Short illustrated lessons on big ideas. | Some free stories | $9.99/mo or $49.99/yr | iPhone, iPad, Android |
 | [Kinnu](/blog/kinnu-alternatives) | Concept course | Broad general knowledge in structured paths. | Genuinely free tier | Varies; see app (optional subscription) | iPhone, iPad, Android |
 | [Imprint](/blog/imprint-alternatives) | Concept course | Visually taught big ideas from non-fiction. | Varies; see app | Varies; see app | iPhone, iPad, Mac, Android |
 | [Blinkist](/blog/blinkist-alternatives) | Summary library | Broad non-fiction exposure, text and audio. | One free summary a day (Blinkist Basic) | Varies; see app | iOS, Android, web |
@@ -100,7 +100,7 @@ Prices, free tiers and platforms come from each app's own US App Store listing, 
 
 **Iro AI is the practice app for one subject: using AI tools well.** Five-minute sessions built on exercises rather than reading — you write a real prompt and get told which part was weak, you spot the fabricated citation inside an answer that reads perfectly well, you choose between two tools and learn why the other loses.
 
-**Where it genuinely wins:** if the thing you want is to get good at AI specifically, a dedicated practice app beats a general catalogue with an AI chapter in it. Every one of the 34 paths and all 522 lessons are open on the free tier, and the web app at [app.tryiro.com](https://app.tryiro.com) needs no signup, so you can run the ten-minute test above without giving anyone an email address.
+**Where it genuinely wins:** if the thing you want is to get good at AI specifically, a dedicated practice app beats a general catalogue with an AI chapter in it. Every one of the 34 paths and all 522 lessons are open on the iPhone app's free tier, and the first lesson in the web app at [app.tryiro.com](https://app.tryiro.com) is free with no signup, so you can run the ten-minute test above without giving anyone an email address.
 
 **Where something else is the better answer, honestly:**
 
@@ -152,7 +152,7 @@ Short, consistent practice with feedback is well supported as a way to build a s
 
 **Is there a free microlearning app?**
 
-Khan Academy is entirely free with no paid tier. Duolingo's full courses are free with ads. Kinnu has a genuinely free tier. Iro AI opens all 34 paths and 522 lessons on its free tier, paced by a battery that grants a lesson a day, and its web app needs no signup. Compare what each free tier lets you actually finish, since the word covers very different offers here.
+Khan Academy is entirely free with no paid tier. Duolingo's full courses are free with ads. Kinnu has a genuinely free tier. Iro AI opens all 34 paths and 522 lessons on its iPhone free tier, paced by a battery that grants a lesson a day, and the first lesson in its web app is free with no signup. Compare what each free tier lets you actually finish, since the word covers very different offers here.
 
 ## Read next
 

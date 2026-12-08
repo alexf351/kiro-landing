@@ -66,7 +66,7 @@ Closure details from BeFreed's service update page and FAQ, checked December 3, 
 | BeFreed _(closing)_ | Personalised learning plans | Summaries, AI-narrated podcasts, video explainers and flashcards | No longer open to new users; accounts close from January 13, 2027 | iOS and Android, for existing users until their accounts close |
 | Blinkist | The same job as BeFreed | 9,000+ book summaries in text and audio, about 15 minutes each | One hand-picked title a day free; Premium about $80 to $100 a year | iOS (rated 4.8 from 159K), Android, web |
 | Headway | The same job again | Book summaries, strong habit framing | Free trial, then Premium $12.99 to $89.99 (App Store) | iOS (rated 4.6 from 117K), Android |
-| Iro AI _(ours)_ | Using AI tools well | 34 curated paths, 522 lessons, 3,000+ exercises across 23 exercise types. Any lesson also plays as a 2&ndash;3 minute podcast (Pro) | Every path open, paced by a Battery that gives a lesson a day and recharges overnight | iOS and a free web app with no signup. Android in development. |
+| Iro AI _(ours)_ | Using AI tools well | 34 curated paths, 522 lessons, 3,000+ exercises across 23 exercise types. Any lesson also plays as a 2&ndash;3 minute podcast (Pro) | Every path open, paced by a Battery that gives a lesson a day and recharges overnight | iOS, plus a web app where the first lesson is free with no signup. Android in development. |
 | Brilliant | Maths, logic, CS foundations | Curated interactive problem sets | Not verified by us | iOS, Android, web |
 | Khan Academy | Academic foundations on no budget | Curated courses and exercises, from a non-profit | Free, with no paid tier | iOS, Android, web |
 
@@ -118,7 +118,7 @@ BeFreed turns books, expert talks and research into a personalised learning plan
 
 **Is there a free BeFreed alternative?**
 
-Khan Academy is entirely free with no paid tier. Iro AI is free to start with every one of its 34 paths open, paced by a battery that gives you a full lesson a day, and it runs as a free web app at app.tryiro.com with no signup. Compare what each free tier lets you actually finish, since the word covers very different offers in this category.
+Khan Academy is entirely free with no paid tier. Iro AI is free to start on iPhone with every one of its 34 paths open, paced by a battery that gives you a full lesson a day, and it runs in any browser at app.tryiro.com, where the first lesson is free with no signup. Compare what each free tier lets you actually finish, since the word covers very different offers in this category.
 
 **Does BeFreed have an Android app?**
 

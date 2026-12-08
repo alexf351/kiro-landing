@@ -29,7 +29,7 @@ pillar: "ai-learning-apps"
 
 - The best NerdSip alternative depends on what you want generated versus taught: Iro AI for AI skills specifically, Kinnu for general knowledge, Brilliant or Khan Academy for foundations, Duolingo for languages.
 - NerdSip's strength is breadth. Type any topic and it builds a course, which nothing on this list does as openly.
-- Try before you install: Iro's full web app at app.tryiro.com needs no account and no download, while NerdSip's browser surface is a read-only library and its interactive app is a mobile install.
+- Try before you install: the first lesson in Iro's web app at app.tryiro.com is free and needs no account or download, while NerdSip's browser surface is a read-only library and its interactive app is a mobile install.
 - Iro AI is the closest match for one specific goal, learning to use AI tools well, with 34 curated paths, 522 lessons and 3,000+ exercises rather than generated-on-demand content.
 
 ## The best NerdSip alternatives
@@ -55,7 +55,7 @@ Everything in this table is either published by the company or observable in the
 | App | Best for | How content is made | Free tier | Platforms |
 | --- | --- | --- | --- | --- |
 | NerdSip | Any topic, on demand | AI-generated from a topic you type, plus a browsable library of courses other people generated | One full sample course a day, no account needed. No AI generations. | iOS, Android, plus a read-only web library |
-| Iro AI _(ours)_ | Using AI tools well | Curated: 34 paths, 522 lessons, 3,000+ exercises across 23 exercise types, plus Custom Paths generated on a topic you name | Every path open, paced by a Battery that gives a lesson a day and recharges overnight | iOS and a free web app, no signup. Android in development. |
+| Iro AI _(ours)_ | Using AI tools well | Curated: 34 paths, 522 lessons, 3,000+ exercises across 23 exercise types, plus Custom Paths generated on a topic you name | Every path open, paced by a Battery that gives a lesson a day and recharges overnight | iOS, plus a web app where the first lesson is free with no signup. Android in development. |
 | Kinnu | General knowledge | Curated pathways across history, science, philosophy and more | Not verified by us | iOS |
 | Brilliant | Maths, logic, CS foundations | Curated interactive problem sets | Not verified by us | iOS, Android, web |
 | Khan Academy | Academic foundations | Curated courses and exercises, from a non-profit | Free, with no paid tier | iOS, Android, web |
@@ -75,7 +75,7 @@ Being straight about this, because a comparison page that finds no fault with it
 - **A public course library you can browse without signing up.** NerdSip's web library lets you read other people's generated courses cold, without an account. Iro has the same idea inside the product &mdash; Community Paths are paths built by other learners &mdash; but they sit behind Pro rather than on the open web, so NerdSip's version works as a shop window in a way ours does not.
 - **Android.** NerdSip is on Google Play. Iro is iOS and web, with Android in development and a waitlist on the home page. If you are on Android today, that decides it.
 
-Iro also runs as a free web app at [app.tryiro.com](https://app.tryiro.com) with no signup, which is the fastest way to see whether the format suits you.
+Iro also runs in any browser at [app.tryiro.com](https://app.tryiro.com), where the first lesson is free with no signup, which is the fastest way to see whether the format suits you.
 
 ## How to choose between them
 
@@ -91,7 +91,7 @@ And check the renewal price and the cancel path before you enter a card, on any 
 
 **What is the best NerdSip alternative?**
 
-For using AI tools well, Iro AI is the closest match: the same five-minute daily format, but a curated curriculum of 34 paths, 522 lessons and 3,000+ exercises rather than courses generated on request &mdash; and Custom Paths, on Pro, generate on any topic you name, so you keep the generator too. You can try the whole thing free at app.tryiro.com without an account. For general knowledge as a curated library, Kinnu. For maths and computer science foundations, Brilliant or Khan Academy.
+For using AI tools well, Iro AI is the closest match: the same five-minute daily format, but a curated curriculum of 34 paths, 522 lessons and 3,000+ exercises rather than courses generated on request &mdash; and Custom Paths, on Pro, generate on any topic you name, so you keep the generator too. You can try a first lesson free at app.tryiro.com without an account. For general knowledge as a curated library, Kinnu. For maths and computer science foundations, Brilliant or Khan Academy.
 
 **Is NerdSip free?**
 
@@ -103,7 +103,7 @@ Breadth versus depth. NerdSip generates a course on anything you type. Iro's cur
 
 **Does NerdSip have an Android app?**
 
-Yes, NerdSip is on both iOS and Google Play. Iro AI is currently iOS plus a free web app at app.tryiro.com that needs no signup, with an Android version in development and a waitlist on the home page. If you are on Android and want a native app today, that is a genuine point in NerdSip's favour.
+Yes, NerdSip is on both iOS and Google Play. Iro AI is currently iOS plus a web app at app.tryiro.com, where the first lesson is free with no signup, with an Android version in development and a waitlist on the home page. If you are on Android and want a native app today, that is a genuine point in NerdSip's favour.
 
 **Are AI-generated courses any good?**
 

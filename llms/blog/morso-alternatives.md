@@ -67,7 +67,7 @@ Same discipline as the rest of this site: we publish what we could verify and ma
 | App | Best for | What you get | Free tier | Platforms |
 | --- | --- | --- | --- | --- |
 | Morso | Any topic you name | AI-generated 3 to 5 minute lessons with quizzes | Free, according to morso.app | Not verified by us |
-| Iro AI _(ours)_ | Using AI tools well | 34 curated paths, 522 lessons, 3,000+ exercises across 23 exercise types | Every path open, paced by a Battery that gives a lesson a day and recharges overnight | iOS and a free web app with no signup. Android in development. |
+| Iro AI _(ours)_ | Using AI tools well | 34 curated paths, 522 lessons, 3,000+ exercises across 23 exercise types | Every path open, paced by a Battery that gives a lesson a day and recharges overnight | iOS, plus a web app where the first lesson is free with no signup. Android in development. |
 | Brilliant | Maths, logic, CS foundations | Curated interactive problem sets | Not verified by us | iOS, Android, web |
 | Khan Academy | Academic foundations | Curated courses and exercises, from a non-profit | Free, with no paid tier | iOS, Android, web |
 
@@ -84,7 +84,7 @@ On check two, it is curated: 34 paths, 522 lessons and 3,000+ exercises across 2
 On check three, every path is open from the start and paced by a Battery that gives you a lesson a day and recharges overnight, so the free tier is a real lesson rather than a preview. On check four, the Battery is the answer: missing a day costs you a day, not a number you were emotionally attached to.
 
 - **You want a curated library across many subjects.** Iro's curated paths are all about AI. Wine one week and Roman history the next is possible &mdash; Custom Paths (a Pro feature) generate a path on any topic you name, from a typed subject, a link, a screenshot or a PDF &mdash; but those are generated, and a general microlearning app's editorially written catalogue is a different thing.
-- **You are on Android.** Iro is iOS plus a free web app with no signup. Android is in development with a waitlist on the home page. If you want a native Android app today, that decides it.
+- **You are on Android.** Iro is iOS plus a web app where the first lesson is free with no signup. Android is in development with a waitlist on the home page. If you want a native Android app today, that decides it.
 
 The web app at [app.tryiro.com](https://app.tryiro.com) is the fastest way to run check one yourself: open a lesson and see whether it makes you produce anything.
 
@@ -108,7 +108,7 @@ Not worse, different. Generated content is unbeatable for breadth: you can get a
 
 **Is Iro AI a microlearning app?**
 
-Yes, in format: five-minute daily sessions, streaks, XP and 16 ranks. Its curated library is narrower than most, covering using AI tools well across 34 paths and 3,000+ exercises, while Custom Paths (a Pro feature) generate a path on any topic you name, from a typed subject, a link, a screenshot or a PDF. That narrowness is the point. It also runs as a free web app at app.tryiro.com with no signup, so you can judge the format in about two minutes.
+Yes, in format: five-minute daily sessions, streaks, XP and 16 ranks. Its curated library is narrower than most, covering using AI tools well across 34 paths and 3,000+ exercises, while Custom Paths (a Pro feature) generate a path on any topic you name, from a typed subject, a link, a screenshot or a PDF. That narrowness is the point. It also runs in any browser at app.tryiro.com, where the first lesson is free with no signup, so you can judge the format in about two minutes.
 
 ## Read next
 

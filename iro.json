@@ -84,7 +84,7 @@
         "Daily challenges with streak tracking",
         "XP and 16 ranks across six tiers (Bronze III → Diamond I → Iridescent)",
         "Operator Build: a visible AI skill profile scored across prompting, tools, automation, creative AI, and work skills",
-        "Free: every path open, one full lesson a day on a battery that recharges overnight. Pro is unlimited lessons, Prompt Lab, Image Lab, duels, Custom and Community Paths, lesson podcasts and certificate claiming",
+        "Free on iPhone: every path open, one full lesson a day on a battery that recharges overnight (in the web app, the first lesson is free). Pro is unlimited lessons, Prompt Lab, Image Lab, duels, Custom and Community Paths, lesson podcasts and certificate claiming",
         "A Certificate of Completion for each of the 34 paths, each with its own credential ID: earned free, claimed with your name on Pro",
         "Community Paths (Pro): a library of learning paths built by other learners; browsing and liking are free",
         "Lesson podcasts (Pro): any lesson as a 2-3 minute episode with two hosts, Sam and Ava. Live on iOS and the web",
@@ -106,7 +106,7 @@
           "name": "Free",
           "price": "0",
           "priceCurrency": "USD",
-          "description": "Every lesson in all 34 paths is free, with a battery that gives you a full lesson every day and recharges overnight. Includes XP, streaks, ranks, and daily challenges. No credit card required."
+          "description": "Every lesson in all 34 paths is free, with a battery that gives you a full lesson every day and recharges overnight. Includes XP, streaks, ranks, and daily challenges. No credit card required. This is the iPhone app’s free plan; in the web app at app.tryiro.com the first lesson is free, and a new web account may then need Pro."
         },
         {
           "@type": "Offer",
@@ -459,7 +459,7 @@
       },
       {
         "q": "Is Iro AI free?",
-        "a": "Yes. You can use Iro for free with a battery that gives you a full lesson every day and recharges overnight, plus extra charges from the Daily Challenge, inviting a friend, or gems. Every learning path is open on the free tier, across all 23 exercise types. Iro Pro adds unlimited lessons and practice, the Prompt Lab, the Image Lab, AI Duels, unlimited Custom Paths and Community Paths, and unlimited Ask Iro guidance. You can start with a 7-day free trial and upgrade only if you want the unlimited experience."
+        "a": "Yes. On iPhone, you can use Iro for free with a battery that gives you a full lesson every day and recharges overnight, plus extra charges from the Daily Challenge, inviting a friend, or gems. Every learning path is open on the free tier, across all 23 exercise types. Iro Pro adds unlimited lessons and practice, the Prompt Lab, the Image Lab, AI Duels, unlimited Custom Paths and Community Paths, and unlimited Ask Iro guidance. You can start with a 7-day free trial and upgrade only if you want the unlimited experience. The daily free lesson is the iPhone app's free plan. In the web app at app.tryiro.com your first lesson is free, and after that you may need Pro to keep going there."
       },
       {
         "q": "What does Iro AI cost?",

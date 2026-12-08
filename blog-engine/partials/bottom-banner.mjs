@@ -14,11 +14,17 @@ export const BANNER_SUB =
 // (4.75 from 52 ratings on the day, shown as 4.8), the count is ratings across all
 // storefronts (100+), plus 2,000+ learners. Keep the two apart: never write the US
 // rating next to the worldwide count as if one produced the other.
+// "2,000+ learners" is the approved wording, but the number behind it is App Store
+// DOWNLOADS, not verified unique learners. Do not present it as active or verified
+// users, and re-check the wording with Alex before it is used anywhere new.
 // "Free to start" rather than "free every day": the daily free lesson is the iPhone
-// app's free tier, and the web app's free allowance can differ. Re-check before changing.
+// app's free tier. The web app is running a hard-paywall experiment (web only): the
+// first onboarding lesson stays free, and after it a new web account can need Pro.
+// So nothing here may promise a daily free lesson on the web, and the "switch"
+// headline no longer says "no trial trap". Re-check before changing.
 
 const HEADLINES = {
-  switch: 'Still want to get good at AI? Start free, with no trial trap.',
+  switch: 'Still want to get good at AI? Your first lesson is free.',
   habit: 'Keep a streak that actually makes you better at AI.',
   tool: 'Get fluent in the tools you already use, in 5 minutes a day.',
   prompt: 'Write prompts that work the first time, in 5 minutes a day.',

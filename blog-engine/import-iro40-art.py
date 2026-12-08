@@ -89,6 +89,8 @@ def main(app):
         cw = round(h.height * 1200 / 630)
         card = h.crop((560, 0, 560 + cw, h.height)).resize((1200, 630), Image.LANCZOS)
         card.quantize(colors=256, method=Image.Quantize.MEDIANCUT, kmeans=2, dither=Image.Dither.FLOYDSTEINBERG).save(OUT / "og/index.png", "PNG", optimize=True)
+        # The sitewide fallback card (pages with no card of their own, iro.json) is the same image.
+        shutil.copyfile(OUT / "og/index.png", OUT / "og-card.png")
 
     print(f"imported Iro 4.0 art: {total / 1024:.0f} KB under assets/iro, assets/ranks, assets/world (+ app icon)")
 

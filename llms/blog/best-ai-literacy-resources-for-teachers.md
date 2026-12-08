@@ -79,7 +79,7 @@ Iro's kit is ours. We list it because it fills a specific gap (a short, printabl
 
 ## Building your own AI skills first
 
-Teaching AI literacy is easier once you use the tools well yourself. Apps for adults fit that job better than the classroom. Iro AI (ours) is free to start, with five-minute lessons on ChatGPT, Claude and Gemini on iPhone and the web, and every path open on the free tier. Synapse is another option for teachers learning on iPhone or iPad, at $2.99 a week after a 14-day trial.
+Teaching AI literacy is easier once you use the tools well yourself. Apps for adults fit that job better than the classroom. Iro AI (ours) is free to start, with five-minute lessons on ChatGPT, Claude and Gemini on iPhone and the web, and every path open on the iPhone app's free tier. Synapse is another option for teachers learning on iPhone or iPad, at $2.99 a week after a 14-day trial.
 
 Iro is a self-paced app for individual learners aged 13 and up. It has no class management or student roster, which is why the kit exists as a separate, account-free resource. For more on using AI in your own teaching, see [AI for teachers](/blog/ai-for-teachers).
 

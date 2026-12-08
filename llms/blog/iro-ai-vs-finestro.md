@@ -48,11 +48,11 @@ The short version. We make Iro, so weigh our view accordingly; every Finestro de
 | Content | 34 paths, 522 lessons, 3,000+ exercises | A personalised path plus an AI Tools section; lesson count not published |
 | Free option | Free to start, every path open, a full lesson a day | Limited free tier |
 | App Store price | $9.99 a month or $49.99 a year | $8.99 a month or $59.99 a year |
-| On the web | Free web app, no signup needed to start | Not published; customers report about $10 for a week, then about $49.99 a month |
+| On the web | Web app with the first lesson free, no signup needed to start | Not published; customers report about $10 for a week, then about $49.99 a month |
 | Trials | 7-day free trial on the annual plan | One-week trial that converts automatically |
 | Cancelling | On iPhone, Settings > Subscriptions, anytime | Stores: phone settings. Web: profile button or email before the period ends |
 | Platforms | iPhone and the web | iPhone, Android, web, Mac and Vision Pro |
-| Ratings | 4.6 stars from 92 reviews | 4.7 on the App Store (about 2,300 ratings) and Google Play; 4.5 on Trustpilot |
+| Ratings | 4.8 on the US App Store, 100+ ratings worldwide | 4.7 on the App Store (about 2,300 ratings) and Google Play; 4.5 on Trustpilot |
 
 
 
