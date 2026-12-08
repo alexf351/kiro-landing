@@ -5,7 +5,7 @@
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <title>Free AI Literacy Test: Only 1 in 7 Get a Perfect Score</title>
 <meta content="Iro AI's free AI IQ Test: 10 questions, 2 minutes. Only 1 in 7 people get a perfect score. Find out where you stand on AI." name="description"/>
-<meta content="#0A0E1A" name="theme-color"/>
+<meta content="#0B0920" name="theme-color"/>
 <meta property="og:title" content="Free AI Literacy Test: Only 1 in 7 Get a Perfect Score"/>
 <meta property="og:description" content="Iro AI's free AI IQ Test: 10 questions, 2 minutes. Only 1 in 7 people get a perfect score. Find out where you stand on AI."/>
 <meta property="og:image" content="https://tryiro.com/assets/og/quiz.png"/>
@@ -50,11 +50,11 @@
 *{margin:0;padding:0;box-sizing:border-box}
 [hidden]{display:none!important}
 :root{
-  --bg:#070A12;--surface:#0F1524;--surface-2:#1B2336;
-  --line:#1C2438;--line-strong:#2A3550;
-  --ink:#F2F5FF;--ink-2:#A9B4CF;--ink-3:#8A96B4;
-  --accent:#00E5FF;--accent-rgb:0,229,255;--accent-ink:#04222B;--accent-edge:#0093A8;
-  --cyan:#00E5FF;--gold:#FFD45A;--pink:#FF6BFF;
+  --bg:#0B0920;--surface:#16123A;--surface-2:#1D1850;
+  --line:#1D1850;--line-strong:#2E2770;
+  --ink:#F6F3FF;--ink-2:#B9B2E0;--ink-3:#A19ACE;
+  --accent:#34E8AE;--accent-rgb:52,232,174;--accent-ink:#03261B;--accent-edge:#0F9E72;
+  --cyan:#34E8AE;--gold:#FFCB52;--pink:#FF6BFF;
   --success:#5BE49B;--success-bg:#0E2A22;--success-ink:#06281A;
   --error:#FF8494;--error-bg:#2A1018;--miss:#B4324A;
   --gutter:clamp(16px,5vw,120px);
@@ -68,7 +68,7 @@ body{
   display:flex;flex-direction:column
 }
 a{color:var(--cyan)}
-a:hover{color:#7FF2FF}
+a:hover{color:#8FF5D3}
 :focus-visible{outline:2px solid var(--cyan);outline-offset:3px;border-radius:4px}
 .wrap{max-width:1200px;margin:0 auto}
 
@@ -117,10 +117,10 @@ body.is-playing .quiz-logo span{display:none}
   background:var(--surface-2);color:var(--ink);border:0;cursor:pointer;text-decoration:none;
   padding:16px 24px;min-height:52px;border-radius:14px;
   font-family:'Outfit',sans-serif;font-weight:700;font-size:17px;line-height:1.2;
-  box-shadow:0 4px 0 #05070D;transition:transform .1s var(--ease),box-shadow .1s var(--ease),filter .2s
+  box-shadow:0 4px 0 #07061A;transition:transform .1s var(--ease),box-shadow .1s var(--ease),filter .2s
 }
 .btn-secondary:hover{filter:brightness(1.15)}
-.btn-secondary:active{transform:translateY(3px);box-shadow:0 1px 0 #05070D}
+.btn-secondary:active{transform:translateY(3px);box-shadow:0 1px 0 #07061A}
 .kbd{
   font-family:var(--mono);font-size:12px;font-weight:700;
   padding:3px 7px;border-radius:6px;background:var(--accent-ink);color:var(--cyan)
@@ -166,7 +166,7 @@ body.is-playing .quiz-logo span{display:none}
 }
 .step-block b{display:block;font-weight:600;font-size:13px;overflow-wrap:anywhere}
 .step-block span{display:block;font-family:var(--mono);font-size:13px;color:var(--ink-2);margin-top:2px}
-.step--app .step-block{background:#0B0F1A;border:1px dashed #5A3A6E;border-top:3px solid var(--c);border-bottom:0}
+.step--app .step-block{background:#0D0B26;border:1px dashed #5A3A6E;border-top:3px solid var(--c);border-bottom:0}
 .step--app .step-block span{font-family:'Outfit',sans-serif;font-size:12px;line-height:1.3;margin-top:3px}
 
 /* INTRO: sections */
@@ -267,9 +267,9 @@ body.is-playing .quiz-logo span{display:none}
 }
 .rank-bronze{--rank:#CD7F32;--rank-deep:#5A3A1F;--rank-stage:#1A1108;--rank-ink:#D2A77C}
 .rank-silver{--rank:#C0C6D4;--rank-deep:#4E5564;--rank-stage:#12151C;--rank-ink:#A9B0C0}
-.rank-gold{--rank:#FFD45A;--rank-deep:#5A4A1C;--rank-stage:#1A1608;--rank-ink:#C9B36A}
+.rank-gold{--rank:#FFCB52;--rank-deep:#5A4A1C;--rank-stage:#1A1608;--rank-ink:#C9B36A}
 .rank-platinum{--rank:#E5E4E2;--rank-deep:#5B5E66;--rank-stage:#14161B;--rank-ink:#B4B7BE}
-.rank-diamond{--rank:#00E5FF;--rank-deep:#0B5B66;--rank-stage:#06181D;--rank-ink:#7FC9D4}
+.rank-diamond{--rank:#9FD8FF;--rank-deep:#1F4A7A;--rank-stage:#081426;--rank-ink:#B9DDF5}
 .rank-stage{background:var(--rank-stage);padding:24px 24px 0}
 .rank-top{display:flex;justify-content:space-between;align-items:flex-start;gap:16px}
 .rank-top small{display:block;font-size:14px;color:var(--rank-ink)}
@@ -461,12 +461,12 @@ body.is-playing .quiz-logo span{display:none}
 <div class="ladder">
 <div class="ladder-head"><strong>Where will you land?</strong><span>Score out of 10</span></div>
 <div class="ladder-steps">
-<div class="step" style="--c:#CD7F32;--h:64px"><img alt="Bronze Iro mascot" width="92" height="92" decoding="async" src="assets/bronze-kiro-480.webp"/><div class="step-block"><b>Bronze</b><span>0–3</span></div></div>
-<div class="step" style="--c:#C0C6D4;--h:108px"><img alt="Silver Iro mascot" width="92" height="92" decoding="async" src="assets/silver-kiro-480.webp"/><div class="step-block"><b>Silver</b><span>4–5</span></div></div>
-<div class="step" style="--c:#FFD45A;--h:152px"><div class="step-tag">Median score: 7</div><img alt="Gold Iro mascot" width="92" height="92" decoding="async" src="assets/gold-kiro-480.webp"/><div class="step-block"><b>Gold</b><span>6–7</span></div></div>
-<div class="step" style="--c:#E5E4E2;--h:196px"><img alt="Platinum Iro mascot" width="92" height="92" decoding="async" src="assets/platinum-kiro-480.webp"/><div class="step-block"><b>Platinum</b><span>8–9</span></div></div>
-<div class="step" style="--c:#00E5FF;--h:240px"><div class="step-tag">1 in 7 get here</div><img alt="Diamond Iro mascot" width="92" height="92" decoding="async" src="assets/diamond-kiro-480.webp"/><div class="step-block"><b>Diamond</b><span>10</span></div></div>
-<div class="step step--app" style="--c:#FF6BFF;--h:284px"><div class="step-tag" style="color:#FF9BFF"><svg aria-hidden="true" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>App only</div><img alt="Iridescent Iro mascot" width="92" height="92" decoding="async" src="assets/iridescent-kiro-480.webp"/><div class="step-block"><b>Iridescent</b><span>Earned by playing</span></div></div>
+<div class="step" style="--c:#CD7F32;--h:64px"><img alt="Bronze Iro mascot" width="92" height="92" decoding="async" src="assets/iro/bronze-rest.webp"/><div class="step-block"><b>Bronze</b><span>0–3</span></div></div>
+<div class="step" style="--c:#C0C6D4;--h:108px"><img alt="Silver Iro mascot" width="92" height="92" decoding="async" src="assets/iro/silver-rest.webp"/><div class="step-block"><b>Silver</b><span>4–5</span></div></div>
+<div class="step" style="--c:#FFCB52;--h:152px"><div class="step-tag">Median score: 7</div><img alt="Gold Iro mascot" width="92" height="92" decoding="async" src="assets/iro/gold-rest.webp"/><div class="step-block"><b>Gold</b><span>6–7</span></div></div>
+<div class="step" style="--c:#E5E4E2;--h:196px"><img alt="Platinum Iro mascot" width="92" height="92" decoding="async" src="assets/iro/platinum-rest.webp"/><div class="step-block"><b>Platinum</b><span>8–9</span></div></div>
+<div class="step" style="--c:#9FD8FF;--h:240px"><div class="step-tag">1 in 7 get here</div><img alt="Diamond Iro mascot" width="92" height="92" decoding="async" src="assets/iro/diamond-rest.webp"/><div class="step-block"><b>Diamond</b><span>10</span></div></div>
+<div class="step step--app" style="--c:#FF6BFF;--h:284px"><div class="step-tag" style="color:#FF9BFF"><svg aria-hidden="true" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>App only</div><img alt="Iridescent Iro mascot" width="92" height="92" decoding="async" src="assets/iro/iridescent-rest.webp"/><div class="step-block"><b>Iridescent</b><span>Earned by playing</span></div></div>
 </div>
 </div>
 </div>
@@ -516,11 +516,11 @@ body.is-playing .quiz-logo span{display:none}
 <div><h2 id="faq-h">Questions people ask</h2></div>
 <div>
 <div class="faq">
-<details><summary><span>Is there an AI quiz app to test how much I know about AI?</span><svg aria-hidden="true" width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="#00E5FF" stroke-width="2" stroke-linecap="round"><path d="M3 9h12"/><path class="faq-v" d="M9 3v12"/></svg></summary><p>Yes. Iro's free AI IQ test is a 10-question quiz on how well you actually use AI, which takes about two minutes in any browser, phone included, with no signup. Your score maps to a rank from Bronze to Diamond and names the skill to train first. For a quiz every day, the Iro app on iPhone and the web adds a Daily Challenge and weekly AI news quizzes on top of its five-minute lessons.</p></details>
-<details><summary><span>Is this an AI IQ test or an AI rank quiz?</span><svg aria-hidden="true" width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="#00E5FF" stroke-width="2" stroke-linecap="round"><path d="M3 9h12"/><path class="faq-v" d="M9 3v12"/></svg></summary><p>Both. Iro's free quiz is widely known as the AI IQ test, and your result is shown as an AI rank from Bronze to Diamond, with a starting skill profile that highlights your strongest topic and the one to train first.</p></details>
-<details><summary><span>How long does the AI IQ test take?</span><svg aria-hidden="true" width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="#00E5FF" stroke-width="2" stroke-linecap="round"><path d="M3 9h12"/><path class="faq-v" d="M9 3v12"/></svg></summary><p>About 2 minutes. The quiz is 10 questions, with no signup required.</p></details>
-<details><summary><span>Is the AI IQ test free?</span><svg aria-hidden="true" width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="#00E5FF" stroke-width="2" stroke-linecap="round"><path d="M3 9h12"/><path class="faq-v" d="M9 3v12"/></svg></summary><p>Yes. The AI IQ test is completely free and does not require an account. Your score maps to a rank tier from Bronze to Diamond and recommends a learning path inside Iro AI.</p></details>
-<details><summary><span>What does the AI IQ test cover?</span><svg aria-hidden="true" width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="#00E5FF" stroke-width="2" stroke-linecap="round"><path d="M3 9h12"/><path class="faq-v" d="M9 3v12"/></svg></summary><p>The test covers ChatGPT, Claude, prompt engineering, AI hallucinations, AI tools, and AI fundamentals, a representative slice of the topics taught in the Iro AI app.</p></details>
+<details><summary><span>Is there an AI quiz app to test how much I know about AI?</span><svg aria-hidden="true" width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="#34E8AE" stroke-width="2" stroke-linecap="round"><path d="M3 9h12"/><path class="faq-v" d="M9 3v12"/></svg></summary><p>Yes. Iro's free AI IQ test is a 10-question quiz on how well you actually use AI, which takes about two minutes in any browser, phone included, with no signup. Your score maps to a rank from Bronze to Diamond and names the skill to train first. For a quiz every day, the Iro app on iPhone and the web adds a Daily Challenge and weekly AI news quizzes on top of its five-minute lessons.</p></details>
+<details><summary><span>Is this an AI IQ test or an AI rank quiz?</span><svg aria-hidden="true" width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="#34E8AE" stroke-width="2" stroke-linecap="round"><path d="M3 9h12"/><path class="faq-v" d="M9 3v12"/></svg></summary><p>Both. Iro's free quiz is widely known as the AI IQ test, and your result is shown as an AI rank from Bronze to Diamond, with a starting skill profile that highlights your strongest topic and the one to train first.</p></details>
+<details><summary><span>How long does the AI IQ test take?</span><svg aria-hidden="true" width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="#34E8AE" stroke-width="2" stroke-linecap="round"><path d="M3 9h12"/><path class="faq-v" d="M9 3v12"/></svg></summary><p>About 2 minutes. The quiz is 10 questions, with no signup required.</p></details>
+<details><summary><span>Is the AI IQ test free?</span><svg aria-hidden="true" width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="#34E8AE" stroke-width="2" stroke-linecap="round"><path d="M3 9h12"/><path class="faq-v" d="M9 3v12"/></svg></summary><p>Yes. The AI IQ test is completely free and does not require an account. Your score maps to a rank tier from Bronze to Diamond and recommends a learning path inside Iro AI.</p></details>
+<details><summary><span>What does the AI IQ test cover?</span><svg aria-hidden="true" width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="#34E8AE" stroke-width="2" stroke-linecap="round"><path d="M3 9h12"/><path class="faq-v" d="M9 3v12"/></svg></summary><p>The test covers ChatGPT, Claude, prompt engineering, AI hallucinations, AI tools, and AI fundamentals, a representative slice of the topics taught in the Iro AI app.</p></details>
 </div>
 <div class="faq-cta"><button class="btn-primary" type="button" data-start>Start the quiz</button><span>10 questions, about 2 minutes</span></div>
 <p class="after">After the test: <a href="/best-ai-learning-app">compare the best apps to learn AI</a> &middot; <a href="/how-to-learn-ai">how to learn AI in 2026</a> &middot; <a href="/paths">browse the path library</a></p>
@@ -769,7 +769,7 @@ function showResults(){
   const tilesHtml=tierNames.map((n,i)=>{
     const state=i<ri?'passed':i===ri?'your rank':i===5?'locked, app only':'locked';
     const cls=i===ri?' is-now':i>ri?' is-locked'+(i===5?' is-app':''):'';
-    return `<div class="rank-tile${cls}"><img alt="${n}, ${state}" width="56" height="56" decoding="async" src="assets/${n.toLowerCase()}-kiro-480.webp"/></div>`;
+    return `<div class="rank-tile${cls}"><img alt="${n}, ${state}" width="56" height="56" decoding="async" src="assets/iro/${n.toLowerCase()}-rest.webp"/></div>`;
   }).join('');
   let ladderNote;
   if(ri<4){
@@ -806,7 +806,7 @@ function showResults(){
     ${profile.map(p=>`<div class="rprof-row${p.t===weakest?' is-weak':''}"><div><span class="rprof-lab">${p.t}</span><span class="rprof-val">${p.right}/${p.total}</span></div><div class="rprof-bar"><i style="--w:${Math.round(p.pct*100)}%"></i></div></div>`).join('')}
   </section>`;
   const nextHref={'Prompt Engineering':'/prompt-engineering-app','AI Foundations':'/how-to-learn-ai','AI Tools':'/ai-tools-comparison','AI Automation':'/ai-automation-course','AI Business':'/ai-for-work','AI for Healthcare':'/ai-for-healthcare','AI for Managers':'/ai-for-managers'}[weakest];
-  if(weakest){nextStepHtml=`<a class="results-next" href="${nextHref||'/paths'}"><span><small>Train this first</small><strong>${weakest}</strong></span><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FFD45A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>`;}
+  if(weakest){nextStepHtml=`<a class="results-next" href="${nextHref||'/paths'}"><span><small>Train this first</small><strong>${weakest}</strong></span><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FFCB52" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>`;}
 
   const rankLc=rank.toLowerCase();
   const accuracy=score*10;
@@ -817,7 +817,7 @@ function showResults(){
           <div><small>Your AI rank</small><div class="rank-name">${rank}</div></div>
           <div class="rank-score"><b aria-hidden="true">${score}<span>/10</span></b><small>AI Fluency Score</small></div>
         </div>
-        <img class="rank-mascot" alt="${rank} Iro mascot" width="300" height="300" decoding="async" src="assets/${rankLc}-kiro-480.webp"/>
+        <img class="rank-mascot" alt="${rank} Iro mascot" width="300" height="300" decoding="async" src="assets/iro/${rankLc}-rest.webp"/>
       </div>
       <div class="rank-ladder">
         <div class="rank-ladder-head"><b>Rank ladder</b><span>${ri+1} of 6</span></div>

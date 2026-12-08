@@ -34,8 +34,19 @@ There are no build, test, or lint commands. To develop locally, serve the files 
   for actions, gold `--gold:#FFCB52` for rewards and eyebrows, violet `--violet:#8F6BFF` for magic. The tokens are
   re-pointed at the top of `index.html` and the 4.0 rules live in the block marked `V4 — Iro 4.0` at the end of its
   `<style>`, which wins by order. Colour comes from the painted art; surfaces stay dark so it glows.
-- **Every other page** (quiz, blog, path pages, legal) is still on the earlier navy (#0A0E1A) + cyan (#00E5FF) theme
-  until it is migrated. Do not mix the two palettes on one page.
+- **Every other page** (quiz, blog, path pages, landing pages, legal) carries the same 4.0 palette: `/iro.css` holds
+  the tokens, and the hard-coded colours in those pages and in the generator templates (`blog-engine/build.mjs`,
+  `build-paths.mjs`) were remapped from the earlier navy (#0A0E1A) + cyan (#00E5FF) theme. They keep their old
+  layouts; only the homepage has the world art. Never reintroduce the navy/cyan literals. Rank colours (bronze,
+  silver, gold, platinum, Diamond `#9FD8FF`) are not brand tokens and stay as they are.
+- **Homepage hero:** on desktop the painted plate sits behind the whole first screen. On phones (≤640px) the plate
+  hangs from the top behind the nav and Iro stands in it above the headline, so the world is the first thing seen;
+  the phone mock follows the CTAs. The plate has a dormant slot for an ambient video loop: set `data-loop` (and
+  optionally `data-loop-phone`) on `#worldPlate` to a clip rendered at the plate's 1914:822 crop. It never loads under
+  reduced motion or Save-Data.
+- **Between the hero and the final CTA** the sections share one night sky (the block marked `THE JOURNEY` at the end
+  of the homepage `<style>`): a starfield, a soft seam where sections meet, a dotted trail into each heading and a
+  distant ridge before the academy and before the final CTA. It is static paint; keep additions that cheap.
 - Fonts: "Geist" (headings), "Outfit" (body), "JetBrains Mono" (numbers/monospace), self-hosted from
   `assets/fonts/` via `/assets/fonts/fonts.css`. Do not reintroduce Google Fonts links: for visitors who get the
   cookie banner, a page must contact no third party before they answer it.
@@ -68,8 +79,8 @@ downloaded into `assets/badges/`. The folder contains:
   `hero-world.webp` + `-1100`, the Train map `academy.webp` with its animated waterfall/torch sprites, the three
   building interiors `studio-*.webp`, `covers/` path cover art, `skills/` Operator icons). The same script rewrites the
   app icon files and the homepage social card `assets/og/index.png`.
-- Legacy mascot images for 6 rank tiers (`*-kiro*.png|webp`, the chrome robot penguin). The homepage no longer uses
-  them; other pages still do. New work uses `assets/iro/`.
+- Legacy mascot images for 6 rank tiers (`*-kiro*.png|webp`, the chrome robot penguin). No page uses them any more
+  (the quiz moved to `assets/iro/` too); some older social cards still show that mascot. New work uses `assets/iro/`.
 - App icon in multiple sizes (256, 512, favicon, apple-touch-icon)
 - 6 app screenshots used in the gameplay showcase (named `01-node-map-...`, `02-hero-...`, etc.)
 
@@ -92,6 +103,12 @@ app's screenshot-panel labels like `de-01-learn.png`, or `<locale>-<name>`) with
 `python3 blog-engine/import-app-screens.py <folder>`, then run the generator.
 `bash blog-engine/capture-app-screens.sh <Kiro-App checkout>` does the whole run headless
 (the app's own capture tool, all 8 scenes x 7 languages, then import + generator).
+
+**Social proof and "free" claims:** the star rating shown is the US App Store's (4.8); the ratings count (100+) is
+worldwide; learners are 2,000+. Keep the US rating and the worldwide count as separate statements. The daily free
+lesson is the iPhone app's free tier and the web app's free allowance can differ, so sitewide copy says "free to
+start", and anything more specific names the iPhone app. The shared banner line lives in
+`blog-engine/partials/bottom-banner.mjs`.
 
 OG/Twitter meta images use the absolute URL `https://www.tryiro.com/assets/...` for social preview cards.
 

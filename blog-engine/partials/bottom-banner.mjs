@@ -8,10 +8,14 @@
 // the visitor has accepted, because PostHog is never loaded before that.
 
 export const BANNER_SUB =
-  'Free every day · no card · iPhone and any browser · ★ 4.6 from 92 reviews · 1,500+ learners';
+  'Free to start · iPhone and any browser · ★ 4.8 on the US App Store · 100+ ratings worldwide · 2,000+ learners';
 
-// Set 2026-11-12 at Alex's request: worldwide App Store figure (all storefronts),
-// 4.6 from 92 ratings, plus 1,500+ learners. The US-only page shows fewer. Re-check before changing.
+// Set 2026-12-08 at Alex's request for Iro 4.0: the star rating is the US App Store's
+// (4.75 from 52 ratings on the day, shown as 4.8), the count is ratings across all
+// storefronts (100+), plus 2,000+ learners. Keep the two apart: never write the US
+// rating next to the worldwide count as if one produced the other.
+// "Free to start" rather than "free every day": the daily free lesson is the iPhone
+// app's free tier, and the web app's free allowance can differ. Re-check before changing.
 
 const HEADLINES = {
   switch: 'Still want to get good at AI? Start free, with no trial trap.',

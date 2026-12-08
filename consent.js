@@ -120,21 +120,21 @@
     '.iro-consent{position:fixed;right:16px;bottom:16px;z-index:9500;box-sizing:border-box;' +
     'width:min(420px,calc(100vw - 32px));display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;' +
     'padding:14px 16px;border-radius:16px;border:1px solid var(--line-strong,rgba(255,255,255,.14));' +
-    'background:rgba(10,14,24,.92);backdrop-filter:blur(16px) saturate(1.3);-webkit-backdrop-filter:blur(16px) saturate(1.3);' +
-    'box-shadow:0 18px 50px rgba(0,0,0,.55);color:var(--ink,#F2F5FF);' +
+    'background:rgba(11,9,32,.92);backdrop-filter:blur(16px) saturate(1.3);-webkit-backdrop-filter:blur(16px) saturate(1.3);' +
+    'box-shadow:0 18px 50px rgba(0,0,0,.55);color:var(--ink,#F6F3FF);' +
     "font-family:'Outfit',system-ui,-apple-system,'Segoe UI',sans-serif;font-size:14px;line-height:1.4;" +
     'transition:bottom .2s ease}' +
     '.iro-consent[hidden]{display:none}' +
-    '.iro-consent p{flex:1 1 220px;margin:0;color:var(--ink-2,#9BA7C4)}' +
-    '.iro-consent p a{color:var(--ink-2,#9BA7C4);text-decoration:underline;text-underline-offset:3px}' +
-    '.iro-consent p a:hover{color:var(--ink,#F2F5FF)}' +
+    '.iro-consent p{flex:1 1 220px;margin:0;color:var(--ink-2,#B9B2E0)}' +
+    '.iro-consent p a{color:var(--ink-2,#B9B2E0);text-decoration:underline;text-underline-offset:3px}' +
+    '.iro-consent p a:hover{color:var(--ink,#F6F3FF)}' +
     '.iro-consent-row{display:flex;gap:8px;flex:1 0 auto}' +
     '.iro-consent button{flex:1;min-width:96px;min-height:40px;padding:9px 16px;border-radius:999px;cursor:pointer;' +
     "font-family:'Outfit',system-ui,sans-serif;font-weight:700;font-size:14px;line-height:1}" +
-    '.iro-consent .iro-consent-yes{border:1px solid transparent;color:var(--accent-ink,#04222B);background:var(--accent,#00E5FF)}' +
-    '.iro-consent .iro-consent-no{border:1px solid var(--line-strong,rgba(255,255,255,.14));color:var(--ink,#F2F5FF);background:rgba(255,255,255,.06)}' +
+    '.iro-consent .iro-consent-yes{border:1px solid transparent;color:var(--accent-ink,#03261B);background:var(--accent,#34E8AE)}' +
+    '.iro-consent .iro-consent-no{border:1px solid var(--line-strong,rgba(255,255,255,.14));color:var(--ink,#F6F3FF);background:rgba(255,255,255,.06)}' +
     '.iro-consent .iro-consent-no:hover{background:rgba(255,255,255,.1)}' +
-    '.iro-consent button:focus-visible{outline:2px solid var(--accent,#00E5FF);outline-offset:2px}' +
+    '.iro-consent button:focus-visible{outline:2px solid var(--accent,#34E8AE);outline-offset:2px}' +
     '@media(max-width:560px){.iro-consent{left:12px;right:12px;bottom:12px;width:auto;flex-wrap:nowrap;gap:10px;' +
     'padding:10px 10px 10px 14px;font-size:13px;line-height:1.35}' +
     '.iro-consent p{flex:1 1 auto;min-width:0}.iro-consent-row{flex:0 0 auto;gap:6px}' +
