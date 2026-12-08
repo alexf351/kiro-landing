@@ -57,7 +57,7 @@
   function loadPack(name) {
     var url = /\.json$/.test(name) ? name : BASE + name + '.json';
     if (!packs[url]) {
-      packs[url] = fetch(url, { credentials: 'omit' }).then(function (res) {
+      packs[url] = fetch(url).then(function (res) {
         if (!res.ok) throw new Error('iro-motion: ' + url + ' ' + res.status);
         return res.json();
       }).then(decode);
