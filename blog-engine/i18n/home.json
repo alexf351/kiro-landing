@@ -453,13 +453,13 @@
     "zh-hans": "学 AI，<br/><span class=\"accent\">像玩游戏一样。</span>"
    },
    "sub": {
-    "en": "The app that teaches anyone to use AI effectively in their daily life. 5 minutes a day, real tasks, not party tricks.",
-    "es": "La app que enseña a cualquiera a usar la IA con eficacia en su día a día. 5 minutos al día, tareas reales, sin trucos de feria.<span class=\"lang-note\">Nota: la interfaz de la app está en inglés. Con las rutas personalizadas (Pro), los cursos se generan en el idioma de tu tema.</span>",
-    "fr": "L’appli qui apprend à chacun à utiliser l’IA efficacement au quotidien. 5 minutes par jour, de vraies tâches, pas des gadgets.<span class=\"lang-note\">Remarque : l’interface de l’application est en anglais. Avec les parcours personnalisés (Pro), les cours sont générés dans la langue de votre sujet.</span>",
-    "de": "Die App, die allen beibringt, KI im Alltag wirksam einzusetzen. 5 Minuten am Tag, echte Aufgaben statt Partytricks.<span class=\"lang-note\">Hinweis: Die App-Oberfläche ist auf Englisch. Mit eigenen Lernpfaden (Pro) werden Kurse in der Sprache deines Themas erstellt.</span>",
-    "pt-br": "O app que ensina qualquer pessoa a usar a IA com eficiência no dia a dia. 5 minutos por dia, tarefas reais, não truques de salão.<span class=\"lang-note\">Observação: a interface do app está em inglês. Com as trilhas personalizadas (Pro), os cursos são gerados no idioma do seu tema.</span>",
-    "it": "L’app che insegna a chiunque a usare l’IA in modo efficace nella vita di tutti i giorni. 5 minuti al giorno, compiti reali, non giochi di prestigio.<span class=\"lang-note\">Nota: l’interfaccia dell’app è in inglese. Con i percorsi personalizzati (Pro), i corsi vengono generati nella lingua del tuo argomento.</span>",
-    "zh-hans": "这款 App 教任何人在日常生活中高效使用 AI。每天 5 分钟，做真实任务，拒绝花架子。<span class=\"lang-note\">注：App 界面目前为英文，简体中文版即将推出。使用自定义路径（Pro）时，课程会以你所选主题的语言生成。</span>"
+    "en": "Master ChatGPT, Claude and the world's best AI tools through interactive 5-minute lessons. Build real skills, earn rewards and level up.",
+    "es": "Domina ChatGPT, Claude y las mejores herramientas de IA del mundo con lecciones interactivas de 5 minutos. Desarrolla habilidades reales, gana recompensas y sube de nivel.",
+    "fr": "Maîtrisez ChatGPT, Claude et les meilleurs outils d’IA au monde grâce à des leçons interactives de 5 minutes. Développez de vraies compétences, gagnez des récompenses et montez de niveau.",
+    "de": "Meistere ChatGPT, Claude und die besten KI-Tools der Welt in interaktiven 5-Minuten-Lektionen. Bau echte Skills auf, sammle Belohnungen und steig im Level auf.",
+    "pt-br": "Domine o ChatGPT, o Claude e as melhores ferramentas de IA do mundo com lições interativas de 5 minutos. Desenvolva habilidades reais, ganhe recompensas e suba de nível.",
+    "it": "Padroneggia ChatGPT, Claude e i migliori strumenti di IA al mondo con lezioni interattive da 5 minuti. Sviluppa competenze reali, guadagna ricompense e sali di livello.",
+    "zh-hans": "通过 5 分钟的互动课程，掌握 ChatGPT、Claude 等全球顶尖的 AI 工具。练就真本领，赢取奖励，一路升级。"
    },
    "android": {
     "en": "<b>On Android?</b> The app is iOS-only for now, but Iro runs in any Android browser at <a href=\"https://app.tryiro.com\" data-cta=\"hero-android\">app.tryiro.com</a> &mdash; start today, free. Get notified when the app drops:",
@@ -534,22 +534,31 @@
     "zh-hans": "测测你的 AI 段位"
    },
    "rating": {
-    "en": "<b>4.6</b> stars from 92 reviews",
-    "es": "<b>4,6</b> estrellas con 92 reseñas",
-    "fr": "<b>4,6</b> étoiles sur 92 avis",
-    "de": "<b>4,6</b> Sterne aus 92 Bewertungen",
-    "pt-br": "<b>4,6</b> estrelas com 92 avaliações",
-    "it": "<b>4,6</b> stelle su 92 recensioni",
-    "zh-hans": "<b>4.6</b> 星，来自 92 条评价"
+    "en": "<b>4.8</b> on the US App Store",
+    "es": "<b>4,8</b> en la App Store de EE. UU.",
+    "fr": "<b>4,8</b> sur l’App Store américain",
+    "de": "<b>4,8</b> im US-App-Store",
+    "pt-br": "<b>4,8</b> na App Store dos EUA",
+    "it": "<b>4,8</b> sull’App Store USA",
+    "zh-hans": "美国 App Store 评分 <b>4.8</b>"
+   },
+   "ratings": {
+    "en": "<b>100+</b> ratings worldwide",
+    "es": "<b>+100</b> valoraciones en todo el mundo",
+    "fr": "<b>100+</b> notes dans le monde",
+    "de": "<b>100+</b> Bewertungen weltweit",
+    "pt-br": "<b>+100</b> avaliações no mundo todo",
+    "it": "<b>Oltre 100</b> valutazioni nel mondo",
+    "zh-hans": "全球 <b>100+</b> 个评分"
    },
    "learners": {
-    "en": "<b>1,500+</b> learners",
-    "es": "<b>+1.500</b> estudiantes",
-    "fr": "<b>1 500+</b> apprenants",
-    "de": "<b>1.500+</b> Lernende",
-    "pt-br": "<b>+1.500</b> alunos",
-    "it": "<b>Oltre 1.500</b> studenti",
-    "zh-hans": "<b>1,500+</b> 位学习者"
+    "en": "<b>2,000+</b> learners",
+    "es": "<b>+2.000</b> estudiantes",
+    "fr": "<b>2 000+</b> apprenants",
+    "de": "<b>2.000+</b> Lernende",
+    "pt-br": "<b>+2.000</b> alunos",
+    "it": "<b>Oltre 2.000</b> studenti",
+    "zh-hans": "<b>2,000+</b> 位学习者"
    },
    "webLink": {
     "en": "Try Iro in your browser. Your streak and progress sync to the app →",
@@ -615,13 +624,13 @@
     "zh-hans": "Iro 4.0 来了，一整个世界等你来练"
    },
    "loop1": {
-    "en": "<b>5-minute lessons</b>One a day, free",
-    "es": "<b>Lecciones de 5 minutos</b>Una al día, gratis",
-    "fr": "<b>Leçons de 5 minutes</b>Une par jour, gratuite",
-    "de": "<b>5-Minuten-Lektionen</b>Eine pro Tag, kostenlos",
-    "pt-br": "<b>Lições de 5 minutos</b>Uma por dia, grátis",
-    "it": "<b>Lezioni da 5 minuti</b>Una al giorno, gratis",
-    "zh-hans": "<b>5 分钟一节课</b>每天一节，免费"
+    "en": "<b>5-minute lessons</b>Real tasks, not party tricks",
+    "es": "<b>Lecciones de 5 minutos</b>Tareas reales, sin trucos de feria",
+    "fr": "<b>Leçons de 5 minutes</b>De vraies tâches, pas des gadgets",
+    "de": "<b>5-Minuten-Lektionen</b>Echte Aufgaben statt Partytricks",
+    "pt-br": "<b>Lições de 5 minutos</b>Tarefas reais, não truques de salão",
+    "it": "<b>Lezioni da 5 minuti</b>Compiti reali, non giochi di prestigio",
+    "zh-hans": "<b>5 分钟一节课</b>做真实任务，拒绝花架子"
    },
    "loop2": {
     "en": "<b>Streaks, XP and ranks</b>Progress you can see",
@@ -1197,13 +1206,13 @@
     "zh-hans": "开始训练"
    },
    "note": {
-    "en": "Lessons are free. The training grounds are part of Iro Pro.",
-    "es": "Las lecciones son gratis. El campo de entrenamiento forma parte de Iro Pro.",
-    "fr": "Les leçons sont gratuites. Le terrain d’entraînement fait partie d’Iro Pro.",
-    "de": "Lektionen sind kostenlos. Das Trainingsgelände gehört zu Iro Pro.",
-    "pt-br": "As lições são grátis. O campo de treino faz parte do Iro Pro.",
-    "it": "Le lezioni sono gratuite. Il campo di allenamento fa parte di Iro Pro.",
-    "zh-hans": "课程免费。训练场属于 Iro Pro。"
+    "en": "The training grounds are part of Iro Pro.",
+    "es": "El campo de entrenamiento forma parte de Iro Pro.",
+    "fr": "Le terrain d’entraînement fait partie d’Iro Pro.",
+    "de": "Das Trainingsgelände gehört zu Iro Pro.",
+    "pt-br": "O campo de treino faz parte do Iro Pro.",
+    "it": "Il campo di allenamento fa parte di Iro Pro.",
+    "zh-hans": "训练场属于 Iro Pro。"
    }
   },
   "tools": {
@@ -1504,22 +1513,22 @@
     "zh-hans": "免费试用 7 天"
    },
    "price": {
-    "en": "$49.99 a year after a 7-day free trial (about $4.17 a month), or $9.99 a month. Billed by Apple, cancel anytime.",
-    "es": "49,99 US$ al año tras una prueba gratis de 7 días (unos 4,17 US$ al mes), o 9,99 US$ al mes. Lo cobra Apple y puedes cancelar cuando quieras.",
-    "fr": "49,99 $ US par an après un essai gratuit de 7 jours (environ 4,17 $ US par mois), ou 9,99 $ US par mois. Facturé par Apple, résiliable à tout moment.",
-    "de": "49,99 US-$ pro Jahr nach einer 7-tägigen Gratis-Testphase (etwa 4,17 US-$ im Monat) oder 9,99 US-$ im Monat. Abgerechnet über Apple, jederzeit kündbar.",
-    "pt-br": "US$ 49,99 por ano após um teste grátis de 7 dias (cerca de US$ 4,17 por mês), ou US$ 9,99 por mês. Cobrado pela Apple, cancele quando quiser.",
-    "it": "49,99 USD all’anno dopo una prova gratuita di 7 giorni (circa 4,17 USD al mese), oppure 9,99 USD al mese. Addebitato da Apple, disdici quando vuoi.",
-    "zh-hans": "7 天免费试用后每年 49.99 美元（约合每月 4.17 美元），或每月 9.99 美元。由 Apple 收费，可随时取消。"
+    "en": "Prices for the iPhone app: $49.99 a year after a 7-day free trial (about $4.17 a month), or $9.99 a month. Billed by Apple, cancel anytime. In the web app, the free plan and prices can differ.",
+    "es": "Precios de la app para iPhone: 49,99 US$ al año tras una prueba gratis de 7 días (unos 4,17 US$ al mes), o 9,99 US$ al mes. Lo cobra Apple y puedes cancelar cuando quieras. En la app web, el plan gratuito y los precios pueden variar.",
+    "fr": "Tarifs de l’app iPhone : 49,99 $ US par an après un essai gratuit de 7 jours (environ 4,17 $ US par mois), ou 9,99 $ US par mois. Facturé par Apple, résiliable à tout moment. Sur l’app web, l’offre gratuite et les tarifs peuvent différer.",
+    "de": "Preise für die iPhone-App: 49,99 US-$ pro Jahr nach einer 7-tägigen Gratis-Testphase (etwa 4,17 US-$ im Monat) oder 9,99 US-$ im Monat. Abgerechnet über Apple, jederzeit kündbar. In der Web-App können Gratis-Umfang und Preise abweichen.",
+    "pt-br": "Preços do app para iPhone: US$ 49,99 por ano após um teste grátis de 7 dias (cerca de US$ 4,17 por mês), ou US$ 9,99 por mês. Cobrado pela Apple, cancele quando quiser. No app web, o plano grátis e os preços podem variar.",
+    "it": "Prezzi dell’app per iPhone: 49,99 USD all’anno dopo una prova gratuita di 7 giorni (circa 4,17 USD al mese), oppure 9,99 USD al mese. Addebitato da Apple, disdici quando vuoi. Nell’app web, il piano gratuito e i prezzi possono variare.",
+    "zh-hans": "iPhone App 价格：7 天免费试用后每年 49.99 美元（约合每月 4.17 美元），或每月 9.99 美元。由 Apple 收费，可随时取消。网页版的免费内容和价格可能有所不同。"
    },
    "h2": {
-    "en": "Free to learn. <span class=\"gold-accent\">Pro to go faster.</span>",
-    "es": "Aprende gratis. <span class=\"gold-accent\">Con Pro, más rápido.</span>",
-    "fr": "Apprenez gratuitement. <span class=\"gold-accent\">Allez plus vite avec Pro.</span>",
-    "de": "Kostenlos lernen. <span class=\"gold-accent\">Mit Pro schneller.</span>",
-    "pt-br": "Aprenda de graça. <span class=\"gold-accent\">Com o Pro, mais rápido.</span>",
-    "it": "Impara gratis. <span class=\"gold-accent\">Con Pro, più veloce.</span>",
-    "zh-hans": "免费学习。<span class=\"gold-accent\">Pro 让你更快。</span>"
+    "en": "Start free. <span class=\"gold-accent\">Go Pro to go faster.</span>",
+    "es": "Empieza gratis. <span class=\"gold-accent\">Con Pro, más rápido.</span>",
+    "fr": "Commencez gratuitement. <span class=\"gold-accent\">Allez plus vite avec Pro.</span>",
+    "de": "Kostenlos starten. <span class=\"gold-accent\">Mit Pro schneller.</span>",
+    "pt-br": "Comece de graça. <span class=\"gold-accent\">Com o Pro, mais rápido.</span>",
+    "it": "Inizia gratis. <span class=\"gold-accent\">Con Pro, più veloce.</span>",
+    "zh-hans": "免费开始。<span class=\"gold-accent\">Pro 让你更快。</span>"
    },
    "free": {
     "en": "Free",
@@ -1659,13 +1668,13 @@
     "zh-hans": "Iro 免费吗？"
    },
    "a1": {
-    "en": "Yes. You can use Iro for free with a battery that gives you a full lesson every day and recharges overnight, plus extra charges from the Daily Challenge, inviting a friend, or gems.<br/><br/>All 34 paths and 23 exercise types are free, and so are your avatar and its gear, the feed, friends, the weekly league, weekly AI news, streaks, XP and ranks. Iro Pro adds unlimited lessons and practice, podcast mode, the Prompt Lab, the Image Lab, AI Duels, the prompt library, unlimited Ask Iro, unlimited Custom Paths and Community Paths, and certificate claiming.<br/><br/>You can start with a 7-day free trial and upgrade only if you want the unlimited experience. Comparing free options? See how Iro stacks up in our guide to the best <a href=\"/free-ai-learning-app\">free AI learning app</a>.",
-    "es": "Sí. Puedes usar Iro gratis con una batería que te da una lección completa cada día y se recarga por la noche, más cargas extra con el Reto diario, invitando a un amigo o con gemas.<br/><br/>Las 34 rutas y los 23 tipos de ejercicio son gratis, igual que tu avatar y su equipamiento, el feed, los amigos, la liga semanal, las noticias semanales de IA, las rachas, los XP y los rangos. Iro Pro añade lecciones y práctica ilimitadas, el modo pódcast, el Prompt Lab, el Image Lab, los Duelos de IA, la biblioteca de prompts, Ask Iro ilimitado, rutas personalizadas y de la comunidad ilimitadas, y la posibilidad de reclamar certificados con tu nombre.<br/><br/>Puedes empezar con una prueba gratis de 7 días y pasarte a Pro solo si quieres la experiencia ilimitada.",
-    "fr": "Oui. Vous pouvez utiliser Iro gratuitement grâce à une batterie qui vous donne une leçon complète chaque jour et se recharge pendant la nuit, avec des recharges en plus via le Défi du jour, en invitant un ami ou avec des gemmes.<br/><br/>Les 34 parcours et les 23 types d’exercices sont gratuits, tout comme votre avatar et son équipement, le fil d’actualité, les amis, la ligue hebdomadaire, l’actu IA de la semaine, les séries, l’XP et les rangs. Iro Pro ajoute les leçons et l’entraînement illimités, le mode podcast, le Prompt Lab, l’Image Lab, les Duels IA, la bibliothèque de prompts, Ask Iro en illimité, les parcours personnalisés et de la communauté en illimité, ainsi que les certificats à votre nom.<br/><br/>Vous pouvez commencer par un essai gratuit de 7 jours et ne passer à Pro que si vous voulez l’expérience illimitée.",
-    "de": "Ja. Du kannst Iro kostenlos nutzen – mit einem Akku, der dir jeden Tag eine komplette Lektion gibt und sich über Nacht wieder auflädt, plus Extra-Ladungen über die Tägliche Challenge, Freunde-Einladungen oder Edelsteine.<br/><br/>Alle 34 Lernpfade und 23 Übungsarten sind kostenlos, ebenso dein Avatar und seine Ausrüstung, der Feed, Freunde, die Wochenliga, die wöchentlichen KI-News, Streaks, XP und Ränge. Iro Pro bietet unbegrenzte Lektionen und Übungen, den Podcast-Modus, das Prompt Lab, das Image Lab, KI-Duelle, die Prompt-Bibliothek, unbegrenztes Ask Iro, unbegrenzte eigene und Community-Lernpfade sowie Zertifikate auf deinen Namen.<br/><br/>Du kannst mit einer 7-tägigen Gratis-Testphase starten und nur upgraden, wenn du das unbegrenzte Erlebnis willst.",
-    "pt-br": "Sim. Você pode usar o Iro de graça com uma bateria que dá uma lição completa por dia e recarrega durante a noite, além de cargas extras com o Desafio diário, convidando um amigo ou com gemas.<br/><br/>As 34 trilhas e os 23 tipos de exercício são grátis, assim como seu avatar e os itens dele, o feed, os amigos, a liga semanal, as notícias semanais de IA, as ofensivas, o XP e os ranks. O Iro Pro adiciona lições e prática ilimitadas, o modo podcast, o Prompt Lab, o Image Lab, os Duelos de IA, a biblioteca de prompts, Ask Iro ilimitado, trilhas personalizadas e da comunidade ilimitadas e o resgate de certificados com seu nome.<br/><br/>Você pode começar com um teste grátis de 7 dias e só assinar se quiser a experiência ilimitada.",
-    "it": "Sì. Puoi usare Iro gratis con una batteria che ti dà una lezione completa ogni giorno e si ricarica durante la notte, più cariche extra con la Sfida quotidiana, invitando un amico o con le gemme.<br/><br/>Tutti i 34 percorsi e i 23 tipi di esercizio sono gratuiti, così come il tuo avatar e il suo equipaggiamento, il feed, gli amici, la lega settimanale, le notizie settimanali sull’IA, le serie, gli XP e i gradi. Iro Pro aggiunge lezioni e pratica illimitate, la modalità podcast, il Prompt Lab, l’Image Lab, i Duelli di IA, la libreria di prompt, Ask Iro illimitato, percorsi personalizzati e della community illimitati e la possibilità di riscattare i certificati con il tuo nome.<br/><br/>Puoi iniziare con una prova gratuita di 7 giorni e passare a Pro solo se vuoi l’esperienza illimitata.",
-    "zh-hans": "免费。你可以免费使用 Iro：电量每天够你上一节完整的课，并在夜间自动充满；你还可以通过每日挑战、邀请好友或宝石获得额外电量。<br/><br/>全部 34 条路径和 23 种练习类型都是免费的，你的头像及其装备、动态、好友、每周联赛、每周 AI 新闻、连胜、XP 和段位也都免费。Iro Pro 额外提供无限课程和练习、播客模式、Prompt Lab、Image Lab、AI 对战、提示词库、无限次 Ask Iro、无限自定义路径和社区路径，以及证书认领。<br/><br/>你可以先免费试用 7 天，只有想要无限体验时再升级。在比较免费选项？看看 Iro 在我们的 <a href=\"/free-ai-learning-app\">免费 AI 学习 App</a> 指南（英文）中表现如何。"
+    "en": "Yes. On iPhone, you can use Iro for free with a battery that gives you a full lesson every day and recharges overnight, plus extra charges from the Daily Challenge, inviting a friend, or gems.<br/><br/>All 34 paths and 23 exercise types are free, and so are your avatar and its gear, the feed, friends, the weekly league, weekly AI news, streaks, XP and ranks. Iro Pro adds unlimited lessons and practice, podcast mode, the Prompt Lab, the Image Lab, AI Duels, the prompt library, unlimited Ask Iro, unlimited Custom Paths and Community Paths, and certificate claiming.<br/><br/>You can also start free in your browser at app.tryiro.com. What's free there after your first lesson, and the price of Pro, can differ from the iPhone app.<br/><br/>You can start with a 7-day free trial and upgrade only if you want the unlimited experience. Comparing free options? See how Iro stacks up in our guide to the best <a href=\"/free-ai-learning-app\">free AI learning app</a>.",
+    "es": "Sí. En iPhone puedes usar Iro gratis con una batería que te da una lección completa cada día y se recarga por la noche, más cargas extra con el Reto diario, invitando a un amigo o con gemas.<br/><br/>Las 34 rutas y los 23 tipos de ejercicio son gratis, igual que tu avatar y su equipamiento, el feed, los amigos, la liga semanal, las noticias semanales de IA, las rachas, los XP y los rangos. Iro Pro añade lecciones y práctica ilimitadas, el modo pódcast, el Prompt Lab, el Image Lab, los Duelos de IA, la biblioteca de prompts, Ask Iro ilimitado, rutas personalizadas y de la comunidad ilimitadas, y la posibilidad de reclamar certificados con tu nombre.<br/><br/>También puedes empezar gratis en tu navegador, en app.tryiro.com. Lo que es gratis allí después de tu primera lección, y el precio de Pro, puede variar respecto a la app para iPhone.<br/><br/>Puedes empezar con una prueba gratis de 7 días y pasarte a Pro solo si quieres la experiencia ilimitada.",
+    "fr": "Oui. Sur iPhone, vous pouvez utiliser Iro gratuitement grâce à une batterie qui vous donne une leçon complète chaque jour et se recharge pendant la nuit, avec des recharges en plus via le Défi du jour, en invitant un ami ou avec des gemmes.<br/><br/>Les 34 parcours et les 23 types d’exercices sont gratuits, tout comme votre avatar et son équipement, le fil d’actualité, les amis, la ligue hebdomadaire, l’actu IA de la semaine, les séries, l’XP et les rangs. Iro Pro ajoute les leçons et l’entraînement illimités, le mode podcast, le Prompt Lab, l’Image Lab, les Duels IA, la bibliothèque de prompts, Ask Iro en illimité, les parcours personnalisés et de la communauté en illimité, ainsi que les certificats à votre nom.<br/><br/>Vous pouvez aussi commencer gratuitement dans votre navigateur, sur app.tryiro.com. Ce qui y est gratuit après votre première leçon, ainsi que le prix de Pro, peut différer de l’app iPhone.<br/><br/>Vous pouvez commencer par un essai gratuit de 7 jours et ne passer à Pro que si vous voulez l’expérience illimitée.",
+    "de": "Ja. Auf dem iPhone kannst du Iro kostenlos nutzen – mit einem Akku, der dir jeden Tag eine komplette Lektion gibt und sich über Nacht wieder auflädt, plus Extra-Ladungen über die Tägliche Challenge, Freunde-Einladungen oder Edelsteine.<br/><br/>Alle 34 Lernpfade und 23 Übungsarten sind kostenlos, ebenso dein Avatar und seine Ausrüstung, der Feed, Freunde, die Wochenliga, die wöchentlichen KI-News, Streaks, XP und Ränge. Iro Pro bietet unbegrenzte Lektionen und Übungen, den Podcast-Modus, das Prompt Lab, das Image Lab, KI-Duelle, die Prompt-Bibliothek, unbegrenztes Ask Iro, unbegrenzte eigene und Community-Lernpfade sowie Zertifikate auf deinen Namen.<br/><br/>Du kannst auch kostenlos im Browser starten, auf app.tryiro.com. Was dort nach deiner ersten Lektion kostenlos ist und was Pro kostet, kann von der iPhone-App abweichen.<br/><br/>Du kannst mit einer 7-tägigen Gratis-Testphase starten und nur upgraden, wenn du das unbegrenzte Erlebnis willst.",
+    "pt-br": "Sim. No iPhone, você pode usar o Iro de graça com uma bateria que dá uma lição completa por dia e recarrega durante a noite, além de cargas extras com o Desafio diário, convidando um amigo ou com gemas.<br/><br/>As 34 trilhas e os 23 tipos de exercício são grátis, assim como seu avatar e os itens dele, o feed, os amigos, a liga semanal, as notícias semanais de IA, as ofensivas, o XP e os ranks. O Iro Pro adiciona lições e prática ilimitadas, o modo podcast, o Prompt Lab, o Image Lab, os Duelos de IA, a biblioteca de prompts, Ask Iro ilimitado, trilhas personalizadas e da comunidade ilimitadas e o resgate de certificados com seu nome.<br/><br/>Você também pode começar de graça no navegador, em app.tryiro.com. O que é grátis por lá depois da primeira lição, e o preço do Pro, pode ser diferente do app para iPhone.<br/><br/>Você pode começar com um teste grátis de 7 dias e só assinar se quiser a experiência ilimitada.",
+    "it": "Sì. Su iPhone puoi usare Iro gratis con una batteria che ti dà una lezione completa ogni giorno e si ricarica durante la notte, più cariche extra con la Sfida quotidiana, invitando un amico o con le gemme.<br/><br/>Tutti i 34 percorsi e i 23 tipi di esercizio sono gratuiti, così come il tuo avatar e il suo equipaggiamento, il feed, gli amici, la lega settimanale, le notizie settimanali sull’IA, le serie, gli XP e i gradi. Iro Pro aggiunge lezioni e pratica illimitate, la modalità podcast, il Prompt Lab, l’Image Lab, i Duelli di IA, la libreria di prompt, Ask Iro illimitato, percorsi personalizzati e della community illimitati e la possibilità di riscattare i certificati con il tuo nome.<br/><br/>Puoi iniziare gratis anche nel browser, su app.tryiro.com. Ciò che è gratuito lì dopo la prima lezione, e il prezzo di Pro, può essere diverso dall’app per iPhone.<br/><br/>Puoi iniziare con una prova gratuita di 7 giorni e passare a Pro solo se vuoi l’esperienza illimitata.",
+    "zh-hans": "免费。在 iPhone 上，你可以免费使用 Iro：电量每天够你上一节完整的课，并在夜间自动充满；你还可以通过每日挑战、邀请好友或宝石获得额外电量。<br/><br/>全部 34 条路径和 23 种练习类型都是免费的，你的头像及其装备、动态、好友、每周联赛、每周 AI 新闻、连胜、XP 和段位也都免费。Iro Pro 额外提供无限课程和练习、播客模式、Prompt Lab、Image Lab、AI 对战、提示词库、无限次 Ask Iro、无限自定义路径和社区路径，以及证书认领。<br/><br/>你也可以在浏览器中访问 app.tryiro.com 免费开始。第一节课之后的免费内容以及 Pro 的价格，可能与 iPhone App 不同。<br/><br/>你可以先免费试用 7 天，只有想要无限体验时再升级。在比较免费选项？看看 Iro 在我们的 <a href=\"/free-ai-learning-app\">免费 AI 学习 App</a> 指南（英文）中表现如何。"
    },
    "q2": {
     "en": "Do I need any AI experience?",
@@ -1713,13 +1722,13 @@
     "zh-hans": "不安装 App 能用 Iro 吗？"
    },
    "a4": {
-    "en": "Yes. Sign up at <a href=\"https://app.tryiro.com\" data-cta=\"faq-web\">app.tryiro.com</a> and start lessons right away in your browser, no install needed. When you want the full experience with streak reminders and notifications, download the iOS app and log in with that same account. Your streak, XP, and progress carry over automatically, nothing to redo.",
-    "es": "Sí. Regístrate en <a href=\"https://app.tryiro.com\" data-cta=\"faq-web\">app.tryiro.com</a> y empieza las lecciones al momento en tu navegador, sin instalar nada. Cuando quieras la experiencia completa, con recordatorios de racha y notificaciones, descarga la app de iOS e inicia sesión con la misma cuenta. Tu racha, tus XP y tu progreso se transfieren automáticamente, sin repetir nada.",
-    "fr": "Oui. Inscrivez-vous sur <a href=\"https://app.tryiro.com\" data-cta=\"faq-web\">app.tryiro.com</a> et commencez les leçons tout de suite dans votre navigateur, sans rien installer. Pour l’expérience complète, avec rappels de série et notifications, téléchargez l’app iOS et connectez-vous avec le même compte. Votre série, votre XP et votre progression sont repris automatiquement, rien à refaire.",
-    "de": "Ja. Registrier dich auf <a href=\"https://app.tryiro.com\" data-cta=\"faq-web\">app.tryiro.com</a> und starte sofort mit den Lektionen im Browser, ganz ohne Installation. Wenn du das volle Erlebnis mit Streak-Erinnerungen und Benachrichtigungen willst, lade die iOS-App und melde dich mit demselben Konto an. Streak, XP und Fortschritt werden automatisch übernommen, du musst nichts wiederholen.",
-    "pt-br": "Sim. Cadastre-se em <a href=\"https://app.tryiro.com\" data-cta=\"faq-web\">app.tryiro.com</a> e comece as lições na hora, no navegador, sem instalar nada. Quando quiser a experiência completa, com lembretes de ofensiva e notificações, baixe o app para iOS e entre com a mesma conta. Sua ofensiva, seu XP e seu progresso são transferidos automaticamente, sem refazer nada.",
-    "it": "Sì. Registrati su <a href=\"https://app.tryiro.com\" data-cta=\"faq-web\">app.tryiro.com</a> e inizia subito le lezioni nel browser, senza installare nulla. Quando vuoi l’esperienza completa, con promemoria per la serie e notifiche, scarica l’app per iOS e accedi con lo stesso account. Serie, XP e progressi si trasferiscono in automatico, senza rifare niente.",
-    "zh-hans": "可以。在 <a href=\"https://app.tryiro.com\" data-cta=\"faq-web\">app.tryiro.com</a> 注册后，就能直接在浏览器中开始上课，无需安装。想要带连胜提醒和通知的完整体验时，下载 iOS App 并用同一个账号登录即可。你的连胜、XP 和进度会自动同步，无需重来。"
+    "en": "Yes. Sign up at <a href=\"https://app.tryiro.com\" data-cta=\"faq-web\">app.tryiro.com</a> and start your first lesson right away in your browser, no install needed. When you want the full experience with streak reminders and notifications, download the iOS app and log in with that same account. Your streak, XP, and progress carry over automatically, nothing to redo.",
+    "es": "Sí. Regístrate en <a href=\"https://app.tryiro.com\" data-cta=\"faq-web\">app.tryiro.com</a> y empieza tu primera lección al momento en tu navegador, sin instalar nada. Cuando quieras la experiencia completa, con recordatorios de racha y notificaciones, descarga la app de iOS e inicia sesión con la misma cuenta. Tu racha, tus XP y tu progreso se transfieren automáticamente, sin repetir nada.",
+    "fr": "Oui. Inscrivez-vous sur <a href=\"https://app.tryiro.com\" data-cta=\"faq-web\">app.tryiro.com</a> et commencez votre première leçon tout de suite dans votre navigateur, sans rien installer. Pour l’expérience complète, avec rappels de série et notifications, téléchargez l’app iOS et connectez-vous avec le même compte. Votre série, votre XP et votre progression sont repris automatiquement, rien à refaire.",
+    "de": "Ja. Registrier dich auf <a href=\"https://app.tryiro.com\" data-cta=\"faq-web\">app.tryiro.com</a> und starte sofort mit deiner ersten Lektion im Browser, ganz ohne Installation. Wenn du das volle Erlebnis mit Streak-Erinnerungen und Benachrichtigungen willst, lade die iOS-App und melde dich mit demselben Konto an. Streak, XP und Fortschritt werden automatisch übernommen, du musst nichts wiederholen.",
+    "pt-br": "Sim. Cadastre-se em <a href=\"https://app.tryiro.com\" data-cta=\"faq-web\">app.tryiro.com</a> e comece sua primeira lição na hora, no navegador, sem instalar nada. Quando quiser a experiência completa, com lembretes de ofensiva e notificações, baixe o app para iOS e entre com a mesma conta. Sua ofensiva, seu XP e seu progresso são transferidos automaticamente, sem refazer nada.",
+    "it": "Sì. Registrati su <a href=\"https://app.tryiro.com\" data-cta=\"faq-web\">app.tryiro.com</a> e inizia subito la tua prima lezione nel browser, senza installare nulla. Quando vuoi l’esperienza completa, con promemoria per la serie e notifiche, scarica l’app per iOS e accedi con lo stesso account. Serie, XP e progressi si trasferiscono in automatico, senza rifare niente.",
+    "zh-hans": "可以。在 <a href=\"https://app.tryiro.com\" data-cta=\"faq-web\">app.tryiro.com</a> 注册后，就能直接在浏览器中开始第一节课，无需安装。想要带连胜提醒和通知的完整体验时，下载 iOS App 并用同一个账号登录即可。你的连胜、XP 和进度会自动同步，无需重来。"
    },
    "q5": {
     "en": "How is this different from watching tutorials?",
