@@ -396,13 +396,13 @@ nav.open .nav-menu span:last-child{top:21px;transform:rotate(-45deg)}
    angled behind it. Advancing shifts each screenshot one phone toward the
    centre rather than swapping the whole composition. */
 .ia-stackvp{position:relative;width:clamp(310px,38vw,480px);max-width:100%;aspect-ratio:var(--vp-ar,100/121);
-  isolation:isolate;touch-action:pan-y;
-  /* The slot -2/+2 phones are opacity:0 but still laid out, and their transform
-     put them ~66px past this box -- enough to make the whole document scroll
-     sideways at 390px. Clip horizontally only: `clip` (not `hidden`) leaves
-     this a non-scrolling box, and overflow-y stays visible so the glow and
-     shadows above and below are untouched. */
-  overflow-x:clip}
+  isolation:isolate;touch-action:pan-y}
+/* The angled side phones reach a little past the stack's box, so the box must
+   not clip them (it used to, and shaved ~20px off each one). The slot -2/+2
+   phones are opacity:0 but still laid out, which is enough to make the whole
+   document scroll sideways at 390px: the SECTION clips instead. `clip` (not
+   `hidden`) leaves it a non-scrolling box and overflow-y stays visible. */
+.ia-sec{overflow-x:clip}
 /* No idle float animation and no will-change on the phones: both kept the
    screenshots on a GPU layer drawn at sub-pixel offsets, which made the app
    screens look blurry. The slot transitions still animate. */
@@ -434,8 +434,8 @@ nav.open .nav-menu span:last-child{top:21px;transform:rotate(-45deg)}
 /* slots +/-2 are the staging area: invisible, so a phone can be re-imaged there
    without a flash before it rotates into view */
 .ia-ph[data-slot="-2"],.ia-ph[data-slot="2"]{z-index:2;opacity:0;filter:brightness(.5)}
-.ia-ph[data-slot="-2"]{transform:translateX(-50%) translateX(calc(-2*var(--ph-off))) scale(.62) rotate(calc(-1.4*var(--ph-rot)))}
-.ia-ph[data-slot="2"]{transform:translateX(-50%) translateX(calc(2*var(--ph-off))) scale(.62) rotate(calc(1.4*var(--ph-rot)))}
+.ia-ph[data-slot="-2"]{transform:translateX(-50%) translateX(calc(-1.5*var(--ph-off))) scale(.62) rotate(calc(-1.4*var(--ph-rot)))}
+.ia-ph[data-slot="2"]{transform:translateX(-50%) translateX(calc(1.5*var(--ph-off))) scale(.62) rotate(calc(1.4*var(--ph-rot)))}
 .ia-ph.no-anim{transition:none}
 @media(prefers-reduced-motion:reduce){
   .ia-ph{transition:opacity .3s ease}
@@ -449,7 +449,7 @@ nav.open .nav-menu span:last-child{top:21px;transform:rotate(-45deg)}
 .ia-arrow:hover{filter:brightness(1.12);color:var(--accent);box-shadow:0 4px 0 var(--card-edge),0 11px 24px rgba(0,0,0,.42),0 1px 0 rgba(255,255,255,.08) inset}
 .ia-arrow:active{transform:translateY(3px);box-shadow:0 1px 0 var(--card-edge),0 5px 12px rgba(0,0,0,.3),0 1px 0 rgba(255,255,255,.06) inset}
 .ia-stage{display:flex;align-items:center;justify-content:center;gap:clamp(6px,1.6vw,14px);max-width:100%}
-.ia-arrow.ia-side{flex-shrink:0}
+.ia-arrow.ia-side{flex-shrink:0;position:relative;z-index:6} /* above a phone fading out past the box */
 
  /* invisible padding: ~26px touch target, 8px visual */
 
@@ -468,7 +468,7 @@ nav.open .nav-menu span:last-child{top:21px;transform:rotate(-45deg)}
 .ia-ck{width:19px;height:19px;flex-shrink:0;margin-top:1px;color:var(--accent)}
 
 @media(max-width:860px){
-  .ia{grid-template-columns:1fr;gap:38px;max-width:480px;justify-items:center}
+  .ia{grid-template-columns:1fr;gap:38px;max-width:564px;justify-items:center} /* 564 = stack + both arrows; at 480 the row overflowed right and sat ~40px off centre */
   .ia-right{align-items:center}
   .ia-copy{max-width:none;text-align:center;min-height:0}
   .ia-list{display:inline-flex;text-align:left}
@@ -1394,7 +1394,8 @@ nav.scrolled{background:rgba(11,9,32,.84)}
 .acad{display:grid;grid-template-columns:minmax(0,400px) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:center;max-width:1080px;margin:0 auto}
 .acad-map{position:relative;border-radius:30px;overflow:hidden;aspect-ratio:1344/1990;background:#7FB6E6;
   box-shadow:0 0 0 2px rgba(255,216,130,.55),0 0 0 9px rgba(34,24,96,.9),0 0 0 10px rgba(255,216,130,.25),0 34px 70px rgba(4,2,20,.6),0 0 90px rgba(var(--violet-rgb),.3)}
-.acad-art{position:relative;width:100%;aspect-ratio:1344/2408}
+.acad-art{position:relative;width:100%;aspect-ratio:1344/2408;transform-origin:0 0;
+  transform:translate(var(--mx,0px),var(--my,0px)) scale(var(--mz,1))} /* --mx/--my/--mz: mouse look-around, set by script */
 .acad-img{display:block;width:100%;height:100%}
 .acad-fx{position:absolute;display:block;pointer-events:none}
 .acad-lights{animation:w-breathe2 4s ease-in-out infinite}
@@ -2360,6 +2361,39 @@ document.querySelectorAll('.askai-chip').forEach(function(a){
     });
   });
   go('lab', false);
+
+  /* ---- academy: look around the map with the mouse ----
+     The frame shows the top 83% of the painted map. With a mouse over it the map
+     zooms in a touch and follows the cursor, so every edge (and the plaza below
+     the fold of the frame) can be reached; it settles back when the cursor
+     leaves. Mouse only: touch keeps the page scroll, and reduced motion keeps
+     the still frame. The pins, Iro and the sprites live inside .acad-art, so
+     they travel with it. */
+  var amap = acad.querySelector('.acad-map'), aart = acad.querySelector('.acad-art');
+  if (amap && aart && !reduce && window.matchMedia('(hover:hover) and (pointer:fine)').matches) {
+    var ZOOM = 1.12, cur = { x: 0, y: 0, z: 1 }, aim = { x: 0, y: 0, z: 1 }, lraf = null;
+    var paint = function () {
+      cur.x += (aim.x - cur.x) * .09; cur.y += (aim.y - cur.y) * .09; cur.z += (aim.z - cur.z) * .09;
+      var done = Math.abs(aim.x - cur.x) < .2 && Math.abs(aim.y - cur.y) < .2 && Math.abs(aim.z - cur.z) < .001;
+      if (done) { cur.x = aim.x; cur.y = aim.y; cur.z = aim.z; }
+      aart.style.setProperty('--mx', cur.x.toFixed(1) + 'px'); aart.style.setProperty('--my', cur.y.toFixed(1) + 'px'); aart.style.setProperty('--mz', cur.z.toFixed(4));
+      lraf = done ? null : requestAnimationFrame(paint);
+    };
+    var look = function (e) {
+      if (e.pointerType === 'touch') return;
+      var r = amap.getBoundingClientRect(); if (!r.width) return;
+      var u = Math.min(1, Math.max(0, (e.clientX - r.left) / r.width)), v = Math.min(1, Math.max(0, (e.clientY - r.top) / r.height));
+      var artH = r.width * 2408 / 1344;
+      aim.z = ZOOM; aim.x = -u * r.width * (ZOOM - 1); aim.y = -v * Math.max(0, artH * ZOOM - r.height);
+      if (lraf == null) lraf = requestAnimationFrame(paint);
+    };
+    amap.addEventListener('pointerenter', look, { passive: true });
+    amap.addEventListener('pointermove', look, { passive: true });
+    amap.addEventListener('pointerleave', function () {
+      aim.x = 0; aim.y = 0; aim.z = 1;
+      if (lraf == null) lraf = requestAnimationFrame(paint);
+    }, { passive: true });
+  }
 
   /* The animated waterfalls and torches load only when the map is close to the
      viewport, and not at all for reduced motion or data saver. */

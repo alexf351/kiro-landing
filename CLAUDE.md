@@ -47,6 +47,10 @@ There are no build, test, or lint commands. To develop locally, serve the files 
 - **Between the hero and the final CTA** the sections share one night sky (the block marked `THE JOURNEY` at the end
   of the homepage `<style>`): a starfield, a soft seam where sections meet, a dotted trail into each heading and a
   distant ridge before the academy and before the final CTA. It is static paint; keep additions that cheap.
+- **Academy map (`#world`):** with a mouse over the map it zooms to 1.12 and follows the cursor so every edge can be
+  reached, then settles back on leave (`--mx/--my/--mz` on `.acad-art`). Mouse only; never on touch or under reduced
+  motion. **App tour (`#showcase`):** the angled side phones reach past `.ia-stackvp`, so that box must not clip;
+  `.ia-sec` clips horizontally instead.
 - Fonts: "Geist" (headings), "Outfit" (body), "JetBrains Mono" (numbers/monospace), self-hosted from
   `assets/fonts/` via `/assets/fonts/fonts.css`. Do not reintroduce Google Fonts links: for visitors who get the
   cookie banner, a page must contact no third party before they answer it.
