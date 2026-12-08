@@ -1,6 +1,6 @@
 {
  "_about": "Translations for the homepage, organized by section. `en` is the English exactly as it appears in index.html; blog-engine/build-i18n.mjs finds it and writes es.html, fr.html, de.html, pt-br.html, it.html and zh-hans.html. When the English changes, the build reports the entry as stale: update `en` and every translation together. Register: tú (es), vous (fr), du (de), você (pt-br, Brazilian Portuguese), tu (it), 你 (zh-hans, Simplified Chinese). AI is IA in es/fr/pt-br/it, KI in de and stays AI in zh-hans, where Duolingo is 多邻国, a prompt is 提示词, ranks are 段位 and duels are 对战. Chinese copy puts a space between Chinese and Latin letters or digits, and in FAQ answers a space on both sides of every link (the schema check compares the answer with the visible text, which gains a space at each tag). Prices stay in USD, written in each locale's number format (9.99 美元 in zh-hans); do not convert them.",
- "dateModified": "2026-11-06",
+ "dateModified": "2026-12-08",
  "locales": {
   "es": {
    "file": "es.html",
@@ -159,13 +159,13 @@
     "zh-hans": "Iro AI：一款教任何人在日常生活中高效使用 AI 的游戏。"
    },
    "twitterImageAlt": {
-    "en": "Master the AI tools that matter: ChatGPT, Claude, Gemini, Perplexity, AI Coding.",
-    "es": "Domina las herramientas de IA que importan: ChatGPT, Claude, Gemini, Perplexity y programación con IA.",
-    "fr": "Maîtrisez les outils d’IA qui comptent : ChatGPT, Claude, Gemini, Perplexity et le code avec l’IA.",
-    "de": "Meistere die KI-Tools, auf die es ankommt: ChatGPT, Claude, Gemini, Perplexity und Coding mit KI.",
-    "pt-br": "Domine as ferramentas de IA que importam: ChatGPT, Claude, Gemini, Perplexity e programação com IA.",
-    "it": "Padroneggia gli strumenti di IA che contano: ChatGPT, Claude, Gemini, Perplexity e programmazione con l’IA.",
-    "zh-hans": "掌握真正有用的 AI 工具：ChatGPT、Claude、Gemini、Perplexity 和 AI 编程。"
+    "en": "Iro, a purple penguin, waving in front of a glass-domed academy. Learn AI like a game.",
+    "es": "Iro, un pingüino morado, saludando frente a una academia con cúpula de cristal. Aprende IA como un juego.",
+    "fr": "Iro, un pingouin violet, fait bonjour devant une académie à coupole de verre. Apprenez l’IA comme un jeu.",
+    "de": "Iro, ein lila Pinguin, winkt vor einer Akademie mit Glaskuppel. Lerne KI wie ein Spiel.",
+    "pt-br": "Iro, um pinguim roxo, acenando em frente a uma academia com cúpula de vidro. Aprenda IA como um jogo.",
+    "it": "Iro, un pinguino viola, saluta davanti a un’accademia con cupola di vetro. Impara l’IA come un gioco.",
+    "zh-hans": "紫色企鹅 Iro 在玻璃穹顶的学院前挥手。像玩游戏一样学 AI。"
    }
   },
   "overlays": {
@@ -405,23 +405,32 @@
     "it": "Apri il menu",
     "zh-hans": "打开菜单"
    },
-   "learn": {
-    "en": "What you&rsquo;ll learn",
-    "es": "Qué aprenderás",
-    "fr": "Au programme",
-    "de": "Was du lernst",
-    "pt-br": "O que você aprende",
-    "it": "Cosa imparerai",
-    "zh-hans": "学什么"
+   "how": {
+    "en": "How it works",
+    "es": "Cómo funciona",
+    "fr": "Comment ça marche",
+    "de": "So funktioniert’s",
+    "pt-br": "Como funciona",
+    "it": "Come funziona",
+    "zh-hans": "玩法介绍"
    },
-   "inside": {
-    "en": "Inside the app",
-    "es": "Dentro de la app",
-    "fr": "Dans l’app",
-    "de": "In der App",
-    "pt-br": "Por dentro do app",
-    "it": "Dentro l’app",
-    "zh-hans": "App 一览"
+   "academy": {
+    "en": "The academy",
+    "es": "La academia",
+    "fr": "L’académie",
+    "de": "Die Akademie",
+    "pt-br": "A academia",
+    "it": "L’accademia",
+    "zh-hans": "学院"
+   },
+   "tools": {
+    "en": "AI tools",
+    "es": "Herramientas IA",
+    "fr": "Outils IA",
+    "de": "KI-Tools",
+    "pt-br": "Ferramentas de IA",
+    "it": "Strumenti IA",
+    "zh-hans": "AI 工具"
    },
    "pricing": {
     "en": "Pricing",
@@ -444,13 +453,13 @@
     "zh-hans": "学 AI，<br/><span class=\"accent\">像玩游戏一样。</span>"
    },
    "sub": {
-    "en": "The app that teaches anyone to use AI effectively in their daily life. 5 minutes a day, real tasks, not party tricks.",
-    "es": "La app que enseña a cualquiera a usar la IA con eficacia en su día a día. 5 minutos al día, tareas reales, sin trucos de feria.<span class=\"lang-note\">Nota: la interfaz de la app está en inglés. Con las rutas personalizadas (Pro), los cursos se generan en el idioma de tu tema.</span>",
-    "fr": "L’appli qui apprend à chacun à utiliser l’IA efficacement au quotidien. 5 minutes par jour, de vraies tâches, pas des gadgets.<span class=\"lang-note\">Remarque : l’interface de l’application est en anglais. Avec les parcours personnalisés (Pro), les cours sont générés dans la langue de votre sujet.</span>",
-    "de": "Die App, die allen beibringt, KI im Alltag wirksam einzusetzen. 5 Minuten am Tag, echte Aufgaben statt Partytricks.<span class=\"lang-note\">Hinweis: Die App-Oberfläche ist auf Englisch. Mit eigenen Lernpfaden (Pro) werden Kurse in der Sprache deines Themas erstellt.</span>",
-    "pt-br": "O app que ensina qualquer pessoa a usar a IA com eficiência no dia a dia. 5 minutos por dia, tarefas reais, não truques de salão.<span class=\"lang-note\">Observação: a interface do app está em inglês. Com as trilhas personalizadas (Pro), os cursos são gerados no idioma do seu tema.</span>",
-    "it": "L’app che insegna a chiunque a usare l’IA in modo efficace nella vita di tutti i giorni. 5 minuti al giorno, compiti reali, non giochi di prestigio.<span class=\"lang-note\">Nota: l’interfaccia dell’app è in inglese. Con i percorsi personalizzati (Pro), i corsi vengono generati nella lingua del tuo argomento.</span>",
-    "zh-hans": "这款 App 教任何人在日常生活中高效使用 AI。每天 5 分钟，做真实任务，拒绝花架子。<span class=\"lang-note\">注：App 界面目前为英文，简体中文版即将推出。使用自定义路径（Pro）时，课程会以你所选主题的语言生成。</span>"
+    "en": "Master ChatGPT, Claude and the world's best AI tools through interactive 5-minute lessons. Build real skills, earn rewards and level up.",
+    "es": "Domina ChatGPT, Claude y las mejores herramientas de IA del mundo con lecciones interactivas de 5 minutos. Desarrolla habilidades reales, gana recompensas y sube de nivel.",
+    "fr": "Maîtrisez ChatGPT, Claude et les meilleurs outils d’IA au monde grâce à des leçons interactives de 5 minutes. Développez de vraies compétences, gagnez des récompenses et montez de niveau.",
+    "de": "Meistere ChatGPT, Claude und die besten KI-Tools der Welt in interaktiven 5-Minuten-Lektionen. Bau echte Skills auf, sammle Belohnungen und steig im Level auf.",
+    "pt-br": "Domine o ChatGPT, o Claude e as melhores ferramentas de IA do mundo com lições interativas de 5 minutos. Desenvolva habilidades reais, ganhe recompensas e suba de nível.",
+    "it": "Padroneggia ChatGPT, Claude e i migliori strumenti di IA al mondo con lezioni interattive da 5 minuti. Sviluppa competenze reali, guadagna ricompense e sali di livello.",
+    "zh-hans": "通过 5 分钟的互动课程，掌握 ChatGPT、Claude 等全球顶尖的 AI 工具。练就真本领，赢取奖励，一路升级。"
    },
    "android": {
     "en": "<b>On Android?</b> The app is iOS-only for now, but Iro runs in any Android browser at <a href=\"https://app.tryiro.com\" data-cta=\"hero-android\">app.tryiro.com</a> &mdash; start today, free. Get notified when the app drops:",
@@ -525,22 +534,31 @@
     "zh-hans": "测测你的 AI 段位"
    },
    "rating": {
-    "en": "<b>4.6</b> stars from 92 reviews",
-    "es": "<b>4,6</b> estrellas con 92 reseñas",
-    "fr": "<b>4,6</b> étoiles sur 92 avis",
-    "de": "<b>4,6</b> Sterne aus 92 Bewertungen",
-    "pt-br": "<b>4,6</b> estrelas com 92 avaliações",
-    "it": "<b>4,6</b> stelle su 92 recensioni",
-    "zh-hans": "<b>4.6</b> 星，来自 92 条评价"
+    "en": "<b>4.8</b> on the US App Store",
+    "es": "<b>4,8</b> en la App Store de EE. UU.",
+    "fr": "<b>4,8</b> sur l’App Store américain",
+    "de": "<b>4,8</b> im US-App-Store",
+    "pt-br": "<b>4,8</b> na App Store dos EUA",
+    "it": "<b>4,8</b> sull’App Store USA",
+    "zh-hans": "美国 App Store 评分 <b>4.8</b>"
+   },
+   "ratings": {
+    "en": "<b>100+</b> ratings worldwide",
+    "es": "<b>+100</b> valoraciones en todo el mundo",
+    "fr": "<b>100+</b> notes dans le monde",
+    "de": "<b>100+</b> Bewertungen weltweit",
+    "pt-br": "<b>+100</b> avaliações no mundo todo",
+    "it": "<b>Oltre 100</b> valutazioni nel mondo",
+    "zh-hans": "全球 <b>100+</b> 个评分"
    },
    "learners": {
-    "en": "<b>1,500+</b> learners",
-    "es": "<b>+1.500</b> estudiantes",
-    "fr": "<b>1 500+</b> apprenants",
-    "de": "<b>1.500+</b> Lernende",
-    "pt-br": "<b>+1.500</b> alunos",
-    "it": "<b>Oltre 1.500</b> studenti",
-    "zh-hans": "<b>1,500+</b> 位学习者"
+    "en": "<b>2,000+</b> learners",
+    "es": "<b>+2.000</b> estudiantes",
+    "fr": "<b>2 000+</b> apprenants",
+    "de": "<b>2.000+</b> Lernende",
+    "pt-br": "<b>+2.000</b> alunos",
+    "it": "<b>Oltre 2.000</b> studenti",
+    "zh-hans": "<b>2,000+</b> 位学习者"
    },
    "webLink": {
     "en": "Try Iro in your browser. Your streak and progress sync to the app →",
@@ -586,6 +604,87 @@
     "pt-br": "Escaneie para ter o Iro no seu iPhone",
     "it": "Inquadra per avere Iro sul tuo iPhone",
     "zh-hans": "扫码在 iPhone 上获取 Iro"
+   },
+   "badgeNew": {
+    "en": "New",
+    "es": "Nuevo",
+    "fr": "Nouveau",
+    "de": "Neu",
+    "pt-br": "Novo",
+    "it": "Novità",
+    "zh-hans": "新"
+   },
+   "badge": {
+    "en": "Iro 4.0 is here, with a whole world to train in",
+    "es": "Ya está aquí Iro 4.0, con todo un mundo para entrenar",
+    "fr": "Iro 4.0 est là, avec tout un monde pour s’entraîner",
+    "de": "Iro 4.0 ist da – mit einer ganzen Welt zum Trainieren",
+    "pt-br": "O Iro 4.0 chegou, com um mundo inteiro para treinar",
+    "it": "Iro 4.0 è arrivato, con un intero mondo in cui allenarti",
+    "zh-hans": "Iro 4.0 来了，一整个世界等你来练"
+   },
+   "loop1": {
+    "en": "<b>5-minute lessons</b>Real tasks, not party tricks",
+    "es": "<b>Lecciones de 5 minutos</b>Tareas reales, sin trucos de feria",
+    "fr": "<b>Leçons de 5 minutes</b>De vraies tâches, pas des gadgets",
+    "de": "<b>5-Minuten-Lektionen</b>Echte Aufgaben statt Partytricks",
+    "pt-br": "<b>Lições de 5 minutos</b>Tarefas reais, não truques de salão",
+    "it": "<b>Lezioni da 5 minuti</b>Compiti reali, non giochi di prestigio",
+    "zh-hans": "<b>5 分钟一节课</b>做真实任务，拒绝花架子"
+   },
+   "loop2": {
+    "en": "<b>Streaks, XP and ranks</b>Progress you can see",
+    "es": "<b>Rachas, XP y rangos</b>Un progreso que se ve",
+    "fr": "<b>Séries, XP et rangs</b>Des progrès visibles",
+    "de": "<b>Streaks, XP und Ränge</b>Fortschritt, den du siehst",
+    "pt-br": "<b>Ofensivas, XP e ranks</b>Progresso que você vê",
+    "it": "<b>Serie, XP e gradi</b>Progressi che si vedono",
+    "zh-hans": "<b>连胜、XP 和段位</b>进步看得见"
+   },
+   "loop3": {
+    "en": "<b>Coached by Iro</b>Knows what to train next",
+    "es": "<b>Con Iro de coach</b>Sabe qué te toca entrenar",
+    "fr": "<b>Coaché par Iro</b>Il sait quoi travailler ensuite",
+    "de": "<b>Von Iro gecoacht</b>Weiß, was du als Nächstes übst",
+    "pt-br": "<b>Iro é seu coach</b>Sabe o que treinar a seguir",
+    "it": "<b>Iro è il tuo coach</b>Sa cosa allenare dopo",
+    "zh-hans": "<b>Iro 当你的教练</b>知道你下一步该练什么"
+   },
+   "iroAlt": {
+    "en": "Iro, the purple penguin who coaches you, waving hello",
+    "es": "Iro, el pingüino morado que te entrena, saludando",
+    "fr": "Iro, le pingouin violet qui vous coache, fait bonjour de la main",
+    "de": "Iro, der lila Pinguin, der dich coacht, winkt zur Begrüßung",
+    "pt-br": "Iro, o pinguim roxo que treina você, acenando",
+    "it": "Iro, il pinguino viola che ti allena, mentre saluta",
+    "zh-hans": "Iro，陪你训练的紫色企鹅，正在挥手打招呼"
+   },
+   "hudStreak": {
+    "en": "day streak",
+    "es": "días de racha",
+    "fr": "jours de série",
+    "de": "Tage Streak",
+    "pt-br": "dias de ofensiva",
+    "it": "giorni di serie",
+    "zh-hans": "天连胜"
+   },
+   "hudRankUp": {
+    "en": "Rank up",
+    "es": "Subes de rango",
+    "fr": "Nouveau rang",
+    "de": "Aufstieg",
+    "pt-br": "Subiu de rank",
+    "it": "Nuovo grado",
+    "zh-hans": "升段"
+   },
+   "hudGold": {
+    "en": "Gold",
+    "es": "Oro",
+    "fr": "Or",
+    "de": "Gold",
+    "pt-br": "Ouro",
+    "it": "Oro",
+    "zh-hans": "黄金"
    }
   },
   "proof": {
@@ -671,7 +770,544 @@
     "zh-hans": "“课程很容易跟上，能学到很多东西。如果你对 AI 感到好奇，绝对值得一试！”"
    }
   },
+  "how": {
+   "eyebrow": {
+    "en": "How it works",
+    "es": "Cómo funciona",
+    "fr": "Comment ça marche",
+    "de": "So funktioniert’s",
+    "pt-br": "Como funciona",
+    "it": "Come funziona",
+    "zh-hans": "玩法介绍"
+   },
+   "h2": {
+    "en": "Five minutes a day. <span class=\"accent\">Skills that stick.</span>",
+    "es": "Cinco minutos al día. <span class=\"accent\">Habilidades que se quedan.</span>",
+    "fr": "Cinq minutes par jour. <span class=\"accent\">Des compétences qui restent.</span>",
+    "de": "Fünf Minuten am Tag. <span class=\"accent\">Skills, die bleiben.</span>",
+    "pt-br": "Cinco minutos por dia. <span class=\"accent\">Habilidades que ficam.</span>",
+    "it": "Cinque minuti al giorno. <span class=\"accent\">Competenze che restano.</span>",
+    "zh-hans": "每天五分钟。<span class=\"accent\">学到的本事忘不掉。</span>"
+   },
+   "sub": {
+    "en": "No lectures and no videos to sit through. You learn by doing, one short quest at a time.",
+    "es": "Sin clases magistrales ni vídeos que aguantar. Aprendes haciendo, una misión corta cada vez.",
+    "fr": "Pas de cours magistraux ni de vidéos à subir. Vous apprenez en pratiquant, une courte quête à la fois.",
+    "de": "Keine Vorlesungen, keine Videos zum Absitzen. Du lernst durchs Machen – eine kurze Quest nach der anderen.",
+    "pt-br": "Sem aulas expositivas nem vídeos para aguentar. Você aprende fazendo, uma missão curta de cada vez.",
+    "it": "Niente lezioni frontali né video da sorbirsi. Impari facendo, una breve missione alla volta.",
+    "zh-hans": "没有长篇大论，也没有看不完的视频。动手就是学习，一次一个小任务。"
+   },
+   "alt1": {
+    "en": "The Learn map in Iro: a winding path of lessons with a streak and XP counter",
+    "es": "El mapa de aprendizaje de Iro: un camino sinuoso de lecciones con contador de racha y XP",
+    "fr": "La carte d’apprentissage d’Iro : un chemin sinueux de leçons avec compteur de série et d’XP",
+    "de": "Die Lernkarte in Iro: ein gewundener Pfad aus Lektionen mit Streak- und XP-Zähler",
+    "pt-br": "O mapa de aprendizado do Iro: um caminho sinuoso de lições com contador de ofensiva e XP",
+    "it": "La mappa di apprendimento di Iro: un sentiero tortuoso di lezioni con contatore di serie e XP",
+    "zh-hans": "Iro 的学习地图：一条蜿蜒的课程路线，带连胜和 XP 计数"
+   },
+   "k1": {
+    "en": "Learn",
+    "es": "Aprende",
+    "fr": "Apprendre",
+    "de": "Lernen",
+    "pt-br": "Aprenda",
+    "it": "Impara",
+    "zh-hans": "学习"
+   },
+   "t1": {
+    "en": "Follow the path",
+    "es": "Sigue el camino",
+    "fr": "Suivez le chemin",
+    "de": "Folge dem Pfad",
+    "pt-br": "Siga a trilha",
+    "it": "Segui il percorso",
+    "zh-hans": "沿着路线走"
+   },
+   "d1": {
+    "en": "Bite-size lessons on a map you can see. There is always one clear next step, across 34 paths and 522 lessons.",
+    "es": "Lecciones breves en un mapa que puedes ver. Siempre hay un siguiente paso claro, en 34 rutas y 522 lecciones.",
+    "fr": "Des leçons courtes sur une carte bien visible. Il y a toujours une prochaine étape claire, sur 34 parcours et 522 leçons.",
+    "de": "Kurze Lektionen auf einer Karte, die du vor dir siehst. Es gibt immer einen klaren nächsten Schritt – über 34 Lernpfade und 522 Lektionen hinweg.",
+    "pt-br": "Lições curtas em um mapa que você enxerga. Sempre há um próximo passo claro, em 34 trilhas e 522 lições.",
+    "it": "Lezioni brevi su una mappa che hai sempre davanti. C’è sempre un passo successivo chiaro, in 34 percorsi e 522 lezioni.",
+    "zh-hans": "短小的课程排在一张看得见的地图上。34 条路径、522 节课，下一步永远清清楚楚。"
+   },
+   "c1a": {
+    "en": "5 minutes",
+    "es": "5 minutos",
+    "fr": "5 minutes",
+    "de": "5 Minuten",
+    "pt-br": "5 minutos",
+    "it": "5 minuti",
+    "zh-hans": "5 分钟"
+   },
+   "c1b": {
+    "en": "Starts from zero",
+    "es": "Empieza desde cero",
+    "fr": "On part de zéro",
+    "de": "Start bei null",
+    "pt-br": "Começa do zero",
+    "it": "Si parte da zero",
+    "zh-hans": "零基础起步"
+   },
+   "alt2": {
+    "en": "A practice exercise in Iro: match each AI tool to what it does best",
+    "es": "Un ejercicio de práctica en Iro: relaciona cada herramienta de IA con lo que mejor hace",
+    "fr": "Un exercice pratique dans Iro : associez chaque outil d’IA à ce qu’il fait de mieux",
+    "de": "Eine Übung in Iro: Ordne jedem KI-Tool seine Stärke zu",
+    "pt-br": "Um exercício prático no Iro: associe cada ferramenta de IA ao que ela faz de melhor",
+    "it": "Un esercizio pratico in Iro: abbina ogni strumento di IA a ciò che sa fare meglio",
+    "zh-hans": "Iro 里的一道练习：把每个 AI 工具和它最擅长的事配对"
+   },
+   "k2": {
+    "en": "Practice",
+    "es": "Practica",
+    "fr": "Pratiquer",
+    "de": "Üben",
+    "pt-br": "Pratique",
+    "it": "Pratica",
+    "zh-hans": "练习"
+   },
+   "t2": {
+    "en": "Do the reps",
+    "es": "Haz las repeticiones",
+    "fr": "Faites vos gammes",
+    "de": "Mach deine Wiederholungen",
+    "pt-br": "Faça as repetições",
+    "it": "Fai le ripetizioni",
+    "zh-hans": "反复练"
+   },
+   "d2": {
+    "en": "Write real prompts, pick the right tool for the job, catch the hallucination. Every answer gets instant feedback.",
+    "es": "Escribe prompts de verdad, elige la herramienta adecuada para cada tarea y caza la alucinación. Cada respuesta recibe feedback al instante.",
+    "fr": "Rédigez de vrais prompts, choisissez le bon outil pour la tâche, repérez l’hallucination. Chaque réponse reçoit un retour immédiat.",
+    "de": "Schreib echte Prompts, wähl das passende Tool für die Aufgabe, entlarve die Halluzination. Auf jede Antwort gibt es sofort Feedback.",
+    "pt-br": "Escreva prompts de verdade, escolha a ferramenta certa para a tarefa e pegue a alucinação. Cada resposta recebe feedback na hora.",
+    "it": "Scrivi prompt veri, scegli lo strumento giusto per il compito, scova l’allucinazione. Ogni risposta riceve un feedback immediato.",
+    "zh-hans": "写真实的提示词，为任务挑对工具，揪出 AI 的幻觉。每个回答都有即时反馈。"
+   },
+   "c2a": {
+    "en": "23 exercise types",
+    "es": "23 tipos de ejercicio",
+    "fr": "23 types d’exercices",
+    "de": "23 Übungsarten",
+    "pt-br": "23 tipos de exercício",
+    "it": "23 tipi di esercizio",
+    "zh-hans": "23 种练习类型"
+   },
+   "c2b": {
+    "en": "3,000+ exercises",
+    "es": "Más de 3000 ejercicios",
+    "fr": "Plus de 3 000 exercices",
+    "de": "Über 3.000 Übungen",
+    "pt-br": "Mais de 3.000 exercícios",
+    "it": "Oltre 3.000 esercizi",
+    "zh-hans": "3000+ 道练习"
+   },
+   "alt3": {
+    "en": "The Progress tab in Iro: an Operator build with six skill scores around Iro",
+    "es": "La pestaña Progreso de Iro: un Operator Build con seis puntuaciones de habilidad alrededor de Iro",
+    "fr": "L’onglet Progression d’Iro : un Operator Build avec six scores de compétence autour d’Iro",
+    "de": "Der Fortschritt-Tab in Iro: ein Operator Build mit sechs Skill-Werten rund um Iro",
+    "pt-br": "A aba Progresso do Iro: um Operator Build com seis notas de habilidade ao redor do Iro",
+    "it": "La scheda Progressi di Iro: un Operator Build con sei punteggi di competenza attorno a Iro",
+    "zh-hans": "Iro 的进度页：Operator Build，六项技能分数环绕着 Iro"
+   },
+   "k3": {
+    "en": "Progress",
+    "es": "Progresa",
+    "fr": "Progresser",
+    "de": "Fortschritt",
+    "pt-br": "Progrida",
+    "it": "Progredisci",
+    "zh-hans": "进步"
+   },
+   "t3": {
+    "en": "Level up for real",
+    "es": "Sube de nivel de verdad",
+    "fr": "Progressez pour de vrai",
+    "de": "Wirklich besser werden",
+    "pt-br": "Suba de nível de verdade",
+    "it": "Sali di livello davvero",
+    "zh-hans": "真正升级"
+   },
+   "d3": {
+    "en": "XP, streaks and six ranks add up to your Operator build: six skills scored out of 100, with your next move called out.",
+    "es": "XP, rachas y seis rangos dan forma a tu Operator Build: seis habilidades puntuadas sobre 100, con tu siguiente paso bien señalado.",
+    "fr": "XP, séries et six rangs composent votre Operator Build : six compétences notées sur 100, avec votre prochaine étape indiquée.",
+    "de": "XP, Streaks und sechs Ränge ergeben deinen Operator Build: sechs Skills mit je bis zu 100 Punkten – und dein nächster Schritt steht gleich dabei.",
+    "pt-br": "XP, ofensivas e seis ranks formam seu Operator Build: seis habilidades com nota de 0 a 100 e seu próximo passo indicado.",
+    "it": "XP, serie e sei gradi compongono il tuo Operator Build: sei competenze con un punteggio su 100 e la tua prossima mossa indicata.",
+    "zh-hans": "XP、连胜和六个段位汇成你的 Operator Build：六项技能各按 100 分计分，下一步该练什么一目了然。"
+   },
+   "c3a": {
+    "en": "Streaks and XP",
+    "es": "Rachas y XP",
+    "fr": "Séries et XP",
+    "de": "Streaks und XP",
+    "pt-br": "Ofensivas e XP",
+    "it": "Serie e XP",
+    "zh-hans": "连胜和 XP"
+   },
+   "c3b": {
+    "en": "Weekly league",
+    "es": "Liga semanal",
+    "fr": "Ligue hebdomadaire",
+    "de": "Wochenliga",
+    "pt-br": "Liga semanal",
+    "it": "Lega settimanale",
+    "zh-hans": "每周联赛"
+   }
+  },
+  "world": {
+   "eyebrow": {
+    "en": "The training grounds",
+    "es": "El campo de entrenamiento",
+    "fr": "Le terrain d’entraînement",
+    "de": "Das Trainingsgelände",
+    "pt-br": "O campo de treino",
+    "it": "Il campo di allenamento",
+    "zh-hans": "训练场"
+   },
+   "h2": {
+    "en": "Step into <span class=\"accent\">the academy.</span>",
+    "es": "Entra en <span class=\"accent\">la academia.</span>",
+    "fr": "Entrez dans <span class=\"accent\">l’académie.</span>",
+    "de": "Tritt ein in <span class=\"accent\">die Akademie.</span>",
+    "pt-br": "Entre na <span class=\"accent\">academia.</span>",
+    "it": "Entra <span class=\"accent\">nell’accademia.</span>",
+    "zh-hans": "走进<span class=\"accent\">学院。</span>"
+   },
+   "sub": {
+    "en": "Practice in Iro happens in a place. Pick a building and Iro walks over to meet you there.",
+    "es": "En Iro, la práctica ocurre en un lugar. Elige un edificio e Iro irá caminando a tu encuentro.",
+    "fr": "Dans Iro, on s’entraîne dans un vrai lieu. Choisissez un bâtiment et Iro s’y rend pour vous retrouver.",
+    "de": "In Iro hat das Üben einen Ort. Wähl ein Gebäude, und Iro läuft hinüber und trifft dich dort.",
+    "pt-br": "No Iro, a prática acontece em um lugar. Escolha um prédio e o Iro vai andando até lá para encontrar você.",
+    "it": "In Iro la pratica ha un luogo. Scegli un edificio e Iro ti raggiunge lì a piedi.",
+    "zh-hans": "在 Iro 里，练习发生在一个真实的地方。选一栋建筑，Iro 会走过去和你会合。"
+   },
+   "mapAlt": {
+    "en": "Iro's training grounds: a glass-domed Prompt Lab, a library and a duel arena around a stone plaza",
+    "es": "El campo de entrenamiento de Iro: un Prompt Lab con cúpula de cristal, una biblioteca y una arena de duelos alrededor de una plaza de piedra",
+    "fr": "Le terrain d’entraînement d’Iro : un Prompt Lab sous une coupole de verre, une bibliothèque et une arène de duels autour d’une place en pierre",
+    "de": "Iros Trainingsgelände: ein Prompt Lab mit Glaskuppel, eine Bibliothek und eine Duell-Arena rund um einen steinernen Platz",
+    "pt-br": "O campo de treino do Iro: um Prompt Lab com cúpula de vidro, uma biblioteca e uma arena de duelos ao redor de uma praça de pedra",
+    "it": "Il campo di allenamento di Iro: un Prompt Lab con cupola di vetro, una biblioteca e un’arena dei duelli attorno a una piazza di pietra",
+    "zh-hans": "Iro 的训练场：玻璃穹顶的 Prompt Lab、图书馆和对战竞技场，环绕着一座石砌广场"
+   },
+   "library": {
+    "en": "Library",
+    "es": "Biblioteca",
+    "fr": "Bibliothèque",
+    "de": "Bibliothek",
+    "pt-br": "Biblioteca",
+    "it": "Biblioteca",
+    "zh-hans": "图书馆"
+   },
+   "arena": {
+    "en": "Duel Arena",
+    "es": "Arena de duelos",
+    "fr": "Arène de duels",
+    "de": "Duell-Arena",
+    "pt-br": "Arena de duelos",
+    "it": "Arena dei duelli",
+    "zh-hans": "对战竞技场"
+   },
+   "hint": {
+    "en": "Tap a building to train",
+    "es": "Toca un edificio para entrenar",
+    "fr": "Touchez un bâtiment pour vous entraîner",
+    "de": "Tippe auf ein Gebäude, um zu trainieren",
+    "pt-br": "Toque em um prédio para treinar",
+    "it": "Tocca un edificio per allenarti",
+    "zh-hans": "点一栋建筑开始训练"
+   },
+   "tabsLabel": {
+    "en": "Buildings",
+    "es": "Edificios",
+    "fr": "Bâtiments",
+    "de": "Gebäude",
+    "pt-br": "Prédios",
+    "it": "Edifici",
+    "zh-hans": "建筑"
+   },
+   "labAlt": {
+    "en": "Inside the Prompt Lab: a workbench and chalkboard under a glass dome",
+    "es": "Interior del Prompt Lab: un banco de trabajo y una pizarra bajo una cúpula de cristal",
+    "fr": "À l’intérieur du Prompt Lab : un établi et un tableau noir sous une coupole de verre",
+    "de": "Im Prompt Lab: eine Werkbank und eine Tafel unter einer Glaskuppel",
+    "pt-br": "Dentro do Prompt Lab: uma bancada e um quadro-negro sob uma cúpula de vidro",
+    "it": "Dentro il Prompt Lab: un banco da lavoro e una lavagna sotto una cupola di vetro",
+    "zh-hans": "Prompt Lab 内部：玻璃穹顶下的工作台和黑板"
+   },
+   "labH": {
+    "en": "Write better prompts. Get better answers.",
+    "es": "Escribe mejores prompts. Consigue mejores respuestas.",
+    "fr": "Écrivez de meilleurs prompts. Obtenez de meilleures réponses.",
+    "de": "Schreib bessere Prompts. Bekomm bessere Antworten.",
+    "pt-br": "Escreva prompts melhores. Receba respostas melhores.",
+    "it": "Scrivi prompt migliori. Ottieni risposte migliori.",
+    "zh-hans": "提示词写得更好，答案自然更好。"
+   },
+   "labD": {
+    "en": "Practice on real tasks. Iro scores every prompt and shows you exactly what to tighten.",
+    "es": "Practica con tareas reales. Iro puntúa cada prompt y te muestra exactamente qué afinar.",
+    "fr": "Entraînez-vous sur de vraies tâches. Iro note chaque prompt et vous montre exactement quoi resserrer.",
+    "de": "Üb an echten Aufgaben. Iro bewertet jeden Prompt und zeigt dir genau, wo du nachschärfen kannst.",
+    "pt-br": "Pratique com tarefas reais. O Iro dá nota a cada prompt e mostra exatamente o que ajustar.",
+    "it": "Allenati su compiti reali. Iro valuta ogni prompt e ti mostra esattamente cosa migliorare.",
+    "zh-hans": "用真实任务来练。Iro 给每条提示词打分，并明确告诉你哪里还能改。"
+   },
+   "before": {
+    "en": "<b>Before</b>Write me an email.",
+    "es": "<b>Antes</b>Escríbeme un correo.",
+    "fr": "<b>Avant</b>Écris-moi un e-mail.",
+    "de": "<b>Vorher</b>Schreib mir eine E-Mail.",
+    "pt-br": "<b>Antes</b>Escreva um e-mail para mim.",
+    "it": "<b>Prima</b>Scrivimi un’email.",
+    "zh-hans": "<b>修改前</b>帮我写一封邮件。"
+   },
+   "after": {
+    "en": "<b>After</b>Write a friendly follow-up email to Maya, a client who saw our website redesign proposal last week. Keep it under 80 words and end by asking for a 15-minute call this week.",
+    "es": "<b>Después</b>Escribe un correo de seguimiento cordial a Maya, una clienta que vio nuestra propuesta de rediseño web la semana pasada. Que no pase de 80 palabras y termina pidiéndole una llamada de 15 minutos esta semana.",
+    "fr": "<b>Après</b>Écris un e-mail de relance chaleureux à Maya, une cliente qui a vu notre proposition de refonte du site la semaine dernière. Reste sous les 80 mots et termine en lui proposant un appel de 15 minutes cette semaine.",
+    "de": "<b>Nachher</b>Schreib eine freundliche Follow-up-E-Mail an Maya, eine Kundin, die letzte Woche unseren Vorschlag für das Website-Redesign gesehen hat. Bleib unter 80 Wörtern und bitte am Ende um ein 15-minütiges Gespräch in dieser Woche.",
+    "pt-br": "<b>Depois</b>Escreva um e-mail de acompanhamento cordial para a Maya, uma cliente que viu nossa proposta de redesign do site na semana passada. Use menos de 80 palavras e termine pedindo uma ligação de 15 minutos nesta semana.",
+    "it": "<b>Dopo</b>Scrivi un’email di follow-up cordiale a Maya, una cliente che la settimana scorsa ha visto la nostra proposta di restyling del sito. Resta sotto le 80 parole e chiudi chiedendo una chiamata di 15 minuti questa settimana.",
+    "zh-hans": "<b>修改后</b>给客户 Maya 写一封语气友好的跟进邮件，她上周看过我们的网站改版方案。控制在 80 词以内，结尾约她本周通一次 15 分钟的电话。"
+   },
+   "libAlt": {
+    "en": "Inside the Library: tall shelves and a reading desk with an open book",
+    "es": "Interior de la Biblioteca: estanterías altas y un escritorio de lectura con un libro abierto",
+    "fr": "À l’intérieur de la Bibliothèque : de hautes étagères et un pupitre de lecture avec un livre ouvert",
+    "de": "In der Bibliothek: hohe Regale und ein Lesepult mit einem aufgeschlagenen Buch",
+    "pt-br": "Dentro da Biblioteca: estantes altas e uma mesa de leitura com um livro aberto",
+    "it": "Dentro la Biblioteca: scaffali alti e uno scrittoio con un libro aperto",
+    "zh-hans": "图书馆内部：高高的书架和一张摊着书的阅读桌"
+   },
+   "libKicker": {
+    "en": "Prompt Library <span class=\"ia-pro\">Pro</span>",
+    "es": "Biblioteca de prompts <span class=\"ia-pro\">Pro</span>",
+    "fr": "Bibliothèque de prompts <span class=\"ia-pro\">Pro</span>",
+    "de": "Prompt-Bibliothek <span class=\"ia-pro\">Pro</span>",
+    "pt-br": "Biblioteca de prompts <span class=\"ia-pro\">Pro</span>",
+    "it": "Biblioteca di prompt <span class=\"ia-pro\">Pro</span>",
+    "zh-hans": "提示词库 <span class=\"ia-pro\">Pro</span>"
+   },
+   "libH": {
+    "en": "Ready-to-use prompts for real work.",
+    "es": "Prompts listos para usar en trabajo real.",
+    "fr": "Des prompts prêts à l’emploi pour le vrai travail.",
+    "de": "Fertige Prompts für echte Arbeit.",
+    "pt-br": "Prompts prontos para o trabalho de verdade.",
+    "it": "Prompt pronti all’uso per il lavoro vero.",
+    "zh-hans": "拿来就能用的提示词，专为真实工作准备。"
+   },
+   "libD": {
+    "en": "A vault of prompts that already work. Copy one, fill in the blanks, and paste it into any AI.",
+    "es": "Un archivo de prompts que ya funcionan. Copia uno, rellena los huecos y pégalo en cualquier IA.",
+    "fr": "Une réserve de prompts qui ont fait leurs preuves. Copiez-en un, complétez les blancs et collez-le dans n’importe quelle IA.",
+    "de": "Ein Fundus an Prompts, die bereits funktionieren. Kopier einen, füll die Lücken aus und füg ihn in eine beliebige KI ein.",
+    "pt-br": "Um acervo de prompts que já funcionam. Copie um, preencha as lacunas e cole em qualquer IA.",
+    "it": "Un archivio di prompt che funzionano già. Copiane uno, riempi gli spazi e incollalo in qualsiasi IA.",
+    "zh-hans": "一座装满好用提示词的宝库。复制一条，填好空白，粘贴到任意 AI 里。"
+   },
+   "libF1": {
+    "en": "250 prompts",
+    "es": "250 prompts",
+    "fr": "250 prompts",
+    "de": "250 Prompts",
+    "pt-br": "250 prompts",
+    "it": "250 prompt",
+    "zh-hans": "250 条提示词"
+   },
+   "libF2": {
+    "en": "8 categories",
+    "es": "8 categorías",
+    "fr": "8 catégories",
+    "de": "8 Kategorien",
+    "pt-br": "8 categorias",
+    "it": "8 categorie",
+    "zh-hans": "8 个分类"
+   },
+   "libF3": {
+    "en": "Writing, coding, career and more",
+    "es": "Escritura, código, carrera y más",
+    "fr": "Rédaction, code, carrière et plus",
+    "de": "Schreiben, Coding, Karriere und mehr",
+    "pt-br": "Escrita, código, carreira e mais",
+    "it": "Scrittura, codice, carriera e altro",
+    "zh-hans": "写作、编程、职场等"
+   },
+   "arenaAlt": {
+    "en": "The Duel Arena: a stone ring with banners and lit braziers",
+    "es": "La Arena de duelos: un ruedo de piedra con estandartes y braseros encendidos",
+    "fr": "L’Arène de duels : une arène de pierre avec des bannières et des braseros allumés",
+    "de": "Die Duell-Arena: ein steinerner Ring mit Bannern und brennenden Feuerschalen",
+    "pt-br": "A Arena de duelos: um círculo de pedra com estandartes e braseiros acesos",
+    "it": "L’Arena dei duelli: un anello di pietra con stendardi e bracieri accesi",
+    "zh-hans": "对战竞技场：一座石砌擂台，旗帜飘扬，火盆熊熊"
+   },
+   "arenaH": {
+    "en": "Think fast. Beat Iro Bot.",
+    "es": "Piensa rápido. Vence a Iro Bot.",
+    "fr": "Réfléchissez vite. Battez Iro Bot.",
+    "de": "Denk schnell. Schlag Iro Bot.",
+    "pt-br": "Pense rápido. Vença o Iro Bot.",
+    "it": "Pensa in fretta. Batti Iro Bot.",
+    "zh-hans": "反应要快，击败 Iro Bot。"
+   },
+   "arenaD": {
+    "en": "Five quick AI questions against the clock. Beat your opponent to the buzzer and watch your rating climb.",
+    "es": "Cinco preguntas rápidas de IA contrarreloj. Pulsa antes que tu rival y mira cómo sube tu puntuación.",
+    "fr": "Cinq questions rapides sur l’IA contre la montre. Buzzez avant votre adversaire et regardez votre classement grimper.",
+    "de": "Fünf schnelle KI-Fragen gegen die Uhr. Sei schneller am Buzzer als dein Gegner und sieh zu, wie dein Rating steigt.",
+    "pt-br": "Cinco perguntas rápidas de IA contra o relógio. Responda antes do seu oponente e veja seu rating subir.",
+    "it": "Cinque domande veloci sull’IA contro il tempo. Batti l’avversario sul tempo e guarda il tuo rating salire.",
+    "zh-hans": "五道 AI 快问快答，分秒必争。抢在对手之前答题，看着积分一路上涨。"
+   },
+   "arenaF1": {
+    "en": "5 questions",
+    "es": "5 preguntas",
+    "fr": "5 questions",
+    "de": "5 Fragen",
+    "pt-br": "5 perguntas",
+    "it": "5 domande",
+    "zh-hans": "5 道题"
+   },
+   "arenaF2": {
+    "en": "15 seconds each",
+    "es": "15 segundos cada una",
+    "fr": "15 secondes chacune",
+    "de": "je 15 Sekunden",
+    "pt-br": "15 segundos cada",
+    "it": "15 secondi ciascuna",
+    "zh-hans": "每题 15 秒"
+   },
+   "arenaF3": {
+    "en": "+75 XP a win",
+    "es": "+75 XP por victoria",
+    "fr": "+75 XP par victoire",
+    "de": "+75 XP pro Sieg",
+    "pt-br": "+75 XP por vitória",
+    "it": "+75 XP a vittoria",
+    "zh-hans": "每赢一场 +75 XP"
+   },
+   "cta": {
+    "en": "Start training",
+    "es": "Empieza a entrenar",
+    "fr": "Commencer l’entraînement",
+    "de": "Training starten",
+    "pt-br": "Comece a treinar",
+    "it": "Inizia ad allenarti",
+    "zh-hans": "开始训练"
+   },
+   "note": {
+    "en": "The training grounds are part of Iro Pro.",
+    "es": "El campo de entrenamiento forma parte de Iro Pro.",
+    "fr": "Le terrain d’entraînement fait partie d’Iro Pro.",
+    "de": "Das Trainingsgelände gehört zu Iro Pro.",
+    "pt-br": "O campo de treino faz parte do Iro Pro.",
+    "it": "Il campo di allenamento fa parte di Iro Pro.",
+    "zh-hans": "训练场属于 Iro Pro。"
+   }
+  },
+  "tools": {
+   "eyebrow": {
+    "en": "Tool mastery",
+    "es": "Dominio de herramientas",
+    "fr": "Maîtrise des outils",
+    "de": "Tool-Beherrschung",
+    "pt-br": "Domínio de ferramentas",
+    "it": "Padronanza degli strumenti",
+    "zh-hans": "工具精通"
+   },
+   "h2": {
+    "en": "Master the AI tools <span class=\"accent\">that matter.</span>",
+    "es": "Domina las herramientas de IA <span class=\"accent\">que importan.</span>",
+    "fr": "Maîtrisez les outils d’IA <span class=\"accent\">qui comptent.</span>",
+    "de": "Meistere die KI-Tools, <span class=\"accent\">auf die es ankommt.</span>",
+    "pt-br": "Domine as ferramentas de IA <span class=\"accent\">que importam.</span>",
+    "it": "Padroneggia gli strumenti di IA <span class=\"accent\">che contano.</span>",
+    "zh-hans": "精通<span class=\"accent\">真正重要的</span> AI 工具。"
+   },
+   "sub": {
+    "en": "Every tool is its own world, with a path that takes you from first prompt to power user.",
+    "es": "Cada herramienta es un mundo propio, con una ruta que te lleva del primer prompt a usuario experto.",
+    "fr": "Chaque outil est un monde à part, avec un parcours qui vous mène du premier prompt à l’usage expert.",
+    "de": "Jedes Tool ist eine eigene Welt – mit einem Lernpfad, der dich vom ersten Prompt zum Power-User bringt.",
+    "pt-br": "Cada ferramenta é um mundo próprio, com uma trilha que leva você do primeiro prompt a usuário avançado.",
+    "it": "Ogni strumento è un mondo a sé, con un percorso che ti porta dal primo prompt all’uso esperto.",
+    "zh-hans": "每个工具都是一个独立的世界，配有一条带你从第一条提示词走到高手的路径。"
+   },
+   "prompting": {
+    "en": "Prompt engineering",
+    "es": "Ingeniería de prompts",
+    "fr": "Prompt engineering",
+    "de": "Prompt Engineering",
+    "pt-br": "Engenharia de prompt",
+    "it": "Prompt engineering",
+    "zh-hans": "提示词工程"
+   },
+   "agents": {
+    "en": "AI agents",
+    "es": "Agentes de IA",
+    "fr": "Agents IA",
+    "de": "KI-Agenten",
+    "pt-br": "Agentes de IA",
+    "it": "Agenti di IA",
+    "zh-hans": "AI 智能体"
+   },
+   "automation": {
+    "en": "AI automation",
+    "es": "Automatización con IA",
+    "fr": "Automatisation par l’IA",
+    "de": "KI-Automatisierung",
+    "pt-br": "Automação com IA",
+    "it": "Automazione con l’IA",
+    "zh-hans": "AI 自动化"
+   },
+   "vibe": {
+    "en": "Vibecoding",
+    "es": "Vibe coding",
+    "fr": "Vibe coding",
+    "de": "Vibe Coding",
+    "pt-br": "Vibe coding",
+    "it": "Vibe coding",
+    "zh-hans": "氛围编程"
+   },
+   "images": {
+    "en": "Image generation",
+    "es": "Generación de imágenes",
+    "fr": "Génération d’images",
+    "de": "Bildgenerierung",
+    "pt-br": "Geração de imagens",
+    "it": "Generazione di immagini",
+    "zh-hans": "图像生成"
+   },
+   "browse": {
+    "en": "Browse all 34 paths →",
+    "es": "Ver las 34 rutas →",
+    "fr": "Voir les 34 parcours →",
+    "de": "Alle 34 Lernpfade ansehen →",
+    "pt-br": "Ver as 34 trilhas →",
+    "it": "Sfoglia tutti i 34 percorsi →",
+    "zh-hans": "浏览全部 34 条路径 →"
+   }
+  },
   "skills": {
+   "eyebrow": {
+    "en": "Your Operator build",
+    "es": "Tu Operator Build",
+    "fr": "Votre Operator Build",
+    "de": "Dein Operator Build",
+    "pt-br": "Seu Operator Build",
+    "it": "Il tuo Operator Build",
+    "zh-hans": "你的 Operator Build"
+   },
    "rankGold": {
     "en": "Gold",
     "es": "Oro",
@@ -720,13 +1356,13 @@
   },
   "showcase": {
    "eyebrow": {
-    "en": "How it works",
-    "es": "Cómo funciona",
-    "fr": "Comment ça marche",
-    "de": "So funktioniert’s",
-    "pt-br": "Como funciona",
-    "it": "Come funziona",
-    "zh-hans": "玩法介绍"
+    "en": "Inside the app",
+    "es": "Dentro de la app",
+    "fr": "Dans l’app",
+    "de": "In der App",
+    "pt-br": "Por dentro do app",
+    "it": "Dentro l’app",
+    "zh-hans": "App 一览"
    },
    "h2": {
     "en": "A day in <span class=\"accent\">Iro.</span>",
@@ -809,14 +1445,14 @@
     "it": "Schermate dell’app",
     "zh-hans": "App 界面"
    },
-   "altImageLab": {
-    "en": "Prompt it. See it.",
-    "es": "Escríbelo. Míralo.",
-    "fr": "Décrivez-le. Voyez-le.",
-    "de": "Prompten. Sehen.",
-    "pt-br": "Escreva o prompt. Veja a imagem.",
-    "it": "Scrivi il prompt. Guarda l’immagine.",
-    "zh-hans": "写下提示词，马上看到图。"
+   "altOperator": {
+    "en": "Build your AI Operator",
+    "es": "Crea tu Operador de IA",
+    "fr": "Construisez votre Opérateur IA",
+    "de": "Bau deinen KI-Operator",
+    "pt-br": "Monte seu Operador de IA",
+    "it": "Costruisci il tuo Operatore di IA",
+    "zh-hans": "打造你的 AI Operator"
    }
   },
   "rank": {
@@ -848,13 +1484,13 @@
     "zh-hans": "开始测试"
    },
    "ladder": {
-    "en": "Rank ladder: Bronze, Silver, Gold, Platinum, Diamond, and Iridescent in the app",
-    "es": "Escala de rangos: Bronce, Plata, Oro, Platino, Diamante e Iridiscente en la app",
-    "fr": "Échelle des rangs : Bronze, Argent, Or, Platine, Diamant, et Iridescent dans l’app",
-    "de": "Rangleiter: Bronze, Silber, Gold, Platin, Diamant und Iridescent in der App",
-    "pt-br": "Escada de ranks: Bronze, Prata, Ouro, Platina, Diamante e Iridescente no app",
-    "it": "Scala dei gradi: Bronzo, Argento, Oro, Platino, Diamante e Iridescente nell’app",
-    "zh-hans": "段位阶梯：青铜、白银、黄金、铂金、钻石，以及 App 内的炫彩段位"
+    "en": "Iro at each rank: Bronze, Silver, Gold, Platinum, Diamond and Iridescent",
+    "es": "Iro en cada rango: Bronce, Plata, Oro, Platino, Diamante e Iridiscente",
+    "fr": "Iro à chaque rang : Bronze, Argent, Or, Platine, Diamant et Iridescent",
+    "de": "Iro in jedem Rang: Bronze, Silber, Gold, Platin, Diamant und Iridescent",
+    "pt-br": "Iro em cada rank: Bronze, Prata, Ouro, Platina, Diamante e Iridescente",
+    "it": "Iro a ogni grado: Bronzo, Argento, Oro, Platino, Diamante e Iridescente",
+    "zh-hans": "各段位的 Iro：青铜、白银、黄金、铂金、钻石和炫彩"
    }
   },
   "pricing": {
@@ -877,22 +1513,22 @@
     "zh-hans": "免费试用 7 天"
    },
    "price": {
-    "en": "$49.99 a year after a 7-day free trial (about $4.17 a month), or $9.99 a month. Billed by Apple, cancel anytime.",
-    "es": "49,99 US$ al año tras una prueba gratis de 7 días (unos 4,17 US$ al mes), o 9,99 US$ al mes. Lo cobra Apple y puedes cancelar cuando quieras.",
-    "fr": "49,99 $ US par an après un essai gratuit de 7 jours (environ 4,17 $ US par mois), ou 9,99 $ US par mois. Facturé par Apple, résiliable à tout moment.",
-    "de": "49,99 US-$ pro Jahr nach einer 7-tägigen Gratis-Testphase (etwa 4,17 US-$ im Monat) oder 9,99 US-$ im Monat. Abgerechnet über Apple, jederzeit kündbar.",
-    "pt-br": "US$ 49,99 por ano após um teste grátis de 7 dias (cerca de US$ 4,17 por mês), ou US$ 9,99 por mês. Cobrado pela Apple, cancele quando quiser.",
-    "it": "49,99 USD all’anno dopo una prova gratuita di 7 giorni (circa 4,17 USD al mese), oppure 9,99 USD al mese. Addebitato da Apple, disdici quando vuoi.",
-    "zh-hans": "7 天免费试用后每年 49.99 美元（约合每月 4.17 美元），或每月 9.99 美元。由 Apple 收费，可随时取消。"
+    "en": "Prices for the iPhone app: $49.99 a year after a 7-day free trial (about $4.17 a month), or $9.99 a month. Billed by Apple, cancel anytime. In the web app, your first lesson is free; going further there can need Pro, and prices can differ.",
+    "es": "Precios de la app para iPhone: 49,99 US$ al año tras una prueba gratis de 7 días (unos 4,17 US$ al mes), o 9,99 US$ al mes. Lo cobra Apple y puedes cancelar cuando quieras. En la app web, tu primera lección es gratis; para seguir allí puede hacer falta Pro, y los precios pueden variar.",
+    "fr": "Tarifs de l’app iPhone : 49,99 $ US par an après un essai gratuit de 7 jours (environ 4,17 $ US par mois), ou 9,99 $ US par mois. Facturé par Apple, résiliable à tout moment. Sur l’app web, votre première leçon est gratuite ; pour continuer, Pro peut être nécessaire, et les tarifs peuvent différer.",
+    "de": "Preise für die iPhone-App: 49,99 US-$ pro Jahr nach einer 7-tägigen Gratis-Testphase (etwa 4,17 US-$ im Monat) oder 9,99 US-$ im Monat. Abgerechnet über Apple, jederzeit kündbar. In der Web-App ist deine erste Lektion kostenlos; zum Weiterlernen kann dort Pro nötig sein, und die Preise können abweichen.",
+    "pt-br": "Preços do app para iPhone: US$ 49,99 por ano após um teste grátis de 7 dias (cerca de US$ 4,17 por mês), ou US$ 9,99 por mês. Cobrado pela Apple, cancele quando quiser. No app web, sua primeira lição é grátis; para continuar por lá pode ser preciso o Pro, e os preços podem variar.",
+    "it": "Prezzi dell’app per iPhone: 49,99 USD all’anno dopo una prova gratuita di 7 giorni (circa 4,17 USD al mese), oppure 9,99 USD al mese. Addebitato da Apple, disdici quando vuoi. Nell’app web la prima lezione è gratis; per continuare lì può servire Pro, e i prezzi possono variare.",
+    "zh-hans": "iPhone App 价格：7 天免费试用后每年 49.99 美元（约合每月 4.17 美元），或每月 9.99 美元。由 Apple 收费，可随时取消。在网页版中，第一节课免费；之后继续学习可能需要 Pro，价格也可能不同。"
    },
    "h2": {
-    "en": "Free to learn. <span class=\"gold-accent\">Pro to go faster.</span>",
-    "es": "Aprende gratis. <span class=\"gold-accent\">Con Pro, más rápido.</span>",
-    "fr": "Apprenez gratuitement. <span class=\"gold-accent\">Allez plus vite avec Pro.</span>",
-    "de": "Kostenlos lernen. <span class=\"gold-accent\">Mit Pro schneller.</span>",
-    "pt-br": "Aprenda de graça. <span class=\"gold-accent\">Com o Pro, mais rápido.</span>",
-    "it": "Impara gratis. <span class=\"gold-accent\">Con Pro, più veloce.</span>",
-    "zh-hans": "免费学习。<span class=\"gold-accent\">Pro 让你更快。</span>"
+    "en": "Start free. <span class=\"gold-accent\">Go Pro to go faster.</span>",
+    "es": "Empieza gratis. <span class=\"gold-accent\">Con Pro, más rápido.</span>",
+    "fr": "Commencez gratuitement. <span class=\"gold-accent\">Allez plus vite avec Pro.</span>",
+    "de": "Kostenlos starten. <span class=\"gold-accent\">Mit Pro schneller.</span>",
+    "pt-br": "Comece de graça. <span class=\"gold-accent\">Com o Pro, mais rápido.</span>",
+    "it": "Inizia gratis. <span class=\"gold-accent\">Con Pro, più veloce.</span>",
+    "zh-hans": "免费开始。<span class=\"gold-accent\">Pro 让你更快。</span>"
    },
    "free": {
     "en": "Free",
@@ -1032,13 +1668,13 @@
     "zh-hans": "Iro 免费吗？"
    },
    "a1": {
-    "en": "Yes. You can use Iro for free with a battery that gives you a full lesson every day and recharges overnight, plus extra charges from the Daily Challenge, inviting a friend, or gems.<br/><br/>All 34 paths and 23 exercise types are free, and so are your avatar and its gear, the feed, friends, the weekly league, weekly AI news, streaks, XP and ranks. Iro Pro adds unlimited lessons and practice, podcast mode, the Prompt Lab, the Image Lab, AI Duels, the prompt library, unlimited Ask Iro, unlimited Custom Paths and Community Paths, and certificate claiming.<br/><br/>You can start with a 7-day free trial and upgrade only if you want the unlimited experience. Comparing free options? See how Iro stacks up in our guide to the best <a href=\"/free-ai-learning-app\">free AI learning app</a>.",
-    "es": "Sí. Puedes usar Iro gratis con una batería que te da una lección completa cada día y se recarga por la noche, más cargas extra con el Reto diario, invitando a un amigo o con gemas.<br/><br/>Las 34 rutas y los 23 tipos de ejercicio son gratis, igual que tu avatar y su equipamiento, el feed, los amigos, la liga semanal, las noticias semanales de IA, las rachas, los XP y los rangos. Iro Pro añade lecciones y práctica ilimitadas, el modo pódcast, el Prompt Lab, el Image Lab, los Duelos de IA, la biblioteca de prompts, Ask Iro ilimitado, rutas personalizadas y de la comunidad ilimitadas, y la posibilidad de reclamar certificados con tu nombre.<br/><br/>Puedes empezar con una prueba gratis de 7 días y pasarte a Pro solo si quieres la experiencia ilimitada.",
-    "fr": "Oui. Vous pouvez utiliser Iro gratuitement grâce à une batterie qui vous donne une leçon complète chaque jour et se recharge pendant la nuit, avec des recharges en plus via le Défi du jour, en invitant un ami ou avec des gemmes.<br/><br/>Les 34 parcours et les 23 types d’exercices sont gratuits, tout comme votre avatar et son équipement, le fil d’actualité, les amis, la ligue hebdomadaire, l’actu IA de la semaine, les séries, l’XP et les rangs. Iro Pro ajoute les leçons et l’entraînement illimités, le mode podcast, le Prompt Lab, l’Image Lab, les Duels IA, la bibliothèque de prompts, Ask Iro en illimité, les parcours personnalisés et de la communauté en illimité, ainsi que les certificats à votre nom.<br/><br/>Vous pouvez commencer par un essai gratuit de 7 jours et ne passer à Pro que si vous voulez l’expérience illimitée.",
-    "de": "Ja. Du kannst Iro kostenlos nutzen – mit einem Akku, der dir jeden Tag eine komplette Lektion gibt und sich über Nacht wieder auflädt, plus Extra-Ladungen über die Tägliche Challenge, Freunde-Einladungen oder Edelsteine.<br/><br/>Alle 34 Lernpfade und 23 Übungsarten sind kostenlos, ebenso dein Avatar und seine Ausrüstung, der Feed, Freunde, die Wochenliga, die wöchentlichen KI-News, Streaks, XP und Ränge. Iro Pro bietet unbegrenzte Lektionen und Übungen, den Podcast-Modus, das Prompt Lab, das Image Lab, KI-Duelle, die Prompt-Bibliothek, unbegrenztes Ask Iro, unbegrenzte eigene und Community-Lernpfade sowie Zertifikate auf deinen Namen.<br/><br/>Du kannst mit einer 7-tägigen Gratis-Testphase starten und nur upgraden, wenn du das unbegrenzte Erlebnis willst.",
-    "pt-br": "Sim. Você pode usar o Iro de graça com uma bateria que dá uma lição completa por dia e recarrega durante a noite, além de cargas extras com o Desafio diário, convidando um amigo ou com gemas.<br/><br/>As 34 trilhas e os 23 tipos de exercício são grátis, assim como seu avatar e os itens dele, o feed, os amigos, a liga semanal, as notícias semanais de IA, as ofensivas, o XP e os ranks. O Iro Pro adiciona lições e prática ilimitadas, o modo podcast, o Prompt Lab, o Image Lab, os Duelos de IA, a biblioteca de prompts, Ask Iro ilimitado, trilhas personalizadas e da comunidade ilimitadas e o resgate de certificados com seu nome.<br/><br/>Você pode começar com um teste grátis de 7 dias e só assinar se quiser a experiência ilimitada.",
-    "it": "Sì. Puoi usare Iro gratis con una batteria che ti dà una lezione completa ogni giorno e si ricarica durante la notte, più cariche extra con la Sfida quotidiana, invitando un amico o con le gemme.<br/><br/>Tutti i 34 percorsi e i 23 tipi di esercizio sono gratuiti, così come il tuo avatar e il suo equipaggiamento, il feed, gli amici, la lega settimanale, le notizie settimanali sull’IA, le serie, gli XP e i gradi. Iro Pro aggiunge lezioni e pratica illimitate, la modalità podcast, il Prompt Lab, l’Image Lab, i Duelli di IA, la libreria di prompt, Ask Iro illimitato, percorsi personalizzati e della community illimitati e la possibilità di riscattare i certificati con il tuo nome.<br/><br/>Puoi iniziare con una prova gratuita di 7 giorni e passare a Pro solo se vuoi l’esperienza illimitata.",
-    "zh-hans": "免费。你可以免费使用 Iro：电量每天够你上一节完整的课，并在夜间自动充满；你还可以通过每日挑战、邀请好友或宝石获得额外电量。<br/><br/>全部 34 条路径和 23 种练习类型都是免费的，你的头像及其装备、动态、好友、每周联赛、每周 AI 新闻、连胜、XP 和段位也都免费。Iro Pro 额外提供无限课程和练习、播客模式、Prompt Lab、Image Lab、AI 对战、提示词库、无限次 Ask Iro、无限自定义路径和社区路径，以及证书认领。<br/><br/>你可以先免费试用 7 天，只有想要无限体验时再升级。在比较免费选项？看看 Iro 在我们的 <a href=\"/free-ai-learning-app\">免费 AI 学习 App</a> 指南（英文）中表现如何。"
+    "en": "Yes. On iPhone, you can use Iro for free with a battery that gives you a full lesson every day and recharges overnight, plus extra charges from the Daily Challenge, inviting a friend, or gems.<br/><br/>All 34 paths and 23 exercise types are free, and so are your avatar and its gear, the feed, friends, the weekly league, weekly AI news, streaks, XP and ranks. Iro Pro adds unlimited lessons and practice, podcast mode, the Prompt Lab, the Image Lab, AI Duels, the prompt library, unlimited Ask Iro, unlimited Custom Paths and Community Paths, and certificate claiming.<br/><br/>You can also start in your browser at app.tryiro.com, where your first lesson is free. To keep going there you may need Iro Pro: the daily free lesson is part of the iPhone app, and the price of Pro can differ on the web.<br/><br/>You can start with a 7-day free trial and upgrade only if you want the unlimited experience. Comparing free options? See how Iro stacks up in our guide to the best <a href=\"/free-ai-learning-app\">free AI learning app</a>.",
+    "es": "Sí. En iPhone puedes usar Iro gratis con una batería que te da una lección completa cada día y se recarga por la noche, más cargas extra con el Reto diario, invitando a un amigo o con gemas.<br/><br/>Las 34 rutas y los 23 tipos de ejercicio son gratis, igual que tu avatar y su equipamiento, el feed, los amigos, la liga semanal, las noticias semanales de IA, las rachas, los XP y los rangos. Iro Pro añade lecciones y práctica ilimitadas, el modo pódcast, el Prompt Lab, el Image Lab, los Duelos de IA, la biblioteca de prompts, Ask Iro ilimitado, rutas personalizadas y de la comunidad ilimitadas, y la posibilidad de reclamar certificados con tu nombre.<br/><br/>También puedes empezar en tu navegador, en app.tryiro.com, donde tu primera lección es gratis. Para seguir allí puede hacer falta Iro Pro: la lección diaria gratis forma parte de la app para iPhone, y el precio de Pro puede variar en la web.<br/><br/>Puedes empezar con una prueba gratis de 7 días y pasarte a Pro solo si quieres la experiencia ilimitada.",
+    "fr": "Oui. Sur iPhone, vous pouvez utiliser Iro gratuitement grâce à une batterie qui vous donne une leçon complète chaque jour et se recharge pendant la nuit, avec des recharges en plus via le Défi du jour, en invitant un ami ou avec des gemmes.<br/><br/>Les 34 parcours et les 23 types d’exercices sont gratuits, tout comme votre avatar et son équipement, le fil d’actualité, les amis, la ligue hebdomadaire, l’actu IA de la semaine, les séries, l’XP et les rangs. Iro Pro ajoute les leçons et l’entraînement illimités, le mode podcast, le Prompt Lab, l’Image Lab, les Duels IA, la bibliothèque de prompts, Ask Iro en illimité, les parcours personnalisés et de la communauté en illimité, ainsi que les certificats à votre nom.<br/><br/>Vous pouvez aussi commencer dans votre navigateur, sur app.tryiro.com, où votre première leçon est gratuite. Pour continuer, Iro Pro peut être nécessaire : la leçon gratuite quotidienne fait partie de l’app iPhone, et le prix de Pro peut différer sur le web.<br/><br/>Vous pouvez commencer par un essai gratuit de 7 jours et ne passer à Pro que si vous voulez l’expérience illimitée.",
+    "de": "Ja. Auf dem iPhone kannst du Iro kostenlos nutzen – mit einem Akku, der dir jeden Tag eine komplette Lektion gibt und sich über Nacht wieder auflädt, plus Extra-Ladungen über die Tägliche Challenge, Freunde-Einladungen oder Edelsteine.<br/><br/>Alle 34 Lernpfade und 23 Übungsarten sind kostenlos, ebenso dein Avatar und seine Ausrüstung, der Feed, Freunde, die Wochenliga, die wöchentlichen KI-News, Streaks, XP und Ränge. Iro Pro bietet unbegrenzte Lektionen und Übungen, den Podcast-Modus, das Prompt Lab, das Image Lab, KI-Duelle, die Prompt-Bibliothek, unbegrenztes Ask Iro, unbegrenzte eigene und Community-Lernpfade sowie Zertifikate auf deinen Namen.<br/><br/>Du kannst auch im Browser starten, auf app.tryiro.com: Deine erste Lektion ist dort kostenlos. Zum Weiterlernen kann dort Iro Pro nötig sein: Die tägliche Gratis-Lektion gehört zur iPhone-App, und der Preis von Pro kann im Web abweichen.<br/><br/>Du kannst mit einer 7-tägigen Gratis-Testphase starten und nur upgraden, wenn du das unbegrenzte Erlebnis willst.",
+    "pt-br": "Sim. No iPhone, você pode usar o Iro de graça com uma bateria que dá uma lição completa por dia e recarrega durante a noite, além de cargas extras com o Desafio diário, convidando um amigo ou com gemas.<br/><br/>As 34 trilhas e os 23 tipos de exercício são grátis, assim como seu avatar e os itens dele, o feed, os amigos, a liga semanal, as notícias semanais de IA, as ofensivas, o XP e os ranks. O Iro Pro adiciona lições e prática ilimitadas, o modo podcast, o Prompt Lab, o Image Lab, os Duelos de IA, a biblioteca de prompts, Ask Iro ilimitado, trilhas personalizadas e da comunidade ilimitadas e o resgate de certificados com seu nome.<br/><br/>Você também pode começar no navegador, em app.tryiro.com, onde sua primeira lição é grátis. Para continuar por lá pode ser preciso o Iro Pro: a lição grátis diária faz parte do app para iPhone, e o preço do Pro pode variar na web.<br/><br/>Você pode começar com um teste grátis de 7 dias e só assinar se quiser a experiência ilimitada.",
+    "it": "Sì. Su iPhone puoi usare Iro gratis con una batteria che ti dà una lezione completa ogni giorno e si ricarica durante la notte, più cariche extra con la Sfida quotidiana, invitando un amico o con le gemme.<br/><br/>Tutti i 34 percorsi e i 23 tipi di esercizio sono gratuiti, così come il tuo avatar e il suo equipaggiamento, il feed, gli amici, la lega settimanale, le notizie settimanali sull’IA, le serie, gli XP e i gradi. Iro Pro aggiunge lezioni e pratica illimitate, la modalità podcast, il Prompt Lab, l’Image Lab, i Duelli di IA, la libreria di prompt, Ask Iro illimitato, percorsi personalizzati e della community illimitati e la possibilità di riscattare i certificati con il tuo nome.<br/><br/>Puoi iniziare anche nel browser, su app.tryiro.com, dove la prima lezione è gratis. Per continuare lì può servire Iro Pro: la lezione gratuita quotidiana fa parte dell’app per iPhone, e il prezzo di Pro sul web può essere diverso.<br/><br/>Puoi iniziare con una prova gratuita di 7 giorni e passare a Pro solo se vuoi l’esperienza illimitata.",
+    "zh-hans": "免费。在 iPhone 上，你可以免费使用 Iro：电量每天够你上一节完整的课，并在夜间自动充满；你还可以通过每日挑战、邀请好友或宝石获得额外电量。<br/><br/>全部 34 条路径和 23 种练习类型都是免费的，你的头像及其装备、动态、好友、每周联赛、每周 AI 新闻、连胜、XP 和段位也都免费。Iro Pro 额外提供无限课程和练习、播客模式、Prompt Lab、Image Lab、AI 对战、提示词库、无限次 Ask Iro、无限自定义路径和社区路径，以及证书认领。<br/><br/>你也可以在浏览器中访问 app.tryiro.com 开始学习，第一节课免费。之后在网页版继续学习可能需要 Iro Pro：每日免费课程属于 iPhone App，网页版的 Pro 价格也可能不同。<br/><br/>你可以先免费试用 7 天，只有想要无限体验时再升级。在比较免费选项？看看 Iro 在我们的 <a href=\"/free-ai-learning-app\">免费 AI 学习 App</a> 指南（英文）中表现如何。"
    },
    "q2": {
     "en": "Do I need any AI experience?",
@@ -1086,13 +1722,13 @@
     "zh-hans": "不安装 App 能用 Iro 吗？"
    },
    "a4": {
-    "en": "Yes. Sign up at <a href=\"https://app.tryiro.com\" data-cta=\"faq-web\">app.tryiro.com</a> and start lessons right away in your browser, no install needed. When you want the full experience with streak reminders and notifications, download the iOS app and log in with that same account. Your streak, XP, and progress carry over automatically, nothing to redo.",
-    "es": "Sí. Regístrate en <a href=\"https://app.tryiro.com\" data-cta=\"faq-web\">app.tryiro.com</a> y empieza las lecciones al momento en tu navegador, sin instalar nada. Cuando quieras la experiencia completa, con recordatorios de racha y notificaciones, descarga la app de iOS e inicia sesión con la misma cuenta. Tu racha, tus XP y tu progreso se transfieren automáticamente, sin repetir nada.",
-    "fr": "Oui. Inscrivez-vous sur <a href=\"https://app.tryiro.com\" data-cta=\"faq-web\">app.tryiro.com</a> et commencez les leçons tout de suite dans votre navigateur, sans rien installer. Pour l’expérience complète, avec rappels de série et notifications, téléchargez l’app iOS et connectez-vous avec le même compte. Votre série, votre XP et votre progression sont repris automatiquement, rien à refaire.",
-    "de": "Ja. Registrier dich auf <a href=\"https://app.tryiro.com\" data-cta=\"faq-web\">app.tryiro.com</a> und starte sofort mit den Lektionen im Browser, ganz ohne Installation. Wenn du das volle Erlebnis mit Streak-Erinnerungen und Benachrichtigungen willst, lade die iOS-App und melde dich mit demselben Konto an. Streak, XP und Fortschritt werden automatisch übernommen, du musst nichts wiederholen.",
-    "pt-br": "Sim. Cadastre-se em <a href=\"https://app.tryiro.com\" data-cta=\"faq-web\">app.tryiro.com</a> e comece as lições na hora, no navegador, sem instalar nada. Quando quiser a experiência completa, com lembretes de ofensiva e notificações, baixe o app para iOS e entre com a mesma conta. Sua ofensiva, seu XP e seu progresso são transferidos automaticamente, sem refazer nada.",
-    "it": "Sì. Registrati su <a href=\"https://app.tryiro.com\" data-cta=\"faq-web\">app.tryiro.com</a> e inizia subito le lezioni nel browser, senza installare nulla. Quando vuoi l’esperienza completa, con promemoria per la serie e notifiche, scarica l’app per iOS e accedi con lo stesso account. Serie, XP e progressi si trasferiscono in automatico, senza rifare niente.",
-    "zh-hans": "可以。在 <a href=\"https://app.tryiro.com\" data-cta=\"faq-web\">app.tryiro.com</a> 注册后，就能直接在浏览器中开始上课，无需安装。想要带连胜提醒和通知的完整体验时，下载 iOS App 并用同一个账号登录即可。你的连胜、XP 和进度会自动同步，无需重来。"
+    "en": "Yes. Sign up at <a href=\"https://app.tryiro.com\" data-cta=\"faq-web\">app.tryiro.com</a> and start your first lesson right away in your browser, no install needed. When you want the full experience with streak reminders and notifications, download the iOS app and log in with that same account. Your streak, XP, and progress carry over automatically, nothing to redo.",
+    "es": "Sí. Regístrate en <a href=\"https://app.tryiro.com\" data-cta=\"faq-web\">app.tryiro.com</a> y empieza tu primera lección al momento en tu navegador, sin instalar nada. Cuando quieras la experiencia completa, con recordatorios de racha y notificaciones, descarga la app de iOS e inicia sesión con la misma cuenta. Tu racha, tus XP y tu progreso se transfieren automáticamente, sin repetir nada.",
+    "fr": "Oui. Inscrivez-vous sur <a href=\"https://app.tryiro.com\" data-cta=\"faq-web\">app.tryiro.com</a> et commencez votre première leçon tout de suite dans votre navigateur, sans rien installer. Pour l’expérience complète, avec rappels de série et notifications, téléchargez l’app iOS et connectez-vous avec le même compte. Votre série, votre XP et votre progression sont repris automatiquement, rien à refaire.",
+    "de": "Ja. Registrier dich auf <a href=\"https://app.tryiro.com\" data-cta=\"faq-web\">app.tryiro.com</a> und starte sofort mit deiner ersten Lektion im Browser, ganz ohne Installation. Wenn du das volle Erlebnis mit Streak-Erinnerungen und Benachrichtigungen willst, lade die iOS-App und melde dich mit demselben Konto an. Streak, XP und Fortschritt werden automatisch übernommen, du musst nichts wiederholen.",
+    "pt-br": "Sim. Cadastre-se em <a href=\"https://app.tryiro.com\" data-cta=\"faq-web\">app.tryiro.com</a> e comece sua primeira lição na hora, no navegador, sem instalar nada. Quando quiser a experiência completa, com lembretes de ofensiva e notificações, baixe o app para iOS e entre com a mesma conta. Sua ofensiva, seu XP e seu progresso são transferidos automaticamente, sem refazer nada.",
+    "it": "Sì. Registrati su <a href=\"https://app.tryiro.com\" data-cta=\"faq-web\">app.tryiro.com</a> e inizia subito la tua prima lezione nel browser, senza installare nulla. Quando vuoi l’esperienza completa, con promemoria per la serie e notifiche, scarica l’app per iOS e accedi con lo stesso account. Serie, XP e progressi si trasferiscono in automatico, senza rifare niente.",
+    "zh-hans": "可以。在 <a href=\"https://app.tryiro.com\" data-cta=\"faq-web\">app.tryiro.com</a> 注册后，就能直接在浏览器中开始第一节课，无需安装。想要带连胜提醒和通知的完整体验时，下载 iOS App 并用同一个账号登录即可。你的连胜、XP 和进度会自动同步，无需重来。"
    },
    "q5": {
     "en": "How is this different from watching tutorials?",
@@ -2609,51 +3245,6 @@
     "it": "Percorsi della community creati da altri studenti",
     "zh-hans": "其他学员创建的社区路径"
    },
-   "imageH": {
-    "en": "Prompt it. See it.",
-    "es": "Escríbelo. Míralo.",
-    "fr": "Décrivez-le. Voyez-le.",
-    "de": "Prompten. Sehen.",
-    "pt-br": "Escreva o prompt. Veja a imagem.",
-    "it": "Scrivi il prompt. Guarda l’immagine.",
-    "zh-hans": "写下提示词，马上看到图。"
-   },
-   "imageD": {
-    "en": "Write a prompt, generate the image, then change the prompt and watch what moves.",
-    "es": "Escribe un prompt, genera la imagen y luego cambia el prompt para ver qué cambia.",
-    "fr": "Écrivez un prompt, générez l’image, puis modifiez le prompt et observez ce qui change.",
-    "de": "Schreib einen Prompt, generiere das Bild, dann ändere den Prompt und sieh, was sich bewegt.",
-    "pt-br": "Escreva um prompt, gere a imagem e depois mude o prompt para ver o que muda.",
-    "it": "Scrivi un prompt, genera l’immagine, poi cambia il prompt e guarda cosa cambia.",
-    "zh-hans": "写一段提示词，生成图像，再修改提示词，看看画面怎么变。"
-   },
-   "imageB1": {
-    "en": "Start from a blank canvas or your own photo",
-    "es": "Empieza con un lienzo en blanco o con tu propia foto",
-    "fr": "Partez d’une page blanche ou de votre propre photo",
-    "de": "Starte mit leerer Leinwand oder deinem eigenen Foto",
-    "pt-br": "Comece com uma tela em branco ou com uma foto sua",
-    "it": "Parti da una tela bianca o da una tua foto",
-    "zh-hans": "从空白画布或你自己的照片开始"
-   },
-   "imageB2": {
-    "en": "Ask Iro critiques your prompt and shows what to change",
-    "es": "Ask Iro revisa tu prompt y te muestra qué cambiar",
-    "fr": "Ask Iro commente votre prompt et montre quoi changer",
-    "de": "Ask Iro bewertet deinen Prompt und zeigt, was du ändern solltest",
-    "pt-br": "O Ask Iro avalia seu prompt e mostra o que mudar",
-    "it": "Ask Iro valuta il tuo prompt e ti mostra cosa cambiare",
-    "zh-hans": "Ask Iro 点评你的提示词，告诉你该改哪里"
-   },
-   "imageB3": {
-    "en": "Part of Iro Pro, up to 10 images a day",
-    "es": "Incluido en Iro Pro, hasta 10 imágenes al día",
-    "fr": "Inclus dans Iro Pro, jusqu’à 10 images par jour",
-    "de": "Teil von Iro Pro, bis zu 10 Bilder am Tag",
-    "pt-br": "Faz parte do Iro Pro, até 10 imagens por dia",
-    "it": "Incluso in Iro Pro, fino a 10 immagini al giorno",
-    "zh-hans": "Iro Pro 功能，每天最多 10 张图"
-   },
    "operatorT": {
     "en": "Operator",
     "es": "Operador",
@@ -2708,167 +3299,59 @@
     "it": "Ti dice esattamente cosa allenare dopo",
     "zh-hans": "明确告诉你下一步该练什么"
    },
-   "duelsT": {
-    "en": "Duels",
-    "es": "Duelos",
-    "fr": "Duels",
-    "de": "Duelle",
-    "pt-br": "Duelos",
-    "it": "Duelli",
-    "zh-hans": "对战"
+   "trainT": {
+    "en": "Train",
+    "es": "Entrena",
+    "fr": "S’entraîner",
+    "de": "Trainieren",
+    "pt-br": "Treine",
+    "it": "Allenati",
+    "zh-hans": "训练"
    },
-   "duelsH": {
-    "en": "Win timed AI duels",
-    "es": "Gana duelos de IA contrarreloj",
-    "fr": "Gagnez des duels IA chronométrés",
-    "de": "Gewinne KI-Duelle auf Zeit",
-    "pt-br": "Vença duelos de IA contra o relógio",
-    "it": "Vinci duelli di IA a tempo",
-    "zh-hans": "赢下限时 AI 对战"
+   "trainH": {
+    "en": "Train in your AI world",
+    "es": "Entrena en tu mundo de IA",
+    "fr": "Entraînez-vous dans votre monde IA",
+    "de": "Trainiere in deiner KI-Welt",
+    "pt-br": "Treine no seu mundo de IA",
+    "it": "Allenati nel tuo mondo IA",
+    "zh-hans": "在你的 AI 世界里训练"
    },
-   "duelsD": {
-    "en": "Five questions, fifteen seconds each, against an opponent matched to your rating.",
-    "es": "Cinco preguntas, quince segundos cada una, contra un rival de tu nivel.",
-    "fr": "Cinq questions, quinze secondes chacune, face à un adversaire de votre niveau.",
-    "de": "Fünf Fragen, je fünfzehn Sekunden, gegen einen Gegner auf deinem Niveau.",
-    "pt-br": "Cinco perguntas, quinze segundos cada, contra um oponente do seu nível.",
-    "it": "Cinque domande, quindici secondi ciascuna, contro un avversario del tuo livello.",
-    "zh-hans": "五道题，每题十五秒，对手与你的积分水平相当。"
+   "trainD": {
+    "en": "An illustrated world with buildings to visit. Walk Iro to the Prompt Lab, the Library or the Duel Arena and start practicing.",
+    "es": "Un mundo ilustrado con edificios que visitar. Lleva a Iro al Prompt Lab, la Biblioteca o la Arena de duelos y empieza a practicar.",
+    "fr": "Un monde illustré avec des bâtiments à visiter. Emmenez Iro au Prompt Lab, à la Bibliothèque ou à l’Arène de duels et commencez à pratiquer.",
+    "de": "Eine illustrierte Welt mit Gebäuden zum Besuchen. Lauf mit Iro zum Prompt Lab, zur Bibliothek oder zur Duell-Arena und leg mit dem Üben los.",
+    "pt-br": "Um mundo ilustrado com prédios para visitar. Leve o Iro até o Prompt Lab, a Biblioteca ou a Arena de duelos e comece a praticar.",
+    "it": "Un mondo illustrato con edifici da visitare. Porta Iro al Prompt Lab, alla Biblioteca o all’Arena dei duelli e inizia a fare pratica.",
+    "zh-hans": "一个可以四处逛的插画世界。带 Iro 走到 Prompt Lab、图书馆或对战竞技场，马上开练。"
    },
-   "duelsB1": {
-    "en": "Skill-matched opponents",
-    "es": "Rivales de tu nivel",
-    "fr": "Des adversaires à votre niveau",
-    "de": "Gegner auf deinem Niveau",
-    "pt-br": "Oponentes do seu nível",
-    "it": "Avversari del tuo livello",
-    "zh-hans": "按水平匹配对手"
+   "trainB1": {
+    "en": "Prompt Lab: write a prompt, Iro scores it",
+    "es": "Prompt Lab: escribe un prompt e Iro lo puntúa",
+    "fr": "Prompt Lab : écrivez un prompt, Iro le note",
+    "de": "Prompt Lab: Du schreibst einen Prompt, Iro bewertet ihn",
+    "pt-br": "Prompt Lab: escreva um prompt e o Iro dá a nota",
+    "it": "Prompt Lab: scrivi un prompt e Iro lo valuta",
+    "zh-hans": "Prompt Lab：写一条提示词，Iro 来打分"
    },
-   "duelsB2": {
-    "en": "+25 XP a win, weekly arena challenges",
-    "es": "+25 XP por victoria, retos semanales en la arena",
-    "fr": "+25 XP par victoire, défis d’arène chaque semaine",
-    "de": "+25 XP pro Sieg, wöchentliche Arena-Challenges",
-    "pt-br": "+25 XP por vitória, desafios semanais na arena",
-    "it": "+25 XP a vittoria, sfide settimanali nell’arena",
-    "zh-hans": "每赢一场 +25 XP，每周竞技场挑战"
+   "trainB2": {
+    "en": "Library: a vault of copy-ready prompts",
+    "es": "Biblioteca: un archivo de prompts listos para copiar",
+    "fr": "Bibliothèque : une réserve de prompts prêts à copier",
+    "de": "Bibliothek: ein Fundus an Prompts zum Kopieren",
+    "pt-br": "Biblioteca: um acervo de prompts prontos para copiar",
+    "it": "Biblioteca: un archivio di prompt pronti da copiare",
+    "zh-hans": "图书馆：一座随手可复制的提示词宝库"
    },
-   "duelsB3": {
-    "en": "A rating trend that tracks your climb",
-    "es": "Una tendencia de puntuación que sigue tu ascenso",
-    "fr": "Une courbe de score qui suit votre progression",
-    "de": "Ein Rating-Verlauf, der deinen Aufstieg zeigt",
-    "pt-br": "Uma curva de pontuação que acompanha sua subida",
-    "it": "Un andamento del punteggio che segue la tua scalata",
-    "zh-hans": "积分走势图记录你的上升之路"
-   },
-   "newsT": {
-    "en": "AI news",
-    "es": "Noticias de IA",
-    "fr": "Actu IA",
-    "de": "KI-News",
-    "pt-br": "Notícias de IA",
-    "it": "Notizie IA",
-    "zh-hans": "AI 新闻"
-   },
-   "newsH": {
-    "en": "Stay current with AI news",
-    "es": "Mantente al día con las noticias de IA",
-    "fr": "Restez à jour sur l’actu IA",
-    "de": "Bleib bei KI-News auf dem Laufenden",
-    "pt-br": "Fique por dentro das notícias de IA",
-    "it": "Resta al passo con le notizie di IA",
-    "zh-hans": "紧跟 AI 新闻"
-   },
-   "newsD": {
-    "en": "Weekly AI briefings with read-and-quiz exercises. Earn XP for keeping up.",
-    "es": "Resúmenes semanales de IA con ejercicios de lectura y test. Gana XP por estar al día.",
-    "fr": "Des résumés IA hebdomadaires avec lecture et quiz. Gagnez de l’XP en restant à jour.",
-    "de": "Wöchentliche KI-Briefings mit Lese- und Quiz-Übungen. Sammle XP fürs Dranbleiben.",
-    "pt-br": "Resumos semanais de IA com exercícios de leitura e teste. Ganhe XP por se manter atualizado.",
-    "it": "Riepiloghi settimanali sull’IA con esercizi di lettura e quiz. Guadagna XP restando al passo.",
-    "zh-hans": "每周 AI 简报，配阅读和测验练习。跟上节奏就能赚 XP。"
-   },
-   "newsB1": {
-    "en": "The week&rsquo;s AI stories, minus the hype",
-    "es": "Las noticias de IA de la semana, sin el bombo",
-    "fr": "L’actu IA de la semaine, sans le battage",
-    "de": "Die KI-Storys der Woche, ohne Hype",
-    "pt-br": "As notícias de IA da semana, sem o hype",
-    "it": "Le notizie di IA della settimana, senza hype",
-    "zh-hans": "本周 AI 大事，去掉炒作"
-   },
-   "newsB2": {
-    "en": "A 3-question quiz on every story",
-    "es": "Un test de 3 preguntas en cada noticia",
-    "fr": "Un quiz de 3 questions sur chaque sujet",
-    "de": "Ein Quiz mit 3 Fragen zu jeder Story",
-    "pt-br": "Um teste de 3 perguntas em cada notícia",
-    "it": "Un quiz di 3 domande su ogni notizia",
-    "zh-hans": "每条新闻配 3 道测验题"
-   },
-   "newsB3": {
-    "en": "+30 XP early-bird bonus",
-    "es": "+30 XP de bonus por madrugar",
-    "fr": "+30 XP de bonus lève-tôt",
-    "de": "+30 XP Frühaufsteher-Bonus",
-    "pt-br": "+30 XP de bônus para quem chega cedo",
-    "it": "+30 XP di bonus per chi arriva presto",
-    "zh-hans": "早鸟奖励 +30 XP"
-   },
-   "rankT": {
-    "en": "Rank up",
-    "es": "Sube de rango",
-    "fr": "Montez en rang",
-    "de": "Aufsteigen",
-    "pt-br": "Suba de rank",
-    "it": "Sali di grado",
-    "zh-hans": "升段"
-   },
-   "rankH": {
-    "en": "Rank up and evolve Iro",
-    "es": "Sube de rango y haz evolucionar a Iro",
-    "fr": "Montez en rang et faites évoluer Iro",
-    "de": "Steig auf und lass Iro sich entwickeln",
-    "pt-br": "Suba de rank e faça o Iro evoluir",
-    "it": "Sali di grado e fai evolvere Iro",
-    "zh-hans": "提升段位，让 Iro 进化"
-   },
-   "rankD": {
-    "en": "Hit a new rank and Iro evolves, all the way to Diamond and Iro the Archmage.",
-    "es": "Alcanza un nuevo rango e Iro evoluciona, hasta Diamante e Iro el Archimago.",
-    "fr": "Atteignez un nouveau rang et Iro évolue, jusqu’au Diamant et à Iro l’Archimage.",
-    "de": "Erreiche einen neuen Rang und Iro entwickelt sich weiter – bis zu Diamant und Iro dem Erzmagier.",
-    "pt-br": "Alcance um novo rank e o Iro evolui, até o Diamante e o Iro Arquimago.",
-    "it": "Raggiungi un nuovo grado e Iro si evolve, fino a Diamante e a Iro l’Arcimago.",
-    "zh-hans": "每升到一个新段位，Iro 就会进化，一路进化到钻石段位和大法师 Iro。"
-   },
-   "rankB1": {
-    "en": "A new form at every rank",
-    "es": "Una forma nueva en cada rango",
-    "fr": "Une nouvelle forme à chaque rang",
-    "de": "Eine neue Form auf jedem Rang",
-    "pt-br": "Uma forma nova em cada rank",
-    "it": "Una nuova forma a ogni grado",
-    "zh-hans": "每个段位都有新形态"
-   },
-   "rankB2": {
-    "en": "Evolution reveals worth chasing",
-    "es": "Evoluciones que merece la pena perseguir",
-    "fr": "Des évolutions qui valent le coup",
-    "de": "Evolutionen, für die sich der Einsatz lohnt",
-    "pt-br": "Evoluções que valem a pena buscar",
-    "it": "Evoluzioni che vale la pena inseguire",
-    "zh-hans": "值得一路追下去的进化揭晓"
-   },
-   "rankB3": {
-    "en": "Share your evolution card",
-    "es": "Comparte tu tarjeta de evolución",
-    "fr": "Partagez votre carte d’évolution",
-    "de": "Teile deine Evolutionskarte",
-    "pt-br": "Compartilhe seu card de evolução",
-    "it": "Condividi la tua card dell’evoluzione",
-    "zh-hans": "分享你的进化卡片"
+   "trainB3": {
+    "en": "Duel: beat Iro Bot to the buzzer",
+    "es": "Duelo: responde antes que Iro Bot",
+    "fr": "Duel : buzzez avant Iro Bot",
+    "de": "Duell: Sei schneller am Buzzer als Iro Bot",
+    "pt-br": "Duelo: responda antes do Iro Bot",
+    "it": "Duello: batti Iro Bot sul tempo",
+    "zh-hans": "对战：抢在 Iro Bot 之前答题"
    },
    "certT": {
     "en": "Certificates",

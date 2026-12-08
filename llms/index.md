@@ -6,7 +6,7 @@ site_url: "https://tryiro.com"
 app_store: "https://apps.apple.com/app/id6759628066"
 language: en-US
 keywords: ["AI learning app", "ChatGPT", "Claude", "Gemini", "Perplexity", "prompt engineering", "AI agents"]
-last_updated: "2026-11-06"
+last_updated: "2026-12-08"
 author: "Iro AI"
 license: "© 2026 Iro AI"
 canonical_llm_reference: "https://tryiro.com/llms-full.txt"
@@ -19,7 +19,7 @@ canonical_llm_reference: "https://tryiro.com/llms-full.txt"
 **Website:** https://tryiro.com
 **App Store:** https://apps.apple.com/app/id6759628066
 **Tagline:** Master the AI tools that matter. Train like it's a game.
-**Last updated:** 2026-11-06
+**Last updated:** 2026-12-08
 
 ## What Iro AI is
 
@@ -30,6 +30,7 @@ Iro AI is a mobile microlearning app for AI fluency. It is closer to Duolingo th
 - **34 learning paths** across Tool Mastery, Creative & Coding, Work & Career, and Core Skills
 - **522 lessons** and **3,000+ exercises** across 23 exercise types
 - **Prompt Lab** — write real prompts and receive AI-generated feedback
+- **Prompt Library** — 250 copy-ready prompts in 8 categories (writing, coding, career and more): copy one, fill in the blanks, paste it into any AI
 - **Timed duels** — Rating-matched 5-question speed rounds against simulated opponents from a curated pool
 - **Custom Paths** — type any topic or goal and Iro generates a complete learning path (5 lessons, a quiz, and a recap) in seconds
 - **Ask Iro** — the built-in AI coach: contextual guidance, explanations, and quizzes by chat or voice
@@ -37,7 +38,7 @@ Iro AI is a mobile microlearning app for AI fluency. It is closer to Duolingo th
 - **Daily challenges** and **streaks**
 - **XP and 6 ranks** — Bronze, Silver, Gold, Platinum, Diamond, Iridescent
 - **Operator Build** — a visible AI skill profile scored across prompting, tools, automation, creative AI, and work skills
-- The app is organized as **Learn** (paths and lessons), **Train** (Prompt Lab, duels, prompt practice), and **Progress** (Operator Build, stats, achievements, certificates)
+- The app is organized as **Learn** (paths and lessons), **Train** (an illustrated training grounds where you walk Iro, the purple penguin mascot and coach, to the Prompt Lab, the Prompt Library or the Duel Arena), and **Progress** (Operator Build, stats, achievements, certificates)
 
 ## Topics covered
 

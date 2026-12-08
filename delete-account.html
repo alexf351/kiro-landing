@@ -7,7 +7,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes"/>
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"/>
 <meta name="mobile-web-app-capable" content="yes"/>
-<meta name="msapplication-TileColor" content="#0A0E1A"/>
+<meta name="msapplication-TileColor" content="#0B0920"/>
 <meta name="msapplication-TileImage" content="/assets/kiro-app-icon-256.png"/>
 <meta name="format-detection" content="telephone=no"/>
 <meta name="author" content="Iro AI"/>
@@ -21,7 +21,7 @@
 <meta name="DC.language" content="en-US"/>
 <meta name="DC.rights" content="© 2026 Iro AI"/>
 <meta name="DC.source" content="https://tryiro.com"/>
-<meta content="#0A0E1A" name="theme-color"/>
+<meta content="#0B0920" name="theme-color"/>
 <meta property="og:title" content="Delete Your Iro AI Account"/>
 <meta property="og:description" content="Learn how to request deletion of your Iro AI account and data, what is deleted, what may be retained, and how subscriptions are handled."/>
 <meta property="og:image" content="https://tryiro.com/assets/og/delete-account.png"/>
@@ -57,10 +57,10 @@
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
 :root{
-  --bg:#0A0E1A;--bg1:#0F1425;--surface:#141B2D;--surface-border:#1E2740;
-  --text:#FFFFFF;--text2:#8B95B0;--text3:#8890AA;
-  --cyan:#00E5FF;--gold:#FFD700;
-  --surface-50:rgba(20,27,45,.5);--nav-bg:rgba(10,14,26,.6);--white-border:rgba(255,255,255,.04);
+  --bg:#0B0920;--bg1:#100D2C;--surface:#181444;--surface-border:#221C5C;
+  --text:#FFFFFF;--text2:#A19ACE;--text3:#A19ACE;
+  --cyan:#34E8AE;--gold:#FFD700;
+  --surface-50:rgba(24,20,68,.5);--nav-bg:rgba(11,9,32,.6);--white-border:rgba(255,255,255,.04);
 }
 html{-webkit-font-smoothing:antialiased;scroll-behavior:smooth}
 body{font-family:'Outfit',sans-serif;background:var(--bg);color:var(--text);line-height:1.7;overflow-x:hidden}
@@ -73,10 +73,10 @@ body{font-family:'Outfit',sans-serif;background:var(--bg);color:var(--text);line
 }
 .legal-nav::after{
   content:'';position:absolute;bottom:0;left:0;right:0;height:1px;
-  background:linear-gradient(90deg,transparent 15%,rgba(0,229,255,.06) 50%,transparent 85%)
+  background:linear-gradient(90deg,transparent 15%,rgba(52,232,174,.06) 50%,transparent 85%)
 }
 .legal-nav-brand{display:flex;align-items:center;gap:10px;text-decoration:none}
-.legal-nav-brand img{width:32px;height:32px;border-radius:10px;box-shadow:0 0 12px rgba(0,229,255,.08)}
+.legal-nav-brand img{width:32px;height:32px;border-radius:10px;box-shadow:0 0 12px rgba(52,232,174,.08)}
 .legal-nav-brand span{font-weight:800;font-size:18px;color:var(--text);letter-spacing:-.5px}
 .legal-nav a.back-link{
   color:var(--text3);text-decoration:none;font-size:13px;font-weight:600;
@@ -126,13 +126,13 @@ section a:hover{opacity:.7}
 .delete-btn{
   display:inline-flex;align-items:center;gap:10px;
   padding:16px 28px;border-radius:14px;
-  background:linear-gradient(180deg,var(--cyan),#00B8D4);
-  color:#06121A;font-weight:800;font-size:15px;letter-spacing:.3px;
+  background:linear-gradient(180deg,var(--cyan),#1FCB96);
+  color:#03261B;font-weight:800;font-size:15px;letter-spacing:.3px;
   text-decoration:none;
-  box-shadow:0 0 24px rgba(0,229,255,.25),0 8px 24px rgba(0,0,0,.4);
+  box-shadow:0 0 24px rgba(52,232,174,.25),0 8px 24px rgba(0,0,0,.4);
   transition:transform .2s,box-shadow .2s
 }
-.delete-btn:hover{transform:translateY(-2px);box-shadow:0 0 36px rgba(0,229,255,.4),0 12px 28px rgba(0,0,0,.5)}
+.delete-btn:hover{transform:translateY(-2px);box-shadow:0 0 36px rgba(52,232,174,.4),0 12px 28px rgba(0,0,0,.5)}
 
 .legal-footer{
   margin-top:64px;padding-top:24px;text-align:center;
@@ -147,7 +147,7 @@ section a:hover{opacity:.7}
 .ambient-gradient{
   position:fixed;top:0;left:0;right:0;bottom:0;z-index:-2;pointer-events:none;
   background:
-    radial-gradient(ellipse 80% 60% at 15% 25%,rgba(0,229,255,.06),transparent),
+    radial-gradient(ellipse 80% 60% at 15% 25%,rgba(52,232,174,.06),transparent),
     radial-gradient(ellipse 60% 70% at 85% 75%,rgba(100,50,180,.04),transparent);
   background-size:200% 200%;
   animation:ambientDrift 25s ease-in-out infinite alternate

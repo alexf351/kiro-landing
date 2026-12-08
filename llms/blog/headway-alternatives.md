@@ -41,7 +41,7 @@ The more useful fork is the second one. If you have a shelf of finished summarie
 
 ## Is there a free app like Headway?
 
-**Yes: Khan Academy is entirely free, with no paid tier.** Iro AI is free to start with every path open, paced by a Battery that gives you a lesson a day, and it runs as a free web app at app.tryiro.com with no signup. Neither is a summary app. For book summaries at no cost, Blinkist&rsquo;s free Basic plan gives you one hand-picked title a day.
+**Yes: Khan Academy is entirely free, with no paid tier.** Iro AI is free to start on iPhone with every path open, paced by a Battery that gives you a lesson a day, and it runs in any browser at app.tryiro.com, where the first lesson is free with no signup. Neither is a summary app. For book summaries at no cost, Blinkist&rsquo;s free Basic plan gives you one hand-picked title a day.
 
 ## Why people look for a Headway alternative
 
@@ -59,7 +59,7 @@ Grouped by job. The first row is a like-for-like swap; the rest are different pr
 | --- | --- | --- | --- | --- |
 | Headway _(for reference)_ | Book ideas in about 15 minutes | Book summaries in text and audio | Free trial, then Premium $12.99 to $89.99 (App Store) | iOS (rated 4.6 from 117K), Android |
 | Blinkist | The same job as Headway | 9,000+ book summaries in text and audio, about 15 minutes each | One hand-picked title a day free; Premium about $80 to $100 a year | iOS (rated 4.8 from 159K), Android, web |
-| Iro AI _(ours)_ | Using AI tools well | 34 curated paths, 522 lessons, 3,000+ exercises across 23 exercise types. Any lesson also plays as a 2&ndash;3 minute podcast (Pro) | Every path open, paced by a Battery that gives a lesson a day and recharges overnight | iOS and a free web app with no signup. Android in development. |
+| Iro AI _(ours)_ | Using AI tools well | 34 curated paths, 522 lessons, 3,000+ exercises across 23 exercise types. Any lesson also plays as a 2&ndash;3 minute podcast (Pro) | Every path open, paced by a Battery that gives a lesson a day and recharges overnight | iOS, plus a web app where the first lesson is free with no signup. Android in development. |
 | Brilliant | Maths, logic, CS foundations | Curated interactive problem sets | Not verified by us | iOS, Android, web |
 | Khan Academy | Academic foundations on no budget | Curated courses and exercises, from a non-profit | Free, with no paid tier | iOS, Android, web |
 
@@ -76,7 +76,7 @@ It is a curriculum rather than a library: 34 paths across ChatGPT, Claude, Gemin
 - **Editorially produced range.** Thousands of professionally summarised titles against a curated AI library. Iro is not limited to AI &mdash; Custom Paths (a Pro feature) generate a path on any topic you name, from a typed subject, a link, a screenshot or a PDF &mdash; but a generated path is not the same as a book condensed by an editor.
 - **Hands-free.** Audio works while you drive or cook, and graded practice needs your hands. Iro closes part of this: lesson podcasts play any lesson as a two-to-three-minute episode with two hosts, so you can take the lesson on a commute and do the practice later. They are Pro, live on iOS and the web, and Headway's catalogue of narrated summaries is still bigger. If listening is the only slot you will ever have, that is a genuine argument for staying.
 
-Iro also runs as a free web app at [app.tryiro.com](https://app.tryiro.com) with no signup, which is the quickest way to find out whether the format fits.
+Iro also runs in any browser at [app.tryiro.com](https://app.tryiro.com), where the first lesson is free with no signup, which is the quickest way to find out whether the format fits.
 
 ## How to choose
 
@@ -102,7 +102,7 @@ They do the same job, so the honest answer is that it comes down to library, int
 
 **Is there a free Headway alternative?**
 
-Khan Academy is entirely free. Iro AI is free to start on iOS with every path open, paced by a Battery that gives you a lesson a day and recharges overnight, and it runs as a free web app at app.tryiro.com with no signup. Compare what each free tier lets you actually do, since the word covers very different things in this category.
+Khan Academy is entirely free. Iro AI is free to start on iOS with every path open, paced by a Battery that gives you a lesson a day and recharges overnight, and it runs in any browser at app.tryiro.com, where the first lesson is free with no signup. Compare what each free tier lets you actually do, since the word covers very different things in this category.
 
 **Why do book summaries not seem to stick?**
 

@@ -58,7 +58,7 @@ Grouped by the job rather than by category, because the category is what people 
 | --- | --- | --- | --- | --- |
 | Blinkist _(for reference)_ | Book ideas in 15 minutes | 9,000+ book summaries in text and audio | One hand-picked title a day free; Premium about $80 to $100 a year | iOS (rated 4.8 from 159K), Android, web |
 | Headway | The same job as Blinkist | Book summaries in text and audio | Free trial, then Premium $12.99 to $89.99 (App Store) | iOS (rated 4.6 from 117K), Android |
-| Iro AI _(ours)_ | Using AI tools well | 34 curated paths, 522 lessons, 3,000+ exercises across 23 exercise types. Any lesson also plays as a 2&ndash;3 minute podcast (Pro) | Every path open, paced by a Battery that gives a lesson a day and recharges overnight | iOS and a free web app with no signup. Android in development. |
+| Iro AI _(ours)_ | Using AI tools well | 34 curated paths, 522 lessons, 3,000+ exercises across 23 exercise types. Any lesson also plays as a 2&ndash;3 minute podcast (Pro) | Every path open, paced by a Battery that gives a lesson a day and recharges overnight | iOS, plus a web app where the first lesson is free with no signup. Android in development. |
 | Brilliant | Maths, logic, CS foundations | Curated interactive problem sets | Not verified by us | iOS, Android, web |
 | Khan Academy | Academic foundations | Curated courses and exercises, from a non-profit | Free, with no paid tier | iOS, Android, web |
 
@@ -92,7 +92,7 @@ Two things, said plainly.
 - **Editorially produced range.** Blinkist's library is thousands of books summarised by people. Iro's _curated_ library is AI-focused, though Custom Paths (a Pro feature) generate a path on any topic you name, from a typed subject, a link, a screenshot or a PDF, so breadth is available &mdash; it is generated rather than editorially written. If you specifically want professionally condensed books, that is a real difference.
 - **Passive consumption.** Summaries work while you are driving or washing up, and practice does not. This gap is narrower than it was: Iro's lesson podcasts play any lesson as a two-to-three-minute episode with two hosts talking it through, so a hands-busy slot is no longer dead time. They are a Pro feature, live on iOS and the web, and a summary library is still the larger audio catalogue. If audio is the _only_ way you will ever learn, that remains a fair reason to stay.
 
-Iro runs as a free web app at [app.tryiro.com](https://app.tryiro.com) with no signup, so you can see whether the exercise format suits you before installing anything.
+Iro runs in any browser at [app.tryiro.com](https://app.tryiro.com), where the first lesson is free with no signup, so you can see whether the exercise format suits you before installing anything.
 
 ## How to choose
 
@@ -118,7 +118,7 @@ Partly. Blinkist's free Basic plan gives you one hand-picked title a day. Premiu
 
 **Is there a free alternative to Blinkist?**
 
-Khan Academy is entirely free and covers academic foundations. Iro AI is free to start on iOS with every learning path open, paced by a Battery that gives you a lesson a day and recharges overnight, and it also runs as a free web app at app.tryiro.com with no signup. Free tiers in this category differ a lot, so check what each one actually lets you do rather than whether one exists.
+Khan Academy is entirely free and covers academic foundations. Iro AI is free to start on iOS with every learning path open, paced by a Battery that gives you a lesson a day and recharges overnight, and it also runs in any browser at app.tryiro.com, where the first lesson is free with no signup. Free tiers in this category differ a lot, so check what each one actually lets you do rather than whether one exists.
 
 **Do book summary apps actually work?**
 

@@ -97,7 +97,7 @@ Iro AI is our app, so weigh this accordingly. It teaches one thing: using AI too
 - **Scale:** **34 learning paths, 522 lessons and 3,000+ exercises across 23 exercise types**.
 - **Free:** every path is open, and a battery gives you a full lesson every day.
 - **Pro:** one price, **$9.99 a month or $49.99 a year**, with a 7-day free trial on the annual plan, billed by Apple and cancellable in Settings.
-- **Platforms:** iPhone and the web, with no Android app yet. Rated 4.6 stars from 92 reviews.
+- **Platforms:** iPhone and the web, with no Android app yet. Rated 4.8 on the US App Store, with 100+ ratings worldwide.
 
 If you mostly listened to BeFreed, Iro's lessons also play as two to three minute podcasts on Pro, though its library is about AI rather than every subject.
 

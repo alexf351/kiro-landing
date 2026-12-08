@@ -56,7 +56,7 @@ For the general-knowledge fork. Every cell here is either published by the compa
 | App | Best for | What you get | Free tier | Platforms |
 | --- | --- | --- | --- | --- |
 | Kinnu | General knowledge | Curated pathways across subjects like history, science and philosophy | Not verified by us | iOS confirmed. Check the store for your platform. |
-| Iro AI _(ours)_ | Using AI tools well | 34 curated paths, 522 lessons, 3,000+ exercises across 23 exercise types | Every path open, paced by a Battery that gives a lesson a day and recharges overnight | iOS and a free web app with no signup. Android in development. |
+| Iro AI _(ours)_ | Using AI tools well | 34 curated paths, 522 lessons, 3,000+ exercises across 23 exercise types | Every path open, paced by a Battery that gives a lesson a day and recharges overnight | iOS, plus a web app where the first lesson is free with no signup. Android in development. |
 | Brilliant | Maths, logic, CS foundations | Curated interactive problem sets | Not verified by us | iOS, Android, web |
 | Khan Academy | Academic foundations | Curated courses and exercises, from a non-profit | Free, with no paid tier | iOS, Android, web |
 
@@ -75,7 +75,7 @@ The difference you will feel immediately is what a lesson asks of you. A knowled
 - **A curated library, not a general one.** Iro's 34 curated paths are all about using AI. If you enjoyed Kinnu for moving from the Roman Republic to quantum mechanics in the same week, Custom Paths (a Pro feature) generate a path on any topic you name, from a typed subject, a link, a screenshot or a PDF &mdash; so you can, it is just generated rather than editorially curated.
 - **No credential.** Iro issues certificates for completed paths. It is not aligned to a professional exam and does not pretend to be. If you need something a regulator recognises, this is not it.
 
-Iro runs as a free web app at [app.tryiro.com](https://app.tryiro.com) with no signup, so the fastest way to find out whether the format suits you is to open a lesson rather than read about one.
+Iro runs in any browser at [app.tryiro.com](https://app.tryiro.com), where the first lesson is free with no signup, so the fastest way to find out whether the format suits you is to open a lesson rather than read about one.
 
 ## How to choose
 
@@ -107,7 +107,7 @@ Scope and session type. Kinnu's general-knowledge app spans many subjects as a c
 
 **Is there a free alternative to Kinnu?**
 
-Khan Academy is free with no paid tier and covers academic foundations properly. Iro AI is free to start with every learning path open, paced by a Battery that gives you a lesson a day and recharges overnight, and it also runs as a free web app at app.tryiro.com that needs no signup. Free means very different things across this category, so compare what each tier lets you do rather than whether it exists.
+Khan Academy is free with no paid tier and covers academic foundations properly. Iro AI is free to start on iPhone with every learning path open, paced by a Battery that gives you a lesson a day and recharges overnight, and it also runs in any browser at app.tryiro.com, where the first lesson is free with no signup. Free means very different things across this category, so compare what each tier lets you do rather than whether it exists.
 
 ## Read next
 

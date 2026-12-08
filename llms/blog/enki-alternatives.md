@@ -69,7 +69,7 @@ Iro AI is our app, so weigh this accordingly. If you came to Enki to learn AI ra
 
 - **Depth on AI.** **34 learning paths, 522 lessons and 3,000+ exercises across 23 exercise types**, all on AI tools.
 - **Price.** Free to start, with a full lesson every day. Pro is one price: **$9.99 a month or $49.99 a year**, with a 7-day free trial on the annual plan, billed by Apple.
-- **Same habit loop.** Five-minute lessons, streaks, ranks and timed duels. It runs on iPhone and the web and is rated 4.6 stars from 92 reviews.
+- **Same habit loop.** Five-minute lessons, streaks, ranks and timed duels. It runs on iPhone and the web and is rated 4.8 on the US App Store, with 100+ ratings worldwide.
 
 Iro does not teach programming. If code is your goal, pick one of the coding apps below. Head-to-head: [Iro AI vs Enki](/blog/iro-ai-vs-enki).
 

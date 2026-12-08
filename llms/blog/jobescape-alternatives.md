@@ -125,7 +125,7 @@ Yes. Iro AI is free to start, with Pro at $9.99 a month or $49.99 a year. OpenAI
 
 **Is there a free alternative to Jobescape?**
 
-Yes. OpenAI Academy and Elements of AI are free courses, and Iro AI is free to start with every path open and a battery that gives you a full lesson a day. Cosmo's courses are also free with an energy limit.
+Yes. OpenAI Academy and Elements of AI are free courses, and Iro AI is free to start on iPhone with every path open and a battery that gives you a full lesson a day. Cosmo's courses are also free with an energy limit.
 
 **What does Jobescape do better than its alternatives?**
 

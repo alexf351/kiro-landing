@@ -72,7 +72,7 @@ What we could verify, and an honest blank where we could not.
 | App | Best for | What you get | Free tier | Platforms |
 | --- | --- | --- | --- | --- |
 | Nibble | Bite-size general knowledge | About 10-minute lessons and quizzes across maths, science, art and history | Free trial, then paid: $19.99 a month, annual plans $12.99 to $89.99 (App Store) | iOS (App Store rating 4.3 from about 47K) |
-| Iro AI _(ours)_ | Using AI tools well | 34 curated paths, 522 lessons, 3,000+ exercises across 23 exercise types | Every path open, paced by a Battery that gives a lesson a day and recharges overnight | iOS and a free web app with no signup. Android in development. |
+| Iro AI _(ours)_ | Using AI tools well | 34 curated paths, 522 lessons, 3,000+ exercises across 23 exercise types | Every path open, paced by a Battery that gives a lesson a day and recharges overnight | iOS, plus a web app where the first lesson is free with no signup. Android in development. |
 | Brilliant | Maths, logic, CS foundations | Curated interactive problem sets | Not verified by us | iOS, Android, web |
 | Khan Academy | Academic foundations | Curated courses and exercises, from a non-profit | Free, with no paid tier | iOS, Android, web |
 
@@ -91,7 +91,7 @@ And the sessions are doing-shaped. The Prompt Lab has you write an actual prompt
 Streaks, XP and 16 ranks do the same habit work as any app in this category. The Battery paces new lessons at one a day and recharges overnight, so a missed day costs a day rather than a number.
 
 - **You want a curated catalogue written by people.** Iro is not limited to AI &mdash; Custom Paths (a Pro feature) generate a path on any topic you name, from a typed subject, a link, a screenshot or a PDF &mdash; but generated breadth is not the same as a general app's editorially written library, and grazing for pleasure is a legitimate reason to prefer one.
-- **You are on Android.** Iro is iOS plus a free web app that needs no signup; Android is in development with a waitlist on the home page.
+- **You are on Android.** Iro is iOS plus a web app where the first lesson is free with no signup; Android is in development with a waitlist on the home page.
 
 Open [app.tryiro.com](https://app.tryiro.com) and do one lesson. Two minutes tells you more about whether the format works for you than any comparison page, including this one.
 
@@ -107,7 +107,7 @@ We could not confirm Nibble's current free tier or pricing from the company's ow
 
 **Is there a free app like Nibble?**
 
-Yes. Khan Academy is entirely free, with no paid tier. Iro AI is free to start with every one of its 34 paths open, paced by a Battery that gives you a lesson a day, and it runs as a free web app at app.tryiro.com with no signup. Pick the subject first, then the app.
+Yes. Khan Academy is entirely free, with no paid tier. Iro AI is free to start on iPhone with every one of its 34 paths open, paced by a Battery that gives you a lesson a day, and it runs in any browser at app.tryiro.com, where the first lesson is free with no signup. Pick the subject first, then the app.
 
 **Does five minutes a day actually work?**
 
@@ -119,7 +119,7 @@ Because the streak measures attendance, not learning. If the fastest way to keep
 
 **How is Iro AI different from a general microlearning app?**
 
-Scope and session shape. Iro's curated library covers using AI tools in depth: 34 paths and 3,000+ exercises across 23 exercise types, with Custom Paths (a Pro feature) generate a path on any topic you name, from a typed subject, a link, a screenshot or a PDF for anything else. And the sessions ask you to do things rather than read them, with a Prompt Lab that grades prompts you write on clarity, specificity, constraints and context, plus head-to-head duels matched by rating. It runs on iOS and as a free web app at app.tryiro.com with no signup.
+Scope and session shape. Iro's curated library covers using AI tools in depth: 34 paths and 3,000+ exercises across 23 exercise types, with Custom Paths (a Pro feature) generate a path on any topic you name, from a typed subject, a link, a screenshot or a PDF for anything else. And the sessions ask you to do things rather than read them, with a Prompt Lab that grades prompts you write on clarity, specificity, constraints and context, plus head-to-head duels matched by rating. It runs on iOS and in any browser at app.tryiro.com, where the first lesson is free with no signup.
 
 ## Read next
 
