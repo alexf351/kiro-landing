@@ -172,6 +172,10 @@ the app's own pace and stride numbers (`lib/trainingGrounds` `TRAIN_WALK`).
   mirrors later class changes (a scroll reveal). Style the mascot by class, not by `img.` selectors,
   and give `svg.iro-live` whatever the `img` got from an element selector. Measured: every swap on
   the homepage lands on the identical box.
+- **Scroll reveals need one line of care.** Once the rig replaces a picture, the picture is hidden,
+  and a hidden element never intersects. A page that fades elements in with an IntersectionObserver
+  must watch the rig in the picture's place when `iro:live` fires (see "reveal on scroll" in
+  `index.html`). Without that, a mascot that is swapped before it scrolls into view stays invisible.
 - **One actor at a time.** Only the figure nearest the middle of the screen runs; the rest hold
   still. Nothing runs off screen or in a hidden tab, and the loop stops when nothing is moving.
 - **No CSS bob on a live rig.** The old bob and float animations apply only to `.iro-static`.

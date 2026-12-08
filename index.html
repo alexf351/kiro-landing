@@ -3082,10 +3082,18 @@ var RANK_TIERS = {
   if ('IntersectionObserver' in window) {
     var io = new IntersectionObserver(function (entries) {
       entries.forEach(function (e) {
-        if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+        if (e.isIntersecting) { (e.target._revealFor || e.target).classList.add('in'); io.unobserve(e.target); }
       });
     }, { threshold: 0.12, rootMargin: '0px 0px -8% 0px' });
     reveals.forEach(function (el) { io.observe(el); });
+    /* A mascot picture can be swapped for the live rig before it has scrolled into view. The picture
+       is hidden from then on and a hidden element never intersects, so watch the rig in its place
+       (the rig copies the picture's classes, so `in` on the picture reveals it). */
+    document.addEventListener('iro:live', function (e) {
+      var pic = e.target, rig = e.detail && e.detail.el;
+      if (!rig || !pic.classList || !pic.classList.contains('reveal') || pic.classList.contains('in')) return;
+      io.unobserve(pic); rig._revealFor = pic; io.observe(rig);
+    });
   } else {
     reveals.forEach(function (el) { el.classList.add('in'); });
   }
