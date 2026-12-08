@@ -1240,8 +1240,13 @@ nav.scrolled{background:rgba(11,9,32,.84)}
   transform:translate3d(var(--dx,0px),var(--dy,0px),0) rotate(3.5deg);transform-origin:50% 100%}
 .hero-iro{position:absolute;z-index:3;left:clamp(-10px,2vw,40px);bottom:26px;width:clamp(210px,20vw,290px);height:auto;
   transform:translate3d(var(--ix,0px),var(--iy,0px),0);
-  filter:drop-shadow(0 18px 22px rgba(20,8,60,.5));animation:iro-bob 5s ease-in-out infinite}
+  filter:drop-shadow(0 18px 22px rgba(20,8,60,.5))}
+/* Iro is the app's own rig once /assets/iro/motion/iro-motion.js has swapped it in (.iro-live):
+   he waves, breathes and blinks by himself. The CSS bob is only for the still picture when the
+   rig is not coming (Save-Data, or its pack failed to load). */
+.hero-iro.iro-static{animation:iro-bob 5s ease-in-out infinite}
 @keyframes iro-bob{0%,100%{translate:0 0}50%{translate:0 -9px}}
+svg.iro-live{overflow:visible}
 .hero-ground{position:absolute;z-index:1;left:clamp(-30px,0vw,20px);bottom:8px;width:clamp(260px,25vw,350px);aspect-ratio:4/1;border-radius:50%;
   background:radial-gradient(ellipse,rgba(255,208,110,.6),rgba(255,190,90,.2) 45%,transparent 70%);animation:w-breathe2 5s ease-in-out infinite}
 @keyframes w-breathe2{0%,100%{opacity:.6}50%{opacity:1}}
@@ -1380,7 +1385,10 @@ nav.scrolled{background:rgba(11,9,32,.84)}
 .acad-lights{animation:w-breathe2 4s ease-in-out infinite}
 .acad-iro{position:absolute;z-index:2;left:var(--ix,50%);top:var(--iy,70%);width:17%;height:auto;transform:translate(-50%,-100%);
   filter:drop-shadow(0 6px 6px rgba(30,20,60,.4));transition:left 1s cubic-bezier(.5,0,.2,1),top 1s cubic-bezier(.5,0,.2,1)}
+/* The still picture slides and wobbles (Save-Data, or no rig). The rig walks for real: its steps
+   come from the distance covered, so the script moves it and these two are switched off. */
 .acad-iro.walking{animation:iro-walk .34s ease-in-out infinite}
+.acad-iro.iro-live{transition:none;animation:none}
 @keyframes iro-walk{0%,100%{translate:0 0;rotate:-3deg}50%{translate:0 -4px;rotate:3deg}}
 .pin{position:absolute;z-index:3;left:var(--x);top:var(--y);transform:translate(-50%,-100%);display:inline-flex;align-items:center;gap:7px;
   padding:7px 13px 7px 8px;border:0;border-radius:999px;cursor:pointer;white-space:nowrap;
@@ -1719,7 +1727,7 @@ main>section .sec-head::before{content:'';display:block;width:11px;height:55px;m
       <div class="hud hud-streak" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.2 2c.6 3.4 4.8 5.2 4.8 10.200a5 5 0 0 1-10 0c0-1.9.8-3.2 1.7-4.1.3 1.6 1.1 2.4 2 2.400C10.5 7.8 10.6 4.6 12.2 2z"/></svg><span><b>45</b>días de racha</span></div>
       <div class="hud hud-rank" aria-hidden="true"><img src="assets/ranks/gold.webp" alt="" width="44" height="44" decoding="async"/><span><small>Subes de rango</small><b>Oro</b></span></div>
       </div>
-      <img class="hero-iro" src="assets/iro/bronze-wave.webp" alt="Iro, el pingüino morado que te entrena, saludando" width="512" height="512" decoding="async"/>
+      <img class="hero-iro" src="assets/iro/bronze-wave.webp" alt="Iro, el pingüino morado que te entrena, saludando" width="512" height="512" decoding="async" data-iro="hero" data-iro-enter="wave" data-iro-look="look" data-iro-react="cheer" data-iro-react-on="header.hero .hero-ctas a"/>
     </div>
   </div>
 </header>
@@ -1853,7 +1861,7 @@ main>section .sec-head::before{content:'';display:block;width:11px;height:55px;m
           <img class="acad-fx" data-src="assets/world/torch-west.webp" alt="" width="84" height="134" style="left:58.04%;top:46.18%;width:6.25%;height:5.56%"/>
           <img class="acad-fx" data-src="assets/world/torch-east.webp" alt="" width="90" height="128" style="left:76.04%;top:51.66%;width:6.7%;height:5.32%"/>
           <img class="acad-fx acad-lights" data-src="assets/world/library-lights.webp" alt="" width="460" height="420" style="left:2.98%;top:39.87%;width:34.22%;height:17.44%"/>
-          <img class="acad-iro" id="acadIro" src="assets/iro/bronze-rest.webp" alt="" width="480" height="480" loading="lazy" decoding="async"/>
+          <img class="acad-iro" id="acadIro" src="assets/iro/bronze-rest.webp" alt="" width="480" height="480" loading="lazy" decoding="async" data-iro="academy"/>
           <button class="pin on" type="button" data-place="lab" aria-controls="place-lab" style="--x:50%;--y:13.5%;--pc:#7C4DDB"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 1.8 3h10.400a2 2 0 0 0 1.8-3l-5-9V3"/></svg>Prompt Lab</button>
           <button class="pin" type="button" data-place="library" aria-controls="place-library" style="--x:19%;--y:37%;--pc:#E08A1E"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2zM8 7h7"/></svg>Biblioteca</button>
           <button class="pin" type="button" data-place="arena" aria-controls="place-arena" style="--x:79%;--y:42%;--pc:#E5484D"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4l9 9M19 4l-9 9M4 20l4-4M20 20l-4-4M7 13l4 4M17 13l-4 4"/></svg>Arena de duelos</button>
@@ -2261,6 +2269,23 @@ document.querySelectorAll('.askai-chip').forEach(function(a){
   var reduce = window.matchMedia('(prefers-reduced-motion:reduce)').matches;
   var saver = navigator.connection && navigator.connection.saveData;
 
+  /* ---- Iro, alive ----
+     Every <img data-iro> is a still of the app's own Iro rig. After the page has loaded, the
+     player swaps each one for the rig itself (same box, so nothing moves) and plays animation
+     baked from the app's acting code: see blog-engine/IRO-MOTION.md. The stills stay for
+     reduced motion and Save-Data, and the script is not even fetched for them. */
+  if (!reduce && !saver) {
+    var iroBoot = function () {
+      var s = document.createElement('script');
+      s.src = '/assets/iro/motion/iro-motion.js'; s.async = true;
+      document.head.appendChild(s);
+    };
+    var iroSoon = function () { if (window.requestIdleCallback) requestIdleCallback(iroBoot, { timeout: 1500 }); else setTimeout(iroBoot, 200); };
+    if (document.readyState === 'complete') iroSoon(); else window.addEventListener('load', iroSoon);
+  } else if (!reduce) {
+    [].forEach.call(document.querySelectorAll('img[data-iro]'), function (im) { im.classList.add('iro-static'); });
+  }
+
   /* ---- hero: drifting sparkles, built once ---- */
   var motes = document.getElementById('worldMotes');
   if (motes && !reduce) {
@@ -2310,6 +2335,7 @@ document.querySelectorAll('.askai-chip').forEach(function(a){
       for (var k = 0; k < huds.length; k++) { huds[k].style.setProperty('--hx', (cx * (20 + k * 5)).toFixed(2) + 'px'); huds[k].style.setProperty('--hy', (cy * 12).toFixed(2) + 'px'); }
       raf = Math.abs(tx - cx) + Math.abs(ty - cy) > .002 ? requestAnimationFrame(tick) : null;
     };
+    vis.addEventListener('iro:live', function (e) { if (e.target === iro) iro = e.detail.el; });
     hero.addEventListener('pointermove', function (e) {
       if (e.pointerType === 'touch') return;
       tx = (e.clientX / window.innerWidth - .5) * 2; ty = (e.clientY / window.innerHeight - .5) * 2;
@@ -2320,20 +2346,76 @@ document.querySelectorAll('.askai-chip').forEach(function(a){
   /* ---- academy: pick a building, Iro walks there ---- */
   var acad = document.getElementById('acad');
   if (!acad) return;
-  var SPOT = { lab: ['50%', '40%'], library: ['29%', '55%'], arena: ['67%', '61%'] };
+  var SPOT = { lab: [50, 40], library: [29, 55], arena: [67, 61] };   /* where he stands, % of the map */
   var iroEl = document.getElementById('acadIro'), walkT = null;
   var controls = acad.querySelectorAll('[data-place]:not(.place)');
   acad.classList.add('is-live');
+
+  /* The rig, once it is live, walks like the app's Training Grounds Iro: the stride's phase comes
+     from the distance covered (so the feet never slide), the pace and the stride length are the
+     app's own numbers (lib/trainingGrounds TRAIN_WALK), he leans and looks where he is going,
+     hops on arrival and keeps looking at the building. Until then (and for Save-Data) the still
+     picture slides with the CSS transition. */
+  var WALK = { speed: .78, minMs: 380, maxMs: 1050, strideBox: 1.3, rampBox: .35, box: .17, aspect: 2408 / 1344 };
+  var fig = null, at = SPOT.lab.slice(), walkRaf = null, faceW = 0, faceTo = 0, face = { side: 0, up: 0 }, faceRaf = null;
+  var place = function (x, y) { iroEl.style.setProperty('--ix', x + '%'); iroEl.style.setProperty('--iy', y + '%'); };
+  var smooth = function (x) { return x <= 0 ? 0 : x >= 1 ? 1 : x * x * (3 - 2 * x); };
+  var facing = function (id) {   /* where the building's sign is from his spot */
+    var pin = acad.querySelector('.pin[data-place="' + id + '"]'), s = SPOT[id];
+    if (!pin) return { side: 0, up: 1 };
+    var px = parseFloat(pin.style.getPropertyValue('--x')), py = parseFloat(pin.style.getPropertyValue('--y'));
+    return { side: Math.max(-1, Math.min(1, (px - s[0]) / 12)), up: Math.max(-1, Math.min(1, (s[1] - py) / 12)) };
+  };
+  var faceStep = function () {
+    faceW += (faceTo - faceW) * .16;
+    if (Math.abs(faceTo - faceW) < .004) faceW = faceTo;
+    fig.layer('look.side', faceW * face.side).layer('look.up', faceW * face.up).layer('look.smile', faceW);
+    faceRaf = faceW === faceTo ? null : requestAnimationFrame(faceStep);
+  };
+  var setFace = function (w) { faceTo = w; if (faceRaf == null) faceRaf = requestAnimationFrame(faceStep); };
+  var walkTo = function (id) {
+    var to = SPOT[id], from = at.slice();
+    var dx = (to[0] - from[0]) / 100, dy = (to[1] - from[1]) / 100 * WALK.aspect, L = Math.sqrt(dx * dx + dy * dy);
+    cancelAnimationFrame(walkRaf);
+    if (L < 1e-4) { face = facing(id); setFace(1); return; }
+    var ms = Math.max(WALK.minMs, Math.min(WALK.maxMs, L / WALK.speed * 1000));
+    var stride = WALK.strideBox * WALK.box, ramp = Math.max(1e-4, Math.min(WALK.rampBox * WALK.box, L / 3));
+    var ux = dx / L, uy = dy / L, t0 = null;
+    setFace(0); fig.claim();
+    var step = function (now) {
+      if (t0 == null) t0 = now;
+      var k = Math.min(1, (now - t0) / ms), d = L * smooth(k), edge = Math.min(d, L - d);
+      var w = smooth(edge / ramp);
+      at = [from[0] + (to[0] - from[0]) * d / L, from[1] + (to[1] - from[1]) * d / L];
+      place(at[0], at[1]);
+      fig.layer('walk', w, (d / stride) % 1).layer('walk.right', w * ux)
+        .layer('walk.down', w * Math.max(0, uy)).layer('walk.up', w * Math.max(0, -uy));
+      if (k < 1) { walkRaf = requestAnimationFrame(step); return; }
+      at = to.slice(); place(at[0], at[1]);
+      fig.layer('walk', 0).layer('walk.right', 0).layer('walk.down', 0).layer('walk.up', 0);
+      face = facing(id);
+      fig.fire(face.side >= 0 ? 'arrive.right' : 'arrive.left');
+      setFace(1);
+    };
+    walkRaf = requestAnimationFrame(step);
+  };
+  if (iroEl) iroEl.addEventListener('iro:live', function (e) {
+    fig = e.detail; iroEl = fig.el;
+    var on = acad.querySelector('.acad-tab.on, .pin.on');
+    face = facing(on ? on.dataset.place : 'lab'); setFace(1);
+  });
+
   function go(id, walk) {
     [].forEach.call(acad.querySelectorAll('.place'), function (p) { p.classList.toggle('on', p.dataset.place === id); });
     [].forEach.call(controls, function (b) {
       var on = b.dataset.place === id;
       b.classList.toggle('on', on); b.setAttribute('aria-pressed', on ? 'true' : 'false');
     });
-    if (iroEl && SPOT[id]) {
-      iroEl.style.setProperty('--ix', SPOT[id][0]); iroEl.style.setProperty('--iy', SPOT[id][1]);
-      if (walk && !reduce) { iroEl.classList.add('walking'); clearTimeout(walkT); walkT = setTimeout(function () { iroEl.classList.remove('walking'); }, 1000); }
-    }
+    if (!iroEl || !SPOT[id]) return;
+    if (fig && walk && !reduce) { walkTo(id); return; }
+    at = SPOT[id].slice(); place(at[0], at[1]);
+    if (fig) { face = facing(id); setFace(1); }
+    else if (walk && !reduce) { iroEl.classList.add('walking'); clearTimeout(walkT); walkT = setTimeout(function () { iroEl.classList.remove('walking'); }, 1000); }
   }
   [].forEach.call(controls, function (b) {
     b.addEventListener('click', function () {

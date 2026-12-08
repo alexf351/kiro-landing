@@ -1,0 +1,22 @@
+{
+  "packs": {
+    "hero": {
+      "rank": "bronze",
+      "clips": {
+        "idle": { "type": "idle" },
+        "wave": { "type": "action", "action": "wave", "path": [[1000, 1440], [840, 1440], [840, 2600]] },
+        "cheer": { "type": "action", "action": "cheer" },
+        "look": { "type": "facing" }
+      }
+    },
+    "academy": {
+      "rank": "bronze",
+      "clips": {
+        "idle": { "type": "idle" },
+        "walk": { "type": "walk" },
+        "arrive": { "type": "arrive" },
+        "look": { "type": "facing" }
+      }
+    }
+  }
+}
