@@ -13,6 +13,8 @@
 //   node blog-engine/export-iro-motion.mjs <Kiro-App checkout> --check    build in memory, print sizes
 //   node blog-engine/export-iro-motion.mjs <Kiro-App checkout> --list     every performance in the app
 //   node blog-engine/export-iro-motion.mjs <Kiro-App checkout> --only hero,academy
+//   node blog-engine/export-iro-motion.mjs <Kiro-App checkout> --config FILE --out DIR
+//                                    another pack list, written somewhere else (to try a performance out)
 //   node blog-engine/export-iro-motion.mjs <Kiro-App checkout> --frames DIR
 //                                    also dump reference frames (the app's own renderer) for
 //                                    blog-engine/tools/check-iro-motion.mjs
@@ -28,12 +30,12 @@ import { fileURLToPath } from 'node:url';
 
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 const SITE = path.resolve(HERE, '..');
-const OUT = path.join(SITE, 'assets/iro/motion');
 const args = process.argv.slice(2);
 const flag = (n) => args.includes(n);
 const opt = (n) => (flag(n) ? args[args.indexOf(n) + 1] : null);
-const appArg = args.find((a, i) => !a.startsWith('--') && !['--only', '--frames'].includes(args[i - 1]));
-if (!appArg) { console.error('usage: node blog-engine/export-iro-motion.mjs <Kiro-App checkout> [--check] [--list] [--only a,b] [--frames DIR]'); process.exit(2); }
+const OUT = opt('--out') ? path.resolve(opt('--out')) : path.join(SITE, 'assets/iro/motion');
+const appArg = args.find((a, i) => !a.startsWith('--') && !['--only', '--frames', '--config', '--out'].includes(args[i - 1]));
+if (!appArg) { console.error('usage: node blog-engine/export-iro-motion.mjs <Kiro-App checkout> [--check] [--list] [--only a,b] [--config FILE] [--out DIR] [--frames DIR]'); process.exit(2); }
 const APP = path.resolve(appArg);
 if (!fs.existsSync(path.join(APP, 'scripts/render-iro-v2.js'))) { console.error(`${APP} is not a Kiro-App checkout (scripts/render-iro-v2.js is missing)`); process.exit(2); }
 
@@ -108,8 +110,12 @@ function gradients(pal, extra) {
   for (const g of [...RIG.IRO_LIT_GRADIENTS, ...extra]) out[g.id] = gradBody(pal, g);
   return out;
 }
-/** `ranks`: one tier, or several (the rank ascension crossfades their layers). */
-function composeRig(ranks, tall) {
+/** `ranks`: one tier, or all six. With six, the layers that change with the rank are drawn once
+ *  per rank (the app's own list of them, IRO_RANK_RUNS) and the body once: one mascot, six sets
+ *  of headgear and chest core, as in the app's rank ascension. `show` is the rank seen at rest. */
+const RUN_OF = new Map();
+for (const run of RANKS.IRO_RANK_RUNS) for (const id of run.layers) RUN_OF.set(id, run);
+function composeRig(ranks, tall, show = 0) {
   const eyeArt = EYES.iroEyeLayers(null);
   const looks = ranks.map((rank, i) => {
     const look = RANKS.resolveIroRank(rank, { decor: true });
@@ -133,7 +139,10 @@ function composeRig(ranks, tall) {
       const vs = looks.map((L) => layerSvg(id, L));
       if (vs.every((v) => !v)) return '';
       const same = vs.every((v, i) => flat(v, looks[i]) === flat(vs[0], looks[0]));
-      const body = same ? vs[0] : vs.map((v, i) => (v ? `<g data-r="${i}"${i ? ' opacity="0"' : ''}>${v}</g>` : '')).join('');
+      const run = RUN_OF.get(id);
+      if (!same && !run) throw new Error(`layer ${id} changes with the rank but is in no IRO_RANK_RUNS run`);
+      const body = looks.length === 1 || !run ? vs[0]
+        : vs.map((v, i) => (v ? `<g data-r="${i}" data-ro="${run.origin.join(' ')}" data-ra="${run.amp}"${i === show ? '' : ' opacity="0"'}>${v}</g>` : '')).join('');
       if (!OPS.includes(id) && POSE.IRO_REST_OPACITY[id] == null) return body;
       const rest = POSE.IRO_REST_OPACITY[id] ?? 1;
       return `<g data-o="${id}"${rest < 1 ? ` opacity="${rest}"` : ''}>${body}</g>`;
@@ -149,7 +158,7 @@ function composeRig(ranks, tall) {
   const vb = shareViewBox(tall);
   const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="${vb.join(' ')}" overflow="visible"><defs>${defs}</defs><g data-fx="back"></g><g data-stage="">${tree}</g><g data-fx="front"></g></svg>`;
   return {
-    svg, ranks, groups: GROUPS, pivots: GROUPS.map((g) => RIG.IRO_PIVOTS[g] || [0, 0]), ops: OPS,
+    svg, ranks, show, groups: GROUPS, pivots: GROUPS.map((g) => RIG.IRO_PIVOTS[g] || [0, 0]), ops: OPS,
     opRest: OPS.map((k) => REST.op[k] ?? POSE.IRO_REST_OPACITY[k] ?? RIG.IRO_REST_GROUP_OPACITY[k] ?? 1),
     stagePivot: CORE.LAB_STAGE_PIVOT, idleMs: IDLE_MS,
   };
@@ -205,13 +214,15 @@ function sampleClip(name, spec, packRanks) {
     const room = def.room || null;
     if (def.kind === 'held') {
       // an opening, then a hold that repeats until the host releases it, then an exit
-      // def.ms is the opening plus the first pass of the hold (the app's own takeOf)
+      // def.ms is the opening plus the first pass of the hold (the app's own takeOf). The hold
+      // repeats on its own period while the idle keeps its own underneath, so it is exported as
+      // what it ADDS to the idle: the player loops that over the running idle with no seam.
       const openMs = def.ms - def.holdMs;
-      const open = every(openMs), hold = every(def.holdMs), exit = every(def.exitMs);
+      const open = every(openMs), hold = every(def.holdMs);
+      const idleAt = (t) => ({ f: POSE.iroFrame(t % IDLE_MS, 1, 0, 0, 0, 0, 0, 0) });
       return [
         { name, kind: 'shot', ms: openMs, n: open.n, fx, room, frames: open.ts.map((t) => perf(t, -1)), src: `lab ${spec.id} (opening)` },
-        { name: `${name}.hold`, kind: 'loop', ms: def.holdMs, n: hold.n, fx, room, frames: hold.ts.map((t) => perf(openMs + t, -1)), src: `lab ${spec.id} (hold)` },
-        { name: `${name}.exit`, kind: 'shot', ms: def.exitMs, n: exit.n, fx, room, frames: exit.ts.map((t) => perf(def.ms + t, def.ms)), src: `lab ${spec.id} (exit)` },
+        { name: `${name}.hold`, kind: 'delta', cyclic: 1, ms: def.holdMs, n: hold.n, fx, room, frames: hold.ts.map((t) => perf(openMs + t, -1)), minusEach: hold.ts.map((t) => idleAt(openMs + t)), src: `lab ${spec.id} (hold, over the idle)` },
       ];
     }
     const ms = spec.ms || (def.kind === 'loop' ? Math.min(def.ms, IDLE_MS) : def.ms);
@@ -281,11 +292,14 @@ function packClip(clip) {
   const nfx = clip.fx ? clip.fx.length : 0;
   const rows = clip.frames.map((fr) => vector(fr, nfx));
   const minus = clip.kind === 'delta' ? vector(clip.minus || { f: REST }, nfx) : null;
+  const minusEach = clip.minusEach ? clip.minusEach.map((fr) => vector(fr, nfx)) : null;
   const c = {};
   for (let ch = 0; ch < rows[0].length; ch++) {
     const q = quantum(ch);
     let vals = rows.map((r) => r[ch]);
-    if (minus) vals = vals.map((x) => x - minus[ch]);
+    // the stage, the rank mix and the effects are not part of the idle: nothing to take away
+    if (minusEach) vals = vals.map((x, i) => (ch < CH_STAGE ? x - minusEach[i][ch] : ch < CH_FX && ch >= CH_MIX ? 0 : ch < CH_MIX ? x - XF_REST[ch - CH_STAGE] : x));
+    else if (minus) vals = vals.map((x) => x - minus[ch]);
     const ints = vals.map((x) => Math.round(x * q));
     const rest = minus ? 0 : Math.round((ch < CH_STAGE && ch >= NG ? REST_VEC[ch] : restOf(ch)) * q);
     if (ints.every((x) => x === rest)) continue;
@@ -296,17 +310,25 @@ function packClip(clip) {
   if (clip.ms) out.ms = clip.ms;
   if (clip.cyclic) out.cyclic = 1;
   if (nfx) out.fx = clip.fx;
+  if (clip.kind === 'shot') {
+    // a take that ends as a state (proud, charged) and not back on the idle: the player eases out of it
+    const end = vector(clip.frames[clip.frames.length - 1], 0), idle = vector({ f: POSE.iroFrame(clip.ms % IDLE_MS, 1, 0, 0, 0, 0, 0, 0) }, 0);
+    let far = 0;
+    for (let ch = 0; ch < CH_STAGE; ch++) far = Math.max(far, Math.abs(end[ch] - idle[ch]) * (ch < NG ? [1, 1, 1, 100, 100][ch % 5] : 20));
+    if (far > 4 && !clip.settles) out.out = 520;
+  }
   return out;
 }
 
 function build() {
-  const cfg = JSON.parse(fs.readFileSync(path.join(HERE, 'iro-motion.json'), 'utf8'));
+  const cfg = JSON.parse(fs.readFileSync(opt('--config') ? path.resolve(opt('--config')) : path.join(HERE, 'iro-motion.json'), 'utf8'));
   const only = opt('--only') ? opt('--only').split(',') : null;
   const packs = {};
   for (const [id, p] of Object.entries(cfg.packs)) {
     if (only && !only.includes(id)) continue;
     const ranks = p.ranks === 'all' ? TIERS : [p.rank || 'bronze'];
-    const rig = composeRig(ranks, p.frame ? p.frame === 'tall' : ranks.length === 1 && ranks[0] === 'iridescent');
+    const show = p.show ? TIERS.indexOf(p.show) : 0;
+    const rig = composeRig(ranks, p.frame ? p.frame === 'tall' : (ranks.length === 1 ? ranks[0] : TIERS[show]) === 'iridescent', ranks.length > 1 ? show : 0);
     const clips = {}, raw = [];
     for (const [name, spec] of Object.entries(p.clips)) {
       for (const cl of sampleClip(name, spec, ranks)) { clips[cl.name] = packClip(cl); raw.push(cl); }
@@ -342,25 +364,85 @@ for (const [id, pack] of Object.entries(packs)) sizes(id, pack);
 if (!flag('--check')) {
   fs.mkdirSync(OUT, { recursive: true });
   for (const [id, pack] of Object.entries(packs)) fs.writeFileSync(path.join(OUT, `${id}.json`), JSON.stringify(pack.json));
-  console.log(`\nwrote ${Object.keys(packs).length} pack(s) to ${path.relative(SITE, OUT)}/`);
+  console.log(`\nwrote ${Object.keys(packs).length} pack(s) to ${path.relative(SITE, OUT) || OUT}/`);
 }
 
 // Reference frames for the parity check: the app's own renderer, frame by frame.
+//   full clips       every eighth frame, with the stage and the effects where the clip has them
+//   a rank ascension the frames where exactly one rank is showing
+//   layered clips    (walk, arrival, facing, a held state) as the app composes them over the idle,
+//                    against the player's own sum of the same layers
 if (opt('--frames')) {
   const dir = path.resolve(opt('--frames'));
   fs.mkdirSync(dir, { recursive: true });
+  const [spx, spy] = CORE.LAB_STAGE_PIVOT;
+  const body = (f, rank) => R.rigSvg(f, { lit: true, rank, body: RIG.IRO_PREFERRED_BODY_PALETTE, uid: 'q', headroom: true })
+    .replace(/^<svg[^>]*>/, '<g>').replace(/<\/svg>\s*$/, '</g>');
+  const appSvg = (fr, rank, vb, fxDefs) => {
+    const st = fr.stage;
+    const staged = st ? `<g transform="translate(${st.x} ${st.y}) translate(${spx} ${spy}) rotate(${st.rot}) scale(${st.sx} ${st.sy}) translate(${-spx} ${-spy})">${body(fr.f, rank)}</g>` : body(fr.f, rank);
+    const fx = (front) => (fxDefs || []).map((sl, i) => (!!sl.front === front ? M.fxSvg({ k: sl.k, color: sl.c, w: sl.w }, (fr.fx || []).slice(i * 6, i * 6 + 6).concat([0, 0, 0, 0, 0, 0]).slice(0, 6), 'q', i) : '')).join('');
+    return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="${vb.join(' ')}">${fx(false)}${staged}${fx(true)}</svg>`;
+  };
+  const driven = (t, c, idleW, gaze) => ({ f: POSE.iroFrame(t % IDLE_MS, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, { c, idleW, gaze, pW: -1 }) });
   const ref = {};
   for (const [id, pack] of Object.entries(packs)) {
-    ref[id] = {};
+    const out = ref[id] = {};
+    const vb = pack.json.rig.svg.match(/viewBox="([^"]*)"/)[1].split(' ').map(Number);
+    const rest = pack.ranks[pack.json.rig.show] || pack.ranks[0];
+    const has = (n) => pack.raw.some((c) => c.name === n);
     for (const cl of pack.raw) {
-      if (cl.kind === 'delta' || cl.fx?.length || pack.ranks.length > 1) continue;   // full, effect-free frames only
+      if (cl.kind === 'delta') continue;
       const step = Math.max(1, Math.floor(cl.n / 8));
-      ref[id][cl.name] = [];
-      for (let i = 0; i < cl.n; i += step) {
-        const svg = R.rigSvg(cl.frames[i].f, { lit: true, rank: pack.ranks[0], body: RIG.IRO_PREFERRED_BODY_PALETTE, uid: 'q', headroom: true })
-          .replace(/viewBox="[^"]*"/, `viewBox="${shareViewBox(pack.ranks[0] === 'iridescent').join(' ')}"`);
-        ref[id][cl.name].push({ i, svg });
+      const list = [];
+      for (let i = 0; i < cl.n; i += cl.frames[0].mix ? 1 : step) {
+        const fr = cl.frames[i];
+        let rank = rest;
+        if (fr.mix) {
+          // only the frames where one rank stands alone can be drawn by the app's one-rank renderer
+          const on = TIERS.map((_, r) => Math.round(fr.mix[r * 2] * 1000)), pop = TIERS.map((_, r) => Math.round(fr.mix[r * 2 + 1] * 1000));
+          const solo = on.findIndex((x) => x === 1000);
+          if (solo < 0 || on.some((x, r) => r !== solo && x > 0) || pop[solo] !== 0) continue;
+          rank = TIERS[solo];
+        }
+        list.push({ i, svg: appSvg(fr, rank, vb, cl.fx) });
       }
+      if (list.length) out[cl.name] = list;
+    }
+    const idleAt = (j) => ((j % (IDLE_MS * FPS / 1000)) + IDLE_MS * FPS / 1000) % (IDLE_MS * FPS / 1000);
+    if (has('idle') && has('walk')) {
+      // the app at full stride: IroTrainFigure's own drive (idle damped to .45, glances off)
+      const dirs = { right: [1, 0], left: [-1, 0], down: [0, 1], up: [0, -1], diagonal: [Math.SQRT1_2, Math.SQRT1_2] };
+      for (const [name, [dx, dy]] of Object.entries(dirs)) {
+        out[`walk ${name} (layered)`] = [0, 8, 16, 24].map((i, k) => {
+          const j = idleAt(13 + k * 61), t = (j * 1000) / FPS;
+          return { i, svg: appSvg(driven(t, WALK.iroWalkChannels((i / 32) * 2 * Math.PI, 1, dx, dy), 0.45, 0), rest, vb),
+            seek: [['idle', j, 1, 0.45], ['walk', i, 1], ['walk.right', 0, dx], ['walk.down', 0, Math.max(0, dy)], ['walk.up', 0, Math.max(0, -dy)]] };
+        });
+      }
+    }
+    if (has('idle') && has('arrive.right')) {
+      for (const side of [1, -1]) {
+        const clip = `arrive.${side > 0 ? 'right' : 'left'}`;
+        out[`${clip} (layered)`] = [3, 9, 15, 21].map((i, k) => {
+          const j = idleAt(40 + k * 53), t = (j * 1000) / FPS;
+          return { i, svg: appSvg(driven(t, WALK.iroArriveChannels((i * 1000) / FPS, side), 1, 1), rest, vb), seek: [['idle', j], [clip, i, 1]] };
+        });
+      }
+    }
+    if (has('idle') && has('look.side')) {
+      out['look (layered)'] = [[1, 0], [-1, 0], [0, 1], [0.6, 0.6], [-0.5, -0.8]].map(([sd, up], k) => {
+        const j = idleAt(20 + k * 47), t = (j * 1000) / FPS;
+        return { i: k, svg: appSvg(driven(t, WALK.iroFacingChannels(sd, up, 1), 1, 1), rest, vb), seek: [['idle', j], ['look.side', 0, sd], ['look.up', 0, up], ['look.smile', 0, 1]] };
+      });
+    }
+    for (const cl of pack.raw) {
+      if (cl.kind !== 'delta' || !cl.minusEach) continue;
+      // a held state: the app's own frame of the hold, against the idle plus the baked difference
+      const opening = pack.raw.find((c) => c.name === cl.name.replace(/\.hold$/, ''));
+      const j0 = Math.round((opening.ms * FPS) / 1000), step = Math.max(1, Math.floor(cl.n / 8));
+      out[`${cl.name} (layered)`] = [];
+      for (let i = 0; i < cl.n; i += step) out[`${cl.name} (layered)`].push({ i, svg: appSvg(cl.frames[i], rest, vb, cl.fx), seek: [['idle', idleAt(j0 + i)], [cl.name, i, 1]] });
     }
   }
   fs.writeFileSync(path.join(dir, 'reference.json'), JSON.stringify(ref));

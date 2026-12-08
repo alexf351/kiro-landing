@@ -3,19 +3,106 @@
     "hero": {
       "rank": "bronze",
       "clips": {
-        "idle": { "type": "idle" },
-        "wave": { "type": "action", "action": "wave", "path": [[1000, 1440], [840, 1440], [840, 2600]] },
-        "cheer": { "type": "action", "action": "cheer" },
-        "look": { "type": "facing" }
+        "idle": {
+          "type": "idle"
+        },
+        "wave": {
+          "type": "action",
+          "action": "wave",
+          "path": [
+            [
+              1000,
+              1440
+            ],
+            [
+              840,
+              1440
+            ],
+            [
+              840,
+              2600
+            ]
+          ]
+        },
+        "cheer": {
+          "type": "action",
+          "action": "cheer"
+        },
+        "look": {
+          "type": "facing"
+        }
       }
     },
     "academy": {
       "rank": "bronze",
       "clips": {
-        "idle": { "type": "idle" },
-        "walk": { "type": "walk" },
-        "arrive": { "type": "arrive" },
-        "look": { "type": "facing" }
+        "idle": {
+          "type": "idle"
+        },
+        "walk": {
+          "type": "walk"
+        },
+        "arrive": {
+          "type": "arrive"
+        },
+        "look": {
+          "type": "facing"
+        }
+      }
+    },
+    "ranks": {
+      "ranks": "all",
+      "show": "iridescent",
+      "clips": {
+        "idle": {
+          "type": "idle"
+        },
+        "rest": {
+          "type": "pose"
+        },
+        "ascend": {
+          "type": "ascension",
+          "variant": "B",
+          "final": "iridescent"
+        }
+      }
+    },
+    "pro": {
+      "rank": "gold",
+      "clips": {
+        "idle": {
+          "type": "idle"
+        },
+        "proud": {
+          "type": "pose",
+          "action": "proud",
+          "t": 1000
+        },
+        "power": {
+          "type": "lab",
+          "id": "proLaunchAscension"
+        }
+      }
+    },
+    "final": {
+      "rank": "bronze",
+      "clips": {
+        "idle": {
+          "type": "idle"
+        },
+        "cheering": {
+          "type": "pose",
+          "action": "cheer",
+          "t": 780
+        },
+        "victory": {
+          "type": "lab",
+          "id": "celVictoryJump"
+        },
+        "cheer": {
+          "type": "action",
+          "action": "cheer"
+        }
       }
     }
   }

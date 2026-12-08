@@ -7,7 +7,7 @@
    Save-Data. Figures off screen or in a hidden tab do not run, and only the figure nearest the
    middle of the screen acts at any moment.
 
-   Markup:  <img data-iro="hero" data-iro-enter="wave" data-iro-look="look" ...>
+   Markup:  <img data-iro="hero" data-iro-enter="wave" data-iro-look="look" ...>   (every attribute: IRO-MOTION.md)
    Script:  IroMotion.ready(img).then(function (fig) { fig.play('cheer'); })
    Notes:   blog-engine/IRO-MOTION.md */
 (function () {
@@ -97,7 +97,12 @@
     this.switches.forEach(function (g) { if (g) { g.removeAttribute('display'); } });
     this.stage = svg.querySelector('[data-stage]');
     this.fxBack = svg.querySelector('[data-fx="back"]'); this.fxFront = svg.querySelector('[data-fx="front"]');
-    this.ranks = (r.ranks || []).map(function (_, i) { return [].slice.call(svg.querySelectorAll('[data-r="' + i + '"]')); });
+    this.ranks = (r.ranks || []).map(function (_, i) {
+      return [].slice.call(svg.querySelectorAll('[data-r="' + i + '"]')).map(function (el) {
+        var o = el.getAttribute('data-ro').split(' ');
+        return { el: el, ox: +o[0], oy: +o[1], amp: +el.getAttribute('data-ra') };
+      });
+    });
     var maxFx = 0;
     Object.keys(pack.clips).forEach(function (k) { maxFx = Math.max(maxFx, pack.clips[k].nfx); });
     this.len = pack.L.CF + maxFx * 6;
@@ -108,9 +113,15 @@
     this.shot = null; this.shotT = 0;      // a one-shot over it
     this.fade = 0; this.fadeMs = FADE_MS;  // crossfade from `snap`
     this.deltas = {};                      // name -> { clip, w, pos, run }
+    this.baseW = 1;                        // how much of the idle shows through (he breathes less mid-stride)
     this.fx = null; this.fxEls = [];
     this.visible = false; this.dirty = true;
     this._done = null;
+    // whatever the page does to the picture's classes (a scroll reveal, a state) reaches the rig
+    if (window.MutationObserver) {
+      this.mo = new MutationObserver(function () { svg.setAttribute('class', (img.getAttribute('class') || '') + ' iro-live'); });
+      this.mo.observe(img, { attributes: true, attributeFilter: ['class'] });
+    }
   }
   var P = Figure.prototype;
   P.clip = function (name) { var c = this.pack.clips[name]; if (!c) throw new Error('iro-motion: no clip "' + name + '"'); return c; };
@@ -129,11 +140,13 @@
     var c = this.clip(name), self = this; opts = opts || {};
     if (this._done) { var d = this._done; this._done = null; d(false); }
     this._snap(opts.fade != null ? opts.fade : (this.started ? FADE_MS : 0));
-    this.shot = c; this.shotT = opts.from || 0; this.then = opts.then || null; this.dirty = true; this.started = true;
+    this.shot = c; this.shotT = opts.from || 0; this.then = opts.then || null; this.dirty = true; this.started = true; this.hold = false;
     wake();
     return new Promise(function (res) { self._done = res; });
   };
   P.playing = function () { return this.shot ? this.shot.name : null; };
+  /** How much of the idle shows under the layers, 0..1. The app quietens it to .45 at full stride. */
+  P.idleWeight = function (w) { if (w !== this.baseW) { this.baseW = w; this.dirty = true; wake(); } return this; };
   /** A weighted layer on top: a pose (one frame), a cycle (`phase` 0..1) or a one-shot delta (`fire`). */
   P.layer = function (name, w, phase) {
     var d = this.deltas[name] || (this.deltas[name] = { clip: this.clip(name), w: 0, pos: 0, run: false });
@@ -145,6 +158,13 @@
   P.fire = function (name) {
     var d = this.deltas[name] || (this.deltas[name] = { clip: this.clip(name), w: 0, pos: 0, run: false });
     d.w = 1; d.pos = 0; d.run = true; this.dirty = true; wake();
+    return this;
+  };
+  /** A delta that repeats on its own clock over the idle (a settled glow, a held state). */
+  P.loop = function (name, w) {
+    var d = this.deltas[name] || (this.deltas[name] = { clip: this.clip(name), w: 0, pos: 0, run: false });
+    d.w = w == null ? 1 : w; d.run = d.w ? 'loop' : false; if (!d.w) d.pos = 0;
+    this.dirty = true; wake();
     return this;
   };
   P._snap = function (ms) { this.snap.set(this.F); this.fade = ms > 0 ? 1 : 0; this.fadeMs = ms || 1; };
@@ -181,11 +201,12 @@
     var F = this.F, O = this.O, pack = this.pack, fps = pack.fps, L = pack.L, i, self = this;
     var moving = false;
     if (this.fade > 0) { this.fade -= dt / this.fadeMs; if (this.fade < 0) this.fade = 0; moving = true; }
-    if (this.shot) {
+    if (this.shot && this.shot.ms != null && !this.hold) {   // a pose, or a held first frame, just stands
       this.shotT += dt; moving = true;
-      if (this.shot.ms != null && this.shotT >= this.shot.ms) {
+      if (this.shotT >= this.shot.ms) {
         // the clip was baked over the idle running from 0: hand back to the idle where it left off
         var ended = this.shot, done = this._done, then = this.then;
+        if (ended.out) this._snap(ended.out);       // it ends as a state: ease back to the idle
         this.shot = null; this._done = null; this.then = null;
         if (then) { this.base = this.clip(then); this.baseT = 0; }
         else if (this.base && this.base.ms === pack.rig.idleMs) this.baseT = ended.ms % this.base.ms;
@@ -196,15 +217,32 @@
     F.set(this.R);
     var cur = this.shot || this.base;
     if (this.shot) sample(this.shot, this.shotT * fps / 1000, F, false, 1);
-    else if (this.base) sample(this.base, this.baseT * fps / 1000, F, true, 1);
-    if (this.fade > 0) { var k = ease(this.fade), s = this.snap; for (i = 0; i < this.len; i++) F[i] = F[i] + (s[i] - F[i]) * k; }
+    else if (this.base) {
+      sample(this.base, this.baseT * fps / 1000, F, true, 1);
+      if (this.baseW !== 1) { var R = this.R, bw = this.baseW; for (i = 0; i < L.CS; i++) if (!pack.step[i]) F[i] = R[i] + (F[i] - R[i]) * bw; }
+    }
+    if (this.fade > 0) {
+      // the effects belong to their own clip and are never blended across a cut
+      var k = ease(this.fade), s = this.snap, show = pack.rig.show;
+      for (i = 0; i < L.CM; i++) F[i] = F[i] + (s[i] - F[i]) * k;
+      // the rank stack: a rank no clip drives stands at the rig's rest rank, so a cut from rest
+      // into an ascension (or out of one) dissolves from one set of headgear to the other
+      for (i = 0; i < this.ranks.length; i++) {
+        var m = L.CM + i * 2, was = s[m] >= 0, now = F[m] >= 0;
+        if (!was && !now) continue;
+        var from = was ? s[m] : (i === show ? 1 : 0), to = now ? F[m] : (i === show ? 1 : 0);
+        F[m] = to + (from - to) * k;
+        F[m + 1] = (now ? F[m + 1] : 0) + ((was ? s[m + 1] : 0) - (now ? F[m + 1] : 0)) * k;
+      }
+    }
     O.set(F);
     for (i = 0; i < this.hooks.length; i++) if (this.hooks[i](dt)) moving = true;
     for (var name in this.deltas) {
       var d = this.deltas[name];
       if (d.run) {
         d.pos += dt * fps / 1000; moving = true;
-        if (d.pos >= d.clip.n - 1) { d.run = false; d.w = 0; d.pos = 0; }
+        if (d.run === 'loop') { d.pos %= d.clip.n; if (d.clip.nfx) cur = d.clip; }
+        else if (d.pos >= d.clip.n - 1) { d.run = false; d.w = 0; d.pos = 0; }
       }
       if (d.w) sample(d.clip, d.pos, O, !!d.clip.cyclic, d.w);
     }
@@ -234,12 +272,19 @@
       for (j = 0; j < 5; j++) S[b + j] = O[b + j];
       this.stage.setAttribute('transform', matrix(O[b], O[b + 1], O[b + 2], O[b + 3], O[b + 4], r.stagePivot));
     }
+    // the rank stack: each rank's accessories at their own opacity, sprouting from their own origin
     for (i = 0; i < this.ranks.length; i++) {
       b = L.CM + i * 2;
-      if (O[b] === S[b]) continue;
-      S[b] = O[b];
-      if (O[b] < 0) continue;                     // the rank stack is not driven: the rig's own rank shows
-      for (j = 0; j < this.ranks[i].length; j++) this.ranks[i][j].setAttribute('opacity', O[b].toFixed(3));
+      if (O[b] === S[b] && O[b + 1] === S[b + 1]) continue;
+      S[b] = O[b]; S[b + 1] = O[b + 1];
+      var driven = O[b] >= 0, ro = driven ? O[b] : (i === r.show ? 1 : 0), rs = driven ? Math.max(0.05, 1) : 1;
+      for (j = 0; j < this.ranks[i].length; j++) {
+        var rk = this.ranks[i][j];
+        rk.el.setAttribute('opacity', ro.toFixed(3));
+        rs = driven ? Math.max(0.05, 1 + rk.amp * O[b + 1]) : 1;
+        if (rs === 1) rk.el.removeAttribute('transform');
+        else rk.el.setAttribute('transform', 'translate(' + rk.ox + ' ' + rk.oy + ') scale(' + rs.toFixed(4) + ') translate(' + (-rk.ox) + ' ' + (-rk.oy) + ')');
+      }
     }
     for (i = 0; i < this.fxEls.length; i++) {
       el = this.fxEls[i]; if (el._slot == null) continue;
@@ -257,11 +302,18 @@
     return 'matrix(' + A.toFixed(5) + ' ' + B.toFixed(5) + ' ' + C.toFixed(5) + ' ' + D.toFixed(5) + ' ' +
       (tx + p[0] - A * p[0] - C * p[1]).toFixed(2) + ' ' + (ty + p[1] - B * p[0] - D * p[1]).toFixed(2) + ')';
   }
-  /** Hold one baked frame of a clip (used by blog-engine/tools/check-iro-motion.mjs). */
+  /** Hold one baked frame of a clip, or a sum of layers: seek([[clip, frame, weight, baseGain], ...]).
+   *  Used by blog-engine/tools/check-iro-motion.mjs. */
   P.seek = function (name, i) {
-    var c = this.clip(name);
-    this.F.set(this.R); sample(c, i, this.F, false, 1); this.O.set(this.F);
-    this._fx(c.nfx ? c : null); this.paint();
+    var list = typeof name === 'string' ? [[name, i]] : name, self = this, fxc = null, F = this.F, R = this.R, L = this.pack.L;
+    F.set(R);
+    list.forEach(function (s) {
+      var c = self.clip(s[0]);
+      sample(c, s[1] || 0, F, !!c.cyclic, s[2] == null ? 1 : s[2]);
+      if (s[3] != null && c.k !== 'delta') for (var n = 0; n < L.CS; n++) if (!self.pack.step[n]) F[n] = R[n] + (F[n] - R[n]) * s[3];
+      if (c.nfx) fxc = c;
+    });
+    this.O.set(F); this._fx(fxc); this.paint();
     return this;
   };
   /** Take the stage now (the visitor just did something with this figure). The next scroll re-picks. */
@@ -282,6 +334,7 @@
   };
   /** Back to the static picture (reduced motion switched on, or the page asked). */
   P.destroy = function () {
+    if (this.mo) this.mo.disconnect();
     if (this.el.parentNode) this.el.parentNode.removeChild(this.el);
     this.img.style.display = ''; this.img.removeAttribute('data-iro-static');
     this.on = false; this.dead = true;
@@ -326,9 +379,13 @@
   window.addEventListener('resize', onScroll, { passive: true });
   document.addEventListener('visibilitychange', function () { last = 0; wake(); });
   var io = 'IntersectionObserver' in window ? new IntersectionObserver(function (es) {
-    es.forEach(function (e) { var f = e.target._iroFig; if (f) f.visible = e.isIntersecting; });
+    es.forEach(function (e) {
+      var f = e.target._iroFig; if (!f) return;
+      f.visible = e.isIntersecting;
+      if (e.intersectionRatio >= 0.6 && f.onseen) { var go = f.onseen; f.onseen = null; setTimeout(function () { if (!f.dead) go(); }, f.seenDelay || 0); }
+    });
     pickFocus(); wake();
-  }, { threshold: 0.01 }) : null;
+  }, { threshold: [0.01, 0.6] }) : null;
   var onReduce = function () { if (still()) figures.slice().forEach(function (f) { f.destroy(); }); };
   if (reduceMq.addEventListener) reduceMq.addEventListener('change', onReduce); else if (reduceMq.addListener) reduceMq.addListener(onReduce);
 
@@ -389,12 +446,27 @@
       var fig = new Figure(img, pack, opts);
       var idle = opts.idle || img.getAttribute('data-iro-idle') || (pack.clips.idle ? 'idle' : null);
       var enter = opts.enter || img.getAttribute('data-iro-enter');
+      var pose = opts.pose || img.getAttribute('data-iro-pose');
+      var after = opts.after || img.getAttribute('data-iro-after');
       if (idle) { fig.base = fig.clip(idle); }
-      if (enter) { fig.shot = fig.clip(enter); fig.shotT = 0; fig.started = true; }
+      // He stands exactly as the still he replaces until he has been seen, then makes his entrance
+      // once: from a named pose (data-iro-pose), or from the entrance's own first frame.
+      var fadeIn = img.getAttribute('data-iro-fade');
+      if (pose) { fig.shot = fig.clip(pose); fig.shotT = 0; fig.started = true; }
+      else if (enter) { fig.shot = fig.clip(enter); fig.shotT = 0; fig.started = true; fig.hold = true; }
+      if (enter) {
+        fig.seenDelay = +(img.getAttribute('data-iro-delay') || 0);
+        fig.onseen = function () {
+          var then = function (ok) { if (ok && after && !fig.dead) fig.loop(after); };
+          fig.claim();
+          if (pose) fig.play(enter, { fade: fadeIn != null ? +fadeIn : 280 }).then(then);
+          else { fig.hold = false; new Promise(function (res) { fig._done = res; }).then(then); wake(); }
+        };
+      }
       var go = function () {
         fig.show();
         fig.el._iroFig = fig; figures.push(fig);
-        if (io) io.observe(fig.el); else { fig.visible = true; pickFocus(); }
+        if (io) io.observe(fig.el); else { fig.visible = true; pickFocus(); if (fig.onseen) { fig.onseen(); fig.onseen = null; } }
         behaviours(fig);
         if (opts.onlive) opts.onlive(fig);
         wake();
@@ -412,7 +484,8 @@
   /** Mount every [data-iro] picture when it comes near the screen. */
   function auto(root) {
     if (still()) return;
-    var imgs = [].slice.call((root || document).querySelectorAll('img[data-iro]'));
+    // data-iro-defer: the page mounts that one itself, when its own entrance has played
+    var imgs = [].slice.call((root || document).querySelectorAll('img[data-iro]:not([data-iro-defer])'));
     var start = function (img) {
       var p = mount(img);
       waiting = waiting.filter(function (w) { if (w[0] !== img) return true; p.then(w[1], w[2]); return false; });

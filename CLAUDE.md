@@ -27,7 +27,8 @@ There are no build, test, or lint commands. To develop locally, serve the files 
   stale and every new string with no translation, and refuses to write if a script or JSON-LD block would break.
   `--check` builds in memory without writing. The blog, path pages, quiz and legal pages are English-only.
 
-**All CSS and JavaScript are inlined** in each HTML file. There are no external stylesheets or script files.
+**All CSS and JavaScript are inlined** in each HTML file. There are no external stylesheets or script files,
+except `/consent.js`, `/iro.css` and the mascot player `/assets/iro/motion/iro-motion.js` (see Assets).
 
 ### Design System (CSS variables in `:root`)
 - **Homepage and its six locale pages (Iro 4.0, "night academy"):** deep indigo `--bg:#0B0920`, mint `--accent:#34E8AE`
@@ -84,6 +85,15 @@ downloaded into `assets/badges/`. The folder contains:
   building interiors `studio-*.webp`, `covers/` path cover art, `skills/` Operator icons). The same script rewrites the
   app icon files, the homepage social card `assets/og/index.png` and the sitewide fallback card `assets/og-card.png`
   (the same image; used by pages with no card of their own and by `iro.json`).
+- **Iro is animated** on the homepage and its locale pages: `assets/iro/motion/` holds the player
+  (`iro-motion.js`, the one deliberate external script, loaded after `load` and never under reduced motion or
+  Save-Data) and one pack per placement (`hero`, `academy`, `ranks`, `pro`, `final`: the app's own rig as an SVG plus
+  animation baked from the app's own acting code). **Never hand-edit the packs**; re-run
+  `node blog-engine/export-iro-motion.mjs <Kiro-App checkout>` and then the identity check. An `<img data-iro="<pack>">`
+  is swapped for the rig in the same box; the picture stays as first paint and as the fallback. Style mascots by
+  class (the rig is an `<svg class="... iro-live">`, so `img.`-qualified selectors miss it), and keep CSS bob/float
+  animations on `.iro-static` only, so they never fight the real animation. Everything else (clip types, markup
+  attributes, the script API, sizes, adding one of the app's other performances) is in `blog-engine/IRO-MOTION.md`.
 - `assets/ui/stopwatch.webp`: the mint-and-gold stopwatch on the first hero chip. Site-only art made in the 4.0
   style, because the app has no time asset; the other two chip icons are real app art (`assets/ranks/gold.webp`,
   `assets/iro/brand-mark.webp`). The importer does not touch this folder.
@@ -140,7 +150,8 @@ Bold, playful, smart, sleek, ambitious, futuristic. High energy and game-like wi
   violet magic, lit by the app's own painted art (the academy, Iro, path covers)
 - The mascot is Iro, a purple penguin whose crown changes with rank. Show Iro, the world and the app together
 - Glassy dark surfaces over the art, chunky game buttons, ambient motion that is cheap and stops under
-  `prefers-reduced-motion` (sparkles, torch flicker, a bobbing Iro, pointer parallax)
+  `prefers-reduced-motion` (sparkles, torch flicker, pointer parallax), and Iro himself acting with the app's own
+  animation: one figure at a time, a moment when he is first seen and then a quiet idle, never constant showing off
 - Anti-reference: NOT generic edtech and NOT "AI SaaS blue gradient"
 - Reference vibe: a premium cozy game you step into, with Duolingo's clarity
 
