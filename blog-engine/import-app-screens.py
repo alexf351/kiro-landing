@@ -37,6 +37,18 @@ SCENES = {
     "07-coach": "ask-iro",
     "08-certificates": "certificate",
 }
+# The Iro 4.0 marketing masters use their own file names (assets/iro-4.0/raw/<lang>/):
+#   python3 blog-engine/import-app-screens.py assets/iro-4.0/raw/*
+SCENES.update({
+    "01-learn-map": "learning-path",
+    "02-tool-mastery-paths": "path-list",
+    "03-practice-match-exercise": "prompt-builder",
+    "04-create-custom-path": "create-path",
+    "05-train-world": "train-world",
+    "06-ask-iro-coach": "ask-iro",
+    "07-operator-progress": "operator-build",
+    "08-shareable-certificate": "certificate",
+})
 SITE_NAMES = set(SCENES.values()) | {"image-lab", "news-refresh", "rank-up", "prompt-library-refresh"}
 LOCALES = {"en": "en", "fr": "fr", "es": "es", "de": "de", "it": "it",
            "pt": "pt-br", "pt-br": "pt-br", "zh": "zh-hans", "zh-hans": "zh-hans"}

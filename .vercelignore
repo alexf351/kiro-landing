@@ -13,6 +13,10 @@ assets/app pics 8.12/
 # Kept in the repo for marketing and future site work; web copies go in assets/screens/.
 assets/iro-4.0/
 
+# Source plate for the homepage hero; the served copies are hero-world.webp and hero-world-1100.webp.
+assets/world/hero-world-master.webp
+assets/world/manifest.json
+
 # Design handoff snapshots (frozen prototypes, intentionally stale).
 # Glob, not a list: two newer handoff folders (daily_loop, reviews_rank_quiz)
 # were deploying because they were added after this list was written.

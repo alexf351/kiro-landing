@@ -13,7 +13,11 @@ There are no build, test, or lint commands. To develop locally, serve the files 
 ## Architecture
 
 **Pages:**
-- `index.html` — Landing page (hero, gameplay showcase, rank progression, social proof, FAQ accordion)
+- `index.html` — Landing page, redesigned for Iro 4.0 as "a world, not a SaaS page". Section order: hero (`#top`, the
+  painted academy with Iro beside the phone) → reviews (`#proof`) → How it works (`#how`: learn / practice / progress) →
+  the academy (`#world`: the app's Train map, buildings switch panels) → AI tools (`#tools`: path cover tiles) → Inside
+  the app (`#showcase`, the 8-screen tour) → Operator build (`#skills`) → rank quiz (`#rank-quiz`) → pricing → FAQ →
+  final CTA. CTA attribution (`campaign()` / `placement()`) is keyed on those section ids; give a new section its own.
 - `quiz.html` — AI IQ Test interactive quiz with client-side state machine (intro → quiz → results)
 - `privacy.html` / `terms.html` — Legal pages
 - `es.html` / `fr.html` / `de.html` / `it.html` / `pt-br.html` / `zh-hans.html` — Spanish, French, German, Italian,
@@ -26,7 +30,12 @@ There are no build, test, or lint commands. To develop locally, serve the files 
 **All CSS and JavaScript are inlined** in each HTML file. There are no external stylesheets or script files.
 
 ### Design System (CSS variables in `:root`)
-- Dark theme with cyan (#00E5FF) accent color
+- **Homepage and its six locale pages (Iro 4.0, "night academy"):** deep indigo `--bg:#0B0920`, mint `--accent:#34E8AE`
+  for actions, gold `--gold:#FFCB52` for rewards and eyebrows, violet `--violet:#8F6BFF` for magic. The tokens are
+  re-pointed at the top of `index.html` and the 4.0 rules live in the block marked `V4 — Iro 4.0` at the end of its
+  `<style>`, which wins by order. Colour comes from the painted art; surfaces stay dark so it glows.
+- **Every other page** (quiz, blog, path pages, legal) is still on the earlier navy (#0A0E1A) + cyan (#00E5FF) theme
+  until it is migrated. Do not mix the two palettes on one page.
 - Fonts: "Geist" (headings), "Outfit" (body), "JetBrains Mono" (numbers/monospace), self-hosted from
   `assets/fonts/` via `/assets/fonts/fonts.css`. Do not reintroduce Google Fonts links: for visitors who get the
   cookie banner, a page must contact no third party before they answer it.
@@ -53,7 +62,14 @@ There are no build, test, or lint commands. To develop locally, serve the files 
 ### Assets
 All images are served locally from the `assets/` folder via relative paths (e.g., `src="assets/diamond-kiro.png"`). Nothing is pulled from a CDN or external image host, including third-party badges, which are
 downloaded into `assets/badges/`. The folder contains:
-- Mascot images for 6 rank tiers (bronze, silver, gold, platinum, diamond, iridescent)
+- **Iro 4.0 art, imported from the app repo** by `python3 blog-engine/import-iro40-art.py <Kiro-App checkout>` (never
+  hand-edit; re-run the importer): `assets/iro/` (Iro, the purple penguin, at each rank: `<rank>-rest.webp`, plus
+  `bronze-wave`, `bronze-cheer`, `gold-proud`), `assets/ranks/` (rank crests), `assets/world/` (the hero plate
+  `hero-world.webp` + `-1100`, the Train map `academy.webp` with its animated waterfall/torch sprites, the three
+  building interiors `studio-*.webp`, `covers/` path cover art, `skills/` Operator icons). The same script rewrites the
+  app icon files and the homepage social card `assets/og/index.png`.
+- Legacy mascot images for 6 rank tiers (`*-kiro*.png|webp`, the chrome robot penguin). The homepage no longer uses
+  them; other pages still do. New work uses `assets/iro/`.
 - App icon in multiple sizes (256, 512, favicon, apple-touch-icon)
 - 6 app screenshots used in the gameplay showcase (named `01-node-map-...`, `02-hero-...`, etc.)
 
@@ -61,10 +77,13 @@ downloaded into `assets/badges/`. The folder contains:
 shots. Raw uploads live in dated folders (`assets/app pics 8.12/` is the most
 recent) and are converted into `assets/screens/`. Always use the newest
 version of a screen: check `ls -lat assets/screens/` before referencing one.
-As of the 8.12 upload the current set is `learning-path`, `prompt-builder`
-(now the match-pairs exercise), `duels-tab`, `create-path`, `operator-build`
-and `image-lab`. The older `node-map`, `prompt-lab`, `duel-victory` and
-`skill-tree` shots are superseded by those and should not be used.
+As of the Iro 4.0 import (masters in `assets/iro-4.0/raw/<lang>/`, light UI)
+the current set is `learning-path`, `path-list`, `prompt-builder` (the
+match-pairs exercise), `create-path`, `train-world`, `ask-iro`,
+`operator-build` and `certificate`, each with a localized copy per locale.
+`duels-tab` and `image-lab` are still the 8.12 dark-UI captures, and the older
+`node-map`, `prompt-lab`, `duel-victory` and `skill-tree` shots are
+superseded; none of those should be used on new work.
 
 **Localized shots:** a locale homepage shows `assets/screens/<locale>/<name>.webp`
 (+ `.jpg`) instead of the English shot when both files exist there; the swap
@@ -87,10 +106,13 @@ Mix of ambitious professionals and curious learners. Mobile-first, 5-min daily s
 Bold, playful, smart, sleek, ambitious, futuristic. High energy and game-like with premium tech substance.
 
 ### Aesthetic Direction
-- Dark mode only. Deep navy (#0A0E1A) with cyan (#00E5FF) accent
-- Glassmorphic surfaces, ambient gradients, glow effects
-- Anti-reference: NOT generic edtech (no Coursera/Udemy feel)
-- Reference vibe: "Duolingo gamification meets Valorant UI aesthetic"
+- Dark mode only. Iro 4.0 is a night-time academy world: deep indigo (#0B0920), mint (#34E8AE) accent, gold rewards,
+  violet magic, lit by the app's own painted art (the academy, Iro, path covers)
+- The mascot is Iro, a purple penguin whose crown changes with rank. Show Iro, the world and the app together
+- Glassy dark surfaces over the art, chunky game buttons, ambient motion that is cheap and stops under
+  `prefers-reduced-motion` (sparkles, torch flicker, a bobbing Iro, pointer parallax)
+- Anti-reference: NOT generic edtech and NOT "AI SaaS blue gradient"
+- Reference vibe: a premium cozy game you step into, with Duolingo's clarity
 
 ### Design Principles
 1. **Game, not classroom** — lean into competitive gamification
