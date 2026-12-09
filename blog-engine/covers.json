@@ -61,6 +61,25 @@
       "eyebrow": "Shutdown guide",
       "title": "BeFreed is shutting down",
       "sub": "Key dates, saving your data, and what to use instead"
+    },
+    "how-to-make-ai-sound-human": {
+      "eyebrow": "How-to",
+      "title": "How to make AI writing sound human",
+      "sub": "8 prompt fixes that work",
+      "logos": [
+        "chatgpt",
+        "claude"
+      ]
+    },
+    "claude-academy-vs-openai-academy": {
+      "eyebrow": "Comparison",
+      "title": "Claude Academy vs OpenAI Academy vs Google",
+      "sub": "Which free AI course to take first",
+      "logos": [
+        "claude",
+        "chatgpt",
+        "google"
+      ]
     }
   },
   "brands": {

@@ -39,6 +39,8 @@ If you were reading pathways on history, science and philosophy for general inte
 
 If you were studying for a qualification, none of those replace what you had. A syllabus-aligned question bank with thousands of practice questions is a specialist product, and the alternative to one is another one, not a general knowledge app.
 
+Comparing more than one app? Our guide to the [best microlearning apps](/blog/best-microlearning-apps) puts twelve of them side by side, with free tiers and prices.
+
 ## Why people look for a Kinnu alternative
 
 Three reasons come up, and they point in different directions.

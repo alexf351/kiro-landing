@@ -280,7 +280,7 @@ Human-readable version of this section: https://tryiro.com/editorial-policy
 
 ## Every blog post, by topic
 
-166 posts in 7 topic hubs, newest first within each hub. Generated from the published pages on every deploy (scripts/seo-indexes.mjs).
+168 posts in 7 topic hubs, newest first within each hub. Generated from the published pages on every deploy (scripts/seo-indexes.mjs).
 
 ### [Learn AI from scratch](https://tryiro.com/blog/ai-fluency)
 - [Are AI certifications worth it in 2026?](https://tryiro.com/blog/are-ai-certifications-worth-it): What AI certifications actually cost, the two situations where they pay off, why the salary stats you see are unreliable, and what employers check instead.
@@ -303,6 +303,7 @@ Human-readable version of this section: https://tryiro.com/editorial-policy
 - [How to spot AI hallucinations in 5 seconds](https://tryiro.com/blog/spot-ai-hallucinations): AI invents facts, citations and numbers. The five-second checks that catch most hallucinations, plus an app to practice spotting them every day.
 
 ### [AI learning apps](https://tryiro.com/blog/ai-learning-apps)
+- [Claude Academy vs OpenAI Academy vs Google: which free AI course should you take first?](https://tryiro.com/blog/claude-academy-vs-openai-academy): Claude Academy, OpenAI Academy and Google's AI courses compared: cost, length, badges and which to take first, plus how to practice so the course sticks.
 - [Is BeFreed shutting down? Key dates, saving your data, and what to use instead](https://tryiro.com/blog/befreed-shutting-down): BeFreed is closing. Key dates (accounts close from Jan 13, 2027), how to export your data, what happens to paid plans, and the best BeFreed alternatives.
 - [The best Enki alternatives in 2026](https://tryiro.com/blog/enki-alternatives): Looking for an Enki alternative? Compare Iro AI, Sololearn, Mimo, Codecademy, DataCamp, Brilliant and freeCodeCamp by what they teach and cost.
 - [Enki review: what it teaches, what it costs, and its AI coach](https://tryiro.com/blog/enki-review): Is Enki worth it? Our Enki app review covers what it teaches, its AI coach, generative AI content, prices, free trial and who it suits.
@@ -335,7 +336,7 @@ Human-readable version of this section: https://tryiro.com/editorial-policy
 - [Is Skilario legit? An honest review of the price, refunds and reviews](https://tryiro.com/blog/skilario-review): Is Skilario (Skilaro) legit? Yes, a real AI course app from Cyprus, rated 4.2 on Trustpilot. But its terms refuse refunds on unused plans. Price and complaints.
 - [The best BeFreed alternatives in 2026, now that BeFreed is closing](https://tryiro.com/blog/befreed-alternatives): BeFreed is closing and no longer takes new users. The best BeFreed alternatives: Blinkist, Headway, free Khan Academy, and Iro AI for AI skills.
 - [The best apps to learn something new in 2026](https://tryiro.com/blog/best-learning-apps): Duolingo, Brilliant, Khan Academy, Kinnu, Blinkist and Iro compared by what each teaches best, plus a two-question test for picking the one you will stick with.
-- [The best microlearning apps in 2026](https://tryiro.com/blog/best-microlearning-apps): The best microlearning apps in 2026 with prices: Iro AI for learning AI, Duolingo, Brilliant, Blinkist, Headway, Nibble, Chunks, NerdSip and more.
+- [The best microlearning apps in 2026](https://tryiro.com/blog/best-microlearning-apps): The best microlearning apps in 2026, compared on price, free tier and what each one teaches: Iro AI, Duolingo, Brilliant, Khan Academy, Blinkist, Headway, Nibble and more.
 - [The best Blinkist alternatives in 2026](https://tryiro.com/blog/blinkist-alternatives): The best Blinkist alternatives by job: Headway for summaries, Iro AI for AI skills, Khan Academy free. Plus Blinkist vs YouTube: what each is better for.
 - [The best Chunks alternatives in 2026](https://tryiro.com/blog/chunks-alternatives): Looking for a Chunks alternative? Every microlearning roundup is written by an app in it, including this one. Iro AI, Brilliant and Khan Academy compared.
 - [The best Headway alternatives in 2026](https://tryiro.com/blog/headway-alternatives): Headway Premium runs $12.99 to $89.99 after a trial. Apps like Headway compared: Blinkist (one free title a day), Iro AI for AI skills, free Khan Academy.
@@ -365,6 +366,7 @@ Human-readable version of this section: https://tryiro.com/editorial-policy
 - [Iro AI vs Learnova: which AI learning app should you pick in 2026?](https://tryiro.com/blog/iro-ai-vs-learnova): An honest comparison of two AI learning apps: how Iro AI and Learnova differ on teaching style, hands-on practice, pricing, and who each suits best.
 
 ### [Prompt engineering guide](https://tryiro.com/blog/prompt-engineering)
+- [How to make AI writing sound human: 8 prompt fixes that work](https://tryiro.com/blog/how-to-make-ai-sound-human): AI writing sounds like AI because of a few habits. Here are 8 prompt fixes, a copy-paste prompt and a before-and-after example for ChatGPT and Claude.
 - [Why is Claude lazy? 5 fixes for short, unfinished answers](https://tryiro.com/blog/why-is-claude-lazy): Claude cutting corners, leaving placeholders or stopping halfway? Here's why it happens and the copy-paste prompt that makes it finish the whole job.
 - [The best prompt engineering courses in 2026 (free and paid)](https://tryiro.com/blog/best-prompt-engineering-courses): Seven prompt engineering courses compared by cost, time and how you learn, from Google and Vanderbilt to Anthropic's free tutorial, plus how to actually practice.
 - [How to learn prompt engineering in 2026: a practice-first plan](https://tryiro.com/blog/how-to-learn-prompt-engineering): A 4-week, practice-first plan to learn prompt engineering without coding. About 10 minutes a day, free resources, and drills you can start today.

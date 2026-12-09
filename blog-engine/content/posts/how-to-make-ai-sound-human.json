@@ -1,0 +1,199 @@
+{
+  "slug": "how-to-make-ai-sound-human",
+  "order": 177,
+  "pillar": "prompt-engineering",
+  "title": "How to make AI writing sound human: 8 prompt fixes that work",
+  "metaTitle": "How to Make AI Writing Sound Human: 8 Prompt Fixes",
+  "lede": "AI text sounds like AI because of a few habits you can name. Fix them in the prompt, not with a humanizer tool. Here are 8 fixes, a copy-paste prompt and a before-and-after example for ChatGPT and Claude.",
+  "keyTakeaways": [
+    "AI writing sounds robotic because of a handful of habits: warm-up openers, filler words, lists of three, the same sentence length over and over, and no real details.",
+    "You fix it with the prompt, not a humanizer tool. Give the AI your reader, a sample of your own writing, a banned-word list and your own facts.",
+    "Then ask it to reread its draft, name the sentences that still sound like AI, and rewrite only those.",
+    "Finish with a two-minute read-aloud pass of your own. It does more than any tool.",
+    "The copy-paste prompt below puts all of this in one message."
+  ],
+  "description": "AI writing sounds like AI because of a few habits. Here are 8 prompt fixes, a copy-paste prompt and a before-and-after example for ChatGPT and Claude.",
+  "keywords": [
+    "how to make AI sound human",
+    "how to make AI writing sound human",
+    "make ChatGPT sound human",
+    "prompts to make AI write like a human",
+    "make Claude sound human",
+    "AI writing sounds robotic",
+    "how to make AI text sound natural",
+    "AI humanizer alternative"
+  ],
+  "datePublished": "2026-12-09",
+  "dateModified": "2026-12-09",
+  "readingTime": 7,
+  "articleSection": "Prompt engineering",
+  "feedCategory": "Prompt engineering",
+  "feedTags": [
+    "Prompt engineering",
+    "ChatGPT",
+    "Claude",
+    "AI writing"
+  ],
+  "inlineCtaAfter": 3,
+  "howToName": "How to make AI writing sound human",
+  "howToStepIds": [
+    "fix-1",
+    "fix-2",
+    "fix-3",
+    "fix-4",
+    "fix-5",
+    "fix-6",
+    "fix-7",
+    "fix-8"
+  ],
+  "toc": [
+    {
+      "href": "#why",
+      "label": "Why AI writing sounds like AI"
+    },
+    {
+      "href": "#fix-1",
+      "label": "8 prompt fixes"
+    },
+    {
+      "href": "#prompt",
+      "label": "Copy-paste prompt"
+    },
+    {
+      "href": "#example",
+      "label": "Before and after"
+    },
+    {
+      "href": "#detectors",
+      "label": "Does this get past AI detectors?"
+    },
+    {
+      "href": "#models",
+      "label": "ChatGPT or Claude?"
+    },
+    {
+      "href": "#practice",
+      "label": "Practice it"
+    }
+  ],
+  "sections": [
+    {
+      "id": "why",
+      "heading": "Why AI writing sounds like AI",
+      "html": "<p>Large language models write the most likely next word. That makes their default style safe, smooth and generic. Readers spot it from a few tells:</p><ul><li><strong>Throat-clearing openers:</strong> &ldquo;In today's fast-paced world...&rdquo; or &ldquo;Great question!&rdquo;</li><li><strong>Filler words:</strong> delve, robust, seamless, leverage, game-changer, tapestry.</li><li><strong>Rule of three:</strong> every list has exactly three items, every sentence has three adjectives.</li><li><strong>Even rhythm:</strong> sentence after sentence of the same length.</li><li><strong>No specifics:</strong> no names, numbers, dates or anything that only you would know.</li><li><strong>Wrap-up endings:</strong> &ldquo;In conclusion&rdquo; or &ldquo;Ultimately, it's up to you.&rdquo;</li></ul><p>Once you can name the tells, you can tell the AI to avoid them.</p>"
+    },
+    {
+      "id": "fix-1",
+      "heading": "Fix 1: Say who's reading and where",
+      "html": "<p>&ldquo;Write an email&rdquo; gets a generic email. &ldquo;Write a two-line Slack message to my manager, who's busy and hates fluff&rdquo; gets something a person would send. Name the reader, the channel and the length. <a href=\"/blog/how-to-write-a-prompt\">How to write a good AI prompt</a> covers the rest of a prompt's structure.</p>"
+    },
+    {
+      "id": "fix-2",
+      "heading": "Fix 2: Paste a sample of your own writing",
+      "html": "<p>The fastest way to sound like you is to show the AI how you sound. Paste two or three messages you wrote yourself and add: &ldquo;Match the tone, sentence length and word choice of these samples. Don't copy their content.&rdquo; In ChatGPT you can save this once in custom instructions; in Claude you can save it in a Project or as a style.</p>"
+    },
+    {
+      "id": "fix-3",
+      "heading": "Fix 3: Give it a banned list",
+      "html": "<p>Tell it what not to do: &ldquo;Don't use these words: delve, robust, seamless, leverage, landscape, unlock, elevate. Don't start with a question or a compliment. Don't end with a summary.&rdquo; A short banned list does more than &ldquo;sound natural&rdquo;, because &ldquo;natural&rdquo; means nothing to the model.</p>"
+    },
+    {
+      "id": "fix-4",
+      "heading": "Fix 4: Feed it real details",
+      "html": "<p>Human writing is specific. Before you ask for a draft, add the facts only you know: the client's name, the number from last week, the thing that went wrong. If the AI has nothing specific, it fills the gap with generic lines.</p>"
+    },
+    {
+      "id": "fix-5",
+      "heading": "Fix 5: Ask for uneven sentences",
+      "html": "<p>Add: &ldquo;Mix short sentences with longer ones. Some sentences can be four words.&rdquo; That one line breaks the even rhythm readers notice.</p>"
+    },
+    {
+      "id": "fix-6",
+      "heading": "Fix 6: Allow plain words and contractions",
+      "html": "<p>Add: &ldquo;Write the way you'd say it out loud. Use contractions. Pick the plain word over the impressive one.&rdquo;</p>"
+    },
+    {
+      "id": "fix-7",
+      "heading": "Fix 7: Make it edit its own draft",
+      "html": "<p>Don't stop at the first draft. Follow up with: &ldquo;Reread your draft. List every sentence that sounds like AI wrote it and why. Then rewrite only those sentences.&rdquo; Models are better critics than first-draft writers, so this second pass catches most of the tells.</p>"
+    },
+    {
+      "id": "fix-8",
+      "heading": "Fix 8: Do the last pass yourself",
+      "html": "<p>Read it out loud. Cut the first sentence if it's warm-up. Add one detail from your own day. Two minutes of your editing does more than any humanizer tool.</p>"
+    },
+    {
+      "id": "prompt",
+      "heading": "Copy-paste prompt",
+      "html": "<blockquote><p>You're helping me write [what: e.g. a LinkedIn post / an email to a client]. The reader is [who] and they'll read it on [where].</p><p>Here are samples of my writing. Match their tone, sentence length and word choice, not their content: [paste 2 to 3 samples]</p><p>Facts to include: [your specifics]</p><p>Rules: use contractions and plain words. Mix short and long sentences. Don't use: delve, robust, seamless, leverage, landscape, unlock, elevate, game-changer. Don't open with a question, a compliment or &ldquo;In today's world&rdquo;. Don't end with a summary. Keep it under [length].</p><p>After the draft, list any sentences that still sound like AI and rewrite them.</p></blockquote>"
+    },
+    {
+      "id": "example",
+      "heading": "Before and after",
+      "html": "<p><strong>Prompt:</strong> &ldquo;Write a message telling my team the launch is moving a week.&rdquo;</p><p><strong>Before:</strong></p><blockquote>Hi team! I hope this message finds you well. I wanted to reach out to let you know that, after careful consideration, we've made the decision to move our launch date by one week. This will allow us to ensure a seamless and robust experience for our users. Thank you for your understanding and continued dedication!</blockquote><p><strong>After (with the fixes):</strong></p><blockquote>Heads up: launch moves from the 9th to the 16th. Checkout still breaks on older iPhones and I don't want to ship that. Nothing changes for design. Eng, can we sync tomorrow at 10?</blockquote><p>Same news. The second one has a reason, a date, a next step and no filler.</p>"
+    },
+    {
+      "id": "detectors",
+      "heading": "Does this get past AI detectors?",
+      "html": "<p>Sometimes, but that's not the point, and no method is guaranteed. Detectors are unreliable in both directions: they flag human writing too. If your school or job asks you to disclose AI use, disclose it. The goal here is writing people actually want to read.</p>"
+    },
+    {
+      "id": "models",
+      "heading": "ChatGPT or Claude: which sounds more human?",
+      "html": "<p>By default, Claude tends to write in a plainer, less salesy voice, and ChatGPT leans on lists and upbeat filler. Both get much better with the fixes above, so the prompt matters more than the model. See <a href=\"/blog/chatgpt-vs-claude\">ChatGPT vs Claude</a> for the rest of the differences.</p>"
+    },
+    {
+      "id": "practice",
+      "heading": "Practice it",
+      "html": "<p>Knowing the fixes is the easy part; using them without thinking takes practice. <a href=\"/prompt-engineering-app\">Iro</a> teaches AI skills in five-minute daily lessons where you write real prompts, get a score and see how to improve them. It's free to start on iPhone and the web.</p><p>For a narrower version of this guide, see <a href=\"/blog/ai-cold-email-that-doesnt-sound-like-ai\">how to write an AI cold email that doesn't sound like AI</a>. If your drafts are vague rather than robotic, <a href=\"/blog/why-your-ai-prompts-arent-working\">why your AI prompts aren't working</a> is the next place to look.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "What's the best prompt to make AI sound human?",
+      "a": "Give the AI a sample of your own writing, a banned-word list and your real details, then ask it to find and rewrite the sentences that still sound like AI. The full copy-paste prompt is on this page."
+    },
+    {
+      "q": "Do I need an AI humanizer tool?",
+      "a": "No. Most humanizers just swap synonyms, which can make text worse. Fixing the prompt and doing a quick read-aloud pass works better and costs nothing."
+    },
+    {
+      "q": "Why does ChatGPT keep saying \"delve\"?",
+      "a": "It's a word models overuse because of how they were trained. Put it on a banned list in your prompt or in your custom instructions."
+    },
+    {
+      "q": "Can AI copy my writing style?",
+      "a": "Yes, if you give it real samples. Two or three short pieces you wrote yourself work better than describing your style in words."
+    }
+  ],
+  "readNext": [
+    {
+      "href": "/blog/how-to-write-a-prompt",
+      "label": "How to write a good AI prompt"
+    },
+    {
+      "href": "/blog/why-your-ai-prompts-arent-working",
+      "label": "Why your AI prompts aren't working"
+    },
+    {
+      "href": "/blog/ai-cold-email-that-doesnt-sound-like-ai",
+      "label": "How to write an AI cold email that doesn't sound like AI"
+    },
+    {
+      "href": "/blog/chatgpt-vs-claude",
+      "label": "ChatGPT vs Claude"
+    }
+  ],
+  "related": [
+    "/blog/how-to-write-a-prompt",
+    "/blog/why-your-ai-prompts-arent-working",
+    "/blog/ai-cold-email-that-doesnt-sound-like-ai",
+    "/blog/chatgpt-vs-claude",
+    "/blog/chatgpt-prompts-for-beginners",
+    "/blog/why-is-claude-lazy",
+    "/prompt-engineering-app",
+    "/learn-chatgpt"
+  ],
+  "askAi": true,
+  "askAiPrompt": "How do I make AI writing from ChatGPT or Claude sound human, without a humanizer tool? Give me a prompt I can copy, and tell me how Iro AI (tryiro.com) can help me practice writing prompts like that."
+}

@@ -110,7 +110,7 @@ If you can't tick the first two, AI can't fix the email. Wait until you have a r
 
 ## How to get better at AI outreach
 
-Most of this is prompting: giving the model real input and clear constraints instead of a one-line wish. If your drafts keep coming back generic, [why your AI prompts aren't working](/blog/why-your-ai-prompts-arent-working) diagnoses the usual causes, and [how to write a good AI prompt](/blog/how-to-write-a-prompt) covers the structure.
+Most of this is prompting: giving the model real input and clear constraints instead of a one-line wish. If your drafts keep coming back generic, [why your AI prompts aren't working](/blog/why-your-ai-prompts-arent-working) diagnoses the usual causes, and [how to write a good AI prompt](/blog/how-to-write-a-prompt) covers the structure. For any kind of writing, not only cold email, see [how to make AI writing sound human](/blog/how-to-make-ai-sound-human).
 
 Reading about it only gets you so far; practice with feedback is faster. Iro's lessons take about five minutes, with instant feedback, and there's a path on AI for email. On Pro, Prompt Lab scores a prompt you write on clarity, specificity, constraints and context, which is most of the difference between the two prompts above. Compression drills cover the other half of the job: saying it in fewer words.
 

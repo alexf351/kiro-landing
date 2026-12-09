@@ -42,6 +42,8 @@ If the subject is using AI tools well, **Iro AI**. If it is maths, logic or comp
 
 Looking for _The Nibble_, the gourmet food magazine? This page is about Nibble, the microlearning app (&ldquo;Nibble: Daily Learning & Quiz&rdquo;).
 
+Comparing more than one app? Our guide to the [best microlearning apps](/blog/best-microlearning-apps) puts twelve of them side by side, with free tiers and prices.
+
 ## What five minutes a day actually buys you
 
 Worth doing the arithmetic once, because it changes how you pick.

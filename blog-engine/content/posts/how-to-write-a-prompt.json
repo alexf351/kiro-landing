@@ -75,7 +75,7 @@
     {
       "id": "mistakes",
       "heading": "Common prompting mistakes",
-      "html": "<p><strong>Being vague.</strong> \"Make it better\" gives the model nothing to aim at. Say what \"better\" means. <strong>Skipping context.</strong> The AI can't read your mind about audience or constraints. <strong>Accepting the first draft.</strong> Iterating is where the quality comes from. <strong>Chasing magic words.</strong> There aren't any: clarity beats tricks. If your prompts keep underperforming, see <a href=\"/blog/why-your-ai-prompts-arent-working\">why your AI prompts aren't working</a>, and practice hands-on in the <a href=\"/prompt-engineering-app\">Prompt Lab</a>.</p>"
+      "html": "<p><strong>Being vague.</strong> \"Make it better\" gives the model nothing to aim at. Say what \"better\" means. <strong>Skipping context.</strong> The AI can't read your mind about audience or constraints. <strong>Accepting the first draft.</strong> Iterating is where the quality comes from. <strong>Chasing magic words.</strong> There aren't any: clarity beats tricks. If your prompts keep underperforming, see <a href=\"/blog/why-your-ai-prompts-arent-working\">why your AI prompts aren't working</a>, and practice hands-on in the <a href=\"/prompt-engineering-app\">Prompt Lab</a>.</p><p>If the answers are fine but read like a robot wrote them, <a href=\"/blog/how-to-make-ai-sound-human\">how to make AI writing sound human</a> has 8 fixes and a copy-paste prompt.</p>"
     }
   ],
   "readNext": [

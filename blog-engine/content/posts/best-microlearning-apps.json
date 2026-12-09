@@ -6,7 +6,7 @@
   "askAi": true,
   "askAiPrompt": "What are the best microlearning apps in 2026, and how do I tell which one will actually change what I can do rather than just what I have read? Compare Iro AI (tryiro.com) honestly against Duolingo, Brilliant, Blinkist and Headway, and explain what each free tier really allows.",
   "title": "The best microlearning apps in 2026",
-  "metaTitle": "Best Microlearning Apps in 2026, Honestly Compared",
+  "metaTitle": "Best Microlearning Apps in 2026 (Free and Paid), Compared",
   "lede": "Every roundup of microlearning apps is written by one of the apps in it. This one is too — so here is the test you can run yourself in ten minutes, and an honest read on where each app actually wins.",
   "keyTakeaways": [
     "For learning to use AI tools (ChatGPT, Claude, Gemini) in five minutes a day, pick a practice app built for AI. Iro AI is ours and opens all 522 lessons on its free tier; general microlearning apps treat AI as one topic among many.",
@@ -15,7 +15,7 @@
     "Free tiers in this category mean wildly different things. Check whether the free tier lets you finish one real session including the feedback, or only tours the interface.",
     "Duolingo remains the benchmark for habit design, and every app here borrows from it. Brilliant is the strongest for maths, logic and CS. Summary libraries are the right answer if your goal is genuinely breadth of exposure."
   ],
-  "description": "The best microlearning apps in 2026 with prices: Iro AI for learning AI, Duolingo, Brilliant, Blinkist, Headway, Nibble, Chunks, NerdSip and more.",
+  "description": "The best microlearning apps in 2026, compared on price, free tier and what each one teaches: Iro AI, Duolingo, Brilliant, Khan Academy, Blinkist, Headway, Nibble and more.",
   "keywords": [
     "best microlearning apps",
     "best microlearning apps 2026",
@@ -25,8 +25,8 @@
     "short daily lesson apps"
   ],
   "datePublished": "2026-08-21",
-  "dateModified": "2026-12-03",
-  "updatedNote": "Last updated: November 2026. Prices, free tiers and platforms checked against each app's own store listing or website on November 15, 2026.",
+  "dateModified": "2026-12-09",
+  "updatedNote": "Last updated: December 2026. Prices, free tiers and platforms checked against each app's own store listing or website on November 15, 2026.",
   "readingTime": 9,
   "articleSection": "AI fluency",
   "feedCategory": "AI fluency",
@@ -56,6 +56,14 @@
     {
       "href": "#compared",
       "label": "The apps, compared"
+    },
+    {
+      "href": "#free",
+      "label": "The best free microlearning apps"
+    },
+    {
+      "href": "#team",
+      "label": "Microlearning for your team"
     },
     {
       "href": "#iro",
@@ -93,6 +101,16 @@
       "html": "<div class=\"cmp-wrap\"><table class=\"cmp-table\"><thead><tr><th>App</th><th>Job it does</th><th>Best for</th><th>Free tier</th><th>Price (US)</th><th>Platforms</th></tr></thead><tbody><tr><th>Iro AI <em>(ours)</em></th><td>Practice</td><td>Using AI tools well: ChatGPT, Claude, Gemini, Perplexity, prompting, agents. See <a href=\"/best-ai-learning-app\">the best AI learning apps</a>.</td><td>All 34 paths and 522 lessons open, paced by a Battery giving a lesson a day</td><td>$49.99/yr or $9.99/mo; 7-day free trial</td><td>iOS, plus a web app where the first lesson is free with no signup. Android in development.</td></tr><tr><th><a href=\"/blog/does-duolingo-teach-ai\">Duolingo</a></th><td>Practice</td><td>Languages, plus maths and music. The benchmark for habit design.</td><td>Full courses with ads</td><td>Varies; see app (Super Duolingo has a 14-day free trial)</td><td>iOS, Android, web</td></tr><tr><th><a href=\"/blog/iro-ai-vs-brilliant\">Brilliant</a></th><td>Concept course</td><td>Maths, logic, computer science. The strongest interactive teaching in this list.</td><td>Free with daily limits</td><td>$24.99/mo or $119.99/yr in the App Store</td><td>iOS, Android, web</td></tr><tr><th>Khan Academy</th><td>Concept course</td><td>Academic foundations on no budget. Non-profit.</td><td>Entirely free, no paid tier</td><td>Free</td><td>iOS, Android, web</td></tr><tr><th><a href=\"/blog/nerdsip-alternatives\">NerdSip</a></th><td>Concept course, generated</td><td>Short AI-generated courses on topics you pick. See <a href=\"https://nerdsip.com/blog/best-microlearning-apps-2026-nerdsip\">NerdSip's own microlearning roundup</a>.</td><td>One course a day; 7-day Gold trial</td><td>Gold $7.99/mo or $49.99/yr</td><td>iPhone, Android</td></tr><tr><th><a href=\"/blog/nibble-alternatives\">Nibble</a></th><td>Concept course</td><td>Short daily lessons and quizzes on general knowledge.</td><td>Varies; see app</td><td>Varies; see app</td><td>iPhone (site also lists Android and web)</td></tr><tr><th><a href=\"https://chunks.app\">Chunks</a></th><td>Concept course</td><td>Short illustrated lessons on big ideas.</td><td>Some free stories</td><td>$9.99/mo or $49.99/yr</td><td>iPhone, iPad, Android</td></tr><tr><th><a href=\"/blog/kinnu-alternatives\">Kinnu</a></th><td>Concept course</td><td>Broad general knowledge in structured paths.</td><td>Genuinely free tier</td><td>Varies; see app (optional subscription)</td><td>iPhone, iPad, Android</td></tr><tr><th><a href=\"/blog/imprint-alternatives\">Imprint</a></th><td>Concept course</td><td>Visually taught big ideas from non-fiction.</td><td>Varies; see app</td><td>Varies; see app</td><td>iPhone, iPad, Mac, Android</td></tr><tr><th><a href=\"/blog/blinkist-alternatives\">Blinkist</a></th><td>Summary library</td><td>Broad non-fiction exposure, text and audio.</td><td>One free summary a day (Blinkist Basic)</td><td>Varies; see app</td><td>iOS, Android, web</td></tr><tr><th><a href=\"/blog/headway-alternatives\">Headway</a></th><td>Summary library</td><td>The same job as Blinkist; choose on library and interface.</td><td>One summary a day, text and audio</td><td>Varies; see app</td><td>iOS, Android, web</td></tr><tr><th><a href=\"/blog/befreed-alternatives\">BeFreed</a></th><td>Summary library, personalised</td><td>Goal-led plans that assemble summaries, AI-narrated podcasts and flashcards. Now closing and no longer open to new users: see <a href=\"/blog/befreed-shutting-down\">BeFreed is shutting down</a>.</td><td>Free to start; some features need a subscription</td><td>Varies; see app</td><td>iOS, Android</td></tr></tbody></table></div><p class=\"note\">Prices, free tiers and platforms come from each app's own US App Store listing, Google Play listing or website, checked November 15, 2026. They change without notice; check the listing before you subscribe. Each source is listed under <a href=\"#sources\">Sources</a> at the end of this page.</p><p class=\"note\"><strong>Why some prices say “varies; see app”.</strong> Several App Store listings show a long list of in-app prices without saying which plan each one belongs to. Rather than guess, we send you to the listing. Most comparison pages fill those cells from affiliate sites, which is how one wrong price ends up repeated across twenty pages.</p>"
     },
     {
+      "id": "free",
+      "heading": "The best free microlearning apps",
+      "html": "<p>If you don't want to pay, the free tier matters more than the feature list. The test is simple: can you finish one full session, with feedback, without paying? Going by the Free tier column in the table above:</p><ul><li><strong>Khan Academy:</strong> entirely free, with no paid tier. Best for school-level maths, science and economics.</li><li><strong>Iro AI (ours):</strong> all 34 paths and 522 lessons are open on the iPhone app's free tier, paced by a battery that gives a lesson a day, and the first lesson in the web app is free with no signup. Pro is $9.99 a month or $49.99 a year.</li><li><strong>Duolingo:</strong> full courses are free, with ads.</li><li><strong>Kinnu:</strong> a genuinely free tier, with an optional subscription.</li><li><strong>Brilliant:</strong> free with daily limits.</li><li><strong>Blinkist and Headway:</strong> one free summary a day.</li><li><strong>NerdSip:</strong> one course a day free.</li><li><strong>Chunks:</strong> some free stories.</li></ul><p>Nibble's and Imprint's free tiers vary, so check their store listings. BeFreed is closing and no longer takes new users.</p>"
+    },
+    {
+      "id": "team",
+      "heading": "Looking for microlearning for your team?",
+      "html": "<p>This list is for people learning on their own phone. If you're choosing a microlearning platform to train employees, you need different things: admin dashboards, course authoring, SSO and completion reporting. Look at workplace platforms instead, and judge them on whether your team can finish a lesson in under five minutes on mobile and whether managers can see completion without chasing people. If your team needs to get better at AI tools specifically, Iro works as a personal app each person uses on their own.</p>"
+    },
+    {
       "id": "iro",
       "heading": "Where Iro fits, and where it doesn't",
       "html": "<p><strong>Iro AI is the practice app for one subject: using AI tools well.</strong> Five-minute sessions built on exercises rather than reading — you write a real prompt and get told which part was weak, you spot the fabricated citation inside an answer that reads perfectly well, you choose between two tools and learn why the other loses.</p><p><strong>Where it genuinely wins:</strong> if the thing you want is to get good at AI specifically, a dedicated practice app beats a general catalogue with an AI chapter in it. Every one of the 34 paths and all 522 lessons are open on the iPhone app's free tier, and the first lesson in the web app at <a href=\"https://app.tryiro.com\">app.tryiro.com</a> is free with no signup, so you can run the ten-minute test above without giving anyone an email address.</p><p><strong>Where something else is the better answer, honestly:</strong></p><ul><li><strong>You want breadth across many subjects, curated by people.</strong> Iro's Custom Paths generate a path on any topic from a subject, link, screenshot or PDF, and Community Paths add ones other learners built — but both are Pro, and a generated path is not the same as a catalogue written and tested by a team. If curated breadth is the goal, Kinnu or a summary library is the better fit.</li><li><strong>You want maths, logic or how models work internally.</strong> Brilliant or Khan Academy, without hesitation. Iro teaches using AI, not building it.</li><li><strong>You need a native Android app today.</strong> We are iOS and web, with Android in development. The web app works in any mobile browser, but if you want it in the Play Store, that decides it.</li><li><strong>Audio-first is the only way you will learn.</strong> Any lesson plays as a two-to-three-minute podcast with two hosts, which covers a commute — but that is Pro, and a summary library still has the larger audio catalogue.</li></ul><p>If you want a longer version of the choosing framework, <a href=\"/blog/how-to-choose-an-ai-learning-app\">how to choose an AI learning app</a> goes deeper on the free-tier question specifically.</p>"
@@ -127,6 +145,14 @@
     {
       "q": "Is there a free microlearning app?",
       "a": "Khan Academy is entirely free with no paid tier. Duolingo's full courses are free with ads. Kinnu has a genuinely free tier. Iro AI opens all 34 paths and 522 lessons on its iPhone free tier, paced by a battery that grants a lesson a day, and the first lesson in its web app is free with no signup. Compare what each free tier lets you actually finish, since the word covers very different offers here."
+    },
+    {
+      "q": "What is a microlearning app?",
+      "a": "A microlearning app teaches in lessons of about 3 to 10 minutes that fit into a coffee break or commute. The good ones end every lesson with something you do, like a quiz or a practice task with feedback, rather than only something you read or hear."
+    },
+    {
+      "q": "Is there a microlearning app for Android?",
+      "a": "Most apps on this list run on both iPhone and Android, including Duolingo, Brilliant, Khan Academy, Blinkist and Headway. Iro AI runs on iPhone and in any web browser, so Android users can use it on the web; a native Android app is in development. The Platforms column in the table shows each one."
     }
   ],
   "readNext": [

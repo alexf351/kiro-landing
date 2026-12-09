@@ -7,7 +7,7 @@ app_store: "https://apps.apple.com/app/id6759628066"
 language: en-US
 keywords: ["best microlearning apps", "best microlearning apps 2026", "microlearning apps", "best micro learning app", "apps like Duolingo", "short daily lesson apps"]
 date_published: "2026-08-21"
-date_modified: "2026-12-03"
+date_modified: "2026-12-09"
 reading_time_minutes: 9
 author: "Alex Furukawa"
 license: "© 2026 Iro AI"
@@ -21,7 +21,7 @@ pillar: "ai-learning-apps"
 
 **Canonical:** https://tryiro.com/blog/best-microlearning-apps
 **Published:** 2026-08-21
-**Updated:** 2026-12-03
+**Updated:** 2026-12-09
 **Reading time:** ~9 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
@@ -96,6 +96,25 @@ Prices, free tiers and platforms come from each app's own US App Store listing, 
 
 **Why some prices say “varies; see app”.** Several App Store listings show a long list of in-app prices without saying which plan each one belongs to. Rather than guess, we send you to the listing. Most comparison pages fill those cells from affiliate sites, which is how one wrong price ends up repeated across twenty pages.
 
+## The best free microlearning apps
+
+If you don't want to pay, the free tier matters more than the feature list. The test is simple: can you finish one full session, with feedback, without paying? Going by the Free tier column in the table above:
+
+- **Khan Academy:** entirely free, with no paid tier. Best for school-level maths, science and economics.
+- **Iro AI (ours):** all 34 paths and 522 lessons are open on the iPhone app's free tier, paced by a battery that gives a lesson a day, and the first lesson in the web app is free with no signup. Pro is $9.99 a month or $49.99 a year.
+- **Duolingo:** full courses are free, with ads.
+- **Kinnu:** a genuinely free tier, with an optional subscription.
+- **Brilliant:** free with daily limits.
+- **Blinkist and Headway:** one free summary a day.
+- **NerdSip:** one course a day free.
+- **Chunks:** some free stories.
+
+Nibble's and Imprint's free tiers vary, so check their store listings. BeFreed is closing and no longer takes new users.
+
+## Looking for microlearning for your team?
+
+This list is for people learning on their own phone. If you're choosing a microlearning platform to train employees, you need different things: admin dashboards, course authoring, SSO and completion reporting. Look at workplace platforms instead, and judge them on whether your team can finish a lesson in under five minutes on mobile and whether managers can see completion without chasing people. If your team needs to get better at AI tools specifically, Iro works as a personal app each person uses on their own.
+
 ## Where Iro fits, and where it doesn't
 
 **Iro AI is the practice app for one subject: using AI tools well.** Five-minute sessions built on exercises rather than reading — you write a real prompt and get told which part was weak, you spot the fabricated citation inside an answer that reads perfectly well, you choose between two tools and learn why the other loses.
@@ -153,6 +172,14 @@ Short, consistent practice with feedback is well supported as a way to build a s
 **Is there a free microlearning app?**
 
 Khan Academy is entirely free with no paid tier. Duolingo's full courses are free with ads. Kinnu has a genuinely free tier. Iro AI opens all 34 paths and 522 lessons on its iPhone free tier, paced by a battery that grants a lesson a day, and the first lesson in its web app is free with no signup. Compare what each free tier lets you actually finish, since the word covers very different offers here.
+
+**What is a microlearning app?**
+
+A microlearning app teaches in lessons of about 3 to 10 minutes that fit into a coffee break or commute. The good ones end every lesson with something you do, like a quiz or a practice task with feedback, rather than only something you read or hear.
+
+**Is there a microlearning app for Android?**
+
+Most apps on this list run on both iPhone and Android, including Duolingo, Brilliant, Khan Academy, Blinkist and Headway. Iro AI runs on iPhone and in any web browser, so Android users can use it on the web; a native Android app is in development. The Platforms column in the table shows each one.
 
 ## Read next
 

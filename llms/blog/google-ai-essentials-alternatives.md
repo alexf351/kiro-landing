@@ -98,7 +98,7 @@ Grouped by what each is good for. Everything here except our own row is from the
 
 ## What to take after AI For Everyone
 
-AI For Everyone explains what AI can do for an organisation. The natural next step is learning to use the tools yourself. Take OpenAI Academy's AI Foundations if you use ChatGPT, or Anthropic's AI Fluency course if you use Claude, then practise daily so it sticks. Our [30-day plan for beginners](/blog/ai-for-beginners-30-day-plan) lays out what to do each week, and the free [AI literacy test](/quiz) shows where you are starting from.
+AI For Everyone explains what AI can do for an organisation. The natural next step is learning to use the tools yourself. Take OpenAI Academy's AI Foundations if you use ChatGPT, or Anthropic's AI Fluency course if you use Claude, then practise daily so it sticks. Our [Claude Academy vs OpenAI Academy](/blog/claude-academy-vs-openai-academy) comparison shows which free course to start with. Our [30-day plan for beginners](/blog/ai-for-beginners-30-day-plan) lays out what to do each week, and the free [AI literacy test](/quiz) shows where you are starting from.
 
 ## FAQ
 

@@ -697,6 +697,14 @@
       "destination": "/blog/befreed-shutting-down.html"
     },
     {
+      "source": "/blog/how-to-make-ai-sound-human",
+      "destination": "/blog/how-to-make-ai-sound-human.html"
+    },
+    {
+      "source": "/blog/claude-academy-vs-openai-academy",
+      "destination": "/blog/claude-academy-vs-openai-academy.html"
+    },
+    {
       "source": "/de/blog/apps-like-duolingo-for-ai",
       "destination": "/de/blog/apps-like-duolingo-for-ai.html"
     },
