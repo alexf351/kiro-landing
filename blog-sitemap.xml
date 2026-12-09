@@ -4,7 +4,7 @@
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://tryiro.com/blog</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image>
@@ -24,7 +24,7 @@
   </url>
   <url>
     <loc>https://tryiro.com/blog/ai-learning-apps</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.88</priority>
     <image:image>
@@ -34,7 +34,7 @@
   </url>
   <url>
     <loc>https://tryiro.com/blog/prompt-engineering</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.88</priority>
     <image:image>
@@ -1169,7 +1169,7 @@
   </url>
   <url>
     <loc>https://tryiro.com/blog/best-microlearning-apps</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
     <image:image>
@@ -1755,6 +1755,26 @@
     <image:image>
       <image:loc>https://tryiro.com/assets/og/befreed-shutting-down.png</image:loc>
       <image:title>Is BeFreed shutting down? Key dates, saving your data, and what to use instead</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tryiro.com/blog/how-to-make-ai-sound-human</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://tryiro.com/assets/og/how-to-make-ai-sound-human.png</image:loc>
+      <image:title>How to make AI writing sound human: 8 prompt fixes that work</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tryiro.com/blog/claude-academy-vs-openai-academy</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://tryiro.com/assets/og/claude-academy-vs-openai-academy.png</image:loc>
+      <image:title>Claude Academy vs OpenAI Academy vs Google: which free AI course should you take first?</image:title>
     </image:image>
   </url>
   <url>

@@ -1936,6 +1936,32 @@
         "Microlearning",
         "Learning apps"
       ]
+    },
+    {
+      "id": "https://tryiro.com/blog/how-to-make-ai-sound-human",
+      "url": "https://tryiro.com/blog/how-to-make-ai-sound-human",
+      "title": "How to make AI writing sound human: 8 prompt fixes that work",
+      "summary": "AI text sounds like AI because of a few habits you can name. Fix them in the prompt, not with a humanizer tool. Here are 8 fixes, a copy-paste prompt and a before-and-after example for ChatGPT and Claude.",
+      "date_published": "2026-12-09T00:00:00Z",
+      "tags": [
+        "Prompt engineering",
+        "ChatGPT",
+        "Claude",
+        "AI writing"
+      ]
+    },
+    {
+      "id": "https://tryiro.com/blog/claude-academy-vs-openai-academy",
+      "url": "https://tryiro.com/blog/claude-academy-vs-openai-academy",
+      "title": "Claude Academy vs OpenAI Academy vs Google: which free AI course should you take first?",
+      "summary": "Anthropic, OpenAI and Google all run their own AI courses now. Here's what each costs, how long the first course takes, what you get at the end, and which to start with.",
+      "date_published": "2026-12-09T00:00:00Z",
+      "tags": [
+        "AI learning apps",
+        "Claude",
+        "ChatGPT",
+        "AI courses"
+      ]
     }
   ]
 }

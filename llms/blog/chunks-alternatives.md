@@ -37,6 +37,8 @@ pillar: "ai-learning-apps"
 
 The more useful thing this page can give you is not the list. It is a way of reading every other list you are about to open, including this one.
 
+Comparing more than one app? Our guide to the [best microlearning apps](/blog/best-microlearning-apps) puts twelve of them side by side, with free tiers and prices.
+
 ## How to read a roundup written by one of the apps in it
 
 Search for the best microlearning apps and look at who owns the pages that rank. In our own check of that result page, the top results were app blogs: _nibble-app.com_, _nerdsip.com_, _chunks.app_, _morso.app_, plus a couple of affiliate sites and a Medium post. No newspaper. No independent consumer publication. Every ranking page was published by a company selling one of the products on it.

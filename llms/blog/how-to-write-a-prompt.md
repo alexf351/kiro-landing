@@ -70,6 +70,8 @@ Two or three rounds of this beats hunting for a perfect one-shot prompt.
 
 **Being vague.** "Make it better" gives the model nothing to aim at. Say what "better" means. **Skipping context.** The AI can't read your mind about audience or constraints. **Accepting the first draft.** Iterating is where the quality comes from. **Chasing magic words.** There aren't any: clarity beats tricks. If your prompts keep underperforming, see [why your AI prompts aren't working](/blog/why-your-ai-prompts-arent-working), and practice hands-on in the [Prompt Lab](/prompt-engineering-app).
 
+If the answers are fine but read like a robot wrote them, [how to make AI writing sound human](/blog/how-to-make-ai-sound-human) has 8 fixes and a copy-paste prompt.
+
 ## FAQ
 
 **How do you write a good AI prompt?**

@@ -78,6 +78,8 @@ Notice the split. The first two are cheap and teach vocabulary. The last two are
 
 **One challenging certificate beats five easy ones.** A long list reads as collecting rather than learning.
 
+If you want a free course from an AI company itself, [Claude Academy vs OpenAI Academy vs Google](/blog/claude-academy-vs-openai-academy) compares what each one costs and gives you.
+
 ## What actually moves a hiring decision
 
 Ask anyone who interviews for AI-adjacent roles what they check, and you get variations on the same three things.

@@ -4,7 +4,7 @@ canonical_url: "https://tryiro.com/blog/ai-learning-apps"
 site: "Iro AI"
 site_url: "https://tryiro.com"
 language: en-US
-last_updated: "2026-12-03"
+last_updated: "2026-12-09"
 keywords: ["AI learning apps", "best app to learn AI", "AI learning app reviews", "Coursiv alternatives", "how to cancel Coursiv", "Duolingo for AI", "AI app subscription refund", "how to choose an AI learning app"]
 author: "Iro AI"
 license: "© 2026 Iro AI"
@@ -16,7 +16,7 @@ type: "content-pillar"
 > Honest reviews and head-to-heads for apps like Coursiv, Brilliant and Duolingo, plus how to cancel, get a refund, and pick an app that actually teaches you AI.
 
 **Canonical:** https://tryiro.com/blog/ai-learning-apps
-**Last updated:** 2026-12-03
+**Last updated:** 2026-12-09
 
 This hub collects everything we've written about AI learning apps: honest reviews, alternatives pages, head-to-head comparisons, and step-by-step guides to cancelling and getting refunds from apps like Coursiv, Finestro and Skilario.
 
@@ -158,7 +158,7 @@ For direct comparisons, see Iro AI vs [Coursiv](/blog/iro-ai-vs-coursiv), [Learn
 - [The best Nibble alternatives in 2026](https://tryiro.com/blog/nibble-alternatives) — Nibble is paid after a trial ($19.99 a month on the App Store). Apps like Nibble compared: Khan Academy is free, Iro AI free to start, Brilliant for maths.
 - [The best Imprint alternatives in 2026](https://tryiro.com/blog/imprint-alternatives) — Looking for an Imprint alternative? Visual learning is fast at understanding, weak at transfer. What to switch to by goal: Iro AI, Brilliant, Khan Academy.
 - [The best Chunks alternatives in 2026](https://tryiro.com/blog/chunks-alternatives) — Looking for a Chunks alternative? Every microlearning roundup is written by an app in it, including this one. Iro AI, Brilliant and Khan Academy compared.
-- [The best microlearning apps in 2026](https://tryiro.com/blog/best-microlearning-apps) — The best microlearning apps in 2026 with prices: Iro AI for learning AI, Duolingo, Brilliant, Blinkist, Headway, Nibble, Chunks, NerdSip and more.
+- [The best microlearning apps in 2026](https://tryiro.com/blog/best-microlearning-apps) — The best microlearning apps in 2026, compared on price, free tier and what each one teaches: Iro AI, Duolingo, Brilliant, Khan Academy, Blinkist, Headway, Nibble and more.
 - [The best BeFreed alternatives in 2026, now that BeFreed is closing](https://tryiro.com/blog/befreed-alternatives) — BeFreed is closing and no longer takes new users. The best BeFreed alternatives: Blinkist, Headway, free Khan Academy, and Iro AI for AI skills.
 - [The best apps to learn something new in 2026](https://tryiro.com/blog/best-learning-apps) — Duolingo, Brilliant, Khan Academy, Kinnu, Blinkist and Iro compared by what each teaches best, plus a two-question test for picking the one you will stick with.
 - [Is Skilario legit? An honest review of the price, refunds and reviews](https://tryiro.com/blog/skilario-review) — Is Skilario (Skilaro) legit? Yes, a real AI course app from Cyprus, rated 4.2 on Trustpilot. But its terms refuse refunds on unused plans. Price and complaints.
@@ -191,6 +191,7 @@ For direct comparisons, see Iro AI vs [Coursiv](/blog/iro-ai-vs-coursiv), [Learn
 - [The best Enki alternatives in 2026](https://tryiro.com/blog/enki-alternatives) — Looking for an Enki alternative? Compare Iro AI, Sololearn, Mimo, Codecademy, DataCamp, Brilliant and freeCodeCamp by what they teach and cost.
 - [Iro AI vs Enki: which app should you use to learn AI?](https://tryiro.com/blog/iro-ai-vs-enki) — Iro AI vs Enki compared: what each app teaches, coding vs AI tools, lesson format, Enki vs Iro Pro pricing, platforms and which to pick.
 - [Is BeFreed shutting down? Key dates, saving your data, and what to use instead](https://tryiro.com/blog/befreed-shutting-down) — BeFreed is closing. Key dates (accounts close from Jan 13, 2027), how to export your data, what happens to paid plans, and the best BeFreed alternatives.
+- [Claude Academy vs OpenAI Academy vs Google: which free AI course should you take first?](https://tryiro.com/blog/claude-academy-vs-openai-academy) — Claude Academy, OpenAI Academy and Google's AI courses compared: cost, length, badges and which to take first, plus how to practice so the course sticks.
 
 ## FAQ
 

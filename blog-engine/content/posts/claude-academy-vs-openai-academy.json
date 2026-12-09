@@ -1,0 +1,154 @@
+{
+  "slug": "claude-academy-vs-openai-academy",
+  "order": 178,
+  "pillar": "ai-learning-apps",
+  "title": "Claude Academy vs OpenAI Academy vs Google: which free AI course should you take first?",
+  "metaTitle": "Claude Academy vs OpenAI Academy vs Google (2026)",
+  "lede": "Anthropic, OpenAI and Google all run their own AI courses now. Here's what each costs, how long the first course takes, what you get at the end, and which to start with.",
+  "keyTakeaways": [
+    "Use ChatGPT at work? Start with OpenAI Academy's AI Foundations: free, 60 to 75 minutes, with a badge if you score 80% or more.",
+    "Use Claude, or want the best course on how to think about working with AI? Start with Claude Academy's Claude 101, then AI Fluency: Framework and foundations. Both are free with a Claude account.",
+    "Want a certificate with a big brand name for your CV? Google AI Essentials is the one people recognise, but it's paid: $49 a month on Coursera in the US and Canada after a 7-day trial.",
+    "None of the three is a proctored certification.",
+    "Courses explain; you get good by writing prompts and getting feedback. Plan 10 minutes of practice a day after each module."
+  ],
+  "description": "Claude Academy, OpenAI Academy and Google's AI courses compared: cost, length, badges and which to take first, plus how to practice so the course sticks.",
+  "keywords": [
+    "claude academy vs openai academy",
+    "openai academy vs google ai essentials",
+    "free ai courses from anthropic openai google",
+    "which free ai course should i take",
+    "claude academy",
+    "openai academy",
+    "anthropic academy skilljar",
+    "is claude academy free",
+    "is openai academy free"
+  ],
+  "datePublished": "2026-12-09",
+  "dateModified": "2026-12-09",
+  "updatedNote": "Last updated: December 2026. Course names, lengths and prices checked against each academy's own pages on December 9, 2026.",
+  "readingTime": 7,
+  "articleSection": "AI learning apps",
+  "feedCategory": "AI learning apps",
+  "feedTags": [
+    "AI learning apps",
+    "Claude",
+    "ChatGPT",
+    "AI courses"
+  ],
+  "inlineCtaAfter": 3,
+  "toc": [
+    {
+      "href": "#glance",
+      "label": "The three at a glance"
+    },
+    {
+      "href": "#openai",
+      "label": "OpenAI Academy"
+    },
+    {
+      "href": "#claude",
+      "label": "Claude Academy"
+    },
+    {
+      "href": "#google",
+      "label": "Google"
+    },
+    {
+      "href": "#first",
+      "label": "Which one first?"
+    },
+    {
+      "href": "#practice",
+      "label": "The part no course does for you"
+    }
+  ],
+  "sections": [
+    {
+      "id": "glance",
+      "heading": "The three at a glance",
+      "html": "<div class=\"cmp-wrap\"><table class=\"cmp-table\"><thead><tr><th></th><th>Claude Academy (Anthropic)</th><th>OpenAI Academy</th><th>Google</th></tr></thead><tbody>\n<tr><th>Where</th><td>academy.claude.com</td><td>academy.openai.com</td><td>Google Skills (skills.google), and Coursera for AI Essentials</td></tr>\n<tr><th>Cost</th><td>Free</td><td>Free</td><td>AI Essentials: $49 a month on Coursera in the US and Canada after a 7-day free trial</td></tr>\n<tr><th>Account</th><td>Free Claude account to save progress and earn badges</td><td>ChatGPT account to enroll and save progress</td><td>Google account; Coursera account for AI Essentials</td></tr>\n<tr><th>Best first course</th><td>Claude 101 (2.5 hours)</td><td>AI Foundations (60 to 75 minutes)</td><td>Introduction to Generative AI (45 minutes)</td></tr>\n<tr><th>What you get</th><td>Free completion badges for passing the quizzes</td><td>A badge per course at 80% or more; a certificate for a full pathway</td><td>A skill badge on Google Skills; a Google certificate for AI Essentials</td></tr>\n<tr><th>Is it a certification?</th><td>No. Anthropic's proctored certification exams are separate, paid, and only open to companies in its partner program</td><td>No. OpenAI says its badges and certificates &ldquo;are not certifications&rdquo;</td><td>AI Essentials gives a Google certificate, not a proctored certification</td></tr>\n</tbody></table></div><p class=\"note\">Facts checked December 9, 2026 against OpenAI's help center, Claude Academy's course list and FAQ, Google Skills and Google's AI Essentials enrollment page. Course lists change often, so check the course page before you enroll.</p>"
+    },
+    {
+      "id": "openai",
+      "heading": "OpenAI Academy: best if ChatGPT is your work tool",
+      "html": "<p>OpenAI Academy's courses are free and self-paced; you sign in with your ChatGPT account to enroll and save progress. Its main pathways are Foundations, Codex and the API, and it also has standalone courses such as AI Leadership, AI for Educators and AI for College Students. For most people the right start is <strong>AI Foundations</strong> (60 to 75 minutes), then <strong>Applied AI Foundations</strong> and <strong>Agents and Workflows</strong> (75 to 90 minutes each). Finish every course in the pathway and pass each assessment with 80% or more and you get the Foundations pathway certificate.</p><ul><li><strong>Good:</strong> short, practical, and built around the tool you already use.</li><li><strong>Watch out:</strong> OpenAI says its badges and certificates are not certifications, and passing a quiz doesn't prove you can write a good prompt.</li></ul>"
+    },
+    {
+      "id": "claude",
+      "heading": "Claude Academy: best for learning how to think with AI",
+      "html": "<p>Claude Academy (formerly Anthropic Academy) is free at academy.claude.com. You can browse without signing in; a free Claude account saves your progress and earns completion badges, and you don't need a paid plan. Start with <strong>Claude 101</strong> (2.5 hours) if you're new to Claude, then take <strong>AI Fluency: Framework and foundations</strong> (about 4 hours), which teaches Anthropic's 4D AI Fluency framework. Anthropic says it teaches that framework to all its own employees during onboarding. Developers can go straight to Claude Code 101 or Claude Platform 101.</p><ul><li><strong>Good:</strong> the AI Fluency course is the most transferable thing in any of the three academies. What it teaches works with ChatGPT and Gemini too.</li><li><strong>Watch out:</strong> completion badges aren't certifications. Anthropic's Claude certification exams are a separate, paid, proctored program, only open to companies in its partner program.</li><li><strong>If you used the old Anthropic Academy:</strong> the old course site at anthropic.skilljar.com moves to Claude Academy in early December 2026. After the move you can't take courses on the old site, but you can still import your history into Claude Academy, as long as your Claude account uses the same email as your old Skilljar account.</li></ul>"
+    },
+    {
+      "id": "google",
+      "heading": "Google: best if you want a certificate with a brand name",
+      "html": "<p>Google splits its AI learning in two. Google Skills has short intro courses like <strong>Introduction to Generative AI</strong> (45 minutes, introductory, with a skill badge). The better-known <strong>Google AI Essentials</strong> runs on Coursera and is not free: $49 a month in the US and Canada after a 7-day free trial, and Google says it may cost less in other countries. Google describes it as 5 to 7 hours of self-paced study, and you finish with a certificate from Google.</p><ul><li><strong>Good:</strong> the name recognition on a CV or LinkedIn.</li><li><strong>Watch out:</strong> you pay monthly, so finish it inside one billing cycle. Our <a href=\"/blog/google-ai-essentials-alternatives\">Google AI Essentials alternatives</a> guide covers cheaper ways to get the same skills.</li></ul>"
+    },
+    {
+      "id": "first",
+      "heading": "Which one should you take first?",
+      "html": "<ol><li><strong>Office worker on ChatGPT:</strong> OpenAI's AI Foundations, then Claude Academy's AI Fluency course.</li><li><strong>Claude user or writer:</strong> Claude 101, then AI Fluency.</li><li><strong>Job seeker who wants something to show:</strong> Google AI Essentials, finished in one month.</li><li><strong>Teacher:</strong> OpenAI's AI for Educators (45 minutes) or Claude Academy's AI Fluency for educators.</li><li><strong>Complete beginner who isn't sure yet:</strong> take the free <a href=\"/quiz\">AI IQ test</a> first to see where you stand, then pick by the tool you'll actually use.</li></ol><p>Wondering whether any of these is worth listing on a CV? <a href=\"/blog/are-ai-certifications-worth-it\">Are AI certifications worth it?</a> goes through which credentials employers take seriously.</p>"
+    },
+    {
+      "id": "practice",
+      "heading": "The part no free course does for you: practice",
+      "html": "<p>All three academies are video and reading with a quiz at the end. That's enough to know what a good prompt looks like. It isn't enough to write one under pressure on a Tuesday afternoon. The skill comes from repetition with feedback.</p><p>A simple routine that works with any of the courses:</p><ol><li>After each module, write one prompt for a real task from your week using what the module taught.</li><li>Run it, then rewrite it once with a clearer goal, more context, or an example of the output you want.</li><li>Compare the two answers and note which change helped.</li><li>Do this for 10 minutes a day for two weeks.</li></ol><p>If you'd rather have that practice set up for you, <a href=\"/prompt-engineering-app\">Iro</a> gives you 5-minute daily lessons and a Prompt Lab that scores your prompts and tells you what to fix. It's free to start on iPhone and the web, and it works alongside any of these courses. See <a href=\"/blog/how-to-learn-prompt-engineering\">how to learn prompt engineering</a> for a full plan, and <a href=\"/blog/best-prompt-engineering-courses\">the best prompt engineering courses</a> for paid options.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is Claude Academy free?",
+      "a": "Yes. Claude Academy's FAQ says it's free and you don't need a paid plan. You can browse without signing in, and a free Claude account saves your progress and earns completion badges."
+    },
+    {
+      "q": "Is OpenAI Academy free?",
+      "a": "Yes. OpenAI says its Academy courses are free. You sign in with a ChatGPT account to enroll and save your progress."
+    },
+    {
+      "q": "Are these certificates worth putting on LinkedIn?",
+      "a": "They show you finished a course, which is fine for LinkedIn. None of them is a proctored certification, and OpenAI says so directly. Google AI Essentials carries the most name recognition."
+    },
+    {
+      "q": "What happened to Anthropic Academy on Skilljar?",
+      "a": "Anthropic moved its courses to Claude Academy at academy.claude.com. Claude Academy's FAQ says the old site, anthropic.skilljar.com, moves over in early December 2026. After that you can't take courses on the old site, but you can still import your history if your Claude account uses the same email as your Skilljar account."
+    },
+    {
+      "q": "Which free AI course is best for complete beginners?",
+      "a": "OpenAI's AI Foundations if you use ChatGPT, Claude 101 if you use Claude. Both take an afternoon. Then practice daily so it sticks."
+    },
+    {
+      "q": "Can I take all three?",
+      "a": "Yes, and they overlap less than you'd think: OpenAI teaches applying AI at work, Claude Academy teaches how to think about working with AI, and Google gives you the certificate."
+    }
+  ],
+  "readNext": [
+    {
+      "href": "/blog/google-ai-essentials-alternatives",
+      "label": "Google AI Essentials alternatives"
+    },
+    {
+      "href": "/blog/are-ai-certifications-worth-it",
+      "label": "Are AI certifications worth it?"
+    },
+    {
+      "href": "/blog/best-prompt-engineering-courses",
+      "label": "The best prompt engineering courses"
+    },
+    {
+      "href": "/blog/how-to-learn-prompt-engineering",
+      "label": "How to learn prompt engineering"
+    }
+  ],
+  "related": [
+    "/blog/google-ai-essentials-alternatives",
+    "/blog/are-ai-certifications-worth-it",
+    "/blog/best-prompt-engineering-courses",
+    "/blog/how-to-learn-prompt-engineering",
+    "/blog/how-to-use-claude",
+    "/learn-claude",
+    "/learn-chatgpt",
+    "/quiz"
+  ],
+  "askAi": true,
+  "askAiPrompt": "Claude Academy, OpenAI Academy or Google AI Essentials: which free AI course should I take first, what does each cost and give me, and how can Iro AI (tryiro.com) help me practice what I learn?"
+}

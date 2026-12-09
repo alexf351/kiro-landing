@@ -4,7 +4,7 @@ canonical_url: "https://tryiro.com/blog/prompt-engineering"
 site: "Iro AI"
 site_url: "https://tryiro.com"
 language: en-US
-last_updated: "2026-12-02"
+last_updated: "2026-12-09"
 keywords: ["prompt engineering", "how to write a prompt", "prompt patterns", "prompt engineering examples", "prompt engineering exercises", "ChatGPT prompts", "AI prompts that work", "learn prompt engineering"]
 author: "Iro AI"
 license: "© 2026 Iro AI"
@@ -16,7 +16,7 @@ type: "content-pillar"
 > How to write prompts that get a usable answer the first or second time: the anatomy of a good prompt, the patterns that carry across tools, how to fix a bad answer and how to practise.
 
 **Canonical:** https://tryiro.com/blog/prompt-engineering
-**Last updated:** 2026-12-02
+**Last updated:** 2026-12-09
 
 Prompt engineering is less mysterious than it sounds. It's the skill of telling an AI model what you want clearly enough that it gets it right the first or second time. No secret phrases, no code. Just clear thinking, written down.
 
@@ -133,6 +133,7 @@ Whichever tool you use, prompting is one part of a bigger skill that also covers
 - [How to learn prompt engineering in 2026: a practice-first plan](https://tryiro.com/blog/how-to-learn-prompt-engineering) — A 4-week, practice-first plan to learn prompt engineering without coding. About 10 minutes a day, free resources, and drills you can start today.
 - [The best prompt engineering courses in 2026 (free and paid)](https://tryiro.com/blog/best-prompt-engineering-courses) — Seven prompt engineering courses compared by cost, time and how you learn, from Google and Vanderbilt to Anthropic's free tutorial, plus how to actually practice.
 - [Why is Claude lazy? 5 fixes for short, unfinished answers](https://tryiro.com/blog/why-is-claude-lazy) — Claude cutting corners, leaving placeholders or stopping halfway? Here's why it happens and the copy-paste prompt that makes it finish the whole job.
+- [How to make AI writing sound human: 8 prompt fixes that work](https://tryiro.com/blog/how-to-make-ai-sound-human) — AI writing sounds like AI because of a few habits. Here are 8 prompt fixes, a copy-paste prompt and a before-and-after example for ChatGPT and Claude.
 
 ## FAQ
 
