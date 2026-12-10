@@ -7,7 +7,7 @@ app_store: "https://apps.apple.com/app/id6759628066"
 language: en-US
 keywords: ["how to use Gemini", "how to use Google Gemini", "Gemini AI beginner guide", "Gemini in Google Docs", "getting started with Gemini"]
 date_published: "2026-06-11"
-date_modified: "2026-06-20"
+date_modified: "2026-12-10"
 reading_time_minutes: 6
 author: "Alex Furukawa"
 license: "© 2026 Iro AI"
@@ -21,7 +21,7 @@ pillar: "ai-tools"
 
 **Canonical:** https://tryiro.com/blog/how-to-use-gemini
 **Published:** 2026-06-11
-**Updated:** 2026-06-20
+**Updated:** 2026-12-10
 **Reading time:** ~6 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
@@ -47,6 +47,8 @@ No technical skills needed. See [learning AI without coding](/blog/how-to-learn-
 ## Using Gemini inside Google apps
 
 Gemini's biggest advantage is being where you already work. In **Docs** it drafts and rewrites; in **Gmail** it summarizes threads and drafts replies; in **Sheets** it helps organize and analyze. If your day runs on Google Workspace, this removes the copy-paste shuffle other tools require. Learn more at [learn Gemini](/learn-gemini).
+
+Gemini's sibling, Gemini Notebook (formerly NotebookLM), answers only from files you upload. Here's [how to study with it](/blog/how-to-use-gemini-notebook-to-study).
 
 ## What is Gemini best at?
 

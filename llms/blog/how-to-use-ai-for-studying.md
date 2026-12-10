@@ -7,7 +7,7 @@ app_store: "https://apps.apple.com/app/id6759628066"
 language: en-US
 keywords: ["how to use AI for studying", "AI for studying", "ChatGPT for studying", "study with AI", "AI study tips", "best AI for students"]
 date_published: "2026-06-01"
-date_modified: "2026-06-01"
+date_modified: "2026-12-10"
 reading_time_minutes: 7
 author: "Alex Furukawa"
 license: "© 2026 Iro AI"
@@ -21,6 +21,7 @@ pillar: "ai-at-work"
 
 **Canonical:** https://tryiro.com/blog/how-to-use-ai-for-studying
 **Published:** 2026-06-01
+**Updated:** 2026-12-10
 **Reading time:** ~7 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
@@ -46,6 +47,8 @@ Think of it as the world's most patient tutor: available at 2am, never judges yo
 - **Generate practice problems.** Ask for extra practice questions in the style of your exam, then have it grade your attempts and show the working.
 
 Notice the pattern: in every one, you're still doing the mental work. The AI is the coach, not the player.
+
+For studying from your own notes and PDFs, see our step-by-step guide to [Gemini Notebook (formerly NotebookLM)](/blog/how-to-use-gemini-notebook-to-study).
 
 ## What to avoid (so you don't cheat yourself)
 

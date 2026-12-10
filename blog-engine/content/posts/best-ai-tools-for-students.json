@@ -20,7 +20,7 @@
     "AI tools for college students"
   ],
   "datePublished": "2026-06-10",
-  "dateModified": "2026-06-20",
+  "dateModified": "2026-12-10",
   "readingTime": 7,
   "articleSection": "AI tools",
   "feedCategory": "AI tools",
@@ -61,7 +61,7 @@
     {
       "id": "table",
       "heading": "Best AI tools for students at a glance",
-      "html": "<div class=\"cmp-wrap\"><table class=\"cmp-table\"><thead><tr><th>Tool</th><th>Best for students</th><th>Free tier</th></tr></thead><tbody><tr><th>ChatGPT</th><td>Explaining concepts, quizzing, outlining, study plans</td><td>Yes, generous</td></tr><tr><th>Claude</th><td>Long readings, essay feedback, careful explanations</td><td>Yes</td></tr><tr><th>Gemini</th><td>Working inside Google Docs and Drive</td><td>Yes, generous</td></tr><tr><th>Perplexity</th><td>Research with citations you can check</td><td>Yes</td></tr><tr><th>Iro AI</th><td>Learning to use all of the above well</td><td>Yes</td></tr></tbody></table></div><p class=\"note\">Always follow your school's AI policy. Plans change. Check each tool.</p>"
+      "html": "<div class=\"cmp-wrap\"><table class=\"cmp-table\"><thead><tr><th>Tool</th><th>Best for students</th><th>Free tier</th></tr></thead><tbody><tr><th>ChatGPT</th><td>Explaining concepts, quizzing, outlining, study plans</td><td>Yes, generous</td></tr><tr><th>Claude</th><td>Long readings, essay feedback, careful explanations</td><td>Yes</td></tr><tr><th>Gemini</th><td>Working inside Google Docs and Drive</td><td>Yes, generous</td></tr><tr><th><a href=\"/blog/how-to-use-gemini-notebook-to-study\">Gemini Notebook</a></th><td>Studying your own course material, with quizzes and flashcards</td><td>Yes</td></tr><tr><th>Perplexity</th><td>Research with citations you can check</td><td>Yes</td></tr><tr><th>Iro AI</th><td>Learning to use all of the above well</td><td>Yes</td></tr></tbody></table></div><p class=\"note\">Always follow your school's AI policy. Plans change. Check each tool.</p>"
     },
     {
       "id": "how",
@@ -120,6 +120,7 @@
     }
   ],
   "related": [
+    "/blog/how-to-use-gemini-notebook-to-study",
     "/blog/how-to-use-ai-for-studying",
     "/blog/best-ai-apps",
     "/blog/how-to-tell-if-something-is-ai-generated",

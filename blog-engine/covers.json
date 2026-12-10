@@ -80,6 +80,14 @@
         "chatgpt",
         "google"
       ]
+    },
+    "how-to-use-gemini-notebook-to-study": {
+      "eyebrow": "Study guide",
+      "title": "How to use Gemini Notebook to study",
+      "sub": "Formerly NotebookLM: a step-by-step guide",
+      "logos": [
+        "gemini"
+      ]
     }
   },
   "brands": {
