@@ -7,7 +7,7 @@ app_store: "https://apps.apple.com/app/id6759628066"
 language: en-US
 keywords: ["best AI tools for students", "AI tools for students", "best AI for studying", "AI study tools", "AI tools for college students"]
 date_published: "2026-06-10"
-date_modified: "2026-06-20"
+date_modified: "2026-12-10"
 reading_time_minutes: 7
 author: "Alex Furukawa"
 license: "© 2026 Iro AI"
@@ -21,7 +21,7 @@ pillar: "ai-comparisons"
 
 **Canonical:** https://tryiro.com/blog/best-ai-tools-for-students
 **Published:** 2026-06-10
-**Updated:** 2026-06-20
+**Updated:** 2026-12-10
 **Reading time:** ~7 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
@@ -43,6 +43,7 @@ pillar: "ai-comparisons"
 | ChatGPT | Explaining concepts, quizzing, outlining, study plans | Yes, generous |
 | Claude | Long readings, essay feedback, careful explanations | Yes |
 | Gemini | Working inside Google Docs and Drive | Yes, generous |
+| [Gemini Notebook](/blog/how-to-use-gemini-notebook-to-study) | Studying your own course material, with quizzes and flashcards | Yes |
 | Perplexity | Research with citations you can check | Yes |
 | Iro AI | Learning to use all of the above well | Yes |
 

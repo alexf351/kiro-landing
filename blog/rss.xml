@@ -9,7 +9,7 @@
     <description>Short, practical writing on AI fluency, prompting, AI tools, and the active-practice method that beats endless video courses.</description>
     <language>en-US</language>
     <atom:link href="https://tryiro.com/blog/rss.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Wed, 09 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 00:00:00 GMT</lastBuildDate>
     <generator>tryiro.com</generator>
     <copyright>© 2026 Iro AI</copyright>
     <image>
@@ -1528,6 +1528,15 @@
       <dc:creator>Iro AI</dc:creator>
       <category>AI learning apps</category>
       <description>Claude Academy, OpenAI Academy and Google's AI courses compared: cost, length, badges and which to take first, plus how to practice so the course sticks.</description>
+    </item>
+    <item>
+      <title>How to use Gemini Notebook (formerly NotebookLM) to study: a step-by-step guide</title>
+      <link>https://tryiro.com/blog/how-to-use-gemini-notebook-to-study</link>
+      <guid isPermaLink="true">https://tryiro.com/blog/how-to-use-gemini-notebook-to-study</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <dc:creator>Iro AI</dc:creator>
+      <category>AI tools</category>
+      <description>NotebookLM is now Gemini Notebook. Here's how to turn it into a study tutor: add your sources, build a course, quiz yourself and avoid common mistakes.</description>
     </item>
   </channel>
 </rss>

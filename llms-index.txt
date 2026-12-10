@@ -58,14 +58,14 @@ ai for healthcare             https://tryiro.com/llms/ai-for-healthcare.md
 ai for hr                     https://tryiro.com/llms/ai-for-hr.md
 ai for lawyers                https://tryiro.com/llms/ai-for-lawyers.md
 ai for managers               https://tryiro.com/llms/ai-for-managers.md
-ai for marketing              https://tryiro.com/llms/ai-for-marketing.md
+ai for marketers              https://tryiro.com/llms/ai-for-marketing.md
 ai for meetings               https://tryiro.com/llms/ai-for-meetings.md
 ai for presentations          https://tryiro.com/llms/ai-for-presentations.md
 ai for product managers       https://tryiro.com/llms/ai-for-product-managers.md
 ai for recruiters             https://tryiro.com/llms/ai-for-recruiters.md
 ai for research               https://tryiro.com/llms/ai-for-research.md
 ai for sales                  https://tryiro.com/llms/ai-for-sales.md
-ai for students               https://tryiro.com/llms/ai-for-students.md
+ai for college students       https://tryiro.com/llms/ai-for-students.md
 ai for work                   https://tryiro.com/llms/ai-for-work.md
 ai for writers                https://tryiro.com/llms/ai-for-writers.md
 ai image generation course    https://tryiro.com/llms/ai-image-generation-course.md
@@ -91,7 +91,7 @@ learn ai on iphone            https://tryiro.com/llms/learn-ai-on-iphone.md
 learn canva ai                https://tryiro.com/llms/learn-canva-ai.md
 learn chatgpt                 https://tryiro.com/llms/learn-chatgpt.md
 learn claude                  https://tryiro.com/llms/learn-claude.md
-microsoft copilot             https://tryiro.com/llms/learn-copilot.md
+learn copilot                 https://tryiro.com/llms/learn-copilot.md
 learn cursor                  https://tryiro.com/llms/learn-cursor.md
 learn elevenlabs              https://tryiro.com/llms/learn-elevenlabs.md
 learn gamma                   https://tryiro.com/llms/learn-gamma.md
@@ -105,7 +105,7 @@ ai iq test by iro ai          https://tryiro.com/llms/quiz.md
 vibe coding course            https://tryiro.com/llms/vibe-coding-course.md
 
 ## Blog (markdown mirrors)
-# 150 post and pillar mirrors, generated
+# 177 post and pillar mirrors, generated
 ai agents explained           https://tryiro.com/llms/blog/ai-agents-explained.md
 ai agents vs. automation      https://tryiro.com/llms/blog/ai-agents-vs-automation.md
 ai agents and automation      https://tryiro.com/llms/blog/ai-agents.md
@@ -130,10 +130,12 @@ ai models explained           https://tryiro.com/llms/blog/ai-tools.md
 ai trends in 2026             https://tryiro.com/llms/blog/ai-trends-2026.md
 ai vs machine learning        https://tryiro.com/llms/blog/ai-vs-machine-learning.md
 air canada chatbot case       https://tryiro.com/llms/blog/air-canada-chatbot-case.md
+app that teaches ai as podca  https://tryiro.com/llms/blog/app-that-teaches-ai-as-podcasts.md
 apps like duolingo for ai     https://tryiro.com/llms/blog/apps-like-duolingo-for-ai.md
 are ai certifications worth   https://tryiro.com/llms/blog/are-ai-certifications-worth-it.md
 average ai literacy score     https://tryiro.com/llms/blog/average-ai-literacy-score.md
 befreed alternatives          https://tryiro.com/llms/blog/befreed-alternatives.md
+befreed shutting down         https://tryiro.com/llms/blog/befreed-shutting-down.md
 best ai apps for iphone       https://tryiro.com/llms/blog/best-ai-apps-for-iphone.md
 best ai apps                  https://tryiro.com/llms/blog/best-ai-apps.md
 best ai coding tools in 2026  https://tryiro.com/llms/blog/best-ai-coding-tools.md
@@ -147,10 +149,13 @@ best free ai tools 2026       https://tryiro.com/llms/blog/best-free-ai-tools-20
 best iphone apps to learn ai  https://tryiro.com/llms/blog/best-iphone-apps-to-learn-ai.md
 best learning apps            https://tryiro.com/llms/blog/best-learning-apps.md
 best microlearning apps       https://tryiro.com/llms/blog/best-microlearning-apps.md
+best prompt engineering cour  https://tryiro.com/llms/blog/best-prompt-engineering-courses.md
 blinkist alternatives         https://tryiro.com/llms/blog/blinkist-alternatives.md
 brilliant alternatives        https://tryiro.com/llms/blog/brilliant-alternatives.md
 cancel coursiv                https://tryiro.com/llms/blog/cancel-coursiv.md
 cancel finestro               https://tryiro.com/llms/blog/cancel-finestro.md
+cancel jobescape              https://tryiro.com/llms/blog/cancel-jobescape.md
+cancel nexera                 https://tryiro.com/llms/blog/cancel-nexera.md
 cancel skilario               https://tryiro.com/llms/blog/cancel-skilario.md
 chatgpt alternatives          https://tryiro.com/llms/blog/chatgpt-alternatives.md
 chatgpt prompts for beginner  https://tryiro.com/llms/blog/chatgpt-prompts-for-beginners.md
@@ -161,18 +166,24 @@ chatgpt vs deepseek           https://tryiro.com/llms/blog/chatgpt-vs-deepseek.m
 chatgpt vs gemini             https://tryiro.com/llms/blog/chatgpt-vs-gemini.md
 chatgpt vs perplexity         https://tryiro.com/llms/blog/chatgpt-vs-perplexity.md
 chunks alternatives           https://tryiro.com/llms/blog/chunks-alternatives.md
+claude academy vs openai aca  https://tryiro.com/llms/blog/claude-academy-vs-openai-academy.md
 claude duet                   https://tryiro.com/llms/blog/claude-duet.md
 claude fable 5.2              https://tryiro.com/llms/blog/claude-fable-5-2.md
 claude opus 5                 https://tryiro.com/llms/blog/claude-opus-5.md
 claude vs gemini              https://tryiro.com/llms/blog/claude-vs-gemini.md
 client data in chatgpt        https://tryiro.com/llms/blog/client-data-in-chatgpt.md
+cosmo alternatives            https://tryiro.com/llms/blog/cosmo-alternatives.md
 cosmo review                  https://tryiro.com/llms/blog/cosmo-review.md
 coursiv alternatives          https://tryiro.com/llms/blog/coursiv-alternatives.md
 coursiv vs finestro vs learn  https://tryiro.com/llms/blog/coursiv-vs-finestro-vs-learnova.md
 coursiv vs learnova           https://tryiro.com/llms/blog/coursiv-vs-learnova.md
+datacamp alternatives         https://tryiro.com/llms/blog/datacamp-alternatives.md
 deepseek v4                   https://tryiro.com/llms/blog/deepseek-v4.md
 does duolingo teach ai        https://tryiro.com/llms/blog/does-duolingo-teach-ai.md
+enki alternatives             https://tryiro.com/llms/blog/enki-alternatives.md
+enki review                   https://tryiro.com/llms/blog/enki-review.md
 finestro alternatives         https://tryiro.com/llms/blog/finestro-alternatives.md
+finestro review               https://tryiro.com/llms/blog/finestro-review.md
 gamma vs canva vs chatgpt sl  https://tryiro.com/llms/blog/gamma-vs-canva-vs-chatgpt-slides.md
 gemini 3.7 flash              https://tryiro.com/llms/blog/gemini-3-7-flash.md
 gemini 4 argon                https://tryiro.com/llms/blog/gemini-4-argon.md
@@ -193,7 +204,9 @@ how to learn ai without codi  https://tryiro.com/llms/blog/how-to-learn-ai-witho
 how to learn chatgpt in 2026  https://tryiro.com/llms/blog/how-to-learn-chatgpt-in-2026.md
 how to learn prompt engineer  https://tryiro.com/llms/blog/how-to-learn-prompt-engineering.md
 how to make a mood board wit  https://tryiro.com/llms/blog/how-to-make-a-mood-board-with-ai.md
+how to make ai sound human    https://tryiro.com/llms/blog/how-to-make-ai-sound-human.md
 how to read ai benchmarks     https://tryiro.com/llms/blog/how-to-read-ai-benchmarks.md
+how to teach your parents ch  https://tryiro.com/llms/blog/how-to-teach-your-parents-chatgpt.md
 how to tell if something is   https://tryiro.com/llms/blog/how-to-tell-if-something-is-ai-generated.md
 how to use ai at work         https://tryiro.com/llms/blog/how-to-use-ai-at-work.md
 how to use ai for studying    https://tryiro.com/llms/blog/how-to-use-ai-for-studying.md
@@ -203,6 +216,7 @@ how to use ai to write a res  https://tryiro.com/llms/blog/how-to-use-ai-to-writ
 how to use chatgpt            https://tryiro.com/llms/blog/how-to-use-chatgpt.md
 how to use claude             https://tryiro.com/llms/blog/how-to-use-claude.md
 how to use deepseek           https://tryiro.com/llms/blog/how-to-use-deepseek.md
+how to use gemini notebook t  https://tryiro.com/llms/blog/how-to-use-gemini-notebook-to-study.md
 how to use gemini             https://tryiro.com/llms/blog/how-to-use-gemini.md
 how to use grok               https://tryiro.com/llms/blog/how-to-use-grok.md
 how to use microsoft copilot  https://tryiro.com/llms/blog/how-to-use-microsoft-copilot.md
@@ -211,14 +225,21 @@ how to write a prompt         https://tryiro.com/llms/blog/how-to-write-a-prompt
 imprint alternatives          https://tryiro.com/llms/blog/imprint-alternatives.md
 iro ai blog                   https://tryiro.com/llms/blog/index.md
 iro ai vs brilliant           https://tryiro.com/llms/blog/iro-ai-vs-brilliant.md
+iro ai vs cosmo               https://tryiro.com/llms/blog/iro-ai-vs-cosmo.md
 iro ai vs coursiv             https://tryiro.com/llms/blog/iro-ai-vs-coursiv.md
+iro ai vs datacamp            https://tryiro.com/llms/blog/iro-ai-vs-datacamp.md
 iro ai vs duolingo            https://tryiro.com/llms/blog/iro-ai-vs-duolingo.md
+iro ai vs enki                https://tryiro.com/llms/blog/iro-ai-vs-enki.md
+iro vs finestro               https://tryiro.com/llms/blog/iro-ai-vs-finestro.md
+iro vs jobescape              https://tryiro.com/llms/blog/iro-ai-vs-jobescape.md
 iro ai vs learnova            https://tryiro.com/llms/blog/iro-ai-vs-learnova.md
 iro ai vs sololearn learn ai  https://tryiro.com/llms/blog/iro-ai-vs-sololearn.md
+iro ai vs uxcel               https://tryiro.com/llms/blog/iro-ai-vs-uxcel.md
 iro ai vs wondering           https://tryiro.com/llms/blog/iro-ai-vs-wondering.md
 is chatgpt plus worth it      https://tryiro.com/llms/blog/is-chatgpt-plus-worth-it.md
 is claude pro worth it        https://tryiro.com/llms/blog/is-claude-pro-worth-it.md
 is prompt engineering dead    https://tryiro.com/llms/blog/is-prompt-engineering-dead.md
+jobescape alternatives        https://tryiro.com/llms/blog/jobescape-alternatives.md
 jobescape review              https://tryiro.com/llms/blog/jobescape-review.md
 kimi k3                       https://tryiro.com/llms/blog/kimi-k3.md
 kinnu alternatives            https://tryiro.com/llms/blog/kinnu-alternatives.md
@@ -227,6 +248,8 @@ meta muse spark               https://tryiro.com/llms/blog/meta-muse-spark.md
 morso alternatives            https://tryiro.com/llms/blog/morso-alternatives.md
 nerdsip alternatives          https://tryiro.com/llms/blog/nerdsip-alternatives.md
 new ai models in 2026         https://tryiro.com/llms/blog/new-ai-models-2026.md
+nexera alternatives           https://tryiro.com/llms/blog/nexera-alternatives.md
+nexera review                 https://tryiro.com/llms/blog/nexera-review.md
 nibble alternatives           https://tryiro.com/llms/blog/nibble-alternatives.md
 notion ai vs chatgpt          https://tryiro.com/llms/blog/notion-ai-vs-chatgpt.md
 personal ai agents compared   https://tryiro.com/llms/blog/personal-ai-agents-compared.md
@@ -238,6 +261,9 @@ skilario review               https://tryiro.com/llms/blog/skilario-review.md
 spot ai hallucinations        https://tryiro.com/llms/blog/spot-ai-hallucinations.md
 teach ai literacy high schoo  https://tryiro.com/llms/blog/teach-ai-literacy-high-school.md
 ai fluency pyramid            https://tryiro.com/llms/blog/the-ai-fluency-pyramid.md
+turn youtube video or pdf in  https://tryiro.com/llms/blog/turn-youtube-video-or-pdf-into-a-course.md
+uxcel alternatives            https://tryiro.com/llms/blog/uxcel-alternatives.md
+uxcel review                  https://tryiro.com/llms/blog/uxcel-review.md
 what are tokens in ai         https://tryiro.com/llms/blog/what-are-tokens-in-ai.md
 what is a context window      https://tryiro.com/llms/blog/what-is-a-context-window.md
 what is agentic ai            https://tryiro.com/llms/blog/what-is-agentic-ai.md
@@ -253,6 +279,7 @@ what is microsoft copilot     https://tryiro.com/llms/blog/what-is-microsoft-cop
 what is prompt engineering    https://tryiro.com/llms/blog/what-is-prompt-engineering.md
 what is rag                   https://tryiro.com/llms/blog/what-is-rag.md
 what is suno                  https://tryiro.com/llms/blog/what-is-suno.md
+why is claude lazy            https://tryiro.com/llms/blog/why-is-claude-lazy.md
 why your ai prompts arent wo  https://tryiro.com/llms/blog/why-your-ai-prompts-arent-working.md
 will ai take your job         https://tryiro.com/llms/blog/will-ai-take-your-job.md
 wondering alternatives        https://tryiro.com/llms/blog/wondering-alternatives.md

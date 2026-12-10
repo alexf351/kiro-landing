@@ -4,7 +4,7 @@
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://tryiro.com/blog</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image>
@@ -44,7 +44,7 @@
   </url>
   <url>
     <loc>https://tryiro.com/blog/ai-comparisons</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.88</priority>
     <image:image>
@@ -54,7 +54,7 @@
   </url>
   <url>
     <loc>https://tryiro.com/blog/ai-tools</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.88</priority>
     <image:image>
@@ -64,7 +64,7 @@
   </url>
   <url>
     <loc>https://tryiro.com/blog/ai-at-work</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.88</priority>
     <image:image>
@@ -244,7 +244,7 @@
   </url>
   <url>
     <loc>https://tryiro.com/blog/how-to-use-ai-for-studying</loc>
-    <lastmod>2026-06-01</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
     <image:image>
@@ -464,7 +464,7 @@
   </url>
   <url>
     <loc>https://tryiro.com/blog/best-ai-tools-for-students</loc>
-    <lastmod>2026-06-20</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
     <image:image>
@@ -494,7 +494,7 @@
   </url>
   <url>
     <loc>https://tryiro.com/blog/how-to-use-gemini</loc>
-    <lastmod>2026-06-20</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
     <image:image>
@@ -1775,6 +1775,16 @@
     <image:image>
       <image:loc>https://tryiro.com/assets/og/claude-academy-vs-openai-academy.png</image:loc>
       <image:title>Claude Academy vs OpenAI Academy vs Google: which free AI course should you take first?</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tryiro.com/blog/how-to-use-gemini-notebook-to-study</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://tryiro.com/assets/og/how-to-use-gemini-notebook-to-study.png</image:loc>
+      <image:title>How to use Gemini Notebook (formerly NotebookLM) to study: a step-by-step guide</image:title>
     </image:image>
   </url>
   <url>

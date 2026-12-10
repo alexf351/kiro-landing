@@ -1962,6 +1962,19 @@
         "ChatGPT",
         "AI courses"
       ]
+    },
+    {
+      "id": "https://tryiro.com/blog/how-to-use-gemini-notebook-to-study",
+      "url": "https://tryiro.com/blog/how-to-use-gemini-notebook-to-study",
+      "title": "How to use Gemini Notebook (formerly NotebookLM) to study: a step-by-step guide",
+      "summary": "NotebookLM is now Gemini Notebook. Here's how to turn it into a study tutor: pick a narrow goal, add good sources, build a short course, then let it quiz you.",
+      "date_published": "2026-12-10T00:00:00Z",
+      "tags": [
+        "AI tools",
+        "Gemini",
+        "NotebookLM",
+        "Studying"
+      ]
     }
   ]
 }

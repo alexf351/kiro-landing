@@ -19,7 +19,7 @@
     "getting started with Gemini"
   ],
   "datePublished": "2026-06-11",
-  "dateModified": "2026-06-20",
+  "dateModified": "2026-12-10",
   "readingTime": 6,
   "articleSection": "AI tools",
   "feedCategory": "AI tools",
@@ -65,7 +65,7 @@
     {
       "id": "google",
       "heading": "Using Gemini inside Google apps",
-      "html": "<p>Gemini's biggest advantage is being where you already work. In <strong>Docs</strong> it drafts and rewrites; in <strong>Gmail</strong> it summarizes threads and drafts replies; in <strong>Sheets</strong> it helps organize and analyze. If your day runs on Google Workspace, this removes the copy-paste shuffle other tools require. Learn more at <a href=\"/learn-gemini\">learn Gemini</a>.</p>"
+      "html": "<p>Gemini's biggest advantage is being where you already work. In <strong>Docs</strong> it drafts and rewrites; in <strong>Gmail</strong> it summarizes threads and drafts replies; in <strong>Sheets</strong> it helps organize and analyze. If your day runs on Google Workspace, this removes the copy-paste shuffle other tools require. Learn more at <a href=\"/learn-gemini\">learn Gemini</a>.</p><p>Gemini's sibling, Gemini Notebook (formerly NotebookLM), answers only from files you upload. Here's <a href=\"/blog/how-to-use-gemini-notebook-to-study\">how to study with it</a>.</p>"
     },
     {
       "id": "best",
@@ -119,6 +119,7 @@
     }
   ],
   "related": [
+    "/blog/how-to-use-gemini-notebook-to-study",
     "/blog/chatgpt-vs-gemini",
     "/blog/claude-vs-gemini",
     "/blog/how-to-write-a-prompt",

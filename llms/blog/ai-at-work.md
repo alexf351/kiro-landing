@@ -4,7 +4,7 @@ canonical_url: "https://tryiro.com/blog/ai-at-work"
 site: "Iro AI"
 site_url: "https://tryiro.com"
 language: en-US
-last_updated: "2026-11-25"
+last_updated: "2026-12-10"
 keywords: ["using AI at work", "how to use AI at work safely", "AI at work and school", "AI confidential data", "AI fake citations", "AI review checklist", "AI for teachers", "AI for studying"]
 author: "Iro AI"
 license: "© 2026 Iro AI"
@@ -16,7 +16,7 @@ type: "content-pillar"
 > Guides for using AI on the work you actually do, from summaries and SQL to reviews and lesson plans, without leaking data, filing fake citations or letting a chatbot invent policy.
 
 **Canonical:** https://tryiro.com/blog/ai-at-work
-**Last updated:** 2026-11-25
+**Last updated:** 2026-12-10
 
 Most AI mistakes at work aren't about the model. They come from a skipped step: a client file pasted into a personal account, a citation nobody opened, a refund rule a chatbot made up, a query that ran cleanly and answered the wrong question.
 

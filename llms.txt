@@ -280,7 +280,7 @@ Human-readable version of this section: https://tryiro.com/editorial-policy
 
 ## Every blog post, by topic
 
-168 posts in 7 topic hubs, newest first within each hub. Generated from the published pages on every deploy (scripts/seo-indexes.mjs).
+169 posts in 7 topic hubs, newest first within each hub. Generated from the published pages on every deploy (scripts/seo-indexes.mjs).
 
 ### [Learn AI from scratch](https://tryiro.com/blog/ai-fluency)
 - [Are AI certifications worth it in 2026?](https://tryiro.com/blog/are-ai-certifications-worth-it): What AI certifications actually cost, the two situations where they pay off, why the salary stats you see are unreliable, and what employers check instead.
@@ -406,6 +406,7 @@ Human-readable version of this section: https://tryiro.com/editorial-policy
 - [The best free AI tools for daily work in 2026](https://tryiro.com/blog/best-free-ai-tools-2026): A 2026 guide to the free-tier AI tools worth using for daily work: what each one is good for, where they fall short, and how to combine them.
 
 ### [AI models explained](https://tryiro.com/blog/ai-tools)
+- [How to use Gemini Notebook (formerly NotebookLM) to study: a step-by-step guide](https://tryiro.com/blog/how-to-use-gemini-notebook-to-study): NotebookLM is now Gemini Notebook. Here's how to turn it into a study tutor: add your sources, build a course, quiz yourself and avoid common mistakes.
 - [What app can my parents use to learn ChatGPT step by step?](https://tryiro.com/blog/how-to-teach-your-parents-chatgpt): What app can your parents use to learn ChatGPT? A step-by-step plan: set up the real app, five first tasks, what never to share, and five-minute lessons.
 - [Claude Fable 5.2: what's new, what it costs, and whether you can use it](https://tryiro.com/blog/claude-fable-5-2): Claude Fable 5.2 explained: the 9 November 2026 release, API price cut, Pro launch offer, benchmarks vs GPT-6 Astra, and when to pick it over the default.
 - [Gemini 4 Argon: what it is, who actually has it, and what the numbers mean](https://tryiro.com/blog/gemini-4-argon): Gemini 4 Argon explained: which Gemini plans actually include it, why cyber defenders got it first, and what Google's own benchmark table really shows.

@@ -5,7 +5,7 @@
   <link rel="self" href="https://tryiro.com/blog/atom.xml" type="application/atom+xml"/>
   <link rel="alternate" href="https://tryiro.com/blog" type="text/html"/>
   <id>https://tryiro.com/blog/atom.xml</id>
-  <updated>2026-12-09T00:00:00Z</updated>
+  <updated>2026-12-10T00:00:00Z</updated>
   <rights>© 2026 Iro AI</rights>
   <author><name>Iro AI</name><uri>https://tryiro.com</uri></author>
   <icon>https://tryiro.com/assets/favicon-64.png</icon>
@@ -174,7 +174,7 @@
     <title>How to use AI for studying (without cheating yourself)</title>
     <id>https://tryiro.com/blog/how-to-use-ai-for-studying</id>
     <link href="https://tryiro.com/blog/how-to-use-ai-for-studying"/>
-    <updated>2026-06-01T00:00:00Z</updated>
+    <updated>2026-12-10T00:00:00Z</updated>
     <published>2026-06-01T00:00:00Z</published>
     <author><name>Iro AI</name></author>
     <category term="AI fluency"/>
@@ -394,7 +394,7 @@
     <title>The best AI tools for students in 2026 (and how to use them honestly)</title>
     <id>https://tryiro.com/blog/best-ai-tools-for-students</id>
     <link href="https://tryiro.com/blog/best-ai-tools-for-students"/>
-    <updated>2026-06-20T00:00:00Z</updated>
+    <updated>2026-12-10T00:00:00Z</updated>
     <published>2026-06-10T00:00:00Z</published>
     <author><name>Iro AI</name></author>
     <category term="AI tools"/>
@@ -424,7 +424,7 @@
     <title>How to use Gemini: a beginner's guide for 2026</title>
     <id>https://tryiro.com/blog/how-to-use-gemini</id>
     <link href="https://tryiro.com/blog/how-to-use-gemini"/>
-    <updated>2026-06-20T00:00:00Z</updated>
+    <updated>2026-12-10T00:00:00Z</updated>
     <published>2026-06-11T00:00:00Z</published>
     <author><name>Iro AI</name></author>
     <category term="AI tools"/>
@@ -1689,5 +1689,15 @@
     <author><name>Iro AI</name></author>
     <category term="AI learning apps"/>
     <summary>Anthropic, OpenAI and Google all run their own AI courses now. Here's what each costs, how long the first course takes, what you get at the end, and which to start with.</summary>
+  </entry>
+  <entry>
+    <title>How to use Gemini Notebook (formerly NotebookLM) to study: a step-by-step guide</title>
+    <id>https://tryiro.com/blog/how-to-use-gemini-notebook-to-study</id>
+    <link href="https://tryiro.com/blog/how-to-use-gemini-notebook-to-study"/>
+    <updated>2026-12-10T00:00:00Z</updated>
+    <published>2026-12-10T00:00:00Z</published>
+    <author><name>Iro AI</name></author>
+    <category term="AI tools"/>
+    <summary>NotebookLM is now Gemini Notebook. Here's how to turn it into a study tutor: pick a narrow goal, add good sources, build a short course, then let it quiz you.</summary>
   </entry>
 </feed>

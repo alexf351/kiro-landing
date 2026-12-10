@@ -1,0 +1,169 @@
+{
+  "slug": "how-to-use-gemini-notebook-to-study",
+  "order": 179,
+  "pillar": "ai-tools",
+  "title": "How to use Gemini Notebook (formerly NotebookLM) to study: a step-by-step guide",
+  "metaTitle": "How to Use Gemini Notebook (NotebookLM) to Study",
+  "lede": "NotebookLM is now Gemini Notebook. Here's how to turn it into a study tutor: pick a narrow goal, add good sources, build a short course, then let it quiz you.",
+  "keyTakeaways": [
+    "Google renamed NotebookLM to Gemini Notebook on July 16, 2026. It's the same product, and your notebooks now also show up in the Gemini app.",
+    "To study with it, start from one narrow goal and add 5 to 15 good sources, not everything you can find.",
+    "Build a short course from a study guide, then switch to Guided Learning and let it quiz you one question at a time.",
+    "Use flashcards, quizzes and Audio Overviews for review, not as a replacement for recall.",
+    "Your results depend on how clearly you ask, which is a prompting skill you can practice."
+  ],
+  "description": "NotebookLM is now Gemini Notebook. Here's how to turn it into a study tutor: add your sources, build a course, quiz yourself and avoid common mistakes.",
+  "keywords": [
+    "how to use NotebookLM to study",
+    "Gemini Notebook study",
+    "how to use Gemini Notebook",
+    "NotebookLM renamed",
+    "what happened to NotebookLM",
+    "NotebookLM flashcards",
+    "NotebookLM as a tutor",
+    "Gemini Notebook flashcards",
+    "is Gemini Notebook free"
+  ],
+  "datePublished": "2026-12-10",
+  "dateModified": "2026-12-10",
+  "updatedNote": "Last updated: December 2026. Features, limits and student offers checked against Google's own pages on December 10, 2026. Google changes usage limits often.",
+  "readingTime": 7,
+  "articleSection": "AI tools",
+  "feedCategory": "AI tools",
+  "feedTags": [
+    "AI tools",
+    "Gemini",
+    "NotebookLM",
+    "Studying"
+  ],
+  "inlineCtaAfter": 3,
+  "howToName": "How to use Gemini Notebook to study",
+  "howToStepIds": [
+    "step-1",
+    "step-2",
+    "step-3",
+    "step-4",
+    "step-5"
+  ],
+  "toc": [
+    {
+      "href": "#renamed",
+      "label": "What happened to NotebookLM"
+    },
+    {
+      "href": "#step-1",
+      "label": "5 steps to study with it"
+    },
+    {
+      "href": "#limits",
+      "label": "What's free, and the limits"
+    },
+    {
+      "href": "#mistakes",
+      "label": "Mistakes that make it a bad tutor"
+    },
+    {
+      "href": "#skill",
+      "label": "The skill underneath"
+    }
+  ],
+  "sections": [
+    {
+      "id": "renamed",
+      "heading": "What happened to NotebookLM?",
+      "html": "<p>If you used NotebookLM and it suddenly looks different, nothing broke. Google renamed NotebookLM to <strong>Gemini Notebook</strong> on July 16, 2026. Google says it's the same standalone product. You can now also open and create notebooks inside the Gemini app, and Google says notebooks are coming to AI Mode in Search soon.</p><p>What makes it good for studying is that it answers from the files you give it, with a citation for each claim, instead of from the whole internet. That makes it one of the best free ways to turn a pile of notes, PDFs and videos into a tutor that quizzes you. (For the basics of sources and Audio Overviews, see <a href=\"/learn-notebooklm\">learn NotebookLM</a>.)</p><p>Here's a step-by-step way to set it up so it actually teaches you.</p>"
+    },
+    {
+      "id": "step-1",
+      "heading": "Step 1: Pick one narrow goal",
+      "html": "<p>&ldquo;Learn biology&rdquo; gives you a vague notebook. &ldquo;Pass the cell biology unit test on Friday&rdquo; or &ldquo;understand how our company's expense policy works&rdquo; gives you a useful one.</p><p>Write your goal in one sentence before you add anything. You'll paste it into the chat in step 3.</p>"
+    },
+    {
+      "id": "step-2",
+      "heading": "Step 2: Add 5 to 15 good sources",
+      "html": "<p>Add the material you'd study from anyway: lecture slides, the textbook chapter as a PDF, your own notes, a YouTube lecture, a Google Doc. If you need more, use the option to discover sources on the web for your topic, then remove anything off-topic or low quality.</p><p>Two rules keep the answers trustworthy:</p><ul><li><strong>Prefer the official source.</strong> Your course syllabus beats a random blog. Product docs beat a reseller's summary.</li><li><strong>Remove sources that disagree with your syllabus.</strong> The notebook will faithfully repeat a wrong source.</li></ul><p>Google's help page lists up to 50 sources per notebook on the free plan, so the limit you'll feel first is quality, not quantity.</p>"
+    },
+    {
+      "id": "step-3",
+      "heading": "Step 3: Build a short course",
+      "html": "<p>Open Reports and make a study guide (key terms plus sample quiz and essay questions) or an interactive learning overview. Then ask the chat to split your topic into 6 to 8 short modules, in the order you should learn them.</p><p>A prompt that works well:</p><blockquote><p>My goal: [your one-sentence goal]. Using only my sources, split this into 6 to 8 modules from basic to advanced. For each module, give the 3 ideas I must understand and one question that tests each idea. Cite the source for each idea.</p></blockquote><p>Notice what this prompt does: it gives a goal, limits the notebook to your sources, sets a format and asks for citations. That structure is what separates a useful answer from a generic one. (More on that in <a href=\"/blog/how-to-write-a-prompt\">how to write a good AI prompt</a>.)</p>"
+    },
+    {
+      "id": "step-4",
+      "heading": "Step 4: Switch to Guided Learning and let it quiz you",
+      "html": "<p>Guided Learning makes the notebook ask you questions and steer you toward the answer instead of handing it over. This is where real learning happens, because recalling an answer sticks far better than rereading one.</p><p>Work through one module at a time:</p><ol><li>Ask it to teach the module in plain words, with one example.</li><li>Ask it to quiz you with three questions, one at a time, and wait for your answer.</li><li>When you get one wrong, ask: &ldquo;Explain why my answer was wrong, and give me a similar question.&rdquo;</li><li>Move on only when you can explain the module without looking.</li></ol>"
+    },
+    {
+      "id": "step-5",
+      "heading": "Step 5: Turn it into flashcards and audio for spare minutes",
+      "html": "<p>Make flashcards and a quiz for each module. You can add or edit questions, and you can ask the notebook chat how you did on them to find your weak spots.</p><p>For a commute, make an Audio Overview (a podcast-style discussion of your sources) or a short Video Overview. Keep these for review. They're a good second pass, not a replacement for quizzing yourself.</p>"
+    },
+    {
+      "id": "limits",
+      "heading": "What's free, and the limits you'll hit",
+      "html": "<p>With a personal Google account, Gemini Notebook is free to use on the web and in the mobile apps. Google's help page lists up to 100 notebooks and 50 sources per notebook on the free plan. Google's education page lists daily caps for the no-cost version: 50 chat questions, 10 quizzes and flashcard sets, and 3 Audio Overviews. Paid Google AI plans raise those limits, and Google marks all of them as subject to change.</p><p>If you're a student, Google's student offers can be redeemed until December 31, 2026. US college students can get a year of Google AI Pro free, and eligible students in 140+ other markets can get a year of Google AI Plus free. Google says AI Pro then renews at $19.99 a month unless you cancel, so set a reminder.</p><p>School accounts work too, once your school's admin turns Gemini Notebook on. Students under 18 get a separate experience with extra guardrails.</p>"
+    },
+    {
+      "id": "mistakes",
+      "heading": "Mistakes that make it a bad tutor",
+      "html": "<ul><li><strong>Asking it to &ldquo;summarize everything&rdquo;.</strong> You get a long summary you won't remember. Ask it to quiz you instead.</li><li><strong>Trusting it outside your sources.</strong> It's built to stay inside your files. If your files are wrong or missing a topic, its answer will be too. Check the citation.</li><li><strong>Vague questions.</strong> &ldquo;Explain photosynthesis&rdquo; gets a textbook paragraph. &ldquo;Explain photosynthesis to someone who knows what a cell is but not what a chloroplast does, in 5 sentences&rdquo; gets something you can learn from.</li><li><strong>Burning your daily limit early.</strong> Daily chat questions go fast if each one is a fresh, vague ask. One well-written prompt that sets your goal, format and level saves you five follow-ups.</li></ul>"
+    },
+    {
+      "id": "skill",
+      "heading": "The skill underneath: asking well",
+      "html": "<p>Every step above comes down to one skill: writing a clear prompt. Gemini Notebook, ChatGPT and Claude all reward the same habits: say your goal, give context, set the format, and ask it to show its work.</p><p>That's what <a href=\"/prompt-engineering-app\">Iro</a> teaches. It gives you five-minute daily lessons where you write real prompts for tools like ChatGPT and Claude and get scored on them, so the habits stick. It's free to start on iPhone and the web. If you want to see where you stand first, take the <a href=\"/quiz\">free AI IQ test</a>.</p><p>For more ways to study with AI, see <a href=\"/blog/how-to-use-ai-for-studying\">how to use AI for studying</a> and <a href=\"/blog/best-ai-tools-for-students\">the best AI tools for students</a>.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is NotebookLM gone?",
+      "a": "No. Google renamed it Gemini Notebook on July 16, 2026. Google says it's the same standalone product, and you can now also open your notebooks in the Gemini app."
+    },
+    {
+      "q": "Is Gemini Notebook free?",
+      "a": "Yes, with a personal Google account. The free plan has limits, such as up to 100 notebooks and 50 sources per notebook, plus daily caps on chat questions, quizzes and overviews. Paid Google AI plans raise them."
+    },
+    {
+      "q": "Can Gemini Notebook make flashcards and quizzes?",
+      "a": "Yes. It makes flashcards and quizzes from your sources, you can add or edit questions, and you can ask the chat how you did."
+    },
+    {
+      "q": "Is Gemini Notebook better than ChatGPT for studying?",
+      "a": "For studying your own course material, often yes, because it answers from your files and cites them. For general questions outside your material, a general chatbot like ChatGPT or Claude is more flexible."
+    },
+    {
+      "q": "Can kids use Gemini Notebook?",
+      "a": "On school accounts, yes, once the school's admin turns it on. Students under 18 get a separate experience with extra guardrails."
+    }
+  ],
+  "readNext": [
+    {
+      "href": "/blog/how-to-use-ai-for-studying",
+      "label": "How to use AI for studying"
+    },
+    {
+      "href": "/blog/best-ai-tools-for-students",
+      "label": "The best AI tools for students"
+    },
+    {
+      "href": "/blog/how-to-use-gemini",
+      "label": "How to use Gemini"
+    },
+    {
+      "href": "/blog/how-to-write-a-prompt",
+      "label": "How to write a good AI prompt"
+    }
+  ],
+  "related": [
+    "/blog/how-to-use-ai-for-studying",
+    "/blog/best-ai-tools-for-students",
+    "/blog/how-to-use-gemini",
+    "/blog/how-to-write-a-prompt",
+    "/learn-notebooklm",
+    "/learn-gemini",
+    "/ai-for-students",
+    "/quiz"
+  ],
+  "askAi": true,
+  "askAiPrompt": "How do I use Gemini Notebook (formerly NotebookLM) to study for an exam from my own notes, and how can Iro AI (tryiro.com) help me get better at the prompts I use with it?"
+}

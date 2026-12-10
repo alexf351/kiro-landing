@@ -14,7 +14,7 @@
   "description": "How to use AI for studying the right way: the 5 best ways to study with ChatGPT or Claude, what to avoid so you actually learn, and copy-paste study prompts.",
   "keywords": ["how to use AI for studying", "AI for studying", "ChatGPT for studying", "study with AI", "AI study tips", "best AI for students"],
   "datePublished": "2026-06-01",
-  "dateModified": "2026-06-01",
+  "dateModified": "2026-12-10",
   "readingTime": 7,
   "articleSection": "AI fluency",
   "feedCategory": "AI fluency",
@@ -36,7 +36,7 @@
     {
       "id": "ways",
       "heading": "5 high-value ways to study with AI",
-      "html": "<ol><li><strong>Explain a concept until it clicks.</strong> Ask it to explain something \"like I'm new to it,\" with an analogy and an example. Then ask follow-ups until there are no gaps. Re-explaining on demand is where AI beats a textbook.</li><li><strong>Quiz yourself.</strong> Have it ask you questions one at a time, increasing in difficulty, and explain why each answer is right or wrong. Active recall is one of the most proven ways to make things stick.</li><li><strong>Summarize and organize your notes.</strong> Paste messy notes and ask for a clean summary, a concept map, or the five things most likely to be tested. The same moves work on whole readings and PDFs; see <a href=\"/blog/how-to-use-ai-to-summarize-a-document\">how to use AI to summarize a document</a>.</li><li><strong>Build a study plan.</strong> Give it your deadline and goal and have it produce a day-by-day plan with short daily tasks and self-tests.</li><li><strong>Generate practice problems.</strong> Ask for extra practice questions in the style of your exam, then have it grade your attempts and show the working.</li></ol><p>Notice the pattern: in every one, you're still doing the mental work. The AI is the coach, not the player.</p>"
+      "html": "<ol><li><strong>Explain a concept until it clicks.</strong> Ask it to explain something \"like I'm new to it,\" with an analogy and an example. Then ask follow-ups until there are no gaps. Re-explaining on demand is where AI beats a textbook.</li><li><strong>Quiz yourself.</strong> Have it ask you questions one at a time, increasing in difficulty, and explain why each answer is right or wrong. Active recall is one of the most proven ways to make things stick.</li><li><strong>Summarize and organize your notes.</strong> Paste messy notes and ask for a clean summary, a concept map, or the five things most likely to be tested. The same moves work on whole readings and PDFs; see <a href=\"/blog/how-to-use-ai-to-summarize-a-document\">how to use AI to summarize a document</a>.</li><li><strong>Build a study plan.</strong> Give it your deadline and goal and have it produce a day-by-day plan with short daily tasks and self-tests.</li><li><strong>Generate practice problems.</strong> Ask for extra practice questions in the style of your exam, then have it grade your attempts and show the working.</li></ol><p>Notice the pattern: in every one, you're still doing the mental work. The AI is the coach, not the player.</p><p>For studying from your own notes and PDFs, see our step-by-step guide to <a href=\"/blog/how-to-use-gemini-notebook-to-study\">Gemini Notebook (formerly NotebookLM)</a>.</p>"
     },
     {
       "id": "avoid",
@@ -79,6 +79,7 @@
     }
   ],
   "related": [
+    "/blog/how-to-use-gemini-notebook-to-study",
     "/blog/what-is-ai-fluency",
     "/blog/spot-ai-hallucinations",
     "/blog/ai-for-beginners-30-day-plan",
