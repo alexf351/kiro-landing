@@ -2,7 +2,6 @@
 ;(() => {
   const tests = new Set(document.currentScript.dataset.tests.split(' '))
   const $ = (s, root = document) => root.querySelector(s)
-  const list = (s, root = document) => [...root.querySelectorAll(s)]
   const reduce = matchMedia('(prefers-reduced-motion:reduce)')
   function report(group, action) {
     window.posthog?.capture('homepage_sample', { group, action })
@@ -60,23 +59,9 @@
     goal: [
       null,
       'Create Studio',
-      'The learner starts with a goal for their small business. Import & Learn also accepts saved material.',
+      'A small-business owner asks how to use AI to grow their business.',
       0,
       'assets/screens/create-path.webp',
-    ],
-    plan: [
-      'create-path-full-light',
-      'Create Studio',
-      'A beginner in surfing reviews the proposed level, length and focus before building their path.',
-      26,
-      'goal.webp',
-    ],
-    build: [
-      'create-path-full-light',
-      'Create Studio',
-      'A learner chooses surfing, answers questions about experience and gets a short custom path. Recorded example.',
-      26,
-      'path.webp',
     ],
   }
   const dialog = document.createElement('dialog')
@@ -145,15 +130,13 @@
   if (tests.has('academy')) {
     // Keep the same three real buildings. Image Lab is a second demo, not a new map pin.
     const lab = $('#place-lab')
-    $('.place-demo', lab).outerHTML =
+    $('.place-demo', lab).insertAdjacentHTML(
+      'afterend',
       '<div class="sample-reels">' +
-      sampleButton('prompt', 'Prompt Lab') +
-      sampleButton('image', 'Image Lab') +
-      '</div>'
-    $('h3', lab).textContent = 'See what a better prompt changes.'
-    $('.place-body > p:not(.place-kicker)', lab).textContent =
-      'Compare two ways to ask for an email, or see how a few words set the lighting in a photo.'
-    $('.place-kicker', lab).firstChild.textContent = 'Training labs '
+        sampleButton('prompt', 'Prompt Lab') +
+        sampleButton('image', 'Image Lab') +
+        '</div>',
+    )
     for (const [place, id, caption] of [
       ['library', 'library', 'Find a project brief'],
       ['arena', 'duel', 'Play a round against Iro Bot'],
@@ -164,7 +147,6 @@
         '<div class="sample-reels single">' + sampleButton(id, caption) + '</div>',
       )
     }
-    $('.acad-tab[data-place="lab"]').textContent = 'Prompt + Image'
     $('.acad-tabs').classList.add('demo-buildings')
   }
   if (tests.has('lesson')) {
@@ -183,8 +165,7 @@
     <button class="btn btn-primary" type="button" id="field-next">Continue</button>
     <div class="field-finish" hidden>
      <a class="btn btn-primary" href="https://apps.apple.com/app/id6759628066" data-cta="mini-lesson">Get Iro for iPhone</a>
-     <a href="https://app.tryiro.com" data-cta="mini-lesson">Open web app</a>
-     <small>This sample doesn’t award XP. App lessons may require Pro or an eligible trial.</small>
+     <small>7 days free on the annual plan for eligible subscribers.</small>
      <button type="button" class="field-restart">Try again</button>
     </div></div></div>`
     $('#how .wrap').append(box)
@@ -297,14 +278,9 @@
       },
       create: {
         label: 'Create Studio',
-        heading: 'What do you want to learn?',
-        body: 'Enter your goal or bring a saved post. See a business prompt, then follow a beginner’s surfing plan from outline to lessons.',
-        items: [
-          ['goal', 'Start with a business goal', 'See the goal up close'],
-          ['plan', 'Check the plan for a beginner', 'Watch the full build'],
-          ['build', 'See the finished path', 'Watch the full build'],
-          ['import', 'Turn a post into a path', 'See Import & Learn'],
-        ],
+        heading: 'Bring a goal from work.',
+        body: 'Tell Iro what you want to achieve and what you already know. It uses your answers to build a learning path around your goal.',
+        items: [['goal', 'Start with a business goal', 'See the business goal']],
       },
     }
     function display(mode) {
@@ -330,41 +306,26 @@
         picks.append(choice)
         const select = () => {
           for (const b of picks.children) b.setAttribute('aria-pressed', choice === b)
-          const id = key === 'import' ? 'goal' : key
+          const id = key
           const [clip, , desc, , img] = recordings[id]
           const photo = $('img', screen)
           photo.src = clip ? 'media/' + img : img
           photo.alt = desc
-          screen.classList.toggle('import-example', key === 'import')
           screen.dataset.watch = id
           screen.setAttribute('aria-label', action)
           $('span', screen).textContent = action
           screen.classList.toggle('recorded', !!clip)
-          $('.visit-context', stage).textContent =
-            key === 'import'
-              ? 'Post to Path · Choose Import & Learn to start.'
-              : key === 'build'
-                ? 'Sample result · Three lessons on catching your first wave.'
-                : desc
-          if (key === 'import') {
-            $('.post-steps', stage)?.remove()
-            const flow = document.createElement('ol')
-            flow.className = 'post-steps'
-            flow.setAttribute('aria-label', 'Post to Path example workflow')
-            for (const step of [
-              'Paste a YouTube or TikTok link, or upload a screenshot.',
-              'Check the suggested topic, such as preparing a project brief.',
-              'Use that topic to build your own lessons.',
-            ]) {
-              const li = document.createElement('li')
-              li.textContent = step
-              flow.append(li)
-            }
-            $('.visit-context', stage).after(flow)
-          } else $('.post-steps', stage)?.remove()
+          $('.visit-context', stage).textContent = desc
         }
         choice.setAttribute('aria-pressed', 'false')
         if (picks.children.length === 1) select()
+        if (mode === 'create') {
+          picks.removeAttribute('role')
+          picks.removeAttribute('aria-label')
+          picks.innerHTML =
+            '<div class="goal-example"><strong>Try a specific goal</strong><p>“I run a small design studio. Teach me to turn client notes into a proposal with a clear scope, timeline and fee.”</p></div>'
+          return
+        }
         choice.onclick = () => {
           select()
           report('tour', key)

@@ -188,7 +188,6 @@
   transform: none;
   box-shadow: none;
 }
-.field-finish a:not(.btn),
 .field-restart {
   font-weight: 650;
   background: none;
@@ -197,9 +196,6 @@
   padding: 12px 7px;
   display: inline-block;
   font-size: 15px;
-}
-.field-finish a:not(.btn) {
-  margin-left: 8px;
 }
 .field-restart {
   padding-left: 0;
@@ -396,7 +392,7 @@ body:has(.sample-dialog[open]) {
   opacity: 0.48;
   z-index: -1;
 }
-.visit-stage:has([data-watch='goal'], [data-watch='build'], [data-watch='plan']) .visit-view:before {
+.visit-stage:has([data-watch='goal']) .visit-view:before {
   background-image: url(assets/world/studio-lab.webp);
 }
 .visit-screen {
@@ -415,18 +411,6 @@ body:has(.sample-dialog[open]) {
   position: relative;
   display: block;
   max-width: 100%;
-}
-.import-example .visit-shot:after {
-  content: '';
-  position: absolute;
-  left: 65%;
-  width: 30%;
-  height: 11.5%;
-  top: 48%;
-  border-radius: 12px;
-  box-shadow:
-    0 0 0 3px #7032e4,
-    0 0 0 6px white;
 }
 .visit-screen img {
   width: auto;
@@ -477,33 +461,19 @@ body:has(.sample-dialog[open]) {
   color: #c6bee9;
   text-align: center;
 }
-.post-steps {
-  list-style: none;
-  padding: 0;
-  margin: 0;
+.goal-example {
+  border-left: 3px solid var(--gold);
+  padding-left: 18px;
+}
+.goal-example strong {
+  color: var(--gold);
   font-size: 15px;
-  line-height: 1.4;
-  counter-reset: walk;
 }
-.post-steps li {
-  counter-increment: walk;
-  display: flex;
-  gap: 12px;
-  align-items: center;
-  padding-block: 10px;
-  border-top: 1px solid var(--line);
-}
-.post-steps li:before {
-  content: counter(walk);
-  display: grid;
-  place-items: center;
-  color: #251506;
-  background: var(--gold);
-  width: 28px;
-  height: 28px;
-  flex: none;
-  border-radius: 50%;
-  font-weight: 800;
+.goal-example p {
+  font-size: 19px;
+  font-weight: 550;
+  line-height: 1.42;
+  margin-top: 8px;
 }
 @media (max-width: 1150px) {
   .sample-reels {

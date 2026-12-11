@@ -2,15 +2,14 @@
 from pathlib import Path
 from zipfile import ZipFile, ZIP_DEFLATED
 import re
-from access import qualify
 from accessibility import accessibility
 
 here = Path(__file__).resolve().parent
 repo = here.parent
 out = here / "Iro-Selective.zip"
 original = (repo / "index.html").read_text()
-versions = {"control": "", "access": "", "baseline": "", "academy": "academy", "lesson": "lesson",
-            "tour": "tour", "index": "lesson academy tour"}
+versions = {"control": "", "baseline": "", "academy": "academy", "lesson": "lesson",
+            "tour": "tour", "index": "lesson academy"}
 
 
 def portable(html):
@@ -31,8 +30,8 @@ document.addEventListener("submit",function(e){
 
 
 def page(name, groups):
-    html = original if name == "control" else qualify(original)
-    if name not in ("control", "access"):
+    html = original
+    if name != "control":
         html = accessibility(html)
     if groups:
         html = html.replace('</head>', '<link rel="stylesheet" href="preview.css"></head>')
@@ -64,7 +63,7 @@ with ZipFile(out, 'w', ZIP_DEFLATED) as z:
 For full mascot motion, or if your browser blocks local files, run this from the extracted folder.
 python3 -m http.server 3052 --bind 127.0.0.1
 Visit http://127.0.0.1:3052/review.html
-All demos are local. Outbound links open real sites. The old control contains superseded access claims.
+All demos are local. Outbound links open real sites. All variants retain production offer text for comparison.
 ''')
 with ZipFile(out) as z:
     assert z.testzip() is None
@@ -73,11 +72,17 @@ with ZipFile(out) as z:
         assert 'noindex,nofollow,noarchive' in document
         assert 'src="/consent.js"' not in document
         assert document.count('application/ld+json') == original.count('application/ld+json')
-        if key != "control":
-            assert "first lesson is free" not in document and "7-day free trial" not in document
+        # No offer or metadata experiments. Compare the actual production sections.
+        for start, end in [('<header ', '</header>'), ('<section id="pricing"', '</section>'),
+                           ('<section id="faq"', '</section>'), ('<section class="final"', '</section>')]:
+            def part(page):
+                return page[page.index(start):page.index(end, page.index(start))]
+            assert part(document) == part(portable(original))
+        assert re.findall(r'<script type="application/ld\+json">.*?</script>', document, re.S) == re.findall(
+            r'<script type="application/ld\+json">.*?</script>', original, re.S)
         if groups:
             assert f'data-tests="{groups}"' in document
         else:
             assert 'src="preview.js"' not in document
-    assert sum(f.endswith('.mp4') for f in z.namelist()) == 7
+    assert sum(f.endswith('.mp4') for f in z.namelist()) == 6
     print(len(z.namelist()), 'entries verified,', out.stat().st_size, 'bytes')
