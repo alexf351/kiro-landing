@@ -1,0 +1,410 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex,nofollow,noarchive" />
+    <title>Iro AI — Learn AI like a game | Summit preview</title>
+    <link rel="icon" href="../../assets/kiro-app-icon-128.webp" />
+    <link
+      rel="preload"
+      href="../../assets/fonts/geist-v5-latin.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link rel="preload" href="../fonts/italic.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="summit.css" />
+    <script src="catalog.js" defer></script>
+    <script src="summit.js" defer></script>
+  </head>
+  <body id="top">
+    <a class="skip" href="#main">Skip to content</a>
+    <header>
+      <nav class="wrap" aria-label="Primary">
+        <a class="brand" href="#top"
+          ><img src="../../assets/iro/brand-mark.webp" width="48" height="48" alt="" />Iro AI</a
+        >
+        <div id="menu">
+          <a href="#learn">How it works</a><a href="#train">Training Grounds</a><a href="#paths">Curriculum</a
+          ><a href="#faq">FAQ</a><a class="narrow" data-web href="https://app.tryiro.com">Log in</a>
+        </div>
+        <a class="wide" data-web href="https://app.tryiro.com">Log in</a>
+        <a class="btn" data-go href="https://app.tryiro.com">Explore Iro</a>
+        <button id="toggle" aria-label="Navigation menu" aria-controls="menu" aria-expanded="false">
+          <i></i><i></i>
+        </button>
+      </nav>
+    </header>
+    <main id="main">
+      <section id="hero">
+        <div class="wrap split">
+          <div class="intro">
+            <h1>Learn AI<br /><em>like a game.</em></h1>
+            <p>
+              Go from your first prompt to automating everyday tasks. Practice in five-minute lessons and
+              hands-on labs with Iro, your AI coach.
+            </p>
+            <div class="actions">
+              <a class="btn" data-go href="https://app.tryiro.com">Explore Iro</a
+              ><a class="sample" href="#lesson"><i class="play"></i>Try a mini-lesson</a>
+            </div>
+          </div>
+          <div class="scene">
+            <div class="phone">
+              <img
+                src="../../assets/screens/learning-path.webp"
+                alt="Iro’s learning map with How to Talk to AI selected"
+                fetchpriority="high"
+              />
+            </div>
+            <img class="host" src="../../assets/iro/bronze-wave.webp" alt="Iro waving from the trail" />
+          </div>
+        </div>
+      </section>
+      <section id="tools" class="wrap" aria-label="AI tools">
+        <div class="toolrow">
+          <h2>Master the tools <br />you use.</h2>
+          <div id="toolsList" role="group" aria-label="Choose an AI tool"></div>
+        </div>
+        <p id="toolTip" aria-live="polite"></p>
+      </section>
+      <section id="lesson">
+        <div class="wrap split pad">
+          <div>
+            <div class="eyebrow">Mini-lesson &nbsp; / &nbsp; Fact checking</div>
+            <h2>Can you spot<br />the <em>guess?</em></h2>
+            <p>A polished draft can hide a guess. Compare each claim with the source before you send it.</p>
+            <div class="source">
+              <b>From your meeting notes</b>
+              <p>“Mina will send the revised proposal on Friday. We haven’t set a time yet.”</p>
+            </div>
+          </div>
+          <div class="exercise">
+            <div class="track">
+              <b id="counter">01 / 02</b><progress value="1" max="2" aria-label="Lesson step"></progress>
+            </div>
+            <div id="exerciseContent"></div>
+            <div id="takeaway" hidden>
+              <b>Try this in your next chat</b>
+              <p id="template">
+                Turn these notes into an update. Use only facts in the notes. Mark missing details as
+                unconfirmed and list any questions I should ask before sending.
+              </p>
+              <button class="under" id="copy">Copy prompt</button>
+            </div>
+            <div class="hint">
+              <img width="68" height="68" loading="lazy" src="../../assets/iro/bronze-rest.webp" alt="" />
+              <div role="status" id="feedback"></div>
+            </div>
+            <button class="btn" id="next" disabled>Continue</button>
+            <div id="handoff" hidden>
+              <a class="btn" data-go href="https://app.tryiro.com">Explore Iro</a
+              ><small>App lessons may require Pro or an eligible trial.</small>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="learn" class="wrap pad">
+        <div class="row">
+          <div>
+            <div class="eyebrow">Learn &nbsp; / &nbsp; Inside the app</div>
+            <h2>
+              A path from <em>why</em><br />
+              to <em>how.</em>
+            </h2>
+          </div>
+          <p>
+            Start with the basics or jump into a tool you already use. Each step pairs a short explanation
+            with a chance to practice, from spotting mistakes to writing your own prompts.
+          </p>
+        </div>
+        <div class="plates">
+          <figure>
+            <img
+              loading="lazy"
+              src="../../assets/screens/path-list.webp"
+              alt="Tool mastery paths and their progress bars"
+            />
+            <figcaption>
+              <h3>01 &nbsp; Pick a path</h3>
+              Follow a sequence from first principles to advanced tasks.
+            </figcaption>
+          </figure>
+          <figure>
+            <button class="poster" data-clip="brief-figure-light" aria-label="Play the AI memory explanation">
+              <img
+                loading="lazy"
+                src="media/brief-figure-light.jpg"
+                alt="Lesson Brief showing a moving context window"
+              /><i class="play"></i>
+            </button>
+            <figcaption>
+              <h3>02 &nbsp; See the idea</h3>
+              Watch what happens when a chat runs out of room for earlier instructions.
+            </figcaption>
+          </figure>
+          <figure>
+            <img
+              loading="lazy"
+              src="../../assets/screens/prompt-builder.webp"
+              alt="Match each AI tool with what it does best"
+            />
+            <figcaption>
+              <h3>03 &nbsp; Test it out</h3>
+              Match tools to tasks, compare answers and learn why a choice works.
+            </figcaption>
+          </figure>
+        </div>
+        <div class="extras">
+          <button data-clip="podcast-player-light">
+            <i class="play"></i><span><strong>Listen on the go</strong>Hear a lesson in podcast mode.</span>
+          </button>
+          <button data-clip="ai-news-light">
+            <i class="play"></i
+            ><span><strong>Follow AI news</strong>Turn a news briefing into practice.</span>
+          </button>
+        </div>
+      </section>
+      <section id="train">
+        <div class="wrap split pad">
+          <div class="world">
+            <button
+              class="phone"
+              id="labPlay"
+              data-clip="training-grounds-lab-light"
+              aria-label="Play Training Grounds demo"
+            >
+              <img
+                loading="lazy"
+                src="../../assets/screens/train-world.webp"
+                alt="Training Grounds map"
+                id="labImg"
+              /></button
+            ><small id="fixture" hidden>Example session · Simulated results</small>
+          </div>
+          <div>
+            <div class="eyebrow">Training Grounds</div>
+            <h2>Put your skills<br /><em>to work.</em></h2>
+            <p>Try a new approach, compare results and save the prompts worth using again.</p>
+            <div id="labs" role="group" aria-label="Training activities"></div>
+            <button id="watchLab" class="watch" data-clip="training-grounds-lab-light">
+              <i class="play"></i>Watch the tour
+            </button>
+          </div>
+        </div>
+      </section>
+      <section class="wrap pad" id="coach">
+        <div class="eyebrow">Ask Iro &amp; Create Studio</div>
+        <h2>Bring your own <em>questions.</em></h2>
+        <div class="tutors">
+          <article>
+            <div>
+              <h3>“What’s an AI agent, really?”</h3>
+              <p>
+                Ask Iro for a simpler explanation, explore a diagram and follow up. Your coach can use your
+                progress to suggest what to practice next.
+              </p>
+              <button class="watch" data-clip="ask-iro-visual-light"><i class="play"></i>See Ask Iro</button>
+            </div>
+            <button class="zoom" data-screen="ask-iro" aria-label="Enlarge Ask Iro screen">
+              <img
+                loading="lazy"
+                src="../../assets/screens/ask-iro.webp"
+                alt="Ask Iro recommending a prompt based on skill progress"
+              />
+            </button>
+          </article>
+          <article>
+            <div>
+              <h3>“Can I learn this my way?”</h3>
+              <p>
+                Give Create Studio a goal for a custom path with tailored lessons. With Post to Path, a
+                supported social post or video can be your starting point.
+              </p>
+              <button class="watch" data-clip="create-build-reveal-light">
+                <i class="play"></i>See a path take shape
+              </button>
+            </div>
+            <button class="zoom" data-screen="create-path" aria-label="Enlarge Create Studio screen">
+              <img
+                loading="lazy"
+                src="../../assets/screens/create-path.webp"
+                alt="A custom learning goal in Create Studio"
+              />
+            </button>
+          </article>
+        </div>
+      </section>
+      <section id="progress">
+        <img class="sunset" loading="lazy" alt="" src="twilight.webp" />
+        <div class="wrap split pad">
+          <div>
+            <div class="eyebrow">Your progression</div>
+            <h2>
+              Every lesson<br />
+              <em>leaves a mark.</em>
+            </h2>
+            <p>
+              Keep your streak going, finish quests and open reward chests. Earn XP to climb the ranks,
+              collect achievements and compete in leagues. Pick a tier to see Iro evolve.
+            </p>
+            <div id="rankList" role="group" aria-label="Preview rank artwork"></div>
+            <div id="rankName" aria-live="polite"></div>
+          </div>
+          <img id="rank" src="../../assets/iro/gold-rest.webp" alt="Iro in Gold rank gear" loading="lazy" />
+        </div>
+        <div class="rewards wrap">
+          <button data-screen="operator-build">Operator skills</button>
+          <button data-clip="gear-unlock-light">Avatar gear</button>
+          <button data-clip="chest-epic-light">Reward chests</button>
+          <button data-screen="certificate">Share certificates</button>
+        </div>
+      </section>
+      <section id="paths" class="wrap pad">
+        <div class="row">
+          <div>
+            <div class="eyebrow">The curriculum</div>
+            <h2>What do you want<br />to <em>do with AI?</em></h2>
+          </div>
+          <p>
+            <strong id="count"></strong> Choose a subject to see the learning paths and a few lessons from
+            each.
+          </p>
+        </div>
+        <div class="browser">
+          <div>
+            <div id="groups" role="group" aria-label="Browse subjects"></div>
+            <a class="under" href="https://tryiro.com/paths">See the full curriculum →</a>
+          </div>
+          <div id="syllabus"></div>
+        </div>
+        <div class="outcomes">
+          <h3>One task, three skills</h3>
+          <div><b>Think</b>Which customer comments actually support your idea?</div>
+          <div><b>Execute</b>Turn those comments into a brief with quotes you can check.</div>
+          <div>
+            <b>Scale</b>Reuse the process for next month’s feedback, with a human review before sharing.
+          </div>
+        </div>
+      </section>
+      <section class="proof">
+        <div class="wrap">
+          <div>
+            <div class="eyebrow">From the App Store</div>
+            <a class="under" href="https://apps.apple.com/app/id6759628066?see-all=reviews"
+              >Read the reviews →</a
+            >
+          </div>
+          <figure>
+            <blockquote>
+              “I use ChatGPT and Claude daily and still learned things I didn’t know I was missing.”
+            </blockquote>
+            <figcaption>Jenny1263 &nbsp; · &nbsp; July 5, 2026 &nbsp; · &nbsp; Excerpt</figcaption>
+          </figure>
+        </div>
+      </section>
+      <section class="wrap pad split" id="faq">
+        <div>
+          <div class="eyebrow">FAQ</div>
+          <h2>Before you<br /><em>set out.</em></h2>
+        </div>
+        <div>
+          <details open>
+            <summary>Do I need experience with AI?</summary>
+            <p>
+              No. AI Foundations starts with “What Is AI?” If you already use AI, try a tool path or head to
+              Training Grounds.
+            </p>
+          </details>
+          <details>
+            <summary>What does Iro Pro include?</summary>
+            <p>
+              Pro unlocks gated lessons and practice features. You can explore the web app, but starting a
+              lesson or using a tool may require a subscription or an eligible trial. Check the offer in Iro
+              for current prices, limits and renewal terms.
+            </p>
+          </details>
+          <details>
+            <summary>Does this mini-lesson count toward my progress?</summary>
+            <p>
+              This is a standalone example. It doesn’t create an account, start a trial or award XP. Your
+              saved progress lives in the app.
+            </p>
+          </details>
+          <details>
+            <summary>Where can I use Iro?</summary>
+            <p>
+              Use the <a data-web href="https://app.tryiro.com">web app</a> in a browser, including on
+              Android, or get <a data-store href="https://apps.apple.com/app/id6759628066">Iro for iPhone</a>.
+              Check <a href="https://tryiro.com/#notifyForm">Android updates</a> for native availability.
+            </p>
+          </details>
+          <details>
+            <summary>How is this different from a video course?</summary>
+            <p>
+              After a short introduction, you practice making decisions. You can then compare prompts in a
+              lab, ask Iro a follow-up question or build a path for your own project.
+            </p>
+          </details>
+          <details>
+            <summary>Can I share what I’ve learned?</summary>
+            <p>
+              You can share a completion certificate after finishing a path. Your Operator profile shows how
+              you’ve practiced across six skills.
+            </p>
+          </details>
+        </div>
+      </section>
+      <section id="start">
+        <div class="wrap">
+          <img loading="lazy" src="../../assets/iro/bronze-cheer.webp" width="140" height="140" alt="" />
+          <h2>Start with one <em>skill.</em></h2>
+          <div class="actions">
+            <a class="btn" data-web href="https://app.tryiro.com">Explore on the web</a
+            ><a class="sample" data-store href="https://apps.apple.com/app/id6759628066"
+              >Get the iPhone app</a
+            >
+          </div>
+          <p>
+            Explore the app before you commit. Gated lessons and tools require Pro or an eligible trial. Check
+            your offer for pricing and renewal terms.
+          </p>
+        </div>
+      </section>
+    </main>
+    <footer class="wrap">
+      <div>
+        <a href="#top" class="brand"
+          ><img src="../../assets/kiro-app-icon-128.webp" width="44" height="44" alt="" />Iro AI</a
+        >
+        <p>Practical AI learning.</p>
+      </div>
+      <div>
+        <strong>Explore</strong><a href="#lesson">Mini-lesson</a
+        ><a href="https://tryiro.com/paths">Learning paths</a
+        ><a href="https://tryiro.com/quiz">AI rank quiz</a
+        ><a data-web href="https://app.tryiro.com">Web app / Log in</a>
+      </div>
+      <div>
+        <strong>Resources</strong><a href="https://tryiro.com/blog">Blog</a
+        ><a href="https://tryiro.com/glossary">AI glossary</a
+        ><a href="https://tryiro.com/ai-tools-comparison">Compare tools</a
+        ><a href="https://tryiro.com/for-educators">For educators</a>
+      </div>
+      <div>
+        <strong>Iro</strong><a href="https://tryiro.com/about">About</a
+        ><a href="https://tryiro.com/faq">Help &amp; FAQ</a><a href="https://tryiro.com/privacy">Privacy</a
+        ><a href="https://tryiro.com/terms">Terms</a>
+      </div>
+    </footer>
+    <dialog aria-labelledby="caption">
+      <div class="dialogHead">
+        <h3 id="caption"></h3>
+        <button aria-label="Close" id="close">×</button>
+      </div>
+      <div id="player"></div>
+      <p id="description"></p>
+    </dialog>
+  </body>
+</html>
