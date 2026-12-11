@@ -549,6 +549,10 @@ function renderPost(post) {
     ? `<aside class="key-takeaways fit" aria-label="${L.whoIroIsFor}"><h2>${L.whoIroIsFor}</h2><ul><li><strong>${L.fitFor}:</strong> ${tx(post.fit.forWho)}</li><li><strong>${L.fitFixes}:</strong> ${tx(post.fit.fixes)}</li><li><strong>${L.fitNotFit}:</strong> ${tx(post.fit.notFit)}</li></ul></aside>`
     : '';
 
+  // Short note under the TL;DR, e.g. a pointer to a newer post. English page only,
+  // since translations have no copy of it. Set `"notice": "<strong>..</strong> .. <a href>..</a>"`.
+  const notice = post.notice && !lang ? `<p class="disclosure">${post.notice}</p>` : '';
+
   // Editorial disclosure for posts that rank Iro against competitors. This used
   // to be hand-injected into the built HTML, which meant every rebuild silently
   // dropped it — set `"disclosure": true` on the post instead.
@@ -558,7 +562,7 @@ function renderPost(post) {
 
   // Content body: sections, with an inline CTA after the Nth section + a closing CTA.
   const after = (post.inlineCtaAfter || 2) - 1;
-  const lines = [takeaways, fit, disclosure, `<div class="toc"><strong>${L.inThisPost}</strong>${toc}</div>`].filter(Boolean);
+  const lines = [takeaways, notice, fit, disclosure, `<div class="toc"><strong>${L.inThisPost}</strong>${toc}</div>`].filter(Boolean);
   const ctaBase = T ? { ...cfg.cta, ...T.cta } : cfg.cta;
   post.sections.forEach((s, i) => {
     lines.push(`<h2 id="${s.id}">${s.heading}</h2>`);
@@ -1320,6 +1324,7 @@ function renderPostMd(post) {
   const takeawaysMd = (post.keyTakeaways && post.keyTakeaways.length)
     ? `## TL;DR\n\n${post.keyTakeaways.map((t) => `- ${stripTags(t)}`).join('\n')}\n\n`
     : '';
+  const noticeMd = post.notice ? `${blocksToMd(`<p>${post.notice}</p>`)}\n\n` : '';
   const fitMd = post.fit
     ? `## Who Iro is for\n\n- **For:** ${stripTags(post.fit.forWho)}\n- **What it fixes:** ${stripTags(post.fit.fixes)}\n- **Not a fit if:** ${stripTags(post.fit.notFit)}\n\n`
     : '';
@@ -1350,7 +1355,7 @@ pillar: "${post.pillar || ''}"
 **Reading time:** ~${post.readingTime} min
 **Author:** ${cfg.blogAuthor.name} — ${cfg.blogAuthor.jobTitle}
 
-${takeawaysMd}${fitMd}${sections}
+${takeawaysMd}${noticeMd}${fitMd}${sections}
 
 ## FAQ
 

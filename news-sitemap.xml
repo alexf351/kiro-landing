@@ -5,30 +5,6 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
-    <loc>https://tryiro.com/blog/how-to-make-ai-sound-human</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Iro AI</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T00:00:00Z</news:publication_date>
-      <news:title>How to make AI writing sound human: 8 prompt fixes that work</news:title>
-      <news:keywords>how to make AI sound human, how to make AI writing sound human, make ChatGPT sound human, prompts to make AI write like a human, make Claude sound human, AI writing sounds robotic, how to make AI text sound natural, AI humanizer alternative</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://tryiro.com/blog/claude-academy-vs-openai-academy</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Iro AI</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T00:00:00Z</news:publication_date>
-      <news:title>Claude Academy vs OpenAI Academy vs Google: which free AI course should you take first?</news:title>
-      <news:keywords>claude academy vs openai academy, openai academy vs google ai essentials, free ai courses from anthropic openai google, which free ai course should i take, claude academy, openai academy, anthropic academy skilljar, is claude academy free, is openai academy free</news:keywords>
-    </news:news>
-  </url>
-  <url>
     <loc>https://tryiro.com/blog/how-to-use-gemini-notebook-to-study</loc>
     <news:news>
       <news:publication>
@@ -38,6 +14,18 @@
       <news:publication_date>2026-12-10T00:00:00Z</news:publication_date>
       <news:title>How to use Gemini Notebook (formerly NotebookLM) to study: a step-by-step guide</news:title>
       <news:keywords>how to use NotebookLM to study, Gemini Notebook study, how to use Gemini Notebook, NotebookLM renamed, what happened to NotebookLM, NotebookLM flashcards, NotebookLM as a tutor, Gemini Notebook flashcards, is Gemini Notebook free</news:keywords>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://tryiro.com/blog/ai-skills-to-learn-in-2027</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Iro AI</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T00:00:00Z</news:publication_date>
+      <news:title>The 7 AI skills to learn in 2027</news:title>
+      <news:keywords>AI skills to learn in 2027, AI skills 2027, most important AI skills 2027, Future of Jobs Report 2027, WEF AI literacy, AI literacy core skill, AI skills employers want, what AI skills to learn, do I need to code to learn AI</news:keywords>
     </news:news>
   </url>
 </urlset>

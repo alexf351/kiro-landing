@@ -280,9 +280,10 @@ Human-readable version of this section: https://tryiro.com/editorial-policy
 
 ## Every blog post, by topic
 
-169 posts in 7 topic hubs, newest first within each hub. Generated from the published pages on every deploy (scripts/seo-indexes.mjs).
+170 posts in 7 topic hubs, newest first within each hub. Generated from the published pages on every deploy (scripts/seo-indexes.mjs).
 
 ### [Learn AI from scratch](https://tryiro.com/blog/ai-fluency)
+- [The 7 AI skills to learn in 2027](https://tryiro.com/blog/ai-skills-to-learn-in-2027): The WEF's Future of Jobs Report 2027 ranks AI literacy the #1 skill employers want. The 7 AI skills to learn in 2027, no coding needed, and how to practice each.
 - [Are AI certifications worth it in 2026?](https://tryiro.com/blog/are-ai-certifications-worth-it): What AI certifications actually cost, the two situations where they pay off, why the salary stats you see are unreliable, and what employers check instead.
 - [What are tokens in AI?](https://tryiro.com/blog/what-are-tokens-in-ai): A plain-English explainer: what a token is, how tokenization works, the words-per-token rule of thumb, and why tokens drive AI cost and limits.
 - [What is a context window in AI?](https://tryiro.com/blog/what-is-a-context-window): What is a context window in AI? A plain-English explainer: what it is, how it relates to tokens, why models 'forget', and practical tips for working within it.
