@@ -1,0 +1,330 @@
+body {
+  --ink: #241843;
+  --paper: #fffdf8;
+  --radius: 16px;
+  font:
+    700 17px/1.5 Nunito,
+    sans-serif;
+}
+header {
+  position: absolute;
+  inset: 0 0 auto;
+}
+header nav {
+  font-size: 17px;
+  font-weight: 800;
+}
+.brand {
+  font-size: 34px;
+}
+.btn {
+  font-weight: 900;
+  box-shadow: 0 5px 0 #452192;
+}
+.btn:active,
+.lesson button:active {
+  transform: translateY(3px);
+  box-shadow: none;
+}
+.hero {
+  position: relative;
+  isolation: isolate;
+  padding: clamp(170px, 13vw, 250px) 0 clamp(145px, 13vw, 245px);
+  background: #fff4e4 url(valley.webp) center bottom/cover;
+}
+.hero:before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background:
+    radial-gradient(ellipse 65% 83% at 19% 38%, #fff2defc 10%, #fff3e2e8 38%, transparent 78%),
+    linear-gradient(#fff7ebbf, transparent 25%);
+}
+h1,
+h2 {
+  font-weight: 1000;
+}
+h1 {
+  font-size: clamp(78px, 7.9vw, 134px);
+  line-height: 0.96;
+  letter-spacing: -0.065em;
+}
+em {
+  font-style: normal;
+  color: var(--purple);
+}
+.hero p {
+  margin-top: 25px;
+  max-width: 37ch;
+  font-size: clamp(19px, 1.6vw, 25px);
+  line-height: 1.38;
+}
+.hero .actions {
+  font-size: 19px;
+}
+.demo {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  font-weight: 900;
+  background: var(--paper);
+  border-radius: 16px;
+  padding: 15px 24px;
+  box-shadow: 0 5px 0 #d6c9bd;
+  color: #5425bf;
+}
+.demo b {
+  font: 16px sans-serif;
+}
+.guide {
+  position: absolute;
+  width: min(31%, 550px);
+  bottom: 9%;
+  left: 56%;
+  isolation: isolate;
+}
+.guide:before {
+  content: '';
+  width: 65%;
+  height: 10%;
+  background: #37125366;
+  filter: blur(6px);
+  position: absolute;
+  bottom: 2%;
+  left: 16%;
+  border-radius: 100%;
+  z-index: -1;
+}
+.guide img {
+  width: 100%;
+}
+.tools,
+.tools span,
+.coach {
+  display: flex;
+  align-items: center;
+}
+.tools {
+  justify-content: space-between;
+  gap: 20px;
+  min-height: 120px;
+}
+.tools span {
+  gap: 9px;
+  font-size: clamp(17px, 1.6vw, 24px);
+  font-weight: 850;
+  letter-spacing: -0.04em;
+}
+.tools img {
+  width: 34px;
+}
+.tools strong {
+  color: #625974;
+}
+.duo {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8%;
+  align-items: center;
+  padding-block: 105px;
+}
+#challenge {
+  background: #eee7ff;
+}
+.label {
+  font:
+    950 15px Nunito,
+    sans-serif;
+  letter-spacing: 0.12em;
+}
+.duo p,
+#tour h2 {
+  margin-block: 22px;
+}
+.lesson {
+  background: white;
+  border-radius: 32px;
+  padding: 28px;
+  box-shadow: 0 7px 0 #dbcef9;
+}
+.coach {
+  gap: 12px;
+  margin-bottom: 20px;
+  font-weight: 850;
+}
+.lesson button {
+  display: block;
+  width: 100%;
+  padding: 13px 15px;
+  border: 2px solid #e4dff0;
+  box-shadow: 0 3px 0 #e4dff0;
+  border-radius: 14px;
+  margin-bottom: 14px;
+  font-weight: 800;
+}
+.lesson button:hover,
+.lesson button[aria-pressed='true'] {
+  border-color: var(--purple);
+  background: #f6f1ff;
+}
+.lesson button:nth-of-type(2)[aria-pressed='true'] {
+  border-color: #108a57;
+  background: #ecfff1;
+}
+[role='status'] {
+  font-size: 16px;
+  min-height: 3em;
+  color: #5831ac;
+}
+.stage {
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  place-items: center;
+}
+.stage:before {
+  content: '';
+  position: absolute;
+  width: 95%;
+  aspect-ratio: 1;
+  background: #ffdb88;
+  border-radius: 50%;
+  z-index: -1;
+}
+.phone {
+  transform: rotate(-6deg);
+}
+#tour button {
+  padding: 22px 0;
+  border-bottom: 2px solid #eadff6;
+}
+#tour button strong {
+  font-weight: 900;
+}
+.end {
+  background: #42239e;
+  color: white;
+  padding-top: 65px;
+}
+.end img {
+  margin: 0 auto 26px;
+}
+.end .btn,
+.end .btn:hover {
+  background: #ffde75;
+  color: #2b1840;
+  box-shadow: 0 5px 0 #f8ac36;
+}
+.end .more:hover {
+  color: #ffde75;
+}
+@media (max-width: 1050px) {
+  .hero {
+    background-position: 62% bottom;
+  }
+  .hero .actions {
+    font-size: 16px;
+    gap: 18px;
+  }
+  .guide {
+    left: 60%;
+    width: 35%;
+  }
+  .tools {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px 30px;
+    padding: 24px 0;
+  }
+  .tools strong {
+    display: none;
+  }
+  .duo {
+    gap: 5%;
+  }
+  .brand {
+    font-size: 26px;
+  }
+}
+@media (max-width: 800px) {
+  .hero {
+    padding: 117px 0 69vw;
+    background-size: auto 79vw;
+    background-position: 76% bottom;
+    background-repeat: no-repeat;
+    text-align: center;
+  }
+  .hero:before {
+    background: linear-gradient(#fff4e4 0%, #fff4e4 calc(100% - 72vw), transparent calc(100% - 48vw));
+  }
+  h1 {
+    font-size: clamp(52px, 15vw, 84px);
+  }
+  .hero p {
+    margin: 18px auto 0;
+    font-size: 18px;
+    max-width: 33ch;
+  }
+  .hero .actions {
+    justify-content: center;
+    gap: 12px;
+  }
+  .guide {
+    width: 48%;
+    left: 24%;
+    bottom: 5vw;
+  }
+  .demo,
+  .hero .actions .btn {
+    padding: 14px 16px;
+    gap: 7px;
+  }
+  .duo {
+    grid-template-columns: 1fr;
+    gap: 27px;
+    padding-block: 66px;
+  }
+  .duo p {
+    margin-bottom: 0;
+  }
+  .lesson {
+    padding: 18px;
+    font-size: 16px;
+  }
+  .coach img {
+    width: 54px;
+    height: 54px;
+  }
+  .tools span {
+    font-size: 16px;
+    gap: 6px;
+  }
+  .tools img {
+    width: 24px;
+  }
+  .tools {
+    gap: 14px 18px;
+  }
+  #tour .stage {
+    grid-row: 2;
+  }
+  .stage:before {
+    width: min(100%, 400px);
+  }
+}
+@media (max-width: 390px) {
+  .hero .actions {
+    font-size: 14px;
+  }
+  .demo,
+  .hero .actions .btn {
+    padding-inline: 12px;
+  }
+}
+.demo b {
+  font-size: 0;
+  border-left: 12px solid;
+  border-top: 8px solid transparent;
+  border-bottom: 8px solid transparent;
+}

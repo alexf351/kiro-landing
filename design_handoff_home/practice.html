@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex,nofollow,noarchive" />
+    <title>Iro AI · Practice study</title>
+    <link rel="icon" href="../assets/kiro-app-icon-128.webp" />
+    <link rel="stylesheet" href="shared.css" />
+    <link rel="stylesheet" href="practice.css" />
+    <script defer src="shared.js"></script>
+    <script defer src="practice.js"></script>
+  </head>
+  <body id="top">
+    <header></header>
+    <main id="main">
+      <section class="hero">
+        <svg id="waves" viewBox="0 0 1440 650" preserveAspectRatio="none" aria-hidden="true"></svg>
+        <div class="wrap">
+          <h1>Learn AI by <em>doing.</em></h1>
+          <p>
+            Practice real decisions in five-minute lessons. Get feedback from Iro as you learn to write,
+            research and solve problems with AI.
+          </p>
+          <div id="practice" data-nav="Try a challenge">
+            <div class="bar">
+              <span>Sample exercise</span>
+              <div class="meter"><i></i><i></i><i></i></div>
+              <span id="count">01 / 03</span>
+            </div>
+            <div id="task">
+              <img width="106" height="106" src="../assets/iro/bronze-wave.webp" alt="" />
+              <div>
+                <div id="topic"></div>
+                <h2 tabindex="-1"></h2>
+              </div>
+            </div>
+            <div id="answers"></div>
+            <div class="response">
+              <div role="status"></div>
+              <button id="next" class="btn" disabled>Continue →</button>
+            </div>
+          </div>
+          <a class="more" href="#tour">Explore the app ↓</a>
+        </div>
+      </section>
+      <section id="tour" class="wrap" data-nav="Inside Iro">
+        <div>
+          <div class="label">Inside Iro / 01</div>
+          <h2>From a question<br />to a skill.</h2>
+          <button
+            data-screen="create-path"
+            data-alt="Create screen for a custom learning path"
+            aria-pressed="true"
+          >
+            <strong>01 &nbsp; Set a goal</strong
+            ><span
+              >Tell Create Studio what you want to learn, like using AI to plan a product launch. Iro builds a
+              path around it.</span
+            >
+          </button>
+          <button data-screen="prompt-builder" data-alt="A tool matching exercise" aria-pressed="false">
+            <strong>02 &nbsp; Put it to the test</strong
+            ><span>Choose a tool for the job, spot gaps in a prompt and practice what you just learned.</span>
+          </button>
+          <button
+            data-screen="ask-iro"
+            data-alt="Ask Iro suggesting a follow-up exercise"
+            aria-pressed="false"
+          >
+            <strong>03 &nbsp; Ask for coaching</strong
+            ><span
+              >Ask Iro which skills need attention. Take a suggested prompt into Prompt Lab and try another
+              version.</span
+            >
+          </button>
+        </div>
+        <div class="device">
+          <div class="phone">
+            <img
+              loading="lazy"
+              src="../assets/screens/create-path.webp"
+              id="screen"
+              alt="Create screen for a custom learning path"
+            />
+          </div>
+        </div>
+      </section>
+      <section id="lab" class="wrap" data-nav="Prompt Lab">
+        <div>
+          <div class="label">Inside Iro / 02</div>
+          <h2>Make every<br />word work.</h2>
+          <p>
+            Prompt Lab lets you try different instructions and compare results. In this example, see what
+            changes when you set a boundary.
+          </p>
+        </div>
+        <div class="compare">
+          <div class="label">Example · Product launch</div>
+          <div class="modes">
+            <button aria-pressed="true">First draft</button><button aria-pressed="false">Revised</button>
+          </div>
+          <p id="prompt">“Announce our new app.”</p>
+          <p id="result" role="status">Introducing our revolutionary new app. Download it today!</p>
+        </div>
+      </section>
+      <section class="end">
+        <h2>What will you <em>try next?</em></h2>
+      </section>
+    </main>
+    <footer></footer>
+  </body>
+</html>

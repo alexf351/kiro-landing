@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="robots" content="noindex,nofollow,noarchive" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Iro AI — Homepage studies</title>
+    <link rel="stylesheet" href="shared.css" />
+    <style>
+      body {
+        --paper: #faf8f4;
+        --ink: #20182e;
+      }
+      main {
+        padding: 7vh 0;
+      }
+      h1 {
+        font:
+          450 clamp(44px, 6vw, 94px)/1.1 Fraunces,
+          serif;
+        letter-spacing: -0.055em;
+        margin: 42px 0;
+      }
+      section {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 24px;
+        margin: 50px 0;
+      }
+      section a {
+        border-top: 1px solid;
+        padding: 20px 0;
+      }
+      section a:hover {
+        transform: translateY(-4px);
+      }
+      h2 {
+        font-size: 27px;
+      }
+      section img {
+        margin: 24px 0;
+        border: 1px solid #24123021;
+      }
+      p {
+        font-size: 17px;
+      }
+      @media (max-width: 800px) {
+        section {
+          grid-template-columns: 1fr;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main class="wrap">
+      <div class="brand">
+        <img src="../assets/iro/brand-mark.webp" width="44" height="44" alt="" /> Iro AI
+      </div>
+      <h1>Three ways into Iro.</h1>
+      <p>
+        Open a study, try the lesson, then switch directions in the footer. Sign-in and store links go to the
+        real product.
+      </p>
+      <section aria-label="Previews">
+        <a href="valley.html"
+          ><h2>A &nbsp; Valley →</h2>
+          <img src="review/valley-cover.jpg" alt="" />
+          <p>Enter Iro’s mountain world and spot a missing detail in meeting notes.</p></a
+        >
+        <a href="practice.html"
+          ><h2>B &nbsp; Practice →</h2>
+          <img src="review/practice-cover.jpg" alt="" />
+          <p>Make three decisions about a project update. Try a wrong answer first.</p></a
+        >
+        <a href="field.html"
+          ><h2>C &nbsp; Field Guide →</h2>
+          <img src="review/field-cover.jpg" alt="" />
+          <p>Revise a neighborhood invitation and see where the AI starts guessing.</p></a
+        >
+      </section>
+    </main>
+  </body>
+</html>
