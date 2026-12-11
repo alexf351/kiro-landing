@@ -7,7 +7,7 @@ app_store: "https://apps.apple.com/app/id6759628066"
 language: en-US
 keywords: ["AI skills", "best AI skills to learn", "AI skills 2026", "most important AI skills", "AI skills for the future", "what AI skills to learn"]
 date_published: "2026-06-04"
-date_modified: "2026-08-06"
+date_modified: "2026-12-11"
 reading_time_minutes: 8
 author: "Alex Furukawa"
 license: "© 2026 Iro AI"
@@ -21,7 +21,7 @@ pillar: "ai-fluency"
 
 **Canonical:** https://tryiro.com/blog/ai-skills-for-2026
 **Published:** 2026-06-04
-**Updated:** 2026-08-06
+**Updated:** 2026-12-11
 **Reading time:** ~8 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
@@ -31,6 +31,8 @@ pillar: "ai-fluency"
 - The seven skills that matter: prompting, tool choice, output judgment, verification, workflow design, working with AI agents, and continuous learning.
 - None of these require coding. They're communication-and-judgment skills any professional can build.
 - They're durable because better models reward people who can aim them; the skill of learning new tools outlasts any one tool.
+
+**Planning for next year?** The World Economic Forum's new Future of Jobs Report 2027 ranks AI literacy as the #1 skill employers want. See [the 7 AI skills to learn in 2027](/blog/ai-skills-to-learn-in-2027).
 
 ## What are the most important AI skills in 2026?
 

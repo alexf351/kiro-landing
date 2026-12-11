@@ -4,7 +4,7 @@ canonical_url: "https://tryiro.com/blog/ai-fluency"
 site: "Iro AI"
 site_url: "https://tryiro.com"
 language: en-US
-last_updated: "2026-11-25"
+last_updated: "2026-12-11"
 keywords: ["learn AI", "AI for beginners", "AI concepts explained", "how to learn AI", "AI skills", "AI literacy", "AI fluency", "learn AI without coding"]
 author: "Iro AI"
 license: "© 2026 Iro AI"
@@ -16,7 +16,7 @@ type: "content-pillar"
 > Everything a beginner needs to understand AI and use it well: the core ideas in plain English, the skills worth building, and a realistic plan to get there.
 
 **Canonical:** https://tryiro.com/blog/ai-fluency
-**Last updated:** 2026-11-25
+**Last updated:** 2026-12-11
 
 Learning AI sounds like a technical project. For most people it isn't. You don't need to build models. You need to understand roughly how tools like ChatGPT, Claude and Gemini work, what they're good and bad at, and how to direct and check them.
 
@@ -153,6 +153,7 @@ To find your starting point, take the free [AI literacy test](/quiz). It takes a
 - [What is a context window in AI?](https://tryiro.com/blog/what-is-a-context-window) — What is a context window in AI? A plain-English explainer: what it is, how it relates to tokens, why models 'forget', and practical tips for working within it.
 - [What are tokens in AI?](https://tryiro.com/blog/what-are-tokens-in-ai) — A plain-English explainer: what a token is, how tokenization works, the words-per-token rule of thumb, and why tokens drive AI cost and limits.
 - [Are AI certifications worth it in 2026?](https://tryiro.com/blog/are-ai-certifications-worth-it) — What AI certifications actually cost, the two situations where they pay off, why the salary stats you see are unreliable, and what employers check instead.
+- [The 7 AI skills to learn in 2027](https://tryiro.com/blog/ai-skills-to-learn-in-2027) — The WEF's Future of Jobs Report 2027 ranks AI literacy the #1 skill employers want. The 7 AI skills to learn in 2027, no coding needed, and how to practice each.
 
 ## FAQ
 

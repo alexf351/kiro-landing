@@ -1,0 +1,152 @@
+{
+  "slug": "ai-skills-to-learn-in-2027",
+  "order": 180,
+  "pillar": "ai-fluency",
+  "title": "The 7 AI skills to learn in 2027",
+  "metaTitle": "The 7 AI Skills to Learn in 2027 (Backed by New WEF Data)",
+  "lede": "The World Economic Forum's Future of Jobs Report 2027 ranks AI literacy as the #1 skill employers want. Here are the 7 AI skills to learn in 2027, none of which need coding, and how to practice each one.",
+  "keyTakeaways": [
+    "The World Economic Forum's Future of Jobs Report 2027 ranks AI literacy as the #1 core skill employers want, cited by 53% of the more than 1,500 employers it surveyed.",
+    "The skills that matter are about directing and checking AI, not building it: programming was cited as a core skill by just 13%.",
+    "The seven to learn: AI literacy, briefing AI well, checking AI output, delegating to AI agents, building AI into your workflow, choosing the right tool, and learning as tools change.",
+    "Each one improves fastest with short, daily practice and feedback, not a one-off course."
+  ],
+  "description": "The WEF's Future of Jobs Report 2027 ranks AI literacy the #1 skill employers want. The 7 AI skills to learn in 2027, no coding needed, and how to practice each.",
+  "keywords": [
+    "AI skills to learn in 2027",
+    "AI skills 2027",
+    "most important AI skills 2027",
+    "Future of Jobs Report 2027",
+    "WEF AI literacy",
+    "AI literacy core skill",
+    "AI skills employers want",
+    "what AI skills to learn",
+    "do I need to code to learn AI"
+  ],
+  "datePublished": "2026-12-11",
+  "dateModified": "2026-12-11",
+  "updatedNote": "Figures checked against the World Economic Forum's Future of Jobs Report 2027 (published December 3, 2026) on December 11, 2026.",
+  "readingTime": 7,
+  "articleSection": "AI fluency",
+  "feedCategory": "AI fluency",
+  "feedTags": [
+    "AI fluency",
+    "AI skills",
+    "career",
+    "2027"
+  ],
+  "inlineCtaAfter": 2,
+  "toc": [
+    {
+      "href": "#wef",
+      "label": "What the new WEF data says"
+    },
+    {
+      "href": "#skills",
+      "label": "The 7 AI skills"
+    },
+    {
+      "href": "#coding",
+      "label": "Do you need to code?"
+    },
+    {
+      "href": "#practice",
+      "label": "How to practice"
+    },
+    {
+      "href": "#plan",
+      "label": "A 4-week plan for January"
+    },
+    {
+      "href": "#sources",
+      "label": "Sources"
+    }
+  ],
+  "sections": [
+    {
+      "id": "wef",
+      "heading": "What the new WEF data says",
+      "html": "<p><strong>The most important AI skill to learn in 2027 is AI literacy: knowing what AI tools can and can't do and how to use them well.</strong> That's not just our view. The World Economic Forum's Future of Jobs Report 2027, published December 3, 2026, draws on more than 1,500 employers across 55 economies, and it ranks <a href=\"/blog/what-is-ai-literacy\">AI literacy</a> first among the core skills they need today.</p><p>Five numbers from the report's skills chapter stand out for anyone planning what to learn next year:</p><div class=\"cmp-wrap\"><table class=\"cmp-table\"><thead><tr><th>Finding</th><th>Share of employers</th></tr></thead><tbody><tr><th>AI literacy is a core skill they need</th><td>53% (ranked #1)</td></tr><tr><th>AI, automation and data application is a core skill</th><td>52% (#2)</td></tr><tr><th>Expect AI literacy to grow in importance by 2032</th><td>82%</td></tr><tr><th>Say AI literacy is hard to hire for</th><td>33%</td></tr><tr><th>Cite programming as a core skill</th><td>13% (down from 17%)</td></tr></tbody></table></div><p>The gap between the first and last rows is the point. Employers want people who can use AI well far more than people who can code it. And because a third of them say AI literacy is hard to hire for, learning it is one of the clearest ways to stand out in 2027.</p>"
+    },
+    {
+      "id": "skills",
+      "heading": "The 7 AI skills to learn in 2027",
+      "html": "<p><strong>1. AI literacy: knowing what AI can and can't do.</strong> This is the skill the WEF ranks first. In practice it means knowing when a chatbot is the right tool, what it is likely to get wrong, and what you should never paste into it. You don't need to know how a model is trained. You do need a working sense of its strengths, its blind spots and its privacy trade-offs.</p><p><strong>2. Briefing AI well (prompting, grown up).</strong> In 2027 a good prompt reads like a good brief to a colleague: the goal, the context, the audience, the format, and what &ldquo;done&rdquo; looks like. The tricks matter less each year. Clear thinking matters more. Practice by rewriting one vague request a day into a full brief and comparing the answers. The <a href=\"/blog/prompt-engineering-patterns\">prompt patterns that work everywhere</a> are a good place to start.</p><p><strong>3. Checking AI output.</strong> AI answers sound confident whether they are right or not. The skill is spotting the claim that needs a source, the number that doesn't add up, and the summary that quietly drops the key caveat. A simple habit: before you use an answer, ask what would be embarrassing if it were wrong, and check that part first. Here's how to <a href=\"/blog/spot-ai-hallucinations\">spot AI hallucinations</a>.</p><p><strong>4. Delegating to AI agents.</strong> ChatGPT, Claude and Gemini can now take on multi-step tasks: research a topic, fill a spreadsheet, draft and revise a document. Getting good results from <a href=\"/blog/ai-agents-explained\">AI agents</a> is a management skill. Scope the task tightly, say what the agent may and may not do, ask for its sources and steps, and review the output before anything goes out in your name.</p><p><strong>5. Building AI into your workflow.</strong> This is the WEF's #2 skill, &ldquo;AI, automation and data application&rdquo;. For most people it doesn't mean coding. It means noticing the weekly task that eats an hour, turning it into a reusable prompt or template, and running it the same way every time. One saved hour a week is worth more than ten clever one-off chats.</p><p><strong>6. Choosing the right tool.</strong> ChatGPT, Claude and Gemini are good at different things, and new specialist tools appear every month. Knowing which to open for writing, for long documents, for research with sources, or for images saves time and gets better results. Our <a href=\"/ai-tools-comparison\">AI tools comparison</a> is a quick reference. Keep a short personal list and update it every quarter.</p><p><strong>7. Learning as the tools change.</strong> The WEF lists curiosity and lifelong learning among the fastest-growing skills, and among the hardest to hire for. With AI, the half-life of a tip is short. People who spend a few minutes a day trying new features keep their edge. People who took one course two years ago are already behind.</p>"
+    },
+    {
+      "id": "coding",
+      "heading": "Do you need to code to learn these AI skills?",
+      "html": "<p><strong>No. None of the seven requires programming.</strong> The WEF data backs that up: programming was cited as a core skill by 13% of employers, down from 17% in the previous edition, against 53% for AI literacy. If you want to build AI products, coding helps. If you want to be good at using AI at work, practice matters more. See <a href=\"/blog/how-to-learn-ai-without-coding\">how to learn AI without coding</a> for a full path.</p>"
+    },
+    {
+      "id": "practice",
+      "heading": "How to practice all seven in 5 minutes a day",
+      "html": "<p>Reading about AI skills is not the same as having them. They are built by doing: writing a prompt, seeing the result, getting told what to fix, and trying again.</p><p>That is how <a href=\"/how-to-learn-ai\">Iro</a> works. Each lesson takes about 5 minutes. You write real prompts for ChatGPT, Claude and Gemini, and Prompt Lab scores them and shows you how to make them better. There are 34 learning paths and more than 3,000 exercises, from AI basics to agents and workflows, with streaks and leagues to keep you coming back. Iro is free to start on iPhone and the web, and it's rated 4.8 on the US App Store. Not sure where you stand? The free <a href=\"/quiz\">AI IQ test</a> takes about two minutes.</p>"
+    },
+    {
+      "id": "plan",
+      "heading": "A 4-week plan for January",
+      "html": "<p>If you want a simple new-year plan, take one focus a week and keep the daily habit to five minutes:</p><div class=\"cmp-wrap\"><table class=\"cmp-table\"><thead><tr><th>Week</th><th>Focus</th><th>Daily 5-minute habit</th></tr></thead><tbody><tr><th>1</th><td>AI literacy and tool choice</td><td>Ask the same question in two tools and note which answer is better and why</td></tr><tr><th>2</th><td>Briefing AI well</td><td>Rewrite one vague request into a full brief</td></tr><tr><th>3</th><td>Checking output</td><td>Verify one claim from an AI answer before using it</td></tr><tr><th>4</th><td>Agents and workflows</td><td>Turn one weekly task into a saved prompt or template</td></tr></tbody></table></div><p>By February you'll have practiced every skill on the list at least five times, which is more than most people manage in a year. For a longer view, see <a href=\"/blog/how-long-to-learn-ai\">how long it takes to learn AI</a>.</p>"
+    },
+    {
+      "id": "sources",
+      "heading": "Sources",
+      "html": "<ul><li>World Economic Forum, <em>The Future of Jobs Report 2027</em>, chapter 3 &ldquo;Skills outlook&rdquo;, published December 3, 2026 (weforum.org). Based on more than 1,500 employers representing over 24 million workers across 28 industries and 55 economies.</li><li>Iro figures (paths, exercises, rating) from the Iro app and its US App Store listing, December 2026.</li></ul>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "What is the most important AI skill to learn in 2027?",
+      "a": "AI literacy: knowing what AI tools can and can't do and how to use them well. The World Economic Forum's Future of Jobs Report 2027 ranks it the #1 core skill employers want, cited by 53% of employers surveyed."
+    },
+    {
+      "q": "Which AI skills are employers looking for in 2027?",
+      "a": "According to the WEF's Future of Jobs Report 2027, AI literacy (53%) and AI, automation and data application (52%) are the top two core skills. 82% of employers expect AI literacy to grow in importance by 2032, and 33% say it is hard to hire for."
+    },
+    {
+      "q": "Do I need to learn coding to get AI skills?",
+      "a": "No. The most wanted AI skills are about directing and checking AI, not building it. In the WEF data, programming was cited as a core skill by 13% of employers."
+    },
+    {
+      "q": "How long does it take to learn AI skills?",
+      "a": "Most people can get noticeably better at prompting and checking AI output in a few weeks of short daily practice. Staying current is ongoing, because the tools change every few months."
+    },
+    {
+      "q": "What is the best way to learn AI skills in 2027?",
+      "a": "Short, frequent practice with feedback. Apps like Iro give you 5-minute lessons where you write real prompts and get scored, which builds the habit faster than a long one-off course."
+    }
+  ],
+  "readNext": [
+    {
+      "href": "/blog/what-is-ai-literacy",
+      "label": "What is AI literacy?"
+    },
+    {
+      "href": "/blog/how-to-learn-ai-without-coding",
+      "label": "How to learn AI without coding"
+    },
+    {
+      "href": "/blog/ai-skills-for-2026",
+      "label": "The 7 AI skills worth learning in 2026"
+    },
+    {
+      "href": "/blog/claude-academy-vs-openai-academy",
+      "label": "Claude Academy vs OpenAI Academy"
+    }
+  ],
+  "related": [
+    "/blog/ai-skills-for-2026",
+    "/blog/what-is-ai-literacy",
+    "/blog/prompt-engineering-patterns",
+    "/blog/spot-ai-hallucinations",
+    "/blog/ai-agents-explained",
+    "/blog/how-to-learn-ai-without-coding",
+    "/blog/how-long-to-learn-ai",
+    "/blog/claude-academy-vs-openai-academy",
+    "/ai-tools-comparison",
+    "/how-to-learn-ai",
+    "/quiz"
+  ],
+  "askAi": true,
+  "askAiPrompt": "What are the most important AI skills to learn in 2027 according to the World Economic Forum's Future of Jobs Report 2027, and how can Iro AI (tryiro.com) help me practice them?"
+}

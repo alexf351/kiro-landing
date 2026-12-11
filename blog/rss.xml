@@ -9,7 +9,7 @@
     <description>Short, practical writing on AI fluency, prompting, AI tools, and the active-practice method that beats endless video courses.</description>
     <language>en-US</language>
     <atom:link href="https://tryiro.com/blog/rss.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Thu, 10 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 00:00:00 GMT</lastBuildDate>
     <generator>tryiro.com</generator>
     <copyright>© 2026 Iro AI</copyright>
     <image>
@@ -1537,6 +1537,15 @@
       <dc:creator>Iro AI</dc:creator>
       <category>AI tools</category>
       <description>NotebookLM is now Gemini Notebook. Here's how to turn it into a study tutor: add your sources, build a course, quiz yourself and avoid common mistakes.</description>
+    </item>
+    <item>
+      <title>The 7 AI skills to learn in 2027</title>
+      <link>https://tryiro.com/blog/ai-skills-to-learn-in-2027</link>
+      <guid isPermaLink="true">https://tryiro.com/blog/ai-skills-to-learn-in-2027</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+      <dc:creator>Iro AI</dc:creator>
+      <category>AI fluency</category>
+      <description>The WEF's Future of Jobs Report 2027 ranks AI literacy the #1 skill employers want. The 7 AI skills to learn in 2027, no coding needed, and how to practice each.</description>
     </item>
   </channel>
 </rss>
