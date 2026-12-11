@@ -1,4 +1,5 @@
 {
+  "git": { "deploymentEnabled": { "design/iro-selective-integration": false } },
   "buildCommand": "node scripts/seo-indexes.mjs --deploy; rm -rf scripts",
   "outputDirectory": ".",
   "redirects": [
