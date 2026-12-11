@@ -1,0 +1,83 @@
+"""Build a portable control and separate treatments from the root homepage."""
+from pathlib import Path
+from zipfile import ZipFile, ZIP_DEFLATED
+import re
+from access import qualify
+from accessibility import accessibility
+
+here = Path(__file__).resolve().parent
+repo = here.parent
+out = here / "Iro-Selective.zip"
+original = (repo / "index.html").read_text()
+versions = {"control": "", "access": "", "baseline": "", "academy": "academy", "lesson": "lesson",
+            "tour": "tour", "index": "lesson academy tour"}
+
+
+def portable(html):
+    # Private review never sends analytics, posts a waitlist entry or loads third-party badges.
+    # Keep the production link attribution scripts and destinations, including internal pages.
+    html = re.sub(r'<meta name="robots"[^>]+>', '<meta name="robots" content="noindex,nofollow,noarchive">', html)
+    html = re.sub(r'<script src="/consent.js"[^>]*></script>', '', html)
+    html = re.sub(r'<link (?:rel="dns-prefetch"|rel="manifest"|rel="preconnect")[^>]*>', '', html)
+    html = re.sub(r'<img src="https://[^>]+?alt="([^"]+)"[^>]*>', r'<span>\1</span>', html)
+    html = html.replace('href="/assets/', 'href="assets/').replace("'/assets/", "'assets/")
+    html = re.sub(r'href="/(?!/)', 'href="https://tryiro.com/', html)
+    return html.replace('</head>', '''<script>
+document.addEventListener("submit",function(e){
+  e.preventDefault(); e.stopImmediatePropagation();
+  alert("Private preview. No information was sent.");
+},true);
+</script></head>''')
+
+
+def page(name, groups):
+    html = original if name == "control" else qualify(original)
+    if name not in ("control", "access"):
+        html = accessibility(html)
+    if groups:
+        html = html.replace('</head>', '<link rel="stylesheet" href="preview.css"></head>')
+        marker = '<script>\n/* Tag every App Store link'
+        assert html.count(marker) == 1
+        html = html.replace(marker, f'<script src="preview.js" data-tests="{groups}"></script>\n' + marker)
+        # The existing photo stack should pause when it is covered by a dedicated view.
+        if 'tour' in groups:
+            html = html.replace('if (inView && !hovering) go(1);',
+                                "if (inView && !hovering && !stack.closest('[hidden]') && !section.contains(document.activeElement) && !document.querySelector('dialog[open]')) go(1);")
+    return portable(html)
+
+
+paths = set(re.findall(r'assets/[\w./-]+', original))
+files = {repo / p for p in paths if (repo / p).is_file() and '/og/' not in p}
+for directory in ('assets/fonts', 'assets/iro/motion'):
+    files.update((repo / directory).glob('*'))
+with ZipFile(out, 'w', ZIP_DEFLATED) as z:
+    for file in sorted(files):
+        if file.name == 'fonts.css':
+            z.writestr('assets/fonts/fonts.css', file.read_text().replace('/assets/fonts/', ''))
+        else:
+            z.write(file, file.relative_to(repo))
+    for name, groups in versions.items():
+        z.writestr(name + '.html', page(name, groups))
+    for file in [here / 'preview.css', here / 'preview.js', here / 'review.html', *sorted((here / 'media').glob('*'))]:
+        z.write(file, file.relative_to(here))
+    z.writestr('START.txt', '''Extract everything. Open review.html for the comparisons, or index.html for the combined preview.
+For full mascot motion, or if your browser blocks local files, run this from the extracted folder.
+python3 -m http.server 3052 --bind 127.0.0.1
+Visit http://127.0.0.1:3052/review.html
+All demos are local. Outbound links open real sites. The old control contains superseded access claims.
+''')
+with ZipFile(out) as z:
+    assert z.testzip() is None
+    for key, groups in versions.items():
+        document = z.read(key + '.html').decode()
+        assert 'noindex,nofollow,noarchive' in document
+        assert 'src="/consent.js"' not in document
+        assert document.count('application/ld+json') == original.count('application/ld+json')
+        if key != "control":
+            assert "first lesson is free" not in document and "7-day free trial" not in document
+        if groups:
+            assert f'data-tests="{groups}"' in document
+        else:
+            assert 'src="preview.js"' not in document
+    assert sum(f.endswith('.mp4') for f in z.namelist()) == 7
+    print(len(z.namelist()), 'entries verified,', out.stat().st_size, 'bytes')
