@@ -7,13 +7,13 @@ def simplify_hero(html):
     end = html.index('</header>', start)
     hero = html[start:end].replace('hero-world"', 'hero-world calm-hero"', 1)
     hero = re.sub(r'        <p class="hero-badge">.*?</p>\n', '', hero)
-    hero = re.sub(r'<p class="hero-sub">.*?</p>',
-                  '<p class="hero-sub">Learn to use ChatGPT and Claude in 5‑minute lessons. Write better prompts, spot AI mistakes and get instant feedback.</p>', hero)
     hero = hero.replace(' &mdash; start today, free. Get notified when the app drops:', '.')
     # Keep the existing tracking attributes, store link, QR destination and Android form.
     qr = re.search(r'<img src="assets/qr/[^>]+>', hero).group()
     web = re.search(r'<a class="hero-web-link"[^>]+>', hero).group()
     rating = re.search(r'<span class="hero-trust-txt"><b>.*?</span>', hero).group()
+    rating = rating.replace(' on the ', ' <span class="rating-prefix">on the </span>')
+    learners = re.search(r'<span class="hero-trust-txt"><b>[^<]+</b> learners</span>', hero).group()
     offer = re.search(r'<span class="hero-trust-txt">Free to start</span>', hero).group()
     a = hero.index('          <a class="btn btn-ghost')
     b = hero.index('      </div>\n    </div>\n    <div class="hero-vis"', a)
@@ -25,7 +25,7 @@ def simplify_hero(html):
         </div>
         <div class="hero-trust">
           <span class="stars" aria-hidden="true">★</span>
-          {rating}<span class="sep"></span>{offer}
+          {rating}<span class="sep"></span>{learners}<span class="sep"></span>{offer}
         </div>
         <dialog id="scan-dialog" aria-labelledby="scan-title">
           <h2 id="scan-title">Get Iro on your iPhone</h2>

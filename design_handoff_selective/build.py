@@ -89,6 +89,8 @@ with ZipFile(out) as z:
                 # Preserve all three quiz entry points, including the hero.
                 assert document.count('href="https://tryiro.com/quiz"') == 3
             assert part(document) == part(portable(reference))
+        for pattern in [r'<p class="hero-sub">.*?</p>', r'<span class="hero-trust-txt"><b>[^<]+</b> learners</span>']:
+            assert re.search(pattern, document).group() == re.search(pattern, original).group()
         assert re.findall(r'<script type="application/ld\+json">.*?</script>', document, re.S) == re.findall(
             r'<script type="application/ld\+json">.*?</script>', original, re.S)
         if groups:

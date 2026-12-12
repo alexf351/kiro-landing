@@ -1,10 +1,10 @@
 # Iro 4.0 · Simplified hero and static Academy
 
-[Download the private preview](Iro-Selective.zip) · [Desktop](review/index-1440.jpg) · [Tablet](review/index-820.jpg) · [Phone](review/index-390.jpg) · [Previous review](https://github.com/alexf351/kiro-landing/tree/51d43efa/design_handoff_selective)
+[Download the private preview](Iro-Selective.zip) · [Desktop](review/index-1440.jpg) · [Tablet](review/index-820.jpg) · [Phone](review/index-390.jpg) · [Previous review](https://github.com/alexf351/kiro-landing/tree/cf1cbc5a/design_handoff_selective)
 
 Extract the ZIP and open **review.html**. For full mascot motion or if the browser restricts local files, run `python3 -m http.server 3060 --bind 127.0.0.1` from the extracted directory and open [the comparison menu](http://127.0.0.1:3060/review.html). App, store and site links open real destinations.
 
-**Start with [the new hero](review/hero-1440.jpg).** Open `hero.html` to compare with `control.html`. The subtitle explains prompt practice, error spotting and feedback. The launch badge, feature chips and extra proof counts stay out. The AI rank quiz returns as a text link beside the primary action. Below 420 px the label shortens to “Take the AI quiz”. The US rating and “Free to start” are inherited from the existing homepage. Recheck both before release.
+**Start with [the new hero](review/hero-1440.jpg).** Open `hero.html` to compare with `control.html`. The subtitle and “2,000+ learners” come directly from the production homepage. The launch badge, feature chips and worldwide rating count stay out. The AI rank quiz returns as a text link beside the primary action. Below 420 px the label shortens to “Take the AI quiz”. The US rating and “Free to start” are inherited from the existing homepage. Recheck the rating, learner count and offer before release.
 
 [Phone](review/hero-390.jpg) · [Small phone](review/hero-320.jpg) · [Tablet](review/hero-820.jpg) · [Small desktop](review/hero-1025.jpg) · [QR dialog](review/qr-1440.jpg) · [Android](review/android.jpg)
 

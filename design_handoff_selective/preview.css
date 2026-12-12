@@ -504,7 +504,7 @@ body:has(.sample-dialog[open]) {
 /* Hero study. Keep the landscape visible and give the copy one quiet backdrop. */
 .calm-hero .hero-ctas .btn-primary::before { display: none; }
 .calm-hero .hero-ctas { gap: 0; flex-flow: row wrap; }
-.calm-hero .hero-sub { max-width: 23em; color: #ebe7ff; }
+.calm-hero .hero-sub { max-width: 28em; color: #ebe7ff; }
 .calm-hero .hero-web-link { display: none; }
 .calm-hero .hero-quiz {
   display: inline-flex;
@@ -519,7 +519,7 @@ body:has(.sample-dialog[open]) {
 .calm-hero :is(.hero-quiz, .hero-web-link) [aria-hidden] { font-size: 1.25em; }
 .calm-hero .hero-quiz:hover { color: var(--accent); }
 .calm-hero .hero-trust { gap: 8px; }
-#top.calm-hero .hero-trust .sep { flex: none; width: 1px; height: 14px; background: #ffffff50; margin: 0 3px; }
+#top.calm-hero .hero-trust .sep { display: block; flex: none; width: 1px; height: 14px; background: #ffffff50; margin: 0 3px; }
 .calm-hero .hero-trust-txt { font-size: 14px; color: #dcd6f6; }
 .calm-hero .hero-trust .stars { font-size: 17px; letter-spacing: 0; }
 .calm-hero .scan-trigger { display: none; }
@@ -571,7 +571,7 @@ body:has(.sample-dialog[open]) {
   .calm-hero .hero-iro { top: 5px; }
   .calm-hero .hero-split::before { top: 117px; }
   .calm-hero h1 { margin: 148px 0 0; }
-  .calm-hero .hero-sub { max-width: 22em; margin: 16px auto 0; }
+  .calm-hero .hero-sub { max-width: 100%; margin: 16px auto 0; }
   .calm-hero .hero-ctas { margin-top: 22px; }
   .calm-hero .hero-quiz { margin-left: 20px; font-size: 15px; }
   .calm-hero .hero-trust { margin: 18px 0 10px; gap: 6px; }
@@ -579,6 +579,15 @@ body:has(.sample-dialog[open]) {
 }
 @media (max-width: 419px) {
   .calm-hero .quiz-rank { display: none; }
+  .calm-hero .hero-trust { gap: 4px; }
+  .calm-hero .hero-trust-txt { font-size: 12.5px; }
+  #top.calm-hero .hero-trust .sep { margin: 0 2px; }
+}
+@media (max-width: 374px) {
+  .calm-hero .rating-prefix { display: none; }
+  .calm-hero .hero-trust-txt { font-size: 12px; }
+  .calm-hero .hero-trust { gap: 3px; }
+  #top.calm-hero .hero-trust .sep { margin: 0; }
 }
 @media (max-width: 370px) {
   .calm-hero .hero-ctas .btn-primary { padding: 14px; }
