@@ -84,5 +84,7 @@ with ZipFile(out) as z:
             assert f'data-tests="{groups}"' in document
         else:
             assert 'src="preview.js"' not in document
-    assert sum(f.endswith('.mp4') for f in z.namelist()) == 6
+    assert {f for f in z.namelist() if f.endswith('.mp4')} == {
+        'media/prompt-lab-light.mp4', 'media/ask-iro-visual-light.mp4', 'media/ask-iro-quiz-dark.mp4'
+    }
     print(len(z.namelist()), 'entries verified,', out.stat().st_size, 'bytes')

@@ -10,11 +10,12 @@
   font-family: Geist, Outfit, sans-serif;
   color: var(--ink);
 }
-:is(.field-test, .sample-dialog, .visit-stage, .visit-modes, .sample-reels) button {
+:is(.field-test, .sample-dialog, .visit-stage, .visit-modes) button {
   cursor: pointer;
   font-family: inherit;
 }
-:is(.field-test, .sample-dialog, .visit-stage, .visit-modes, .sample-reels)
+.demo-reel:focus-visible,
+:is(.field-test, .sample-dialog, .visit-stage, .visit-modes)
   :is(button, summary, a):focus-visible {
   outline: 3px solid var(--gold);
   outline-offset: 4px;
@@ -208,37 +209,26 @@
   align-items: center;
   gap: 12px;
   text-align: left;
-  min-height: 100px;
+  cursor: pointer;
+  min-height: 92px;
+  width: 100%;
+  margin-top: 18px;
   padding: 12px 16px;
   color: #fff;
   background: #30236a;
   border: 1px solid #b09bff69;
   border-radius: 16px;
 }
-.sample-reels {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 12px;
-  margin-top: 22px;
-}
-.single {
-  grid-template-columns: 1fr;
-}
 .demo-reel img {
   position: absolute;
   z-index: -2;
-  width: 47%;
+  width: 45%;
   height: auto;
-  right: -4%;
-  top: -20%;
+  right: -3%;
+  top: 50%;
+  translate: 0 -45%;
   transform: rotate(8deg);
   transition: transform 0.25s;
-}
-.demo-reel[data-watch='image'] img {
-  top: -38%;
-}
-.demo-reel[data-watch='duel'] img {
-  top: -160%;
 }
 .demo-reel:before {
   position: absolute;
@@ -476,14 +466,8 @@ body:has(.sample-dialog[open]) {
   margin-top: 8px;
 }
 @media (max-width: 1150px) {
-  .sample-reels {
-    grid-template-columns: 1fr;
-  }
   .demo-reel {
     min-height: 80px;
-  }
-  .demo-reel[data-watch='image'] img {
-    top: -100%;
   }
 }
 @media (max-width: 800px) {
@@ -588,14 +572,15 @@ body:has(.sample-dialog[open]) {
     gap: 10px;
     min-height: 82px;
   }
-  .demo-reel[data-watch='image'] img {
-    top: -55%;
-  }
-  .demo-reel[data-watch='duel'] img {
-    top: -100%;
+  .demo-reel:before {
+    background: linear-gradient(95deg, #281d60 45%, #281d60e8 72%, #281d6026);
   }
   .reel-text {
-    max-width: 72%;
+    max-width: 66%;
+  }
+  .reel-text strong {
+    font-size: 16px;
+    text-wrap: balance;
   }
   .sample-dialog {
     padding: 10px 12px;

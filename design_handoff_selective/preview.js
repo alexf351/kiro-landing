@@ -8,32 +8,11 @@
   }
   const recordings = {
     prompt: [
-      'prompt-lab-compare-light',
+      'prompt-lab-light',
       'Prompt Lab',
-      'See how adding a reader, the goal and a time limit improves an email request. Sample scores.',
-      11,
-      'prompt-lab-compare-light.jpg',
-    ],
-    image: [
-      'image-lab-light',
-      'Image Lab',
-      'A prompt specifying the subject, desert setting and golden-hour light becomes a picture of a vintage camera.',
-      13,
-      'result.webp',
-    ],
-    library: [
-      'prompt-library-light',
-      'Prompt Library',
-      'Browse the collection and find a reusable prompt to adapt to your project.',
-      8,
-      'library.webp',
-    ],
-    duel: [
-      'duel-rounds-dark',
-      'Duel Arena',
-      'A learner picks between two prompts against the clock. Opponent and scores are simulated.',
-      7,
-      'duel-rounds-dark.jpg',
+      'A learner asks for help writing a raise request. Adding context, a clear next step and a word limit takes this example from 3/10 to 10/10.',
+      14,
+      'prompt-lab.webp',
     ],
     diagram: [
       'ask-iro-visual-light',
@@ -113,40 +92,16 @@
     if (clip) el.play().catch(() => {})
     report('media', id)
   }
-  function sampleButton(id, label) {
-    const [, , , duration, img] = recordings[id]
-    return (
-      '<button type="button" class="demo-reel" data-watch="' +
-      id +
-      '"><img loading="lazy" alt="" width="148" height="264" src="media/' +
-      img +
-      '"><span class="reel-play" aria-hidden="true"></span><span class="reel-text"><strong>' +
-      label +
-      '</strong><small>Watch demo · ' +
-      duration +
-      's</small></span></button>'
-    )
-  }
   if (tests.has('academy')) {
-    // Keep the same three real buildings. Image Lab is a second demo, not a new map pin.
-    const lab = $('#place-lab')
-    $('.place-demo', lab).insertAdjacentHTML(
+    const [, , , duration, img] = recordings.prompt
+    $('#place-lab .place-demo').insertAdjacentHTML(
       'afterend',
-      '<div class="sample-reels">' +
-        sampleButton('prompt', 'Prompt Lab') +
-        sampleButton('image', 'Image Lab') +
-        '</div>',
+      `<button type="button" class="demo-reel" data-watch="prompt" aria-haspopup="dialog">
+        <img loading="lazy" alt="" width="540" height="960" src="media/${img}">
+        <span class="reel-play" aria-hidden="true"></span>
+        <span class="reel-text"><strong>See Iro score a prompt</strong><small>Prompt Lab · ${duration}s</small></span>
+      </button>`,
     )
-    for (const [place, id, caption] of [
-      ['library', 'library', 'Find a project brief'],
-      ['arena', 'duel', 'Play a round against Iro Bot'],
-    ]) {
-      const page = $('#place-' + place)
-      $('.place-body', page).insertAdjacentHTML(
-        'beforeend',
-        '<div class="sample-reels single">' + sampleButton(id, caption) + '</div>',
-      )
-    }
     $('.acad-tabs').classList.add('demo-buildings')
   }
   if (tests.has('lesson')) {
