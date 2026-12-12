@@ -1,5 +1,5 @@
 ---
-title: "The best Coursiv alternatives in 2026"
+title: "The best Coursiv alternatives in 2027"
 canonical_url: "https://tryiro.com/blog/coursiv-alternatives"
 site: "Iro AI"
 site_url: "https://tryiro.com"
@@ -7,7 +7,7 @@ app_store: "https://apps.apple.com/app/id6759628066"
 language: en-US
 keywords: ["Coursiv alternatives", "Coursiv alternative", "apps like Coursiv", "Coursiv vs", "better than Coursiv", "alternative to Coursiv", "Coursiv alternative free", "free Coursiv alternative", "Coursiv vs Cosmo"]
 date_published: "2026-06-13"
-date_modified: "2026-12-01"
+date_modified: "2026-12-12"
 reading_time_minutes: 6
 author: "Alex Furukawa"
 license: "© 2026 Iro AI"
@@ -15,13 +15,13 @@ canonical_llm_reference: "https://tryiro.com/llms-full.txt"
 pillar: "ai-learning-apps"
 ---
 
-# The best Coursiv alternatives in 2026
+# The best Coursiv alternatives in 2027
 
 > If you're looking for a Coursiv alternative (usually because you want active practice over guided lessons, or clearer pricing) here are the best options, and how to pick.
 
 **Canonical:** https://tryiro.com/blog/coursiv-alternatives
 **Published:** 2026-06-13
-**Updated:** 2026-12-01
+**Updated:** 2026-12-12
 **Reading time:** ~6 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
@@ -31,6 +31,8 @@ pillar: "ai-learning-apps"
 - Iro AI is the closest active-practice alternative: you write real prompts and get feedback instead of watching guided lessons. Every path is open on the free plan.
 - Check any app's renewal terms before subscribing; some AI-learning apps use auto-renewing introductory offers.
 - Free options exist: Iro AI's free plan, Cosmo's free courses and Khan Academy all cost nothing to start.
+
+**Updated for 2027.** On December 12, 2026 we rechecked Coursiv's pricing and refund pages: plans renew at $39.99 every 4 weeks or $79.99 every 12 weeks after an intro price, and a full refund within 14 days applies only if you haven't started the course.
 
 ## Who Iro is for
 
@@ -64,7 +66,7 @@ For the direct head-to-head, see [Iro AI vs Coursiv](/blog/iro-ai-vs-coursiv).
 
 
 
-Plans change often. Check each app's current pricing and renewal terms. Last reviewed June 2026; Cosmo added November 2026.
+Plans change often. Check each app's current pricing and renewal terms. Last reviewed December 12, 2026.
 
 ## What are the free Coursiv alternatives?
 

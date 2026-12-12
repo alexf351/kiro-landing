@@ -1,13 +1,13 @@
 ---
-title: "The best prompt engineering courses in 2026 (free and paid)"
+title: "The best prompt engineering courses in 2027 (free and paid)"
 canonical_url: "https://tryiro.com/blog/best-prompt-engineering-courses"
 site: "Iro AI"
 site_url: "https://tryiro.com"
 app_store: "https://apps.apple.com/app/id6759628066"
 language: en-US
-keywords: ["best prompt engineering courses", "best prompt engineering courses 2026", "free prompt engineering course", "prompt engineering course with certificate", "Google Prompting Essentials review", "Vanderbilt prompt engineering course", "Anthropic prompt engineering tutorial", "learn prompt engineering"]
+keywords: ["best prompt engineering courses", "best prompt engineering courses 2027", "free prompt engineering course", "prompt engineering course with certificate", "Google Prompting Essentials review", "Vanderbilt prompt engineering course", "Anthropic prompt engineering tutorial", "learn prompt engineering"]
 date_published: "2026-11-22"
-date_modified: "2026-11-22"
+date_modified: "2026-12-12"
 reading_time_minutes: 7
 author: "Alex Furukawa"
 license: "© 2026 Iro AI"
@@ -15,12 +15,13 @@ canonical_llm_reference: "https://tryiro.com/llms-full.txt"
 pillar: "prompt-engineering"
 ---
 
-# The best prompt engineering courses in 2026 (free and paid)
+# The best prompt engineering courses in 2027 (free and paid)
 
 > Seven prompt engineering courses compared by cost, time and how you learn, from Google and Vanderbilt to Anthropic's free tutorial, plus the part most people skip: actually practicing.
 
 **Canonical:** https://tryiro.com/blog/best-prompt-engineering-courses
 **Published:** 2026-11-22
+**Updated:** 2026-12-12
 **Reading time:** ~7 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
@@ -31,6 +32,8 @@ pillar: "prompt-engineering"
 - Best free hands-on tutorial: Anthropic's Prompt Engineering Interactive Tutorial (9 chapters, free).
 - Best for developers: DeepLearning.AI's ChatGPT Prompt Engineering for Developers (under 2 hours, free for now).
 - Best for daily practice on your phone: Iro (five-minute lessons where you write real prompts and get instant feedback; free to start).
+
+**Updated for 2027.** We rechecked every course at the source on December 12, 2026. Prices and ratings held; Anthropic's AI Fluency course is now listed as 10 modules on Coursera.
 
 ## The short answer
 
@@ -49,14 +52,14 @@ We looked at what each course costs, how long it takes, whether you write prompt
 | Google Prompting Essentials (Coursera) | $49/month after 7-day trial (US) | Under 10 hours | Video + quizzes, 4 short courses | Beginners who want a certificate |
 | Prompt Engineering for ChatGPT (Vanderbilt, Coursera) | Free to enroll; certificate paid | About 18 hours, 6 modules | Video lectures + graded work | People who want depth |
 | Anthropic Prompt Engineering Interactive Tutorial | Free | Self-paced, 9 chapters | Hands-on notebooks with answer key | Learners who want to type, not watch |
-| Anthropic AI Fluency courses | Free | 3 to 4 hours | 12 self-paced modules + exercises with a chatbot | Using AI well at work |
+| Anthropic AI Fluency courses | Free | 3 to 4 hours | 10 self-paced modules on Coursera + exercises with a chatbot | Using AI well at work |
 | ChatGPT Prompt Engineering for Developers (DeepLearning.AI) | Free for now | About 1 hour 40 minutes | Video + code notebooks | Developers using the API |
 | Learn Prompting | Free guide; paid courses | Self-paced | Written guide | Reading reference |
 | Iro _(ours)_ | Free to start | 5 minutes a day | Write real prompts, instant feedback, streaks and XP | Building the habit on iPhone or web |
 
 
 
-Prices are US list prices as each provider's own page showed them in November 2026. They change, so check the page before you enter a card, on any option here, including ours.
+Prices are US list prices as each provider's own page showed them on December 12, 2026. They change, so check the page before you enter a card, on any option here, including ours.
 
 ## 1. Google Prompting Essentials
 
@@ -78,7 +81,7 @@ Anthropic's free tutorial has nine chapters in three levels, from basic structur
 
 ## 4. Anthropic AI Fluency courses
 
-A free, self-paced course on working with AI well: delegating, describing tasks and checking output. The main course is 12 modules and takes 3 to 4 hours, and the exercises use Claude or any chatbot you prefer. Anthropic also offers free versions for students, educators and nonprofits on Coursera.
+A free, self-paced course on working with AI well: delegating, describing tasks and checking output. The main course is 10 modules and about 3 hours on Coursera (14 lessons and about 4 hours on Anthropic's own site), and the exercises use Claude or any chatbot you prefer. Anthropic also offers free versions for students, educators and nonprofits on Coursera.
 
 **Good:** broader than prompting, useful for work. **Watch out:** less drilling on prompt writing itself.
 
@@ -123,7 +126,7 @@ Most people learn the basics in 5 to 10 hours of study, then get good with a few
 
 Yes. Iro teaches prompting in five-minute lessons on iPhone and the web, where you write real prompts and get instant feedback.
 
-**Is prompt engineering still worth learning in 2026?**
+**Is prompt engineering still worth learning in 2027?**
 
 Yes, though the skill has shifted from tricks to clear thinking: giving context, describing the task and checking the output. See our post on whether prompt engineering is dead.
 
