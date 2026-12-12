@@ -8,7 +8,7 @@ def simplify_hero(html):
     hero = html[start:end].replace('hero-world"', 'hero-world calm-hero"', 1)
     hero = re.sub(r'        <p class="hero-badge">.*?</p>\n', '', hero)
     hero = re.sub(r'<p class="hero-sub">.*?</p>',
-                  '<p class="hero-sub">Practice real tasks with ChatGPT and Claude in interactive 5-minute lessons.</p>', hero)
+                  '<p class="hero-sub">Learn to use ChatGPT and Claude in 5‑minute lessons. Write better prompts, spot AI mistakes and get instant feedback.</p>', hero)
     hero = hero.replace(' &mdash; start today, free. Get notified when the app drops:', '.')
     # Keep the existing tracking attributes, store link, QR destination and Android form.
     qr = re.search(r'<img src="assets/qr/[^>]+>', hero).group()
@@ -21,6 +21,7 @@ def simplify_hero(html):
             <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 3h6v6H3zM15 3h6v6h-6zM3 15h6v6H3zM14 13v4h4v4m-5-1v2m8-9v3m0 3v3M1 12h5m6-11v4m0 3v4H9"/></svg>
           </button>
           {web}Start on web <span aria-hidden="true">→</span></a>
+          <a class="hero-quiz" href="/quiz"><span>Take the AI <span class="quiz-rank">rank </span>quiz</span> <span aria-hidden="true">→</span></a>
         </div>
         <div class="hero-trust">
           <span class="stars" aria-hidden="true">★</span>

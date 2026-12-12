@@ -505,7 +505,8 @@ body:has(.sample-dialog[open]) {
 .calm-hero .hero-ctas .btn-primary::before { display: none; }
 .calm-hero .hero-ctas { gap: 0; flex-flow: row wrap; }
 .calm-hero .hero-sub { max-width: 23em; color: #ebe7ff; }
-.calm-hero .hero-web-link {
+.calm-hero .hero-web-link { display: none; }
+.calm-hero .hero-quiz {
   display: inline-flex;
   align-items: center;
   gap: .45em;
@@ -515,8 +516,8 @@ body:has(.sample-dialog[open]) {
   font-weight: 600;
   color: #faf8ff;
 }
-.calm-hero .hero-web-link span { font-size: 1.25em; }
-.calm-hero .hero-web-link:hover { color: var(--accent); }
+.calm-hero :is(.hero-quiz, .hero-web-link) [aria-hidden] { font-size: 1.25em; }
+.calm-hero .hero-quiz:hover { color: var(--accent); }
 .calm-hero .hero-trust { gap: 8px; }
 #top.calm-hero .hero-trust .sep { flex: none; width: 1px; height: 14px; background: #ffffff50; margin: 0 3px; }
 .calm-hero .hero-trust-txt { font-size: 14px; color: #dcd6f6; }
@@ -572,13 +573,16 @@ body:has(.sample-dialog[open]) {
   .calm-hero h1 { margin: 148px 0 0; }
   .calm-hero .hero-sub { max-width: 22em; margin: 16px auto 0; }
   .calm-hero .hero-ctas { margin-top: 22px; }
-  .calm-hero .hero-web-link { margin-left: 20px; font-size: 15px; }
+  .calm-hero .hero-quiz { margin-left: 20px; font-size: 15px; }
   .calm-hero .hero-trust { margin: 18px 0 10px; gap: 6px; }
   .calm-hero .hero-trust-txt { font-size: 13px; }
 }
+@media (max-width: 419px) {
+  .calm-hero .quiz-rank { display: none; }
+}
 @media (max-width: 370px) {
   .calm-hero .hero-ctas .btn-primary { padding: 14px; }
-  .calm-hero .hero-web-link { margin-left: 12px; font-size: 14px; }
+  .calm-hero .hero-quiz { margin-left: 12px; font-size: 14px; }
 }
 @media (max-width:640px) and (max-height:600px) {
   .calm-hero h1 { margin-top: 111px; }
@@ -588,11 +592,15 @@ body:has(.sample-dialog[open]) {
 /* Keep the browser action and waitlist together on Android. */
 .is-android .calm-hero :is(.hero-ctas .btn-primary, .scan-trigger, .hero-trust) { display: none; }
 .is-android .calm-hero .hero-web-link {
+  display: inline-flex;
+  align-items: center;
+  gap: .4em;
   background: var(--accent);
   box-shadow: 0 4px 0 var(--accent-edge);
   border-radius: 16px;
   margin: 0;
-  padding: 14px 30px;
+  padding: 14px clamp(12px, 5vw, 30px);
+  font-size: 15px;
   color: #092620;
   font-weight: 750;
 }

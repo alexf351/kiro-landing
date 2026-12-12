@@ -86,8 +86,8 @@ with ZipFile(out) as z:
                 for token in ['Free to start', 'https://apps.apple.com/app/id6759628066',
                               'https://app.tryiro.com', 'id="androidForm"', 'assets/qr/download-iphone.svg']:
                     assert part(document).count(token) == part(original).count(token) > 0
-                # The quiz is still reachable in navigation and its own section.
-                assert document.count('href="https://tryiro.com/quiz"') == 2
+                # Preserve all three quiz entry points, including the hero.
+                assert document.count('href="https://tryiro.com/quiz"') == 3
             assert part(document) == part(portable(reference))
         assert re.findall(r'<script type="application/ld\+json">.*?</script>', document, re.S) == re.findall(
             r'<script type="application/ld\+json">.*?</script>', original, re.S)
