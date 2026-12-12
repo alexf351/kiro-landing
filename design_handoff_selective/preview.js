@@ -6,102 +6,25 @@
   function report(group, action) {
     window.posthog?.capture('homepage_sample', { group, action })
   }
-  const recordings = {
-    prompt: [
-      'prompt-lab-light',
-      'Prompt Lab',
-      'A learner asks for help writing a raise request. Adding context, a clear next step and a word limit takes this example from 3/10 to 10/10.',
-      14,
-      'prompt-lab.webp',
-    ],
-    diagram: [
-      'ask-iro-visual-light',
-      'Ask Iro',
-      'An AI agent looks at a task, plans an action, uses a tool and checks the result. Iro draws the loop.',
-      10,
-      'coach.webp',
-    ],
-    quiz: [
-      'ask-iro-quiz-dark',
-      'Ask Iro',
-      'A learner asks about AI memory. Iro asks questions about context windows and explains the answers.',
-      19,
-      'ask-iro-quiz-dark.jpg',
-    ],
-    advice: [
-      null,
-      'Ask Iro',
-      'Iro suggests what to practice next based on a learner’s progress. Sample account.',
-      0,
-      'assets/screens/ask-iro.webp',
-    ],
-    goal: [
-      null,
-      'Create Studio',
-      'A small-business owner asks how to use AI to grow their business.',
-      0,
-      'assets/screens/create-path.webp',
-    ],
-  }
-  const dialog = document.createElement('dialog')
-  dialog.className = 'sample-dialog'
-  dialog.setAttribute('aria-labelledby', 'sample-title')
-  dialog.innerHTML =
-    '<header><h2 id="sample-title"></h2><button type="button" aria-label="Close demo">×</button></header><div class="sample-media"></div><p id="sample-desc"></p>'
-  const frame = $('.sample-media', dialog)
-  if (tests.has('academy') || tests.has('tour')) document.body.append(dialog)
-  function dismiss() {
-    dialog.close()
-  }
-  $('button', dialog).onclick = dismiss
-  dialog.onclick = (e) => {
-    if (e.target === dialog) dismiss()
-  }
-  dialog.onclose = () => {
-    if (dialog.open) return
-    const video = $('video', frame)
-    if (video) {
-      video.pause()
-      video.removeAttribute('src')
-      video.load()
+  if (tests.has('hero')) {
+    if (document.documentElement.classList.contains('is-android')) {
+      const waitlist = document.createElement('details')
+      waitlist.className = 'android-signup'
+      waitlist.innerHTML = '<summary>Join the Android waitlist</summary>'
+      const banner = $('#androidBanner')
+      waitlist.append(banner)
+      $('#top .hero-actions').append(waitlist)
     }
-    frame.replaceChildren()
-  }
-  function show(id) {
-    const [clip, title, desc, , src] = recordings[id]
-    $('#sample-title').textContent = title
-    $('#sample-desc').textContent = desc
-    const el = document.createElement(clip ? 'video' : 'img')
-    el.setAttribute('aria-describedby', 'sample-desc')
-    if (clip) {
-      el.controls = true
-      el.muted = true
-      el.playsInline = true
-      el.setAttribute('aria-label', title + ' silent recording')
-      el.src = 'media/' + clip + '.mp4'
-      el.onerror = () => {
-        if (dialog.open && frame.contains(el)) $('#sample-desc').textContent = 'Video unavailable. ' + desc
-      }
-    } else {
-      el.src = src
-      el.alt = desc
+    const scan = $('#scan-dialog')
+    $('.scan-trigger').onclick = () => scan.showModal()
+    $('button', scan).onclick = () => scan.close()
+    scan.onclick = (event) => {
+      if (event.target !== scan) return
+      const rect = scan.getBoundingClientRect()
+      if (event.clientX < rect.left || event.clientX > rect.right || event.clientY < rect.top || event.clientY > rect.bottom) scan.close()
     }
-    frame.replaceChildren(el)
-    dialog.showModal()
-    $('button', dialog).focus({ preventScroll: true })
-    if (clip) el.play().catch(() => {})
-    report('media', id)
   }
   if (tests.has('academy')) {
-    const [, , , duration, img] = recordings.prompt
-    $('#place-lab .place-demo').insertAdjacentHTML(
-      'afterend',
-      `<button type="button" class="demo-reel" data-watch="prompt" aria-haspopup="dialog">
-        <img loading="lazy" alt="" width="540" height="960" src="media/${img}">
-        <span class="reel-play" aria-hidden="true"></span>
-        <span class="reel-text"><strong>See Iro score a prompt</strong><small>Prompt Lab · ${duration}s</small></span>
-      </button>`,
-    )
     $('.acad-tabs').classList.add('demo-buildings')
   }
   if (tests.has('lesson')) {
@@ -204,7 +127,87 @@
       }
     }
   }
-  if (tests.has('tour')) {
+  if (!tests.has('tour')) return
+  const recordings = {
+    diagram: [
+      'ask-iro-visual-light',
+      'Ask Iro',
+      'An AI agent looks at a task, plans an action, uses a tool and checks the result. Iro draws the loop.',
+      10,
+      'coach.webp',
+    ],
+    quiz: [
+      'ask-iro-quiz-dark',
+      'Ask Iro',
+      'A learner asks about AI memory. Iro asks questions about context windows and explains the answers.',
+      19,
+      'ask-iro-quiz-dark.jpg',
+    ],
+    advice: [
+      null,
+      'Ask Iro',
+      'Iro suggests what to practice next based on a learner’s progress. Sample account.',
+      0,
+      'assets/screens/ask-iro.webp',
+    ],
+    goal: [
+      null,
+      'Create Studio',
+      'A small-business owner asks how to use AI to grow their business.',
+      0,
+      'assets/screens/create-path.webp',
+    ],
+  }
+  const dialog = document.createElement('dialog')
+  dialog.className = 'sample-dialog'
+  dialog.setAttribute('aria-labelledby', 'sample-title')
+  dialog.innerHTML =
+    '<header><h2 id="sample-title"></h2><button type="button" aria-label="Close demo">×</button></header><div class="sample-media"></div><p id="sample-desc"></p>'
+  const frame = $('.sample-media', dialog)
+  document.body.append(dialog)
+  function dismiss() {
+    dialog.close()
+  }
+  $('button', dialog).onclick = dismiss
+  dialog.onclick = (e) => {
+    if (e.target === dialog) dismiss()
+  }
+  dialog.onclose = () => {
+    if (dialog.open) return
+    const video = $('video', frame)
+    if (video) {
+      video.pause()
+      video.removeAttribute('src')
+      video.load()
+    }
+    frame.replaceChildren()
+  }
+  function show(id) {
+    const [clip, title, desc, , src] = recordings[id]
+    $('#sample-title').textContent = title
+    $('#sample-desc').textContent = desc
+    const el = document.createElement(clip ? 'video' : 'img')
+    el.setAttribute('aria-describedby', 'sample-desc')
+    if (clip) {
+      el.controls = true
+      el.muted = true
+      el.playsInline = true
+      el.setAttribute('aria-label', title + ' silent recording')
+      el.src = 'media/' + clip + '.mp4'
+      el.onerror = () => {
+        if (dialog.open && frame.contains(el)) $('#sample-desc').textContent = 'Video unavailable. ' + desc
+      }
+    } else {
+      el.src = src
+      el.alt = desc
+    }
+    frame.replaceChildren(el)
+    dialog.showModal()
+    $('button', dialog).focus({ preventScroll: true })
+    if (clip) el.play().catch(() => {})
+    report('media', id)
+  }
+  function mountTour() {
     const root = $('#showcase')
     const stack = $('.ia', root),
       dots = $('#iaDots')
@@ -302,6 +305,7 @@
       if (['#ask-iro', '#custom-paths', '#certs', '#showcase'].includes(location.hash)) fromLink()
     })
   }
+  mountTour()
   document.addEventListener('click', (e) => {
     const control = e.target.closest('[data-watch]')
     if (control) show(control.dataset.watch)

@@ -3,13 +3,14 @@ from pathlib import Path
 from zipfile import ZipFile, ZIP_DEFLATED
 import re
 from accessibility import accessibility
+from hero import simplify_hero
 
 here = Path(__file__).resolve().parent
 repo = here.parent
 out = here / "Iro-Selective.zip"
 original = (repo / "index.html").read_text()
 versions = {"control": "", "baseline": "", "academy": "academy", "lesson": "lesson",
-            "tour": "tour", "index": "lesson academy"}
+            "tour": "tour", "hero": "hero", "index": "hero lesson academy"}
 
 
 def portable(html):
@@ -33,6 +34,8 @@ def page(name, groups):
     html = original
     if name != "control":
         html = accessibility(html)
+    if 'hero' in groups:
+        html = simplify_hero(html)
     if groups:
         html = html.replace('</head>', '<link rel="stylesheet" href="preview.css"></head>')
         marker = '<script>\n/* Tag every App Store link'
@@ -63,7 +66,7 @@ with ZipFile(out, 'w', ZIP_DEFLATED) as z:
 For full mascot motion, or if your browser blocks local files, run this from the extracted folder.
 python3 -m http.server 3052 --bind 127.0.0.1
 Visit http://127.0.0.1:3052/review.html
-All demos are local. Outbound links open real sites. All variants retain production offer text for comparison.
+The separate tour uses local recordings. Outbound links open real sites. All variants retain production offer text for comparison.
 ''')
 with ZipFile(out) as z:
     assert z.testzip() is None
@@ -77,7 +80,15 @@ with ZipFile(out) as z:
                            ('<section id="faq"', '</section>'), ('<section class="final"', '</section>')]:
             def part(page):
                 return page[page.index(start):page.index(end, page.index(start))]
-            assert part(document) == part(portable(original))
+            reference = original
+            if start == '<header ' and 'hero' in groups:
+                reference = simplify_hero(original)
+                for token in ['Free to start', 'https://apps.apple.com/app/id6759628066',
+                              'https://app.tryiro.com', 'id="androidForm"', 'assets/qr/download-iphone.svg']:
+                    assert part(document).count(token) == part(original).count(token) > 0
+                # The quiz is still reachable in navigation and its own section.
+                assert document.count('href="https://tryiro.com/quiz"') == 2
+            assert part(document) == part(portable(reference))
         assert re.findall(r'<script type="application/ld\+json">.*?</script>', document, re.S) == re.findall(
             r'<script type="application/ld\+json">.*?</script>', original, re.S)
         if groups:
@@ -85,6 +96,6 @@ with ZipFile(out) as z:
         else:
             assert 'src="preview.js"' not in document
     assert {f for f in z.namelist() if f.endswith('.mp4')} == {
-        'media/prompt-lab-light.mp4', 'media/ask-iro-visual-light.mp4', 'media/ask-iro-quiz-dark.mp4'
+        'media/ask-iro-visual-light.mp4', 'media/ask-iro-quiz-dark.mp4'
     }
     print(len(z.namelist()), 'entries verified,', out.stat().st_size, 'bytes')
