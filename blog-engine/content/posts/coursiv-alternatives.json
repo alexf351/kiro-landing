@@ -2,7 +2,7 @@
   "slug": "coursiv-alternatives",
   "order": 46,
   "pillar": "ai-learning-apps",
-  "title": "The best Coursiv alternatives in 2026",
+  "title": "The best Coursiv alternatives in 2027",
   "lede": "If you're looking for a Coursiv alternative (usually because you want active practice over guided lessons, or clearer pricing) here are the best options, and how to pick.",
   "keyTakeaways": [
     "The best Coursiv alternative depends on how you want to learn: Iro AI for active, gamified practice; Brilliant or Khan Academy for foundations; DataCamp for data skills.",
@@ -29,7 +29,7 @@
     "Coursiv vs Cosmo"
   ],
   "datePublished": "2026-06-13",
-  "dateModified": "2026-12-01",
+  "dateModified": "2026-12-12",
   "readingTime": 6,
   "articleSection": "AI fluency",
   "feedCategory": "AI fluency",
@@ -79,7 +79,7 @@
     {
       "id": "alts",
       "heading": "How do the top Coursiv alternatives compare?",
-      "html": "<div class=\"cmp-wrap\"><table class=\"cmp-table\"><thead><tr><th>App</th><th>Best for</th><th>How you learn</th><th>Free tier</th></tr></thead><tbody><tr><th>Iro AI</th><td>Using AI tools well, as a daily habit</td><td>Active, gamified practice with feedback</td><td>Yes</td></tr><tr><th>Cosmo (CodeSignal)</th><td>AI plus business, coding and data skills</td><td>Practice-first lessons with an AI tutor</td><td>Yes, courses free; paid Cosmo+ removes the energy limit</td></tr><tr><th>Brilliant</th><td>Math, logic &amp; CS foundations</td><td>Interactive lessons</td><td>Limited</td></tr><tr><th>Khan Academy</th><td>Free foundational learning</td><td>Video + practice (+ Khanmigo tutor)</td><td>Yes</td></tr><tr><th>DataCamp</th><td>Data science &amp; coding</td><td>In-browser coding exercises</td><td>Limited</td></tr><tr><th>Coursera</th><td>Certificates &amp; structured courses</td><td>Video + quizzes</td><td>Audit free</td></tr></tbody></table></div><p class=\"note\">Plans change often. Check each app's current pricing and renewal terms. Last reviewed June 2026; Cosmo added November 2026.</p>"
+      "html": "<div class=\"cmp-wrap\"><table class=\"cmp-table\"><thead><tr><th>App</th><th>Best for</th><th>How you learn</th><th>Free tier</th></tr></thead><tbody><tr><th>Iro AI</th><td>Using AI tools well, as a daily habit</td><td>Active, gamified practice with feedback</td><td>Yes</td></tr><tr><th>Cosmo (CodeSignal)</th><td>AI plus business, coding and data skills</td><td>Practice-first lessons with an AI tutor</td><td>Yes, courses free; paid Cosmo+ removes the energy limit</td></tr><tr><th>Brilliant</th><td>Math, logic &amp; CS foundations</td><td>Interactive lessons</td><td>Limited</td></tr><tr><th>Khan Academy</th><td>Free foundational learning</td><td>Video + practice (+ Khanmigo tutor)</td><td>Yes</td></tr><tr><th>DataCamp</th><td>Data science &amp; coding</td><td>In-browser coding exercises</td><td>Limited</td></tr><tr><th>Coursera</th><td>Certificates &amp; structured courses</td><td>Video + quizzes</td><td>Audit free</td></tr></tbody></table></div><p class=\"note\">Plans change often. Check each app's current pricing and renewal terms. Last reviewed December 12, 2026.</p>"
     },
     {
       "id": "free",
@@ -177,5 +177,6 @@
     "fallback": "/assets/hero/coursiv-alternatives-1000.jpg"
   },
   "ogImage": "https://tryiro.com/assets/hero/coursiv-alternatives-og.jpg",
-  "metaTitle": "Coursiv Alternatives 2026: 6 Apps, 3 Free to Start"
+  "metaTitle": "Coursiv Alternatives 2027: 6 Apps, 3 Free to Start",
+  "notice": "<strong>Updated for 2027.</strong> On December 12, 2026 we rechecked Coursiv's pricing and refund pages: plans renew at $39.99 every 4 weeks or $79.99 every 12 weeks after an intro price, and a full refund within 14 days applies only if you haven't started the course."
 }

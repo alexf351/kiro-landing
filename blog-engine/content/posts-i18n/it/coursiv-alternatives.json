@@ -1,10 +1,10 @@
 {
   "slug": "coursiv-alternatives",
   "lang": "it",
-  "translatedFrom": "2026-11-06",
+  "translatedFrom": "2026-12-12",
   "order": 46,
   "pillar": "ai-learning-apps",
-  "title": "Le migliori alternative a Coursiv nel 2026",
+  "title": "Le migliori alternative a Coursiv nel 2027",
   "lede": "Se cerchi un’alternativa a Coursiv (di solito perché vuoi fare pratica attiva invece di seguire lezioni guidate, o perché vuoi prezzi più chiari), ecco le opzioni migliori e come scegliere.",
   "keyTakeaways": [
     "La migliore alternativa a Coursiv dipende da come vuoi imparare: Iro AI per una pratica attiva e gamificata; Brilliant o Khan Academy per le basi; DataCamp per le competenze sui dati.",
@@ -32,7 +32,7 @@
     "app per imparare intelligenza artificiale"
   ],
   "datePublished": "2026-11-20",
-  "dateModified": "2026-11-20",
+  "dateModified": "2026-12-12",
   "readingTime": 6,
   "articleSection": "Padronanza dell’IA",
   "feedCategory": "Padronanza dell’IA",
@@ -82,7 +82,7 @@
     {
       "id": "alts",
       "heading": "Come si confrontano le principali alternative a Coursiv?",
-      "html": "<div class=\"cmp-wrap\"><table class=\"cmp-table\"><thead><tr><th>App</th><th>Ideale per</th><th>Come impari</th><th>Piano gratuito</th></tr></thead><tbody><tr><th>Iro AI</th><td>Usare bene gli strumenti di IA, come abitudine quotidiana</td><td>Pratica attiva e gamificata con feedback</td><td>Sì</td></tr><tr><th>Cosmo (CodeSignal)</th><td>IA più competenze di business, programmazione e dati</td><td>Lezioni basate sulla pratica con un tutor IA</td><td>Sì, corsi gratuiti; il piano a pagamento Cosmo+ elimina il limite di energia</td></tr><tr><th>Brilliant</th><td>Basi di matematica, logica e informatica</td><td>Lezioni interattive</td><td>Limitato</td></tr><tr><th>Khan Academy</th><td>Apprendimento di base gratuito</td><td>Video + esercizi (+ tutor Khanmigo)</td><td>Sì</td></tr><tr><th>DataCamp</th><td>Data science e programmazione</td><td>Esercizi di programmazione nel browser</td><td>Limitato</td></tr><tr><th>Coursera</th><td>Certificati e corsi strutturati</td><td>Video + quiz</td><td>Gratis come uditore</td></tr></tbody></table></div><p class=\"note\">I piani cambiano spesso. Controlla prezzi e condizioni di rinnovo attuali di ogni app. Ultima revisione a giugno 2026; Cosmo aggiunta a novembre 2026.</p>"
+      "html": "<div class=\"cmp-wrap\"><table class=\"cmp-table\"><thead><tr><th>App</th><th>Ideale per</th><th>Come impari</th><th>Piano gratuito</th></tr></thead><tbody><tr><th>Iro AI</th><td>Usare bene gli strumenti di IA, come abitudine quotidiana</td><td>Pratica attiva e gamificata con feedback</td><td>Sì</td></tr><tr><th>Cosmo (CodeSignal)</th><td>IA più competenze di business, programmazione e dati</td><td>Lezioni basate sulla pratica con un tutor IA</td><td>Sì, corsi gratuiti; il piano a pagamento Cosmo+ elimina il limite di energia</td></tr><tr><th>Brilliant</th><td>Basi di matematica, logica e informatica</td><td>Lezioni interattive</td><td>Limitato</td></tr><tr><th>Khan Academy</th><td>Apprendimento di base gratuito</td><td>Video + esercizi (+ tutor Khanmigo)</td><td>Sì</td></tr><tr><th>DataCamp</th><td>Data science e programmazione</td><td>Esercizi di programmazione nel browser</td><td>Limitato</td></tr><tr><th>Coursera</th><td>Certificati e corsi strutturati</td><td>Video + quiz</td><td>Gratis come uditore</td></tr></tbody></table></div><p class=\"note\">I piani cambiano spesso. Controlla prezzi e condizioni di rinnovo attuali di ogni app. Ultima revisione il 12 dicembre 2026.</p>"
     },
     {
       "id": "free",
@@ -180,5 +180,5 @@
     "fallback": "/assets/hero/coursiv-alternatives-1000.jpg"
   },
   "ogImage": "https://tryiro.com/assets/hero/coursiv-alternatives-og.jpg",
-  "metaTitle": "Alternative a Coursiv 2026: 6 app, 3 gratis per iniziare"
+  "metaTitle": "Alternative a Coursiv 2027: 6 app, 3 gratis per iniziare"
 }
