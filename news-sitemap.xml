@@ -4,16 +4,5 @@
      was published in that window. That is correct, not a bug. -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
-  <url>
-    <loc>https://tryiro.com/blog/ai-skills-to-learn-in-2027</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Iro AI</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T00:00:00Z</news:publication_date>
-      <news:title>The 7 AI skills to learn in 2027</news:title>
-      <news:keywords>AI skills to learn in 2027, AI skills 2027, most important AI skills 2027, Future of Jobs Report 2027, WEF AI literacy, AI literacy core skill, AI skills employers want, what AI skills to learn, do I need to code to learn AI</news:keywords>
-    </news:news>
-  </url>
+
 </urlset>

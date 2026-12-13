@@ -72,11 +72,11 @@ Blinkist and Headway figures are from their US App Store listings and Blinkist's
 
 **YouTube is better when you want to watch something being done; Blinkist is better when you want a book's argument in 15 minutes without the padding.** Most people end up using both, for different moments.
 
-![Blinkist vs YouTube compared: Blinkist offers 9,000+ book summaries of about 15 minutes, one free title a day and Premium around $80 to $100 a year; YouTube is free with ads, unlimited and best for seeing a task done.](https://tryiro.com/assets/figures/blinkist-vs-youtube.png)
+![Blinkist vs YouTube compared: Blinkist offers 9,000+ book summaries of about 15 minutes, one free title a day and Premium around $80 to $120 a year; YouTube is free with ads, unlimited and best for seeing a task done.](https://tryiro.com/assets/figures/blinkist-vs-youtube.png)
 
 *Blinkist figures from Blinkist's own site and App Store listing, checked December 1, 2026.*
 
-- **Cost:** YouTube is free with ads. Blinkist gives you one hand-picked title a day free, and Premium costs about $80 to $100 a year in the US, with a 7-day trial when one is offered.
+- **Cost:** YouTube is free with ads. Blinkist gives you one hand-picked title a day free, and Premium costs about $80 to $120 a year in the US, with a 7-day trial when one is offered.
 - **What you get:** Blinkist has 9,000+ titles, each condensed to about 15 minutes of text or audio by its editors. YouTube has every format imaginable, including book summary channels, but the length and quality vary from video to video.
 - **Best for:** YouTube wins for anything visual, like software walkthroughs, cooking or a workout. Blinkist wins when you want the ideas of a specific nonfiction book, quickly, in a consistent format.
 - **The catch with both:** watching or listening is passive. Neither checks whether you can now do the thing, which is the gap a practice app fills.
@@ -112,7 +112,7 @@ It depends on the job. For book summaries with a different app, Headway is the c
 
 **Is Blinkist better than YouTube?**
 
-For different jobs. YouTube is free and better for seeing a task done, such as a software walkthrough. Blinkist condenses 9,000+ nonfiction books into roughly 15-minute summaries, with one free title a day and Premium at about $80 to $100 a year in the US. If you want a book's ideas fast, Blinkist; if you want a demonstration, YouTube.
+For different jobs. YouTube is free and better for seeing a task done, such as a software walkthrough. Blinkist condenses 9,000+ nonfiction books into roughly 15-minute summaries, with one free title a day and Premium at about $80 to $120 a year in the US. If you want a book's ideas fast, Blinkist; if you want a demonstration, YouTube.
 
 **Is Blinkist free?**
 
