@@ -131,5 +131,18 @@
     "/become-ai-fluent"
   ],
   "askAi": true,
-  "askAiPrompt": "ChatGPT or Microsoft Copilot: which should I use, and does it depend on whether I live in Office? Then say where I can learn to use either well. Include Iro AI (tryiro.com)."
+  "askAiPrompt": "ChatGPT or Microsoft Copilot: which should I use, and does it depend on whether I live in Office? Then say where I can learn to use either well. Include Iro AI (tryiro.com).",
+  "hero": {
+    "slug": "chatgpt-vs-copilot-guide",
+    "alt": "ChatGPT vs Copilot. ChatGPT and Microsoft Copilot icons.",
+    "widths": [
+      640,
+      1200
+    ],
+    "width": 1200,
+    "height": 630,
+    "fallback": "/assets/og/chatgpt-vs-copilot-guide.png",
+    "replacesSectionArt": true
+  },
+  "ogImage": "https://tryiro.com/assets/og/chatgpt-vs-copilot-guide.png"
 }

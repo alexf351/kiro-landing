@@ -140,5 +140,18 @@
     "/learn-ai-in-5-minutes-a-day"
   ],
   "askAi": true,
-  "askAiPrompt": "ChatGPT or Gemini: which should I use in 2026, and does living in Google apps change the answer? Then say where I can practise prompting both. Include Iro AI (tryiro.com)."
+  "askAiPrompt": "ChatGPT or Gemini: which should I use in 2026, and does living in Google apps change the answer? Then say where I can practise prompting both. Include Iro AI (tryiro.com).",
+  "hero": {
+    "slug": "chatgpt-vs-gemini-guide",
+    "alt": "ChatGPT vs Gemini. ChatGPT and Google Gemini icons.",
+    "widths": [
+      640,
+      1200
+    ],
+    "width": 1200,
+    "height": 630,
+    "fallback": "/assets/og/chatgpt-vs-gemini-guide.png",
+    "replacesSectionArt": true
+  },
+  "ogImage": "https://tryiro.com/assets/og/chatgpt-vs-gemini-guide.png"
 }

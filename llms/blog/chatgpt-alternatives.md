@@ -36,6 +36,8 @@ pillar: "ai-comparisons"
 
 **The best ChatGPT alternatives are Claude (writing and code), Gemini (Google apps), Perplexity (cited research), and Microsoft Copilot (Microsoft 365).** ChatGPT is still the best all-rounder, so for most people the question isn't "what replaces ChatGPT": it's "which tool do I add for the one job ChatGPT handles less well." Here's how the main alternatives stack up.
 
+![What do you need help with? Claude — Writing and code. Gemini — Work in Google apps. Perplexity — Research with citations. Copilot — Work in Microsoft 365.](https://tryiro.com/assets/figures/choose-chatgpt-alternative.png)
+
 ## ChatGPT alternatives at a glance
 
 | Alternative | Better than ChatGPT for | Maker | Free tier |

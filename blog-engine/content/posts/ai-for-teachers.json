@@ -130,5 +130,18 @@
     "/how-to-learn-ai",
     "/quiz",
     "/for-educators"
-  ]
+  ],
+  "hero": {
+    "slug": "ai-for-teachers-guide",
+    "alt": "AI for teachers. Illustrated with two books and a bookmark.",
+    "widths": [
+      640,
+      1200
+    ],
+    "width": 1200,
+    "height": 630,
+    "fallback": "/assets/og/ai-for-teachers-guide.png",
+    "replacesSectionArt": true
+  },
+  "ogImage": "https://tryiro.com/assets/og/ai-for-teachers-guide.png"
 }

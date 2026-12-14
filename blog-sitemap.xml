@@ -58,7 +58,7 @@
     <changefreq>weekly</changefreq>
     <priority>0.88</priority>
     <image:image>
-      <image:loc>https://tryiro.com/assets/og/ai-tools.png</image:loc>
+      <image:loc>https://tryiro.com/assets/og/ai-tools-guide.png</image:loc>
       <image:title>AI models explained: new releases and how-tos</image:title>
     </image:image>
   </url>
@@ -258,7 +258,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
     <image:image>
-      <image:loc>https://tryiro.com/assets/og/how-to-learn-ai-without-coding.png</image:loc>
+      <image:loc>https://tryiro.com/assets/og/how-to-learn-ai-without-coding-guide.png</image:loc>
       <image:title>How to learn AI without coding (a no-code path for 2026)</image:title>
     </image:image>
   </url>
@@ -278,7 +278,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
     <image:image>
-      <image:loc>https://tryiro.com/assets/og/how-long-to-learn-ai.png</image:loc>
+      <image:loc>https://tryiro.com/assets/og/how-long-to-learn-ai-guide.png</image:loc>
       <image:title>How long does it take to learn AI? A realistic timeline</image:title>
     </image:image>
   </url>
@@ -288,7 +288,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
     <image:image>
-      <image:loc>https://tryiro.com/assets/og/ai-skills-for-2026.png</image:loc>
+      <image:loc>https://tryiro.com/assets/og/ai-skills-for-guide.png</image:loc>
       <image:title>The 7 AI skills worth learning in 2026</image:title>
     </image:image>
   </url>
@@ -308,7 +308,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
     <image:image>
-      <image:loc>https://tryiro.com/assets/og/ai-agents-vs-automation.png</image:loc>
+      <image:loc>https://tryiro.com/assets/og/ai-agents-vs-automation-guide.png</image:loc>
       <image:title>AI agents vs. automation: what's the difference (and when to use each)?</image:title>
     </image:image>
   </url>
@@ -318,7 +318,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
     <image:image>
-      <image:loc>https://tryiro.com/assets/og/how-to-use-ai-at-work.png</image:loc>
+      <image:loc>https://tryiro.com/assets/og/how-to-use-ai-at-work-guide.png</image:loc>
       <image:title>How to use AI at work (a practical guide for 2026)</image:title>
     </image:image>
   </url>
@@ -328,7 +328,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
     <image:image>
-      <image:loc>https://tryiro.com/assets/og/chatgpt-vs-gemini.png</image:loc>
+      <image:loc>https://tryiro.com/assets/og/chatgpt-vs-gemini-guide.png</image:loc>
       <image:title>ChatGPT vs Gemini: which should you use in 2026?</image:title>
     </image:image>
   </url>
@@ -348,7 +348,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
     <image:image>
-      <image:loc>https://tryiro.com/assets/og/what-is-generative-ai.png</image:loc>
+      <image:loc>https://tryiro.com/assets/og/what-is-generative-ai-guide.png</image:loc>
       <image:title>What is generative AI? A simple explanation with examples</image:title>
     </image:image>
   </url>
@@ -358,7 +358,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
     <image:image>
-      <image:loc>https://tryiro.com/assets/og/what-is-agentic-ai.png</image:loc>
+      <image:loc>https://tryiro.com/assets/og/what-is-agentic-ai-guide.png</image:loc>
       <image:title>What is agentic AI? Agents explained simply (2026)</image:title>
     </image:image>
   </url>
@@ -368,7 +368,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
     <image:image>
-      <image:loc>https://tryiro.com/assets/og/how-to-write-a-prompt.png</image:loc>
+      <image:loc>https://tryiro.com/assets/og/how-to-write-a-prompt-guide.png</image:loc>
       <image:title>How to write a good AI prompt: a step-by-step guide</image:title>
     </image:image>
   </url>
@@ -378,7 +378,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
     <image:image>
-      <image:loc>https://tryiro.com/assets/og/the-ai-fluency-pyramid.png</image:loc>
+      <image:loc>https://tryiro.com/assets/og/the-ai-fluency-pyramid-guide.png</image:loc>
       <image:title>The AI Fluency Pyramid: the 5 levels of getting good at AI</image:title>
     </image:image>
   </url>
@@ -388,7 +388,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
     <image:image>
-      <image:loc>https://tryiro.com/assets/og/claude-vs-gemini.png</image:loc>
+      <image:loc>https://tryiro.com/assets/og/claude-vs-gemini-guide.png</image:loc>
       <image:title>Claude vs Gemini: which should you use in 2026?</image:title>
     </image:image>
   </url>
@@ -398,7 +398,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
     <image:image>
-      <image:loc>https://tryiro.com/assets/og/chatgpt-vs-perplexity.png</image:loc>
+      <image:loc>https://tryiro.com/assets/og/chatgpt-vs-perplexity-guide.png</image:loc>
       <image:title>ChatGPT vs Perplexity: which should you use in 2026?</image:title>
     </image:image>
   </url>
@@ -408,7 +408,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
     <image:image>
-      <image:loc>https://tryiro.com/assets/og/will-ai-take-your-job.png</image:loc>
+      <image:loc>https://tryiro.com/assets/og/will-ai-take-your-job-guide.png</image:loc>
       <image:title>Will AI take your job? An honest answer (and how to stay ahead)</image:title>
     </image:image>
   </url>
@@ -418,7 +418,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
     <image:image>
-      <image:loc>https://tryiro.com/assets/og/what-is-ai-literacy.png</image:loc>
+      <image:loc>https://tryiro.com/assets/og/what-is-ai-literacy-guide.png</image:loc>
       <image:title>What is AI literacy? A clear definition for 2026</image:title>
     </image:image>
   </url>
@@ -438,7 +438,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
     <image:image>
-      <image:loc>https://tryiro.com/assets/og/ai-for-small-business.png</image:loc>
+      <image:loc>https://tryiro.com/assets/og/ai-for-small-business-guide.png</image:loc>
       <image:title>AI for small business: practical ways to use it in 2026</image:title>
     </image:image>
   </url>
@@ -448,7 +448,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
     <image:image>
-      <image:loc>https://tryiro.com/assets/og/how-to-tell-if-something-is-ai-generated.png</image:loc>
+      <image:loc>https://tryiro.com/assets/og/how-to-tell-if-something-is-ai-generated-guide.png</image:loc>
       <image:title>How to tell if something is AI-generated (text, images &amp; more)</image:title>
     </image:image>
   </url>
@@ -458,7 +458,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
     <image:image>
-      <image:loc>https://tryiro.com/assets/og/ai-vs-machine-learning.png</image:loc>
+      <image:loc>https://tryiro.com/assets/og/ai-vs-machine-learning-guide.png</image:loc>
       <image:title>AI vs machine learning vs deep learning: the difference, explained</image:title>
     </image:image>
   </url>
@@ -468,7 +468,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
     <image:image>
-      <image:loc>https://tryiro.com/assets/og/best-ai-tools-for-students.png</image:loc>
+      <image:loc>https://tryiro.com/assets/og/best-ai-tools-for-students-guide.png</image:loc>
       <image:title>The best AI tools for students in 2026 (and how to use them honestly)</image:title>
     </image:image>
   </url>
@@ -478,7 +478,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
     <image:image>
-      <image:loc>https://tryiro.com/assets/og/chatgpt-alternatives.png</image:loc>
+      <image:loc>https://tryiro.com/assets/og/chatgpt-alternatives-guide.png</image:loc>
       <image:title>The best ChatGPT alternatives in 2026 (and when to use each)</image:title>
     </image:image>
   </url>
@@ -488,7 +488,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
     <image:image>
-      <image:loc>https://tryiro.com/assets/og/how-to-use-claude.png</image:loc>
+      <image:loc>https://tryiro.com/assets/og/how-to-use-claude-guide.png</image:loc>
       <image:title>How to use Claude: a beginner's guide for 2026</image:title>
     </image:image>
   </url>
@@ -498,7 +498,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
     <image:image>
-      <image:loc>https://tryiro.com/assets/og/how-to-use-gemini.png</image:loc>
+      <image:loc>https://tryiro.com/assets/og/how-to-use-gemini-guide.png</image:loc>
       <image:title>How to use Gemini: a beginner's guide for 2026</image:title>
     </image:image>
   </url>
@@ -508,7 +508,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
     <image:image>
-      <image:loc>https://tryiro.com/assets/og/what-is-rag.png</image:loc>
+      <image:loc>https://tryiro.com/assets/og/what-is-rag-guide.png</image:loc>
       <image:title>What is RAG (retrieval-augmented generation)? Explained simply</image:title>
     </image:image>
   </url>
@@ -518,7 +518,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
     <image:image>
-      <image:loc>https://tryiro.com/assets/og/ai-for-teachers.png</image:loc>
+      <image:loc>https://tryiro.com/assets/og/ai-for-teachers-guide.png</image:loc>
       <image:title>AI for teachers: practical, responsible ways to use it in 2026</image:title>
     </image:image>
   </url>
@@ -528,7 +528,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
     <image:image>
-      <image:loc>https://tryiro.com/assets/og/chatgpt-vs-copilot.png</image:loc>
+      <image:loc>https://tryiro.com/assets/og/chatgpt-vs-copilot-guide.png</image:loc>
       <image:title>ChatGPT vs Microsoft Copilot: which should you use in 2026?</image:title>
     </image:image>
   </url>

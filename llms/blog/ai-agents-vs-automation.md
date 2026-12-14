@@ -38,6 +38,8 @@ pillar: "ai-agents"
 
 That one distinction (fixed steps vs. decided steps) drives everything else: predictability, flexibility, and risk.
 
+![Who decides the next step? Automation — You define the rules and the order in advance.. AI agent — You give it a goal. The model chooses the steps..](https://tryiro.com/assets/figures/agent-or-automation.png)
+
 ## What is automation?
 
 Automation runs a predefined workflow: _when X happens, do Y_. A new form submission creates a spreadsheet row; an email with an attachment saves the file to a folder; a sale posts a message to a channel. Tools like Zapier and Make are built for this.

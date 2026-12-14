@@ -124,5 +124,18 @@
     "/learn-chatgpt",
     "/quiz",
     "/ai-learning-statistics"
-  ]
+  ],
+  "hero": {
+    "slug": "how-long-to-learn-ai-guide",
+    "alt": "How long to learn AI? Illustrated with a yellow clock.",
+    "widths": [
+      640,
+      1200
+    ],
+    "width": 1200,
+    "height": 630,
+    "fallback": "/assets/og/how-long-to-learn-ai-guide.png",
+    "replacesSectionArt": true
+  },
+  "ogImage": "https://tryiro.com/assets/og/how-long-to-learn-ai-guide.png"
 }

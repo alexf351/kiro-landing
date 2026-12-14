@@ -55,7 +55,7 @@
     {
       "id": "answer",
       "heading": "How do you write a good AI prompt?",
-      "html": "<p><strong>A good prompt gives the AI four things: context, a role, a clear task, and the output format you want.</strong> Most weak answers come from skipping these: the model has to guess what you mean. Add them and you'll get sharp, useful results from ChatGPT, Claude, Gemini, or any other tool. Then treat the first answer as a draft and refine it.</p>"
+      "html": "<p><strong>A good prompt gives the AI four things: context, a role, a clear task, and the output format you want.</strong> Most weak answers come from skipping these: the model has to guess what you mean. Add them and you'll get sharp, useful results from ChatGPT, Claude, Gemini, or any other tool. Then treat the first answer as a draft and refine it.</p><figure class=\"fig\"><picture><source type=\"image/webp\" srcset=\"/assets/figures/four-parts-of-a-prompt.webp\"/><img src=\"/assets/figures/four-parts-of-a-prompt.png\" alt=\"Build a clear prompt. Context. What does the AI need to know? Role. Whose perspective should it take? Task. What should it do? Format. What should the answer look like?\" width=\"1200\" height=\"575\" loading=\"lazy\" decoding=\"async\"/></picture></figure>"
     },
     {
       "id": "parts",
@@ -128,5 +128,18 @@
     "/quiz",
     "/learn-ai-in-5-minutes-a-day",
     "/become-ai-fluent"
-  ]
+  ],
+  "hero": {
+    "slug": "how-to-write-a-prompt-guide",
+    "alt": "Write better AI prompts. Illustrated with a pencil and paper.",
+    "widths": [
+      640,
+      1200
+    ],
+    "width": 1200,
+    "height": 630,
+    "fallback": "/assets/og/how-to-write-a-prompt-guide.png",
+    "replacesSectionArt": true
+  },
+  "ogImage": "https://tryiro.com/assets/og/how-to-write-a-prompt-guide.png"
 }

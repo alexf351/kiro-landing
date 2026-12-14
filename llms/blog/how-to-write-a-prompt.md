@@ -36,6 +36,8 @@ pillar: "prompt-engineering"
 
 **A good prompt gives the AI four things: context, a role, a clear task, and the output format you want.** Most weak answers come from skipping these: the model has to guess what you mean. Add them and you'll get sharp, useful results from ChatGPT, Claude, Gemini, or any other tool. Then treat the first answer as a draft and refine it.
 
+![Build a clear prompt. Context. What does the AI need to know? Role. Whose perspective should it take? Task. What should it do? Format. What should the answer look like?](https://tryiro.com/assets/figures/four-parts-of-a-prompt.png)
+
 ## The four parts of a great prompt
 
 - **Context.** The background the AI needs: who it's for, what you've tried, any constraints. _"I'm emailing a client who missed a deadline; tone should stay warm."_

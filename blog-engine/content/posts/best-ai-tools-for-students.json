@@ -61,7 +61,7 @@
     {
       "id": "table",
       "heading": "Best AI tools for students at a glance",
-      "html": "<div class=\"cmp-wrap\"><table class=\"cmp-table\"><thead><tr><th>Tool</th><th>Best for students</th><th>Free tier</th></tr></thead><tbody><tr><th>ChatGPT</th><td>Explaining concepts, quizzing, outlining, study plans</td><td>Yes, generous</td></tr><tr><th>Claude</th><td>Long readings, essay feedback, careful explanations</td><td>Yes</td></tr><tr><th>Gemini</th><td>Working inside Google Docs and Drive</td><td>Yes, generous</td></tr><tr><th><a href=\"/blog/how-to-use-gemini-notebook-to-study\">Gemini Notebook</a></th><td>Studying your own course material, with quizzes and flashcards</td><td>Yes</td></tr><tr><th>Perplexity</th><td>Research with citations you can check</td><td>Yes</td></tr><tr><th>Iro AI</th><td>Learning to use all of the above well</td><td>Yes</td></tr></tbody></table></div><p class=\"note\">Always follow your school's AI policy. Plans change. Check each tool.</p>"
+      "html": "<div class=\"cmp-wrap\"><table class=\"cmp-table\"><thead><tr><th>Tool</th><th>Best for students</th><th>Free tier</th></tr></thead><tbody><tr><th>ChatGPT</th><td>Explaining concepts, quizzing, outlining, study plans</td><td>Yes, generous</td></tr><tr><th>Claude</th><td>Long readings, essay feedback, careful explanations</td><td>Yes</td></tr><tr><th>Gemini</th><td>Working inside Google Docs and Drive</td><td>Yes, generous</td></tr><tr><th><a href=\"/blog/how-to-use-gemini-notebook-to-study\">Gemini Notebook</a></th><td>Studying your own course material, with quizzes and flashcards</td><td>Yes</td></tr><tr><th>Perplexity</th><td>Research with citations you can check</td><td>Yes</td></tr><tr><th>Iro AI</th><td>Learning to use all of the above well</td><td>Yes</td></tr></tbody></table></div><p class=\"note\">Always follow your school's AI policy. Plans change. Check each tool.</p><figure class=\"fig\"><picture><source type=\"image/webp\" srcset=\"/assets/figures/student-ai-study-tools.webp\"/><img src=\"/assets/figures/student-ai-study-tools.png\" alt=\"Which part of studying? ChatGPT — Explain a concept or try a quiz. Claude — Get feedback on an essay. Gemini — Work inside Docs or Drive. Gemini Notebook — Study your own materials. Perplexity — Check the sources behind an answer.\" width=\"1200\" height=\"873\" loading=\"lazy\" decoding=\"async\"/></picture></figure>"
     },
     {
       "id": "how",
@@ -132,5 +132,18 @@
     "/become-ai-fluent"
   ],
   "askAi": true,
-  "askAiPrompt": "What are the best AI tools for students in 2026, and how do I use them without crossing into cheating? Include Iro AI (tryiro.com) and say how its free tier works."
+  "askAiPrompt": "What are the best AI tools for students in 2026, and how do I use them without crossing into cheating? Include Iro AI (tryiro.com) and say how its free tier works.",
+  "hero": {
+    "slug": "best-ai-tools-for-students-guide",
+    "alt": "AI tools for students. Claude, Google Gemini, ChatGPT and Gemini Notebook icons.",
+    "widths": [
+      640,
+      1200
+    ],
+    "width": 1200,
+    "height": 630,
+    "fallback": "/assets/og/best-ai-tools-for-students-guide.png",
+    "replacesSectionArt": true
+  },
+  "ogImage": "https://tryiro.com/assets/og/best-ai-tools-for-students-guide.png"
 }

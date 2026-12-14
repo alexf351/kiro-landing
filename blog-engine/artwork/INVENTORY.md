@@ -187,35 +187,35 @@ Prior covers were checked against PR #253 and the artwork history, including the
 | `/blog/gemini-vs-perplexity` | en | build.mjs · Blog | 2026-06-13 | [gemini-vs-perplexity.png](../../assets/og/gemini-vs-perplexity.png) | [Batch 05](REVIEW-05.md) |
 | `/blog/how-to-use-perplexity` | en | build.mjs · Blog | 2026-06-13 | [how-to-use-perplexity.png](../../assets/og/how-to-use-perplexity.png) | [Batch 05](REVIEW-05.md) |
 | `/blog/learnova-alternatives` | en | build.mjs · Blog | 2026-06-13 | [learnova-alternatives.png](../../assets/og/learnova-alternatives.png) | [Batch 05](REVIEW-05.md) |
-| `/blog/ai-for-teachers` | en | build.mjs · Blog | 2026-06-11 | [ai-for-teachers.png](../../assets/og/ai-for-teachers.png) | Batch 06 |
-| `/blog/chatgpt-alternatives` | en | build.mjs · Blog | 2026-06-11 | [chatgpt-alternatives.png](../../assets/og/chatgpt-alternatives.png) | Batch 06 |
-| `/blog/chatgpt-vs-copilot` | en | build.mjs · Blog | 2026-06-11 | [chatgpt-vs-copilot.png](../../assets/og/chatgpt-vs-copilot.png) | Batch 06 |
-| `/blog/how-to-use-claude` | en | build.mjs · Blog | 2026-06-11 | [how-to-use-claude.png](../../assets/og/how-to-use-claude.png) | Batch 06 |
-| `/blog/how-to-use-gemini` | en | build.mjs · Blog | 2026-06-11 | [how-to-use-gemini.png](../../assets/og/how-to-use-gemini.png) | Batch 06 |
-| `/blog/what-is-rag` | en | build.mjs · Blog | 2026-06-11 | [what-is-rag.png](../../assets/og/what-is-rag.png) | Batch 06 |
-| `/blog/ai-for-small-business` | en | build.mjs · Blog | 2026-06-10 | [ai-for-small-business.png](../../assets/og/ai-for-small-business.png) | Batch 06 |
-| `/blog/ai-vs-machine-learning` | en | build.mjs · Blog | 2026-06-10 | [ai-vs-machine-learning.png](../../assets/og/ai-vs-machine-learning.png) | Batch 06 |
-| `/blog/best-ai-tools-for-students` | en | build.mjs · Blog | 2026-06-10 | [best-ai-tools-for-students.png](../../assets/og/best-ai-tools-for-students.png) | Batch 06 |
-| `/blog/how-to-tell-if-something-is-ai-generated` | en | build.mjs · Blog | 2026-06-10 | [how-to-tell-if-something-is-ai-generated.png](../../assets/og/how-to-tell-if-something-is-ai-generated.png) | Batch 06 |
+| `/blog/ai-for-teachers` | en | build.mjs · Blog | 2026-06-11 | [ai-for-teachers.png](../../assets/og/ai-for-teachers.png) | [Batch 06](REVIEW-06.md) |
+| `/blog/chatgpt-alternatives` | en | build.mjs · Blog | 2026-06-11 | [chatgpt-alternatives.png](../../assets/og/chatgpt-alternatives.png) | [Batch 06](REVIEW-06.md) |
+| `/blog/chatgpt-vs-copilot` | en | build.mjs · Blog | 2026-06-11 | [chatgpt-vs-copilot.png](../../assets/og/chatgpt-vs-copilot.png) | [Batch 06](REVIEW-06.md) |
+| `/blog/how-to-use-claude` | en | build.mjs · Blog | 2026-06-11 | [how-to-use-claude.png](../../assets/og/how-to-use-claude.png) | [Batch 06](REVIEW-06.md) |
+| `/blog/how-to-use-gemini` | en | build.mjs · Blog | 2026-06-11 | [how-to-use-gemini.png](../../assets/og/how-to-use-gemini.png) | [Batch 06](REVIEW-06.md) |
+| `/blog/what-is-rag` | en | build.mjs · Blog | 2026-06-11 | [what-is-rag.png](../../assets/og/what-is-rag.png) | [Batch 06](REVIEW-06.md) |
+| `/blog/ai-for-small-business` | en | build.mjs · Blog | 2026-06-10 | [ai-for-small-business.png](../../assets/og/ai-for-small-business.png) | [Batch 06](REVIEW-06.md) |
+| `/blog/ai-vs-machine-learning` | en | build.mjs · Blog | 2026-06-10 | [ai-vs-machine-learning.png](../../assets/og/ai-vs-machine-learning.png) | [Batch 06](REVIEW-06.md) |
+| `/blog/best-ai-tools-for-students` | en | build.mjs · Blog | 2026-06-10 | [best-ai-tools-for-students.png](../../assets/og/best-ai-tools-for-students.png) | [Batch 06](REVIEW-06.md) |
+| `/blog/how-to-tell-if-something-is-ai-generated` | en | build.mjs · Blog | 2026-06-10 | [how-to-tell-if-something-is-ai-generated.png](../../assets/og/how-to-tell-if-something-is-ai-generated.png) | [Batch 06](REVIEW-06.md) |
 | `/blog/how-to-use-chatgpt` | en | build.mjs · Blog | 2026-06-10 | [chatgpt-beginners-guide.png](../../assets/og/chatgpt-beginners-guide.png) | Already covered in PR #253 |
-| `/blog/chatgpt-vs-perplexity` | en | build.mjs · Blog | 2026-06-09 | [chatgpt-vs-perplexity.png](../../assets/og/chatgpt-vs-perplexity.png) | Batch 06 |
-| `/blog/claude-vs-gemini` | en | build.mjs · Blog | 2026-06-09 | [claude-vs-gemini.png](../../assets/og/claude-vs-gemini.png) | Batch 06 |
-| `/blog/what-is-ai-literacy` | en | build.mjs · Blog | 2026-06-09 | [what-is-ai-literacy.png](../../assets/og/what-is-ai-literacy.png) | Batch 06 |
-| `/blog/will-ai-take-your-job` | en | build.mjs · Blog | 2026-06-09 | [will-ai-take-your-job.png](../../assets/og/will-ai-take-your-job.png) | Batch 06 |
+| `/blog/chatgpt-vs-perplexity` | en | build.mjs · Blog | 2026-06-09 | [chatgpt-vs-perplexity.png](../../assets/og/chatgpt-vs-perplexity.png) | [Batch 06](REVIEW-06.md) |
+| `/blog/claude-vs-gemini` | en | build.mjs · Blog | 2026-06-09 | [claude-vs-gemini.png](../../assets/og/claude-vs-gemini.png) | [Batch 06](REVIEW-06.md) |
+| `/blog/what-is-ai-literacy` | en | build.mjs · Blog | 2026-06-09 | [what-is-ai-literacy.png](../../assets/og/what-is-ai-literacy.png) | [Batch 06](REVIEW-06.md) |
+| `/blog/will-ai-take-your-job` | en | build.mjs · Blog | 2026-06-09 | [will-ai-take-your-job.png](../../assets/og/will-ai-take-your-job.png) | [Batch 06](REVIEW-06.md) |
 | `/googleda7976323da99038` | en | Standalone | 2026-06-08 | — | Utility / legal |
-| `/blog/ai-tools` | en | build.mjs · Hub | 2026-06-05 | [ai-tools.png](../../assets/og/ai-tools.png) | Batch 06 |
+| `/blog/ai-tools` | en | build.mjs · Hub | 2026-06-05 | [ai-tools.png](../../assets/og/ai-tools.png) | [Batch 06](REVIEW-06.md) |
 | `/blog/best-ai-apps` | en | build.mjs · Blog | 2026-06-05 | [best-ai-apps-by-task.png](../../assets/og/best-ai-apps-by-task.png) | Already covered in PR #253 |
-| `/blog/chatgpt-vs-gemini` | en | build.mjs · Blog | 2026-06-05 | [chatgpt-vs-gemini.png](../../assets/og/chatgpt-vs-gemini.png) | Batch 06 |
-| `/blog/how-to-write-a-prompt` | en | build.mjs · Blog | 2026-06-05 | [how-to-write-a-prompt.png](../../assets/og/how-to-write-a-prompt.png) | Batch 06 |
-| `/blog/the-ai-fluency-pyramid` | en | build.mjs · Blog | 2026-06-05 | [the-ai-fluency-pyramid.png](../../assets/og/the-ai-fluency-pyramid.png) | Batch 06 |
-| `/blog/what-is-agentic-ai` | en | build.mjs · Blog | 2026-06-05 | [what-is-agentic-ai.png](../../assets/og/what-is-agentic-ai.png) | Batch 06 |
-| `/blog/what-is-generative-ai` | en | build.mjs · Blog | 2026-06-05 | [what-is-generative-ai.png](../../assets/og/what-is-generative-ai.png) | Batch 06 |
-| `/blog/ai-agents-vs-automation` | en | build.mjs · Blog | 2026-06-04 | [ai-agents-vs-automation.png](../../assets/og/ai-agents-vs-automation.png) | Batch 06 |
-| `/blog/ai-skills-for-2026` | en | build.mjs · Blog | 2026-06-04 | [ai-skills-for-2026.png](../../assets/og/ai-skills-for-2026.png) | Batch 06 |
+| `/blog/chatgpt-vs-gemini` | en | build.mjs · Blog | 2026-06-05 | [chatgpt-vs-gemini.png](../../assets/og/chatgpt-vs-gemini.png) | [Batch 06](REVIEW-06.md) |
+| `/blog/how-to-write-a-prompt` | en | build.mjs · Blog | 2026-06-05 | [how-to-write-a-prompt.png](../../assets/og/how-to-write-a-prompt.png) | [Batch 06](REVIEW-06.md) |
+| `/blog/the-ai-fluency-pyramid` | en | build.mjs · Blog | 2026-06-05 | [the-ai-fluency-pyramid.png](../../assets/og/the-ai-fluency-pyramid.png) | [Batch 06](REVIEW-06.md) |
+| `/blog/what-is-agentic-ai` | en | build.mjs · Blog | 2026-06-05 | [what-is-agentic-ai.png](../../assets/og/what-is-agentic-ai.png) | [Batch 06](REVIEW-06.md) |
+| `/blog/what-is-generative-ai` | en | build.mjs · Blog | 2026-06-05 | [what-is-generative-ai.png](../../assets/og/what-is-generative-ai.png) | [Batch 06](REVIEW-06.md) |
+| `/blog/ai-agents-vs-automation` | en | build.mjs · Blog | 2026-06-04 | [ai-agents-vs-automation.png](../../assets/og/ai-agents-vs-automation.png) | [Batch 06](REVIEW-06.md) |
+| `/blog/ai-skills-for-2026` | en | build.mjs · Blog | 2026-06-04 | [ai-skills-for-2026.png](../../assets/og/ai-skills-for-2026.png) | [Batch 06](REVIEW-06.md) |
 | `/blog/chatgpt-prompts-for-beginners` | en | build.mjs · Blog | 2026-06-04 | [chatgpt-prompts-for-beginners-og.jpg](../../assets/hero/chatgpt-prompts-for-beginners-og.jpg) | Already covered in fbb73737 |
-| `/blog/how-long-to-learn-ai` | en | build.mjs · Blog | 2026-06-04 | [how-long-to-learn-ai.png](../../assets/og/how-long-to-learn-ai.png) | Batch 06 |
-| `/blog/how-to-learn-ai-without-coding` | en | build.mjs · Blog | 2026-06-04 | [how-to-learn-ai-without-coding.png](../../assets/og/how-to-learn-ai-without-coding.png) | Batch 06 |
-| `/blog/how-to-use-ai-at-work` | en | build.mjs · Blog | 2026-06-04 | [how-to-use-ai-at-work.png](../../assets/og/how-to-use-ai-at-work.png) | Batch 06 |
+| `/blog/how-long-to-learn-ai` | en | build.mjs · Blog | 2026-06-04 | [how-long-to-learn-ai.png](../../assets/og/how-long-to-learn-ai.png) | [Batch 06](REVIEW-06.md) |
+| `/blog/how-to-learn-ai-without-coding` | en | build.mjs · Blog | 2026-06-04 | [how-to-learn-ai-without-coding.png](../../assets/og/how-to-learn-ai-without-coding.png) | [Batch 06](REVIEW-06.md) |
+| `/blog/how-to-use-ai-at-work` | en | build.mjs · Blog | 2026-06-04 | [how-to-use-ai-at-work.png](../../assets/og/how-to-use-ai-at-work.png) | [Batch 06](REVIEW-06.md) |
 | `/blog/what-is-an-llm` | en | build.mjs · Blog | 2026-06-04 | [what-is-an-llm.png](../../assets/og/what-is-an-llm.png) | Batch 07 |
 | `/how-to-learn-ai` | en | Standalone | 2026-06-04 | [how-to-learn-ai-og.jpg](../../assets/hero/how-to-learn-ai-og.jpg) | Already covered in fbb73737 |
 | `/learn-llms` | en | Standalone | 2026-06-04 | [learn-llms.png](../../assets/og/learn-llms.png) | Batch 07 |

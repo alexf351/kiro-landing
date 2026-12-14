@@ -113,5 +113,18 @@
     "/quiz",
     "/best-ai-learning-app"
   ],
-  "notice": "<strong>Planning for next year?</strong> The World Economic Forum's new Future of Jobs Report 2027 ranks AI literacy as the #1 skill employers want. See <a href=\"/blog/ai-skills-to-learn-in-2027\">the 7 AI skills to learn in 2027</a>."
+  "notice": "<strong>Planning for next year?</strong> The World Economic Forum's new Future of Jobs Report 2027 ranks AI literacy as the #1 skill employers want. See <a href=\"/blog/ai-skills-to-learn-in-2027\">the 7 AI skills to learn in 2027</a>.",
+  "hero": {
+    "slug": "ai-skills-for-guide",
+    "alt": "7 AI skills worth learning. Illustrated with Iro, the violet penguin.",
+    "widths": [
+      640,
+      1200
+    ],
+    "width": 1200,
+    "height": 630,
+    "fallback": "/assets/og/ai-skills-for-guide.png",
+    "replacesSectionArt": true
+  },
+  "ogImage": "https://tryiro.com/assets/og/ai-skills-for-guide.png"
 }
