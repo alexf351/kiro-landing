@@ -1822,6 +1822,10 @@
     {
       "source": "/blog/ai-skills-to-learn-in-2027",
       "destination": "/blog/ai-skills-to-learn-in-2027.html"
+    },
+    {
+      "source": "/blog/move-chatgpt-memory-to-claude",
+      "destination": "/blog/move-chatgpt-memory-to-claude.html"
     }
   ]
 }

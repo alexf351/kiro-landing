@@ -5,7 +5,7 @@
   <link rel="self" href="https://tryiro.com/blog/atom.xml" type="application/atom+xml"/>
   <link rel="alternate" href="https://tryiro.com/blog" type="text/html"/>
   <id>https://tryiro.com/blog/atom.xml</id>
-  <updated>2026-12-12T00:00:00Z</updated>
+  <updated>2026-12-13T00:00:00Z</updated>
   <rights>© 2026 Iro AI</rights>
   <author><name>Iro AI</name><uri>https://tryiro.com</uri></author>
   <icon>https://tryiro.com/assets/favicon-64.png</icon>
@@ -1709,5 +1709,15 @@
     <author><name>Iro AI</name></author>
     <category term="AI fluency"/>
     <summary>The World Economic Forum's Future of Jobs Report 2027 ranks AI literacy as the #1 skill employers want. Here are the 7 AI skills to learn in 2027, none of which need coding, and how to practice each one.</summary>
+  </entry>
+  <entry>
+    <title>How to move your ChatGPT memory to Claude (and check it worked)</title>
+    <id>https://tryiro.com/blog/move-chatgpt-memory-to-claude</id>
+    <link href="https://tryiro.com/blog/move-chatgpt-memory-to-claude"/>
+    <updated>2026-12-13T00:00:00Z</updated>
+    <published>2026-12-13T00:00:00Z</published>
+    <author><name>Iro AI</name></author>
+    <category term="AI tools"/>
+    <summary>Claude can import what ChatGPT knows about you, on every plan including Free. Here's how to export it, clean it, paste it in and test what Claude kept.</summary>
   </entry>
 </feed>

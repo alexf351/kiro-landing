@@ -9,7 +9,7 @@
     <description>Short, practical writing on AI fluency, prompting, AI tools, and the active-practice method that beats endless video courses.</description>
     <language>en-US</language>
     <atom:link href="https://tryiro.com/blog/rss.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Fri, 11 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 00:00:00 GMT</lastBuildDate>
     <generator>tryiro.com</generator>
     <copyright>© 2026 Iro AI</copyright>
     <image>
@@ -1546,6 +1546,15 @@
       <dc:creator>Iro AI</dc:creator>
       <category>AI fluency</category>
       <description>The WEF's Future of Jobs Report 2027 ranks AI literacy the #1 skill employers want. The 7 AI skills to learn in 2027, no coding needed, and how to practice each.</description>
+    </item>
+    <item>
+      <title>How to move your ChatGPT memory to Claude (and check it worked)</title>
+      <link>https://tryiro.com/blog/move-chatgpt-memory-to-claude</link>
+      <guid isPermaLink="true">https://tryiro.com/blog/move-chatgpt-memory-to-claude</guid>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
+      <dc:creator>Iro AI</dc:creator>
+      <category>AI tools</category>
+      <description>Move what ChatGPT knows about you into Claude in about 5 minutes. Step-by-step, with a cleanup prompt, a 3-question test, and what Claude won't keep.</description>
     </item>
   </channel>
 </rss>

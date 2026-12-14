@@ -43,6 +43,15 @@
     }
   },
   "overrides": {
+    "move-chatgpt-memory-to-claude": {
+      "eyebrow": "Step-by-step",
+      "title": "Move your ChatGPT memory to Claude",
+      "sub": "And check what Claude kept",
+      "logos": [
+        "chatgpt",
+        "claude"
+      ]
+    },
     "cancel-nexera": {
       "eyebrow": "Cancel guide",
       "title": "How to cancel Nexera",
