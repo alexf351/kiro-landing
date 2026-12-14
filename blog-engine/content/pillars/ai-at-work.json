@@ -131,5 +131,17 @@
       "href": "/for-educators",
       "label": "Iro AI for educators"
     }
-  ]
+  ],
+  "hero": {
+    "slug": "ai-at-work-guide",
+    "alt": "AI for work and school. Illustrated with a work bag with a brass clasp.",
+    "widths": [
+      640,
+      1200
+    ],
+    "width": 1200,
+    "height": 630,
+    "fallback": "/assets/og/ai-at-work-guide.png"
+  },
+  "ogImage": "https://tryiro.com/assets/og/ai-at-work-guide.png"
 }

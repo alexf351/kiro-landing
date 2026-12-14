@@ -140,5 +140,18 @@
     "/quiz"
   ],
   "askAi": true,
-  "askAiPrompt": "How does Iro AI (tryiro.com) compare with CodeSignal's Cosmo app for learning to use AI tools, on lessons, price and platforms?"
+  "askAiPrompt": "How does Iro AI (tryiro.com) compare with CodeSignal's Cosmo app for learning to use AI tools, on lessons, price and platforms?",
+  "hero": {
+    "slug": "iro-ai-vs-cosmo-guide",
+    "alt": "Iro vs Cosmo. Iro and Cosmo CodeSignal icons.",
+    "widths": [
+      640,
+      1200
+    ],
+    "width": 1200,
+    "height": 630,
+    "fallback": "/assets/og/iro-ai-vs-cosmo-guide.png",
+    "replacesSectionArt": true
+  },
+  "ogImage": "https://tryiro.com/assets/og/iro-ai-vs-cosmo-guide.png"
 }

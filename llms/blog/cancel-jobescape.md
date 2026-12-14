@@ -60,6 +60,8 @@ That wording puts some people off. It is the confirm button, and pressing it is 
 
 **Take a screenshot** of the confirmation, with the date visible. If a charge turns up later, that screenshot is the most useful thing you can have.
 
+![Stop a web renewal. Sign in and open the Menu. Open Account settings. Go to Plan Management. Select Turn off auto-renewal. Confirm the cancellation. Cancel more than 24 hours before the period ends.](https://tryiro.com/assets/figures/jobescape-web-stop-renewal.png)
+
 ## The 24-hour cutoff, and what deleting the app does
 
 Jobescape's Subscription Terms say plans renew unless you cancel before the end of the current period, and that the next payment is taken **24 hours before the period ends**. In practice, if your plan ends on Friday, cancel by Wednesday to be safe. Cancelling on the last day can be too late.

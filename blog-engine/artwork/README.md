@@ -49,6 +49,7 @@ These local inputs are excluded from deployment. The Iro mark is the existing Ro
 | Prodigy Math | [Prodigy Math Game](https://apps.apple.com/us/app/id950795722) |
 | Vanderbilt University | [Vanderbilt University](https://apps.apple.com/us/app/id1468103367) |
 | Wispr Flow | [Wispr Flow](https://apps.apple.com/us/app/id6497229487) |
+| Uxcel | [Uxcel: Learn AI Skills](https://apps.apple.com/us/app/id6448016672) |
 
 Other publisher assets
 

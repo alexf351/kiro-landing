@@ -125,5 +125,17 @@
       "href": "/quiz",
       "label": "Free AI rank quiz"
     }
-  ]
+  ],
+  "hero": {
+    "slug": "ai-learning-apps-guide",
+    "alt": "AI learning apps reviewed. Illustrated with Iro, the violet penguin.",
+    "widths": [
+      640,
+      1200
+    ],
+    "width": 1200,
+    "height": 630,
+    "fallback": "/assets/og/ai-learning-apps-guide.png"
+  },
+  "ogImage": "https://tryiro.com/assets/og/ai-learning-apps-guide.png"
 }
