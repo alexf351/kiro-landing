@@ -38,6 +38,8 @@ Every AI tool you read about claims to be the best at everything. Most aren't. E
 
 This list is for the free tiers as of 2026. Paid plans often unlock significantly more, but the free tiers are enough to do real work if you know which one to reach for. The bigger skill is knowing when to use which.
 
+![Which free tool should you try? ChatGPT — Draft or summarize a text. Claude — Review a long document. Perplexity — Look up sources you can check. Cursor — Edit code in place.](https://tryiro.com/assets/figures/free-tools-first-task.png)
+
 ## Writing & general work
 
 **ChatGPT (free tier).** Best default for drafting, summarising, brainstorming, and most writing tasks. Strong at structure. Iro AI has a dedicated [ChatGPT path](/learn-chatgpt).

@@ -59,6 +59,8 @@ Run these first. They catch most of what matters.
 - **Are the URLs and titles plausible-but-unfamiliar?** Made-up citations look correct on the surface: real journal, real-sounding title, plausible authors, fake DOI. Click through before trusting.
 - **Does it cite a specific person?** Search the quote. If it doesn't exist verbatim somewhere, the model wrote it.
 
+![Before quoting an AI answer. Flag names, dates, statistics and citations. Question confident claims about recent events. Check that the cited links and titles exist. Cross-check important facts with another source.](https://tryiro.com/assets/figures/ai-answer-verification.png)
+
 ## The deeper checks (when stakes are high)
 
 For anything you're shipping, signing, or quoting, do these too:

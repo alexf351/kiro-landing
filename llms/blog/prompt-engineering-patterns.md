@@ -75,6 +75,8 @@ Ask the model to grade its own first draft before producing the final answer:
 
 This costs you a few seconds and almost always improves the answer. It works because the model is better at evaluating writing than at writing first drafts.
 
+![Ask for a stronger second draft. Write a first draft. Identify three specific weaknesses. Rewrite the draft to address those weaknesses. Ask to see only the revised answer.](https://tryiro.com/assets/figures/self-critique-prompt-pattern.png)
+
 ## 5. Decomposition
 
 For anything complex, don't ask for the whole answer in one prompt. Ask the model to _plan_ the answer first, then execute the plan in subsequent turns.

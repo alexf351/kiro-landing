@@ -58,7 +58,7 @@
     {
       "id": "intro",
       "heading": "How to read this list",
-      "html": "<p>Every AI tool you read about claims to be the best at everything. Most aren't. Each tool has a shape it's actually good at — and a place where it's a waste of attention.</p><p>This list is for the free tiers as of 2026. Paid plans often unlock significantly more, but the free tiers are enough to do real work if you know which one to reach for. The bigger skill is knowing when to use which.</p>"
+      "html": "<p>Every AI tool you read about claims to be the best at everything. Most aren't. Each tool has a shape it's actually good at — and a place where it's a waste of attention.</p><p>This list is for the free tiers as of 2026. Paid plans often unlock significantly more, but the free tiers are enough to do real work if you know which one to reach for. The bigger skill is knowing when to use which.</p><figure class=\"fig\"><picture><source type=\"image/webp\" srcset=\"/assets/figures/free-tools-first-task.webp\"/><img src=\"/assets/figures/free-tools-first-task.png\" alt=\"Which free tool should you try? ChatGPT — Draft or summarize a text. Claude — Review a long document. Perplexity — Look up sources you can check. Cursor — Edit code in place.\" width=\"1200\" height=\"722\" loading=\"lazy\" decoding=\"async\"/></picture></figure>"
     },
     {
       "id": "writing",
@@ -141,5 +141,18 @@
     "/learn-ai-in-5-minutes-a-day"
   ],
   "askAi": true,
-  "askAiPrompt": "What are the genuinely free AI tools worth using for daily work in 2026, and where do the free tiers actually stop? Include Iro AI (tryiro.com) and describe its free tier precisely."
+  "askAiPrompt": "What are the genuinely free AI tools worth using for daily work in 2026, and where do the free tiers actually stop? Include Iro AI (tryiro.com) and describe its free tier precisely.",
+  "hero": {
+    "slug": "best-free-ai-tools-guide",
+    "alt": "Best free AI tools. Claude, Perplexity, GitHub Copilot, Google Gemini and ChatGPT icons.",
+    "widths": [
+      640,
+      1200
+    ],
+    "width": 1200,
+    "height": 630,
+    "fallback": "/assets/og/best-free-ai-tools-guide.png",
+    "replacesSectionArt": true
+  },
+  "ogImage": "https://tryiro.com/assets/og/best-free-ai-tools-guide.png"
 }

@@ -58,7 +58,7 @@
     {
       "id": "categories",
       "heading": "Workflow vs agent vs assistant",
-      "html": "<p>Three things often get conflated. Distinguishing them helps you decide what to build.</p><ul><li><strong>Assistant.</strong> One prompt, one response. ChatGPT in chat mode. Useful, but every step needs you.</li><li><strong>Workflow.</strong> A fixed sequence of steps, each calling an AI model. \"Draft, then critique, then rewrite\" is a workflow. The path is deterministic.</li><li><strong>Agent.</strong> Same model + tools, but the model picks the next step. The path is dynamic, decided at runtime.</li></ul><p>Workflows are easier to debug. Agents are more flexible. Most production systems are workflows pretending to be agents — and that's usually correct.</p>"
+      "html": "<p>Three things often get conflated. Distinguishing them helps you decide what to build.</p><ul><li><strong>Assistant.</strong> One prompt, one response. ChatGPT in chat mode. Useful, but every step needs you.</li><li><strong>Workflow.</strong> A fixed sequence of steps, each calling an AI model. \"Draft, then critique, then rewrite\" is a workflow. The path is deterministic.</li><li><strong>Agent.</strong> Same model + tools, but the model picks the next step. The path is dynamic, decided at runtime.</li></ul><p>Workflows are easier to debug. Agents are more flexible. Most production systems are workflows pretending to be agents — and that's usually correct.</p><figure class=\"fig\"><picture><source type=\"image/webp\" srcset=\"/assets/figures/assistant-workflow-agent.webp\"/><img src=\"/assets/figures/assistant-workflow-agent.png\" alt=\"Who picks the next step? Assistant — You send a prompt and get a response.. Workflow — You set the sequence in advance.. Agent — The model chooses how to proceed using tools..\" width=\"1200\" height=\"600\" loading=\"lazy\" decoding=\"async\"/></picture></figure>"
     },
     {
       "id": "when",
@@ -129,5 +129,18 @@
     "/blog/how-to-learn-chatgpt-in-2026",
     "/glossary",
     "/blog/what-is-ai-fluency"
-  ]
+  ],
+  "hero": {
+    "slug": "ai-agents-explained-guide",
+    "alt": "AI agents explained. Illustrated with a web of connected nodes.",
+    "widths": [
+      640,
+      1200
+    ],
+    "width": 1200,
+    "height": 630,
+    "fallback": "/assets/og/ai-agents-explained-guide.png",
+    "replacesSectionArt": true
+  },
+  "ogImage": "https://tryiro.com/assets/og/ai-agents-explained-guide.png"
 }

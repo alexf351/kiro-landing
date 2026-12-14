@@ -133,5 +133,18 @@
     "/ai-tools-comparison",
     "/learn-ai-in-5-minutes-a-day",
     "/become-ai-fluent"
-  ]
+  ],
+  "hero": {
+    "slug": "how-to-learn-chatgpt-in-guide",
+    "alt": "Learn ChatGPT from scratch. The ChatGPT icon with a pointer.",
+    "widths": [
+      640,
+      1200
+    ],
+    "width": 1200,
+    "height": 630,
+    "fallback": "/assets/og/how-to-learn-chatgpt-in-guide.png",
+    "replacesSectionArt": true
+  },
+  "ogImage": "https://tryiro.com/assets/og/how-to-learn-chatgpt-in-guide.png"
 }
