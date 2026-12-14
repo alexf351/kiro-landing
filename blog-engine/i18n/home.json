@@ -132,22 +132,22 @@
     "zh-hans": "Iro AI — 像玩游戏一样学 AI | AI 界的多邻国"
    },
    "description": {
-    "en": "Iro is the Duolingo for AI: a game that teaches anyone to use AI effectively in their daily life. 5 minutes a day, real tasks, not party tricks. Free to start.",
-    "es": "Iro es el Duolingo de la IA: un juego que te enseña a usar la IA en tu día a día. 5 minutos al día, tareas reales, sin trucos. Gratis para empezar.",
-    "fr": "Iro est le Duolingo de l’IA : un jeu pour apprendre à utiliser l’IA au quotidien, 5 minutes par jour, sur de vraies tâches. Gratuit pour commencer.",
-    "de": "Iro ist das Duolingo für KI: ein Spiel, mit dem du KI im Alltag nutzen lernst. 5 Minuten am Tag, echte Aufgaben statt Partytricks. Kostenlos starten.",
-    "pt-br": "O Iro é o Duolingo da IA: um jogo que ensina você a usar a IA no dia a dia. 5 minutos por dia, tarefas reais, não truques de salão. Grátis para começar.",
-    "it": "Iro è il Duolingo dell’IA: un gioco per imparare a usare l’IA nella vita quotidiana. 5 minuti al giorno, compiti reali, niente trucchi. Gratis per iniziare.",
-    "zh-hans": "Iro 是 AI 界的多邻国：一款教任何人在日常生活中高效使用 AI 的游戏。每天 5 分钟，做真实任务，拒绝花架子。免费开始。"
+    "en": "Iro AI (tryiro.com) is a game that teaches you to use ChatGPT, Claude, Gemini and other AI tools in 5-minute lessons, on iPhone and the web. Free to start.",
+    "es": "Iro AI (tryiro.com) es un juego para aprender a usar ChatGPT, Claude, Gemini y otras IA en lecciones de 5 minutos, en iPhone y web. Gratis para empezar.",
+    "fr": "Iro AI (tryiro.com) est un jeu pour apprendre ChatGPT, Claude, Gemini et d’autres IA en leçons de 5 minutes, sur iPhone et le web. Gratuit pour commencer.",
+    "de": "Iro AI (tryiro.com) ist ein Spiel, mit dem du ChatGPT, Claude, Gemini und andere KI-Tools in 5-Minuten-Lektionen lernst, auf iPhone und Web. Kostenlos starten.",
+    "pt-br": "O Iro AI (tryiro.com) é um jogo para aprender a usar ChatGPT, Claude, Gemini e outras IAs em lições de 5 minutos, no iPhone e na web. Grátis para começar.",
+    "it": "Iro AI (tryiro.com) è un gioco per imparare a usare ChatGPT, Claude, Gemini e altre IA con lezioni da 5 minuti, su iPhone e web. Gratis per iniziare.",
+    "zh-hans": "Iro AI（tryiro.com）是一款游戏，用 5 分钟一节的课程教你使用 ChatGPT、Claude、Gemini 等 AI 工具，支持 iPhone 和网页版。免费开始。"
    },
    "socialDescription": {
-    "en": "A game that teaches anyone to use AI effectively in their daily life. 5 minutes a day, real tasks, not party tricks.",
-    "es": "Un juego que enseña a cualquiera a usar la IA con eficacia en su día a día. 5 minutos al día, tareas reales, sin trucos de feria.",
-    "fr": "Un jeu qui apprend à chacun à utiliser l’IA efficacement au quotidien. 5 minutes par jour, de vraies tâches, pas des gadgets.",
-    "de": "Ein Spiel, das allen beibringt, KI im Alltag wirksam einzusetzen. 5 Minuten am Tag, echte Aufgaben statt Partytricks.",
-    "pt-br": "Um jogo que ensina qualquer pessoa a usar a IA com eficiência no dia a dia. 5 minutos por dia, tarefas reais, não truques de salão.",
-    "it": "Un gioco che insegna a chiunque a usare l’IA in modo efficace nella vita di tutti i giorni. 5 minuti al giorno, compiti reali, non giochi di prestigio.",
-    "zh-hans": "一款教任何人在日常生活中高效使用 AI 的游戏。每天 5 分钟，做真实任务，拒绝花架子。"
+    "en": "A game that teaches you to use ChatGPT, Claude, Gemini and other AI tools in 5-minute lessons, on iPhone and the web. Free to start.",
+    "es": "Un juego que te enseña a usar ChatGPT, Claude, Gemini y otras herramientas de IA en lecciones de 5 minutos, en iPhone y en la web. Gratis para empezar.",
+    "fr": "Un jeu qui vous apprend à utiliser ChatGPT, Claude, Gemini et d’autres outils d’IA en leçons de 5 minutes, sur iPhone et sur le web. Gratuit pour commencer.",
+    "de": "Ein Spiel, mit dem du ChatGPT, Claude, Gemini und andere KI-Tools in 5-Minuten-Lektionen nutzen lernst, auf dem iPhone und im Web. Kostenlos starten.",
+    "pt-br": "Um jogo que ensina você a usar ChatGPT, Claude, Gemini e outras ferramentas de IA em lições de 5 minutos, no iPhone e na web. Grátis para começar.",
+    "it": "Un gioco che ti insegna a usare ChatGPT, Claude, Gemini e altri strumenti di IA con lezioni da 5 minuti, su iPhone e sul web. Gratis per iniziare.",
+    "zh-hans": "一款游戏，用 5 分钟一节的课程教你使用 ChatGPT、Claude、Gemini 等 AI 工具，支持 iPhone 和网页版。免费开始。"
    },
    "ogImageAlt": {
     "en": "Learn AI in 5 minutes a day with Iro. Match each AI tool to its strengths.",
@@ -579,13 +579,13 @@
     "zh-hans": "免费开始"
    },
    "shotAlt": {
-    "en": "Iro app: match each AI tool to what it does best",
-    "es": "App Iro: relaciona cada herramienta de IA con lo que mejor hace",
-    "fr": "App Iro : associez chaque outil d’IA à ce qu’il fait de mieux",
-    "de": "Iro App: Ordne jedem KI-Tool seine Stärke zu",
-    "pt-br": "App Iro: associe cada ferramenta de IA ao que ela faz de melhor",
-    "it": "App Iro: abbina ogni strumento di IA a ciò che sa fare meglio",
-    "zh-hans": "Iro App：把每个 AI 工具和它最擅长的事配对"
+    "en": "The Learn map in Iro: a winding path of lessons with a streak and XP counter",
+    "es": "El mapa de aprendizaje de Iro: un camino sinuoso de lecciones con contador de racha y XP",
+    "fr": "La carte d’apprentissage d’Iro : un chemin sinueux de leçons avec compteur de série et d’XP",
+    "de": "Die Lernkarte in Iro: ein gewundener Pfad aus Lektionen mit Streak- und XP-Zähler",
+    "pt-br": "O mapa de aprendizado do Iro: um caminho sinuoso de lições com contador de ofensiva e XP",
+    "it": "La mappa di apprendimento di Iro: un sentiero tortuoso di lezioni con contatore di serie e XP",
+    "zh-hans": "Iro 的学习地图：一条蜿蜒的课程路线，带连胜和 XP 计数"
    },
    "qrAlt": {
     "en": "QR code: scan with your iPhone camera to get Iro on the App Store",
