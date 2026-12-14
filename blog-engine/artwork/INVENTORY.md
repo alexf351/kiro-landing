@@ -216,37 +216,37 @@ Prior covers were checked against PR #253 and the artwork history, including the
 | `/blog/how-long-to-learn-ai` | en | build.mjs · Blog | 2026-06-04 | [how-long-to-learn-ai.png](../../assets/og/how-long-to-learn-ai.png) | [Batch 06](REVIEW-06.md) |
 | `/blog/how-to-learn-ai-without-coding` | en | build.mjs · Blog | 2026-06-04 | [how-to-learn-ai-without-coding.png](../../assets/og/how-to-learn-ai-without-coding.png) | [Batch 06](REVIEW-06.md) |
 | `/blog/how-to-use-ai-at-work` | en | build.mjs · Blog | 2026-06-04 | [how-to-use-ai-at-work.png](../../assets/og/how-to-use-ai-at-work.png) | [Batch 06](REVIEW-06.md) |
-| `/blog/what-is-an-llm` | en | build.mjs · Blog | 2026-06-04 | [what-is-an-llm.png](../../assets/og/what-is-an-llm.png) | Batch 07 |
+| `/blog/what-is-an-llm` | en | build.mjs · Blog | 2026-06-04 | [what-is-an-llm.png](../../assets/og/what-is-an-llm.png) | [Batch 07](REVIEW-07.md) |
 | `/how-to-learn-ai` | en | Standalone | 2026-06-04 | [how-to-learn-ai-og.jpg](../../assets/hero/how-to-learn-ai-og.jpg) | Already covered in fbb73737 |
-| `/learn-llms` | en | Standalone | 2026-06-04 | [learn-llms.png](../../assets/og/learn-llms.png) | Batch 07 |
+| `/learn-llms` | en | Standalone | 2026-06-04 | [learn-llms.png](../../assets/og/learn-llms.png) | [Batch 07](REVIEW-07.md) |
 | `/de` | de | Homepage locale | 2026-06-03 | [index.png](../../assets/og/index.png) | Other locale |
 | `/es` | es | Homepage locale | 2026-06-03 | [learn-ai-daily-es.png](../../assets/og/learn-ai-daily-es.png) | Already covered in PR #253 |
 | `/fr` | fr | Homepage locale | 2026-06-03 | [index.png](../../assets/og/index.png) | Other locale |
-| `/ai-prompts` | en | Standalone | 2026-06-01 | [ai-prompts.png](../../assets/og/ai-prompts.png) | Batch 07 |
+| `/ai-prompts` | en | Standalone | 2026-06-01 | [ai-prompts.png](../../assets/og/ai-prompts.png) | [Batch 07](REVIEW-07.md) |
 | `/ai-tools-comparison` | en | Standalone | 2026-06-01 | [ai-tools-by-task.png](../../assets/og/ai-tools-by-task.png) | Already covered in PR #253 |
-| `/blog/chatgpt-vs-claude` | en | build.mjs · Blog | 2026-06-01 | [chatgpt-vs-claude.png](../../assets/og/chatgpt-vs-claude.png) | Batch 07 |
-| `/blog/how-to-use-ai-for-studying` | en | build.mjs · Blog | 2026-06-01 | [how-to-use-ai-for-studying.png](../../assets/og/how-to-use-ai-for-studying.png) | Batch 07 |
-| `/blog/iro-ai-vs-brilliant` | en | build.mjs · Blog | 2026-06-01 | [iro-ai-vs-brilliant.png](../../assets/og/iro-ai-vs-brilliant.png) | Batch 07 |
-| `/blog/iro-ai-vs-duolingo` | en | build.mjs · Blog | 2026-06-01 | [iro-ai-vs-duolingo.png](../../assets/og/iro-ai-vs-duolingo.png) | Batch 07 |
-| `/blog/what-is-ai-fluency` | en | build.mjs · Blog | 2026-06-01 | [what-is-ai-fluency.png](../../assets/og/what-is-ai-fluency.png) | Batch 07 |
-| `/blog/what-is-prompt-engineering` | en | build.mjs · Blog | 2026-06-01 | [what-is-prompt-engineering.png](../../assets/og/what-is-prompt-engineering.png) | Batch 07 |
-| `/blog/ai-automation-for-beginners` | en | build.mjs · Blog | 2026-05-31 | [ai-automation-for-beginners.png](../../assets/og/ai-automation-for-beginners.png) | Batch 07 |
-| `/blog/chatgpt-vs-claude-vs-gemini` | en | build.mjs · Blog | 2026-05-31 | [chatgpt-vs-claude-vs-gemini.png](../../assets/og/chatgpt-vs-claude-vs-gemini.png) | Batch 07 |
+| `/blog/chatgpt-vs-claude` | en | build.mjs · Blog | 2026-06-01 | [chatgpt-vs-claude.png](../../assets/og/chatgpt-vs-claude.png) | [Batch 07](REVIEW-07.md) |
+| `/blog/how-to-use-ai-for-studying` | en | build.mjs · Blog | 2026-06-01 | [how-to-use-ai-for-studying.png](../../assets/og/how-to-use-ai-for-studying.png) | [Batch 07](REVIEW-07.md) |
+| `/blog/iro-ai-vs-brilliant` | en | build.mjs · Blog | 2026-06-01 | [iro-ai-vs-brilliant.png](../../assets/og/iro-ai-vs-brilliant.png) | [Batch 07](REVIEW-07.md) |
+| `/blog/iro-ai-vs-duolingo` | en | build.mjs · Blog | 2026-06-01 | [iro-ai-vs-duolingo.png](../../assets/og/iro-ai-vs-duolingo.png) | [Batch 07](REVIEW-07.md) |
+| `/blog/what-is-ai-fluency` | en | build.mjs · Blog | 2026-06-01 | [what-is-ai-fluency.png](../../assets/og/what-is-ai-fluency.png) | [Batch 07](REVIEW-07.md) |
+| `/blog/what-is-prompt-engineering` | en | build.mjs · Blog | 2026-06-01 | [what-is-prompt-engineering.png](../../assets/og/what-is-prompt-engineering.png) | [Batch 07](REVIEW-07.md) |
+| `/blog/ai-automation-for-beginners` | en | build.mjs · Blog | 2026-05-31 | [ai-automation-for-beginners.png](../../assets/og/ai-automation-for-beginners.png) | [Batch 07](REVIEW-07.md) |
+| `/blog/chatgpt-vs-claude-vs-gemini` | en | build.mjs · Blog | 2026-05-31 | [chatgpt-vs-claude-vs-gemini.png](../../assets/og/chatgpt-vs-claude-vs-gemini.png) | [Batch 07](REVIEW-07.md) |
 | `/blog/iro-ai-vs-coursiv` | en | build.mjs · Blog | 2026-05-31 | [iro-coursiv-practice-comparison.png](../../assets/og/iro-coursiv-practice-comparison.png) | Already covered in PR #253 |
 | `/blog/iro-ai-vs-learnova` | en | build.mjs · Blog | 2026-05-31 | [iro-ai-vs-learnova-og.jpg](../../assets/hero/iro-ai-vs-learnova-og.jpg) | Already covered in fbb73737 |
 | `/blog/why-your-ai-prompts-arent-working` | en | build.mjs · Blog | 2026-05-31 | [fix-weak-ai-prompts.png](../../assets/og/fix-weak-ai-prompts.png) | Already covered in PR #253 |
-| `/blog/ai-agents` | en | build.mjs · Hub | 2026-05-28 | [ai-agents.png](../../assets/og/ai-agents.png) | Batch 07 |
-| `/blog/ai-fluency` | en | build.mjs · Hub | 2026-05-28 | [ai-fluency.png](../../assets/og/ai-fluency.png) | Batch 07 |
-| `/blog/ai-for-beginners-30-day-plan` | en | build.mjs · Blog | 2026-05-28 | [ai-for-beginners-30-day-plan.png](../../assets/og/ai-for-beginners-30-day-plan.png) | Batch 07 |
-| `/blog/prompt-engineering` | en | build.mjs · Hub | 2026-05-28 | [prompt-engineering.png](../../assets/og/prompt-engineering.png) | Batch 07 |
-| `/ai-agents-course` | en | Standalone | 2026-05-24 | [ai-agents-course.png](../../assets/og/ai-agents-course.png) | Batch 07 |
-| `/ai-automation-course` | en | Standalone | 2026-05-24 | [ai-automation-course.png](../../assets/og/ai-automation-course.png) | Batch 07 |
-| `/ai-course-alternative` | en | Standalone | 2026-05-24 | [ai-course-alternative.png](../../assets/og/ai-course-alternative.png) | Batch 07 |
-| `/ai-for-finance` | en | Standalone | 2026-05-24 | [ai-for-finance.png](../../assets/og/ai-for-finance.png) | Batch 07 |
-| `/ai-for-healthcare` | en | Standalone | 2026-05-24 | [ai-for-healthcare.png](../../assets/og/ai-for-healthcare.png) | Batch 07 |
-| `/ai-for-managers` | en | Standalone | 2026-05-24 | [ai-for-managers.png](../../assets/og/ai-for-managers.png) | Batch 07 |
-| `/ai-for-marketing` | en | Standalone | 2026-05-24 | [ai-for-marketing.png](../../assets/og/ai-for-marketing.png) | Batch 07 |
-| `/ai-for-students` | en | Standalone | 2026-05-24 | [ai-for-students.png](../../assets/og/ai-for-students.png) | Batch 07 |
+| `/blog/ai-agents` | en | build.mjs · Hub | 2026-05-28 | [ai-agents.png](../../assets/og/ai-agents.png) | [Batch 07](REVIEW-07.md) |
+| `/blog/ai-fluency` | en | build.mjs · Hub | 2026-05-28 | [ai-fluency.png](../../assets/og/ai-fluency.png) | [Batch 07](REVIEW-07.md) |
+| `/blog/ai-for-beginners-30-day-plan` | en | build.mjs · Blog | 2026-05-28 | [ai-for-beginners-30-day-plan.png](../../assets/og/ai-for-beginners-30-day-plan.png) | [Batch 07](REVIEW-07.md) |
+| `/blog/prompt-engineering` | en | build.mjs · Hub | 2026-05-28 | [prompt-engineering.png](../../assets/og/prompt-engineering.png) | [Batch 07](REVIEW-07.md) |
+| `/ai-agents-course` | en | Standalone | 2026-05-24 | [ai-agents-course.png](../../assets/og/ai-agents-course.png) | [Batch 07](REVIEW-07.md) |
+| `/ai-automation-course` | en | Standalone | 2026-05-24 | [ai-automation-course.png](../../assets/og/ai-automation-course.png) | [Batch 07](REVIEW-07.md) |
+| `/ai-course-alternative` | en | Standalone | 2026-05-24 | [ai-course-alternative.png](../../assets/og/ai-course-alternative.png) | [Batch 07](REVIEW-07.md) |
+| `/ai-for-finance` | en | Standalone | 2026-05-24 | [ai-for-finance.png](../../assets/og/ai-for-finance.png) | [Batch 07](REVIEW-07.md) |
+| `/ai-for-healthcare` | en | Standalone | 2026-05-24 | [ai-for-healthcare.png](../../assets/og/ai-for-healthcare.png) | [Batch 07](REVIEW-07.md) |
+| `/ai-for-managers` | en | Standalone | 2026-05-24 | [ai-for-managers.png](../../assets/og/ai-for-managers.png) | [Batch 07](REVIEW-07.md) |
+| `/ai-for-marketing` | en | Standalone | 2026-05-24 | [ai-for-marketing.png](../../assets/og/ai-for-marketing.png) | [Batch 07](REVIEW-07.md) |
+| `/ai-for-students` | en | Standalone | 2026-05-24 | [ai-for-students.png](../../assets/og/ai-for-students.png) | [Batch 07](REVIEW-07.md) |
 | `/ai-for-work` | en | Standalone | 2026-05-24 | [ai-for-work.png](../../assets/og/ai-for-work.png) | Batch 08 |
 | `/ai-image-generation-course` | en | Standalone | 2026-05-24 | [ai-image-generation-course.png](../../assets/og/ai-image-generation-course.png) | Batch 08 |
 | `/ai-job-hunting` | en | Standalone | 2026-05-24 | [ai-job-hunting.png](../../assets/og/ai-job-hunting.png) | Batch 08 |

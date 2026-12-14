@@ -38,6 +38,8 @@ Most beginners try to learn AI by collecting tips. They watch a few videos, save
 
 This plan builds that judgment in four weeks, five minutes a day. You only need a free account on one AI assistant to start. By the end you will be able to delegate real work to AI and trust the result, because you will know how to check it.
 
+![Your first month with AI. Week 1. Use one assistant for a small daily task. Week 2. Give it a role, goal and constraints. Week 3. Check a factual claim each day. Week 4. Build a routine you can reuse.](https://tryiro.com/assets/figures/beginner-ai-weekly-plan.png)
+
 ## Week 1: get comfortable
 
 The goal this week is reps, not perfection. Pick one assistant ([ChatGPT](/learn-chatgpt) is the easiest first choice) and use it for one small real task every day: draft an email, summarise an article, plan your week, explain a concept you half-understand.

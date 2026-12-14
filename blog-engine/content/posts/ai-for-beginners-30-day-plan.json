@@ -66,7 +66,7 @@
     {
       "id": "start-here",
       "heading": "Start here: what you are actually learning",
-      "html": "<p>Most beginners try to learn AI by collecting tips. They watch a few videos, save some clever prompts, and end up no more capable than when they started. The skill that matters is not a list of tricks; it is judgment: framing a task well, picking the right tool, and knowing when the answer is wrong.</p><p>This plan builds that judgment in four weeks, five minutes a day. You only need a free account on one AI assistant to start. By the end you will be able to delegate real work to AI and trust the result, because you will know how to check it.</p>"
+      "html": "<p>Most beginners try to learn AI by collecting tips. They watch a few videos, save some clever prompts, and end up no more capable than when they started. The skill that matters is not a list of tricks; it is judgment: framing a task well, picking the right tool, and knowing when the answer is wrong.</p><p>This plan builds that judgment in four weeks, five minutes a day. You only need a free account on one AI assistant to start. By the end you will be able to delegate real work to AI and trust the result, because you will know how to check it.</p><figure class=\"fig\"><picture><source type=\"image/webp\" srcset=\"/assets/figures/beginner-ai-weekly-plan.webp\"/><img src=\"/assets/figures/beginner-ai-weekly-plan.png\" alt=\"Your first month with AI. Week 1. Use one assistant for a small daily task. Week 2. Give it a role, goal and constraints. Week 3. Check a factual claim each day. Week 4. Build a routine you can reuse.\" width=\"1200\" height=\"575\" loading=\"lazy\" decoding=\"async\"/></picture></figure>"
     },
     {
       "id": "week1",
@@ -149,5 +149,18 @@
     "/is-learning-ai-worth-it",
     "/become-ai-fluent",
     "/ai-learning-statistics"
-  ]
+  ],
+  "hero": {
+    "slug": "ai-for-beginners-30-day-plan-guide",
+    "alt": "Learn AI in 30 days. Illustrated with a calendar with a check mark.",
+    "widths": [
+      640,
+      1200
+    ],
+    "width": 1200,
+    "height": 630,
+    "fallback": "/assets/og/ai-for-beginners-30-day-plan-guide.png",
+    "replacesSectionArt": true
+  },
+  "ogImage": "https://tryiro.com/assets/og/ai-for-beginners-30-day-plan-guide.png"
 }

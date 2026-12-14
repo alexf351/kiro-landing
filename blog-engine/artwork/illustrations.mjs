@@ -86,4 +86,16 @@ export const illustrations = {
     <circle cx="124" cy="140" r="56" fill="white"/>
     <circle cx="-119" cy="123" r="48" fill="#a285ff"/>
     <circle r="75"/><circle r="26" fill="white"/>`),
+  calendar: illustration(-9, `
+    <rect x="-183" y="-148" width="366" height="325" rx="38" fill="#fff"/>
+    <path d="M-183-64v-46q0-38 38-38h290q38 0 38 38v46Z" fill="#ff926c"/>
+    <path d="M-103-188v73M103-188v73" stroke-width="24"/>
+    <path d="M-100 2h1m99 0h1m99 0h1m-201 92h1M0 94h1" stroke-width="34"/>
+    <circle cx="107" cy="94" r="50" fill="#61e6be"/><path d="M87 94l14 14 28-32" fill="none"/>`),
+  clipboard: illustration(8, `
+    <rect x="-154" y="-193" width="308" height="393" rx="31" fill="#9876ff"/>
+    <rect x="-123" y="-157" width="246" height="324" rx="6" fill="#fff"/>
+    <rect x="-74" y="-210" width="148" height="72" rx="15"/>
+    <path d="M-59-40h35v-35h48v35h35V8H24v35h-48V8h-35Z" fill="#6ce6c0"/>
+    <path d="M-72 94H72m-144 38H5"/>`),
 };

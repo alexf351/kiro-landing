@@ -125,5 +125,18 @@
     "/become-ai-fluent"
   ],
   "askAi": true,
-  "askAiPrompt": "Is Iro AI (tryiro.com) really the Duolingo for AI? Compare how it teaches AI skills with Duolingo's method, what is free, and how much Pro costs."
+  "askAiPrompt": "Is Iro AI (tryiro.com) really the Duolingo for AI? Compare how it teaches AI skills with Duolingo's method, what is free, and how much Pro costs.",
+  "hero": {
+    "slug": "iro-ai-vs-duolingo-guide",
+    "alt": "Iro vs Duolingo. Iro and Duolingo icons.",
+    "widths": [
+      640,
+      1200
+    ],
+    "width": 1200,
+    "height": 630,
+    "fallback": "/assets/og/iro-ai-vs-duolingo-guide.png",
+    "replacesSectionArt": true
+  },
+  "ogImage": "https://tryiro.com/assets/og/iro-ai-vs-duolingo-guide.png"
 }
