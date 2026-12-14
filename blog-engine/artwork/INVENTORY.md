@@ -93,42 +93,42 @@ Prior covers were checked against PR #253 and the artwork history, including the
 | `/blog/best-learning-apps` | en | build.mjs · Blog | 2026-08-21 | [best-learning-apps.png](../../assets/og/best-learning-apps.png) | [Batch 02](REVIEW-02.md) |
 | `/blog/best-microlearning-apps` | en | build.mjs · Blog | 2026-08-21 | [microlearning-apps-2027.png](../../assets/og/microlearning-apps-2027.png) | Already covered in PR #253 |
 | `/blog/deepseek-v4` | en | build.mjs · Blog | 2026-08-21 | [deepseek-v4.png](../../assets/og/deepseek-v4.png) | [Batch 02](REVIEW-02.md) |
-| `/blog/gemini-3-7-flash` | en | build.mjs · Blog | 2026-08-21 | [gemini-3-7-flash.png](../../assets/og/gemini-3-7-flash.png) | Batch 03 |
-| `/blog/grok-imagine-image-2` | en | build.mjs · Blog | 2026-08-21 | [grok-imagine-image-2.png](../../assets/og/grok-imagine-image-2.png) | Batch 03 |
-| `/blog/how-to-use-microsoft-copilot` | en | build.mjs · Blog | 2026-08-21 | [how-to-use-microsoft-copilot.png](../../assets/og/how-to-use-microsoft-copilot.png) | Batch 03 |
-| `/ai-info` | en | Standalone | 2026-08-19 | [about.png](../../assets/og/about.png) | Batch 03 |
+| `/blog/gemini-3-7-flash` | en | build.mjs · Blog | 2026-08-21 | [gemini-3-7-flash.png](../../assets/og/gemini-3-7-flash.png) | [Batch 03](REVIEW-03.md) |
+| `/blog/grok-imagine-image-2` | en | build.mjs · Blog | 2026-08-21 | [grok-imagine-image-2.png](../../assets/og/grok-imagine-image-2.png) | [Batch 03](REVIEW-03.md) |
+| `/blog/how-to-use-microsoft-copilot` | en | build.mjs · Blog | 2026-08-21 | [how-to-use-microsoft-copilot.png](../../assets/og/how-to-use-microsoft-copilot.png) | [Batch 03](REVIEW-03.md) |
+| `/ai-info` | en | Standalone | 2026-08-19 | [about.png](../../assets/og/about.png) | [Batch 03](REVIEW-03.md) |
 | `/blog/blinkist-alternatives` | en | build.mjs · Blog | 2026-08-18 | [blinkist-alternatives-2027.png](../../assets/og/blinkist-alternatives-2027.png) | Already covered in PR #253 |
-| `/blog/chunks-alternatives` | en | build.mjs · Blog | 2026-08-18 | [chunks-alternatives.png](../../assets/og/chunks-alternatives.png) | Batch 03 |
+| `/blog/chunks-alternatives` | en | build.mjs · Blog | 2026-08-18 | [chunks-alternatives.png](../../assets/og/chunks-alternatives.png) | [Batch 03](REVIEW-03.md) |
 | `/blog/headway-alternatives` | en | build.mjs · Blog | 2026-08-18 | [headway-book-summary-alternatives.png](../../assets/og/headway-book-summary-alternatives.png) | Already covered in PR #253 |
-| `/blog/imprint-alternatives` | en | build.mjs · Blog | 2026-08-18 | [imprint-alternatives.png](../../assets/og/imprint-alternatives.png) | Batch 03 |
-| `/blog/kinnu-alternatives` | en | build.mjs · Blog | 2026-08-18 | [kinnu-alternatives.png](../../assets/og/kinnu-alternatives.png) | Batch 03 |
-| `/blog/morso-alternatives` | en | build.mjs · Blog | 2026-08-18 | [morso-alternatives.png](../../assets/og/morso-alternatives.png) | Batch 03 |
-| `/blog/nerdsip-alternatives` | en | build.mjs · Blog | 2026-08-18 | [nerdsip-alternatives.png](../../assets/og/nerdsip-alternatives.png) | Batch 03 |
+| `/blog/imprint-alternatives` | en | build.mjs · Blog | 2026-08-18 | [imprint-alternatives.png](../../assets/og/imprint-alternatives.png) | [Batch 03](REVIEW-03.md) |
+| `/blog/kinnu-alternatives` | en | build.mjs · Blog | 2026-08-18 | [kinnu-alternatives.png](../../assets/og/kinnu-alternatives.png) | [Batch 03](REVIEW-03.md) |
+| `/blog/morso-alternatives` | en | build.mjs · Blog | 2026-08-18 | [morso-alternatives.png](../../assets/og/morso-alternatives.png) | [Batch 03](REVIEW-03.md) |
+| `/blog/nerdsip-alternatives` | en | build.mjs · Blog | 2026-08-18 | [nerdsip-alternatives.png](../../assets/og/nerdsip-alternatives.png) | [Batch 03](REVIEW-03.md) |
 | `/blog/nibble-alternatives` | en | build.mjs · Blog | 2026-08-18 | [nibble-alternatives-2027.png](../../assets/og/nibble-alternatives-2027.png) | Already covered in PR #253 |
-| `/blog/iro-ai-vs-wondering` | en | build.mjs · Blog | 2026-08-14 | [iro-ai-vs-wondering.png](../../assets/og/iro-ai-vs-wondering.png) | Batch 03 |
-| `/blog/wondering-alternatives` | en | build.mjs · Blog | 2026-08-14 | [wondering-alternatives.png](../../assets/og/wondering-alternatives.png) | Batch 03 |
-| `/blog/grok-bot` | en | build.mjs · Blog | 2026-08-13 | [grok-bot.png](../../assets/og/grok-bot.png) | Batch 03 |
-| `/blog/what-is-elevenlabs` | en | build.mjs · Blog | 2026-08-13 | [what-is-elevenlabs.png](../../assets/og/what-is-elevenlabs.png) | Batch 03 |
-| `/blog/what-is-microsoft-copilot` | en | build.mjs · Blog | 2026-08-13 | [what-is-microsoft-copilot.png](../../assets/og/what-is-microsoft-copilot.png) | Batch 03 |
-| `/blog/what-is-suno` | en | build.mjs · Blog | 2026-08-13 | [what-is-suno.png](../../assets/og/what-is-suno.png) | Batch 03 |
-| `/blog/ai-subscription-traps` | en | build.mjs · Blog | 2026-08-06 | [ai-subscription-traps.png](../../assets/og/ai-subscription-traps.png) | Batch 03 |
-| `/blog/are-ai-certifications-worth-it` | en | build.mjs · Blog | 2026-08-06 | [are-ai-certifications-worth-it.png](../../assets/og/are-ai-certifications-worth-it.png) | Batch 03 |
+| `/blog/iro-ai-vs-wondering` | en | build.mjs · Blog | 2026-08-14 | [iro-ai-vs-wondering.png](../../assets/og/iro-ai-vs-wondering.png) | [Batch 03](REVIEW-03.md) |
+| `/blog/wondering-alternatives` | en | build.mjs · Blog | 2026-08-14 | [wondering-alternatives.png](../../assets/og/wondering-alternatives.png) | [Batch 03](REVIEW-03.md) |
+| `/blog/grok-bot` | en | build.mjs · Blog | 2026-08-13 | [grok-bot.png](../../assets/og/grok-bot.png) | [Batch 03](REVIEW-03.md) |
+| `/blog/what-is-elevenlabs` | en | build.mjs · Blog | 2026-08-13 | [what-is-elevenlabs.png](../../assets/og/what-is-elevenlabs.png) | [Batch 03](REVIEW-03.md) |
+| `/blog/what-is-microsoft-copilot` | en | build.mjs · Blog | 2026-08-13 | [what-is-microsoft-copilot.png](../../assets/og/what-is-microsoft-copilot.png) | [Batch 03](REVIEW-03.md) |
+| `/blog/what-is-suno` | en | build.mjs · Blog | 2026-08-13 | [what-is-suno.png](../../assets/og/what-is-suno.png) | [Batch 03](REVIEW-03.md) |
+| `/blog/ai-subscription-traps` | en | build.mjs · Blog | 2026-08-06 | [ai-subscription-traps.png](../../assets/og/ai-subscription-traps.png) | [Batch 03](REVIEW-03.md) |
+| `/blog/are-ai-certifications-worth-it` | en | build.mjs · Blog | 2026-08-06 | [are-ai-certifications-worth-it.png](../../assets/og/are-ai-certifications-worth-it.png) | [Batch 03](REVIEW-03.md) |
 | `/blog/is-claude-pro-worth-it` | en | build.mjs · Blog | 2026-08-06 | [claude-pro-worth-20-dollars.png](../../assets/og/claude-pro-worth-20-dollars.png) | Already covered in PR #253 |
 | `/blog/cancel-coursiv` | en | build.mjs · Blog | 2026-08-03 | [coursiv-cancellation-refund-rule.png](../../assets/og/coursiv-cancellation-refund-rule.png) | Already covered in PR #253 |
 | `/blog/cancel-finestro` | en | build.mjs · Blog | 2026-08-03 | [finestro-cancellation-refunds.png](../../assets/og/finestro-cancellation-refunds.png) | Already covered in PR #253 |
 | `/blog/coursiv-vs-finestro-vs-learnova` | en | build.mjs · Blog | 2026-08-03 | [coursiv-finestro-learnova-compared.png](../../assets/og/coursiv-finestro-learnova-compared.png) | Already covered in PR #253 |
-| `/blog/is-chatgpt-plus-worth-it` | en | build.mjs · Blog | 2026-08-03 | [is-chatgpt-plus-worth-it.png](../../assets/og/is-chatgpt-plus-worth-it.png) | Batch 03 |
+| `/blog/is-chatgpt-plus-worth-it` | en | build.mjs · Blog | 2026-08-03 | [is-chatgpt-plus-worth-it.png](../../assets/og/is-chatgpt-plus-worth-it.png) | [Batch 03](REVIEW-03.md) |
 | `/blog/finestro-alternatives` | en | build.mjs · Blog | 2026-07-29 | [finestro-alternatives-og.jpg](../../assets/hero/finestro-alternatives-og.jpg) | Already covered in fbb73737 |
-| `/learn-cursor` | en | build-paths.mjs | 2026-07-29 | [learn-cursor.png](../../assets/og/learn-cursor.png) | Batch 03 |
-| `/learn-elevenlabs` | en | build-paths.mjs | 2026-07-29 | [learn-elevenlabs.png](../../assets/og/learn-elevenlabs.png) | Batch 03 |
-| `/learn-gamma` | en | build-paths.mjs | 2026-07-29 | [learn-gamma.png](../../assets/og/learn-gamma.png) | Batch 03 |
-| `/learn-notebooklm` | en | build-paths.mjs | 2026-07-29 | [learn-notebooklm.png](../../assets/og/learn-notebooklm.png) | Batch 03 |
+| `/learn-cursor` | en | build-paths.mjs | 2026-07-29 | [learn-cursor.png](../../assets/og/learn-cursor.png) | [Batch 03](REVIEW-03.md) |
+| `/learn-elevenlabs` | en | build-paths.mjs | 2026-07-29 | [learn-elevenlabs.png](../../assets/og/learn-elevenlabs.png) | [Batch 03](REVIEW-03.md) |
+| `/learn-gamma` | en | build-paths.mjs | 2026-07-29 | [learn-gamma.png](../../assets/og/learn-gamma.png) | [Batch 03](REVIEW-03.md) |
+| `/learn-notebooklm` | en | build-paths.mjs | 2026-07-29 | [learn-notebooklm.png](../../assets/og/learn-notebooklm.png) | [Batch 03](REVIEW-03.md) |
 | `/blog/ai-student-discounts` | en | build.mjs · Blog | 2026-07-28 | [student-ai-discounts.png](../../assets/og/student-ai-discounts.png) | Already covered in PR #253 |
-| `/blog/what-is-mcp` | en | build.mjs · Blog | 2026-07-28 | [what-is-mcp.png](../../assets/og/what-is-mcp.png) | Batch 03 |
+| `/blog/what-is-mcp` | en | build.mjs · Blog | 2026-07-28 | [what-is-mcp.png](../../assets/og/what-is-mcp.png) | [Batch 03](REVIEW-03.md) |
 | `/blog/best-ai-model-for-coding` | en | build.mjs · Blog | 2026-07-27 | [best-ai-models-for-coding.png](../../assets/og/best-ai-models-for-coding.png) | Already covered in PR #253 |
 | `/blog/best-ai-model-for-writing` | en | build.mjs · Blog | 2026-07-27 | [ai-writing-models-compared.png](../../assets/og/ai-writing-models-compared.png) | Already covered in PR #253 |
-| `/blog/best-ai-video-generators` | en | build.mjs · Blog | 2026-07-27 | [best-ai-video-generators.png](../../assets/og/best-ai-video-generators.png) | Batch 03 |
-| `/blog/kimi-k3` | en | build.mjs · Blog | 2026-07-27 | [kimi-k3.png](../../assets/og/kimi-k3.png) | Batch 03 |
+| `/blog/best-ai-video-generators` | en | build.mjs · Blog | 2026-07-27 | [best-ai-video-generators.png](../../assets/og/best-ai-video-generators.png) | [Batch 03](REVIEW-03.md) |
+| `/blog/kimi-k3` | en | build.mjs · Blog | 2026-07-27 | [kimi-k3.png](../../assets/og/kimi-k3.png) | [Batch 03](REVIEW-03.md) |
 | `/blog/claude-opus-5` | en | build.mjs · Blog | 2026-07-26 | [claude-opus-5.png](../../assets/og/claude-opus-5.png) | Batch 04 |
 | `/blog/gpt-5-6` | en | build.mjs · Blog | 2026-07-26 | [gpt-5-6.png](../../assets/og/gpt-5-6.png) | Batch 04 |
 | `/blog/grok-4-5` | en | build.mjs · Blog | 2026-07-26 | [grok-4-5.png](../../assets/og/grok-4-5.png) | Batch 04 |

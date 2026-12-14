@@ -25,14 +25,33 @@
   "readingTime": 6,
   "articleSection": "AI tools",
   "feedCategory": "AI tools",
-  "feedTags": ["AI tools", "Grok", "AI image generation"],
+  "feedTags": [
+    "AI tools",
+    "Grok",
+    "AI image generation"
+  ],
   "inlineCtaAfter": 2,
   "toc": [
-    { "href": "#answer", "label": "The short answer" },
-    { "href": "#editing", "label": "Why the editing tools matter" },
-    { "href": "#refs", "label": "Five reference images" },
-    { "href": "#ranking", "label": "About that ranking" },
-    { "href": "#prompt", "label": "How to actually prompt it" }
+    {
+      "href": "#answer",
+      "label": "The short answer"
+    },
+    {
+      "href": "#editing",
+      "label": "Why the editing tools matter"
+    },
+    {
+      "href": "#refs",
+      "label": "Five reference images"
+    },
+    {
+      "href": "#ranking",
+      "label": "About that ranking"
+    },
+    {
+      "href": "#prompt",
+      "label": "How to actually prompt it"
+    }
   ],
   "sections": [
     {
@@ -84,9 +103,18 @@
     }
   ],
   "readNext": [
-    { "href": "/blog/best-ai-image-generators", "label": "The best AI image generators in 2026" },
-    { "href": "/blog/new-ai-models-2026", "label": "Every 2026 AI model release, tracked" },
-    { "href": "/blog/how-to-use-grok", "label": "How to actually use Grok" }
+    {
+      "href": "/blog/best-ai-image-generators",
+      "label": "The best AI image generators in 2026"
+    },
+    {
+      "href": "/blog/new-ai-models-2026",
+      "label": "Every 2026 AI model release, tracked"
+    },
+    {
+      "href": "/blog/how-to-use-grok",
+      "label": "How to actually use Grok"
+    }
   ],
   "related": [
     "/blog/best-ai-image-generators",
@@ -95,5 +123,18 @@
     "/blog/what-is-grok",
     "/blog/grok-4-5",
     "/blog/how-to-write-a-prompt"
-  ]
+  ],
+  "hero": {
+    "slug": "grok-imagine-image-2-guide",
+    "alt": "Grok Imagine Image 2.0. The Grok icon with a magnifying glass.",
+    "widths": [
+      640,
+      1200
+    ],
+    "width": 1200,
+    "height": 630,
+    "fallback": "/assets/og/grok-imagine-image-2-guide.png",
+    "replacesSectionArt": true
+  },
+  "ogImage": "https://tryiro.com/assets/og/grok-imagine-image-2-guide.png"
 }

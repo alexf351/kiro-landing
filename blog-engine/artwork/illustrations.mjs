@@ -34,4 +34,13 @@ export const illustrations = {
     <path d="M161-129q54 0 54 68t-54 68H-140v-136Z" fill="white"/>
     <path d="M-140-139H140q74 0 74 75t-74 75H-140v-32h279q39 0 39-43t-39-43H-140Z"/>
     <path d="M-75-63h59V58l-30-25-29 25Z" fill="#ff8066"/>`),
+  lock: illustration(-9, `
+    <path d="M-119 10v-97a119 119 0 0 1 238 0v97H73v-97a73 73 0 0 0-146 0v97Z" fill="white"/>
+    <rect x="-163" y="-44" width="326" height="245" rx="46"/>
+    <path d="M-15 92a38 38 0 1 1 30 0l12 52h-54Z" fill="#191338"/>`),
+  diploma: illustration(-9, `
+    <rect x="-208" y="-157" width="416" height="298" rx="20" fill="white"/>
+    <path d="M-145-88H145M-145-22H-4M-145 49h66" stroke-width="22"/>
+    <path d="M62 97 37 204l57-22 54 22-11-114Z" fill="#ff8066"/>
+    <circle cx="100" cy="69" r="78"/><circle cx="100" cy="69" r="41" fill="#fff3ad"/>`),
 };

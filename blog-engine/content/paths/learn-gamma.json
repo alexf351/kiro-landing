@@ -168,5 +168,17 @@
   "ctaHeading": "Practise prompting for real output.",
   "ctaBody": "Iro turns structured prompting, specificity, and editing AI drafts into five-minute exercises with feedback.",
   "datePublished": "2026-07-29",
-  "dateModified": "2026-10-23"
+  "dateModified": "2026-10-23",
+  "hero": {
+    "slug": "learn-gamma-guide",
+    "alt": "Make slides with Gamma. The Gamma icon with a pointer.",
+    "widths": [
+      640,
+      1200
+    ],
+    "width": 1200,
+    "height": 630,
+    "fallback": "/assets/og/learn-gamma-guide.png"
+  },
+  "ogImage": "https://tryiro.com/assets/og/learn-gamma-guide.png"
 }

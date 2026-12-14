@@ -48,6 +48,8 @@ So when someone says "Copilot can't summarise my document," they are almost alwa
 
 Microsoft's tier names and prices have moved more than once, including a Microsoft 365 Premium tier and a pricing update in the last year. We deliberately do not quote figures here — check [Microsoft's own pricing page](https://www.microsoft.com/en-us/microsoft-365-copilot/pricing), because a number copied from a blog post is how people end up surprised at renewal.
 
+![Where do you use Copilot? Free Copilot — Web, desktop and mobile apps or Edge. Microsoft 365 — Inside Excel, Word, PowerPoint, Outlook and OneNote.](https://tryiro.com/assets/figures/copilot-web-or-office.png)
+
 ## What it actually does in each app
 
 Assuming you have the paid version, this is where it earns the money:

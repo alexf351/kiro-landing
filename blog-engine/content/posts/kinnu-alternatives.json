@@ -124,5 +124,18 @@
     "/blog/how-to-choose-an-ai-learning-app",
     "/free-ai-learning-app"
   ],
-  "slug": "kinnu-alternatives"
+  "slug": "kinnu-alternatives",
+  "hero": {
+    "slug": "kinnu-alternatives-guide",
+    "alt": "Best Kinnu alternatives. Kinnu, Iro and Brilliant icons.",
+    "widths": [
+      640,
+      1200
+    ],
+    "width": 1200,
+    "height": 630,
+    "fallback": "/assets/og/kinnu-alternatives-guide.png",
+    "replacesSectionArt": true
+  },
+  "ogImage": "https://tryiro.com/assets/og/kinnu-alternatives-guide.png"
 }

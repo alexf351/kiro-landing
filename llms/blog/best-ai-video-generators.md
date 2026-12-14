@@ -52,6 +52,8 @@ Pricing, model versions, and availability in AI video move faster than in text. 
 
 Notice that the interesting differences are not really about who has "the best model." They are about clip length, whether audio is generated natively, price per second, and how much control you get after the first generation. Those are workflow questions, and they matter more than a quality leaderboard.
 
+![Which video tool fits the job? Google Veo — Overall quality and native audio. Kling — Value and motion control. Runway — Direct and refine each shot.](https://tryiro.com/assets/figures/video-models-by-priority.png)
+
 ## The Sora 2 problem, and what it teaches
 
 Sora launched to enormous attention and, by most accounts, still produces the most physically believable motion in the category. It is also being retired: OpenAI closed the consumer app on 26 April 2026, and the API follows on 24 September 2026.

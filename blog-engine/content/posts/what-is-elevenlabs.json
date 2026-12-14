@@ -148,5 +148,18 @@
     "/ai-video-generation-course",
     "/ai-tools-comparison",
     "/quiz"
-  ]
+  ],
+  "hero": {
+    "slug": "what-is-elevenlabs-guide",
+    "alt": "What is ElevenLabs? The ElevenLabs icon with a pointer.",
+    "widths": [
+      640,
+      1200
+    ],
+    "width": 1200,
+    "height": 630,
+    "fallback": "/assets/og/what-is-elevenlabs-guide.png",
+    "replacesSectionArt": true
+  },
+  "ogImage": "https://tryiro.com/assets/og/what-is-elevenlabs-guide.png"
 }

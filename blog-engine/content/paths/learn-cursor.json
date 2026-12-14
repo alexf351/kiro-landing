@@ -191,5 +191,17 @@
   "ctaBody": "Iro turns specification, adversarial review, and knowing when not to delegate into five-minute exercises with feedback.",
   "datePublished": "2026-07-29",
   "dateModified": "2026-11-25",
-  "lessonsHeading": "Eight of the 15 lessons in Iro's Cursor path"
+  "lessonsHeading": "Eight of the 15 lessons in Iro's Cursor path",
+  "hero": {
+    "slug": "learn-cursor-guide",
+    "alt": "Learn to code with Cursor. The Cursor icon with a pointer.",
+    "widths": [
+      640,
+      1200
+    ],
+    "width": 1200,
+    "height": 630,
+    "fallback": "/assets/og/learn-cursor-guide.png"
+  },
+  "ogImage": "https://tryiro.com/assets/og/learn-cursor-guide.png"
 }
