@@ -148,5 +148,18 @@
     "/blog/why-your-ai-prompts-arent-working",
     "/blog/how-to-write-a-prompt",
     "/blog/prompt-engineering-patterns"
-  ]
+  ],
+  "hero": {
+    "slug": "ai-cold-email-that-doesnt-sound-like-ai-guide",
+    "alt": "Write better cold emails with AI. Illustrated with an envelope with a check mark.",
+    "widths": [
+      640,
+      1200
+    ],
+    "width": 1200,
+    "height": 630,
+    "fallback": "/assets/og/ai-cold-email-that-doesnt-sound-like-ai-guide.png",
+    "replacesSectionArt": true
+  },
+  "ogImage": "https://tryiro.com/assets/og/ai-cold-email-that-doesnt-sound-like-ai-guide.png"
 }

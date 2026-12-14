@@ -25,14 +25,33 @@
   "readingTime": 7,
   "articleSection": "AI tools",
   "feedCategory": "AI tools",
-  "feedTags": ["AI tools", "DeepSeek", "AI models"],
+  "feedTags": [
+    "AI tools",
+    "DeepSeek",
+    "AI models"
+  ],
   "inlineCtaAfter": 2,
   "toc": [
-    { "href": "#answer", "label": "The short answer" },
-    { "href": "#sizes", "label": "The two models" },
-    { "href": "#mit", "label": "Why MIT matters" },
-    { "href": "#run", "label": "Can you actually run it?" },
-    { "href": "#matters", "label": "What it changes for you" }
+    {
+      "href": "#answer",
+      "label": "The short answer"
+    },
+    {
+      "href": "#sizes",
+      "label": "The two models"
+    },
+    {
+      "href": "#mit",
+      "label": "Why MIT matters"
+    },
+    {
+      "href": "#run",
+      "label": "Can you actually run it?"
+    },
+    {
+      "href": "#matters",
+      "label": "What it changes for you"
+    }
   ],
   "sections": [
     {
@@ -84,9 +103,18 @@
     }
   ],
   "readNext": [
-    { "href": "/blog/new-ai-models-2026", "label": "Every 2026 AI model release, tracked" },
-    { "href": "/blog/chatgpt-vs-deepseek", "label": "ChatGPT vs DeepSeek, compared" },
-    { "href": "/blog/spot-ai-hallucinations", "label": "How to spot AI hallucinations" }
+    {
+      "href": "/blog/new-ai-models-2026",
+      "label": "Every 2026 AI model release, tracked"
+    },
+    {
+      "href": "/blog/chatgpt-vs-deepseek",
+      "label": "ChatGPT vs DeepSeek, compared"
+    },
+    {
+      "href": "/blog/spot-ai-hallucinations",
+      "label": "How to spot AI hallucinations"
+    }
   ],
   "related": [
     "/blog/new-ai-models-2026",
@@ -95,5 +123,18 @@
     "/blog/how-to-write-a-prompt",
     "/blog/gemini-3-7-flash",
     "/blog/what-is-an-llm"
-  ]
+  ],
+  "hero": {
+    "slug": "deepseek-v4-guide",
+    "alt": "DeepSeek V4 explained. The DeepSeek icon with a magnifying glass.",
+    "widths": [
+      640,
+      1200
+    ],
+    "width": 1200,
+    "height": 630,
+    "fallback": "/assets/og/deepseek-v4-guide.png",
+    "replacesSectionArt": true
+  },
+  "ogImage": "https://tryiro.com/assets/og/deepseek-v4-guide.png"
 }

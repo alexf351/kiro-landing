@@ -56,6 +56,8 @@ If you cannot log in or cannot find the option, Skilario's terms also accept a c
 
 **Screenshot the confirmation.** A dated cancellation is what turns a later charge into one you can dispute.
 
+![Cancel a web plan. Sign in at skilario.com. Open Web Profile → Subscriptions. Turn off auto-renewal and confirm. Save a dated confirmation. Can’t sign in? Email support@skilario.com from your account address.](https://tryiro.com/assets/figures/skilario-web-cancellation.png)
+
 ## Cancel on iPhone or iPad
 
 - Open **Settings**.

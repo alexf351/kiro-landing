@@ -42,6 +42,8 @@ So the goal isn't a summary. It's an audit trail: every theme with a count, ever
 
 Our [AI for product managers](/ai-for-product-managers) guide starts here too, because the PRD, the prioritization and the stakeholder update all inherit whatever the themes got wrong.
 
+![Trace themes back to feedback. Give each comment an ID. Check the list of themes. Tag each comment with AI. Count the tags yourself. Read a sample from every theme.](https://tryiro.com/assets/figures/feedback-theme-audit.png)
+
 ## How to clean and anonymize feedback before you upload it
 
 Put everything in one spreadsheet, one row per item, with these columns:
