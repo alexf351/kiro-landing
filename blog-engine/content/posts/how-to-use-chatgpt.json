@@ -64,7 +64,7 @@
     {
       "id": "start",
       "heading": "Getting started with ChatGPT",
-      "html": "<p>Three steps to your first useful result:</p><ol><li><strong>Sign up</strong> at chat.openai.com or the ChatGPT app. The free tier is plenty to learn on.</li><li><strong>Type a real request</strong> in normal language: <em>\"Help me write a polite email asking for a deadline extension.\"</em></li><li><strong>Refine it.</strong> Reply with \"make it shorter\" or \"more formal\" until it's right.</li></ol><p>That's it. You don't need any technical knowledge. See <a href=\"/blog/how-to-learn-ai-without-coding\">learning AI without coding</a> if that's a worry.</p>"
+      "html": "<p>Three steps to your first useful result:</p><ol><li><strong>Sign up</strong> at chat.openai.com or the ChatGPT app. The free tier is plenty to learn on.</li><li><strong>Type a real request</strong> in normal language: <em>\"Help me write a polite email asking for a deadline extension.\"</em></li><li><strong>Refine it.</strong> Reply with \"make it shorter\" or \"more formal\" until it's right.</li></ol><p>That's it. You don't need any technical knowledge. See <a href=\"/blog/how-to-learn-ai-without-coding\">learning AI without coding</a> if that's a worry.</p><figure class=\"fig\"><picture><source type=\"image/webp\" srcset=\"/assets/figures/chatgpt-first-prompt.webp\"/><img src=\"/assets/figures/chatgpt-first-prompt.png\" alt=\"Ask ChatGPT for a polite deadline extension email. Give the recipient, reason and proposed deadline. Ask for a shorter or more formal draft, then check the details.\" width=\"1200\" height=\"913\" loading=\"lazy\" decoding=\"async\"/></picture></figure>"
     },
     {
       "id": "prompts",
@@ -134,5 +134,18 @@
     "/quiz",
     "/learn-ai-in-5-minutes-a-day",
     "/become-ai-fluent"
-  ]
+  ],
+  "hero": {
+    "slug": "chatgpt-beginners-guide",
+    "alt": "How to use ChatGPT, a beginner’s guide to writing a first prompt.",
+    "widths": [
+      640,
+      1200
+    ],
+    "width": 1200,
+    "height": 630,
+    "fallback": "/assets/og/chatgpt-beginners-guide.png",
+    "replacesSectionArt": true
+  },
+  "ogImage": "https://tryiro.com/assets/og/chatgpt-beginners-guide.png"
 }

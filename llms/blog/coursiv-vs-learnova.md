@@ -60,6 +60,8 @@ Coursiv's strength is momentum. The 28-day challenge framing gives beginners a c
 
 Breadth and checkpoints are where Learnova pulls ahead. Instead of one challenge, it breaks AI tools into a library of step-by-step courses with quizzes along the way and a hands-on playground to try things. It also offers a free basic tier, which makes it easier to evaluate before paying. If you want to browse a catalog and pick your own route through it, Learnova fits that shape better.
 
+![Coursiv offers a guided 28-day challenge. Learnova offers a library of courses with quizzes and a practice playground.](https://tryiro.com/assets/figures/coursiv-learnova-learning-formats.png)
+
 ## Pricing, honestly
 
 This is where most of the frustration with both apps shows up in reviews, so read this part carefully.

@@ -93,7 +93,7 @@
     {
       "id": "verdict",
       "heading": "Is Skilario legit, or a scam?",
-      "html": "<p><strong>Yes, Skilario is legit: a registered company selling a real app with thousands of ratings, and its terms make it very hard to get money back.</strong> If you searched for Skilaro or Skillario, this is the same app. Both halves matter. The lessons are a familiar format: short daily sessions on ChatGPT, Claude and other tools, prompts you can copy, and a certificate at the end. The risk sits in the purchase. Skilario appears to sell mainly through its website, with plans that renew automatically, promotional prices that apply only to the first payment, and a refund policy that excludes the most common reason people ask for one: they signed up and never really used it.</p><p>If you have not paid yet, the safest way to try it is through the App Store, for reasons explained below. If you already have and want out, go straight to <a href=\"/blog/cancel-skilario\">how to cancel Skilario</a>.</p><p class=\"note\">We make Iro AI, a competing app, so read this as an interested party. Every claim about Skilario below comes from its App Store listing, its published terms or a public company registry. Prices are US figures at the time of writing and change without notice. Last reviewed December 1, 2026.</p><figure class=\"fig\"><picture><source type=\"image/webp\" srcset=\"/assets/figures/skilario-facts.webp\"/><img src=\"/assets/figures/skilario-facts.png\" alt=\"Skilario fact sheet: run by Cherry Entertainment Ltd in Cyprus; App Store price $19.99 a month or $79.99 a year; rated 4.5 on the App Store, 4.6 on Google Play and 4.2 on Trustpilot; no refunds for a change of mind or an unused plan.\" width=\"1200\" height=\"956\" loading=\"lazy\" decoding=\"async\"/></picture><figcaption>Skilario at a glance, from its terms and store listings, checked December 1, 2026.</figcaption></figure>"
+      "html": "<p><strong>Yes, Skilario is legit: a registered company selling a real app with thousands of ratings, and its terms make it very hard to get money back.</strong> If you searched for Skilaro or Skillario, this is the same app. Both halves matter. The lessons are a familiar format: short daily sessions on ChatGPT, Claude and other tools, prompts you can copy, and a certificate at the end. The risk sits in the purchase. Skilario appears to sell mainly through its website, with plans that renew automatically, promotional prices that apply only to the first payment, and a refund policy that excludes the most common reason people ask for one: they signed up and never really used it.</p><p>If you have not paid yet, the safest way to try it is through the App Store, for reasons explained below. If you already have and want out, go straight to <a href=\"/blog/cancel-skilario\">how to cancel Skilario</a>.</p><p class=\"note\">We make Iro AI, a competing app, so read this as an interested party. Every claim about Skilario below comes from its App Store listing, its published terms or a public company registry. Prices are US figures at the time of writing and change without notice. Last reviewed December 1, 2026.</p><figure class=\"fig\"><picture><source type=\"image/webp\" srcset=\"/assets/figures/skilario-facts.webp\"/><img src=\"/assets/figures/skilario-facts.png\" alt=\"Skilario is run by Cherry Entertainment Ltd. JSPARK STUDIOS INC. may appear on a card statement. US App Store pricing is $19.99 monthly or $79.99 yearly. Web promos cover the first payment only. Refunds generally require a confirmed fault, subject to local rights.\" width=\"1200\" height=\"783\" loading=\"lazy\" decoding=\"async\"/></picture><figcaption>Skilario at a glance, from its terms and store listings, checked December 1, 2026.</figcaption></figure>"
     },
     {
       "id": "who",
@@ -226,5 +226,18 @@
     "/blog/jobescape-review"
   ],
   "askAi": true,
-  "askAiPrompt": "Is Skilario legit, what do its Trustpilot and App Store ratings say, what does its refund policy exclude, and how does Iro AI (tryiro.com) compare on price and cancellation?"
+  "askAiPrompt": "Is Skilario legit, what do its Trustpilot and App Store ratings say, what does its refund policy exclude, and how does Iro AI (tryiro.com) compare on price and cancellation?",
+  "hero": {
+    "slug": "skilario-legit-review",
+    "alt": "Is Skilario legit? The Skilario app icon under a magnifying glass.",
+    "widths": [
+      640,
+      1200
+    ],
+    "width": 1200,
+    "height": 630,
+    "fallback": "/assets/og/skilario-legit-review.png",
+    "replacesSectionArt": true
+  },
+  "ogImage": "https://tryiro.com/assets/og/skilario-legit-review.png"
 }

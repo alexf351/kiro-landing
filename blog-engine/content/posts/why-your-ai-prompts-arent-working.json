@@ -92,7 +92,7 @@
     {
       "id": "together",
       "heading": "Putting it together",
-      "html": "<p>Most failed prompts break one of those five rules. A reliable opener that covers most of them: <strong>role, goal, context, constraints, and output format</strong>, then a self-critique pass. That structure is the backbone of practical <a href=\"/blog/prompt-engineering-patterns\">prompt engineering</a>.</p><p>The fastest way to internalise it is reps. Iro AI's <a href=\"/prompt-engineering-app\">Prompt Lab</a> grades your real prompts and shows you exactly which of these mistakes you are making; the <a href=\"/learn-chatgpt\">ChatGPT path</a> applies the same moves inside the tool.</p>"
+      "html": "<p>Most failed prompts break one of those five rules. A reliable opener that covers most of them: <strong>role, goal, context, constraints, and output format</strong>, then a self-critique pass. That structure is the backbone of practical <a href=\"/blog/prompt-engineering-patterns\">prompt engineering</a>.</p><p>The fastest way to internalise it is reps. Iro AI's <a href=\"/prompt-engineering-app\">Prompt Lab</a> grades your real prompts and shows you exactly which of these mistakes you are making; the <a href=\"/learn-chatgpt\">ChatGPT path</a> applies the same moves inside the tool.</p><figure class=\"fig\"><picture><source type=\"image/webp\" srcset=\"/assets/figures/five-prompt-fixes.webp\"/><img src=\"/assets/figures/five-prompt-fixes.png\" alt=\"Make the goal specific, give a role and context, request a format, ask for a critique and rewrite, and supply examples of your preferred style.\" width=\"1200\" height=\"852\" loading=\"lazy\" decoding=\"async\"/></picture></figure>"
     }
   ],
   "readNext": [
@@ -144,5 +144,18 @@
     "/ai-prompts",
     "/blog/is-prompt-engineering-dead",
     "/blog/why-is-claude-lazy"
-  ]
+  ],
+  "hero": {
+    "slug": "fix-weak-ai-prompts",
+    "alt": "Five fixes for weak AI prompts, illustrated with a pencil revising a draft.",
+    "widths": [
+      640,
+      1200
+    ],
+    "width": 1200,
+    "height": 630,
+    "fallback": "/assets/og/fix-weak-ai-prompts.png",
+    "replacesSectionArt": true
+  },
+  "ogImage": "https://tryiro.com/assets/og/fix-weak-ai-prompts.png"
 }

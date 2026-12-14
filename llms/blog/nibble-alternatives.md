@@ -69,6 +69,8 @@ Three, and the first is the most common thing anyone says about any app in this 
 - **They got serious about one thing.** A general library is the right product while you are browsing and the wrong one the moment you commit. Depth is a different purchase.
 - **Billing.** Check the renewal price and where the cancel button lives before you subscribe to anything. If you subscribed inside an app, the store holds it and cancelling is two taps in your device settings.
 
+![Nibble for general knowledge, Khan Academy for free foundations, Brilliant for maths and logic, or Iro for AI skills.](https://tryiro.com/assets/figures/nibble-alternatives-by-subject.png)
+
 ## The alternatives, compared
 
 What we could verify, and an honest blank where we could not.

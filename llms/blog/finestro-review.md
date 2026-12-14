@@ -74,6 +74,8 @@ Finestro's Subscription Terms say a one-week introductory trial, free or discoun
 
 If you want Finestro, the App Store or Google Play is the cheaper route on these figures, and the store handles cancelling and refunds.
 
+![Finestro lists $8.99 monthly or $59.99 yearly on the US App Store. Web buyers report about $10 for a week and then about $49.99 monthly. Verify the renewal price at checkout.](https://tryiro.com/assets/figures/finestro-checkout-comparison.png)
+
 ## The refund policy, read closely
 
 Finestro's Refund Policy, last updated October 29, 2026, says:

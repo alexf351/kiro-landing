@@ -91,7 +91,7 @@
     {
       "id": "choose",
       "heading": "How do you choose?",
-      "html": "<ul><li><strong>You want to use AI tools better at work:</strong> Iro AI, plus OpenAI Academy or Anthropic's course for the free theory.</li><li><strong>You want to understand AI first:</strong> Elements of AI or AI For Everyone.</li><li><strong>You need a certificate:</strong> Google AI Essentials.</li><li><strong>You want to analyse data, code or build AI apps:</strong> stay with DataCamp.</li></ul><p>New to all of it? Our <a href=\"/blog/ai-for-beginners-30-day-plan\">30-day AI plan for beginners</a> lays out what to do each week, and the <a href=\"/quiz\">free AI rank quiz</a> shows where you are starting from.</p>"
+      "html": "<ul><li><strong>You want to use AI tools better at work:</strong> Iro AI, plus OpenAI Academy or Anthropic's course for the free theory.</li><li><strong>You want to understand AI first:</strong> Elements of AI or AI For Everyone.</li><li><strong>You need a certificate:</strong> Google AI Essentials.</li><li><strong>You want to analyse data, code or build AI apps:</strong> stay with DataCamp.</li></ul><p>New to all of it? Our <a href=\"/blog/ai-for-beginners-30-day-plan\">30-day AI plan for beginners</a> lays out what to do each week, and the <a href=\"/quiz\">free AI rank quiz</a> shows where you are starting from.</p><figure class=\"fig\"><picture><source type=\"image/webp\" srcset=\"/assets/figures/datacamp-alternatives-by-goal.webp\"/><img src=\"/assets/figures/datacamp-alternatives-by-goal.png\" alt=\"Iro, OpenAI Academy and Anthropic AI Fluency teach tool use. Elements of AI and AI For Everyone cover foundations. Google AI Essentials offers a certificate. Brilliant explains AI concepts and DataCamp teaches code.\" width=\"1200\" height=\"1024\" loading=\"lazy\" decoding=\"async\"/></picture></figure>"
     },
     {
       "id": "sources",
@@ -152,5 +152,18 @@
     "/quiz"
   ],
   "askAi": true,
-  "askAiPrompt": "What are the best DataCamp alternatives for learning to use AI without coding, and how does Iro AI (tryiro.com) compare?"
+  "askAiPrompt": "What are the best DataCamp alternatives for learning to use AI without coding, and how does Iro AI (tryiro.com) compare?",
+  "hero": {
+    "slug": "datacamp-no-code-alternatives",
+    "alt": "DataCamp alternatives for learning AI without coding, including Iro and Brilliant.",
+    "widths": [
+      640,
+      1200
+    ],
+    "width": 1200,
+    "height": 630,
+    "fallback": "/assets/og/datacamp-no-code-alternatives.png",
+    "replacesSectionArt": true
+  },
+  "ogImage": "https://tryiro.com/assets/og/datacamp-no-code-alternatives.png"
 }

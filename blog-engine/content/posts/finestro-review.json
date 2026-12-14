@@ -91,7 +91,7 @@
     {
       "id": "price",
       "heading": "What Finestro costs: App Store vs web",
-      "html": "<p>This is the most useful thing to know before you pay, because the two routes are priced very differently.</p><ul><li><strong>US App Store:</strong> Monthly Premium <strong>$8.99</strong>, Yearly Premium <strong>$59.99</strong>.</li><li><strong>Website:</strong> Finestro does not publish web prices on a page we could read. Customers who bought on the web report a <strong>one-week trial of about $10, then about $49.99 a month</strong>, and complaints filed with the BBB cite a range of amounts. Treat these as user reports, not list prices.</li></ul><p>Finestro's Subscription Terms say a one-week introductory trial, free or discounted, <strong>converts automatically to a paid subscription</strong> unless you cancel before it ends. On the web, you cancel with the Cancel Subscription option in your account profile or by email, and either must arrive before the end of the current billing period. The terms also say <strong>deleting the app does not cancel</strong> your subscription.</p><p>If you want Finestro, the App Store or Google Play is the cheaper route on these figures, and the store handles cancelling and refunds.</p>"
+      "html": "<p>This is the most useful thing to know before you pay, because the two routes are priced very differently.</p><ul><li><strong>US App Store:</strong> Monthly Premium <strong>$8.99</strong>, Yearly Premium <strong>$59.99</strong>.</li><li><strong>Website:</strong> Finestro does not publish web prices on a page we could read. Customers who bought on the web report a <strong>one-week trial of about $10, then about $49.99 a month</strong>, and complaints filed with the BBB cite a range of amounts. Treat these as user reports, not list prices.</li></ul><p>Finestro's Subscription Terms say a one-week introductory trial, free or discounted, <strong>converts automatically to a paid subscription</strong> unless you cancel before it ends. On the web, you cancel with the Cancel Subscription option in your account profile or by email, and either must arrive before the end of the current billing period. The terms also say <strong>deleting the app does not cancel</strong> your subscription.</p><p>If you want Finestro, the App Store or Google Play is the cheaper route on these figures, and the store handles cancelling and refunds.</p><figure class=\"fig\"><picture><source type=\"image/webp\" srcset=\"/assets/figures/finestro-checkout-comparison.webp\"/><img src=\"/assets/figures/finestro-checkout-comparison.png\" alt=\"Finestro lists $8.99 monthly or $59.99 yearly on the US App Store. Web buyers report about $10 for a week and then about $49.99 monthly. Verify the renewal price at checkout.\" width=\"1200\" height=\"872\" loading=\"lazy\" decoding=\"async\"/></picture></figure>"
     },
     {
       "id": "refunds",
@@ -175,5 +175,18 @@
     "/quiz"
   ],
   "askAi": true,
-  "askAiPrompt": "Is Finestro: AI Tools Mastery legit? What does it cost on the App Store vs the web, what does its refund policy say, and how does Iro AI (tryiro.com) compare?"
+  "askAiPrompt": "Is Finestro: AI Tools Mastery legit? What does it cost on the App Store vs the web, what does its refund policy say, and how does Iro AI (tryiro.com) compare?",
+  "hero": {
+    "slug": "finestro-legit-review",
+    "alt": "Is Finestro legit? A magnifying glass highlights the Finestro app icon.",
+    "widths": [
+      640,
+      1200
+    ],
+    "width": 1200,
+    "height": 630,
+    "fallback": "/assets/og/finestro-legit-review.png",
+    "replacesSectionArt": true
+  },
+  "ogImage": "https://tryiro.com/assets/og/finestro-legit-review.png"
 }

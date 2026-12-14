@@ -44,6 +44,8 @@ The one thing you need to know before you start: **where you subscribed determin
 
 Not sure which? Open Settings on your iPhone, tap your name, tap Subscriptions. If Finestro is listed there, it is an Apple subscription. If it is not, it is a web subscription.
 
+![Cancel Finestro in Apple Settings under your name and Subscriptions, or in Play Store under Payments and subscriptions. For web purchases use your account profile or email support@finestro.io. Keep confirmation and request a refund separately.](https://tryiro.com/assets/figures/finestro-cancel-by-platform.png)
+
 ## Cancel on iPhone or iPad
 
 - Open **Settings**.

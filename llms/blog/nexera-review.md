@@ -89,6 +89,8 @@ The terms set no usage condition on that guarantee, unlike Coursiv's, which pays
 
 **App Store and Google Play purchases are different.** Nexera's terms say it cannot refund in-app purchases at all, because Apple and Google process them. You ask Apple at reportaproblem.apple.com or Google through your Play order history, and they decide under their own rules.
 
+![For Nexera web purchases, email support@nexera-app.com within 28 days of the trial or first subscription charge. Request in-app refunds from Apple or Google Play.](https://tryiro.com/assets/figures/nexera-refunds-by-seller.png)
+
 ## What do Nexera reviews and complaints say?
 
 Nexera rates well on every platform we checked: **4.4 stars from more than 800 ratings** on the US App Store, **4.4 on Google Play** with about 1,000 reviews and 50K+ downloads, and a **TrustScore of 4.4** from about 210 reviews on Trustpilot, where Nexera claimed its profile in February 2026 and replies to negative reviews.

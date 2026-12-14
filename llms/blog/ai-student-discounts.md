@@ -53,6 +53,8 @@ Offers verified as of 28 July 2026. Student programmes change and lapse frequent
 
 Gemini's offer is the outlier in value. Twelve months of a frontier-tier assistant plus 2TB of storage is a real amount of money, and NotebookLM in particular is genuinely well-suited to coursework: it grounds its answers in documents you upload, which is exactly the behaviour you want when working from lecture notes and set readings.
 
+![Google AI Pro offers up to 12 months free for verified US college students. GitHub Copilot is free for verified students. ChatGPT and Claude have no individual student discount. Check current terms.](https://tryiro.com/assets/figures/student-ai-offer-eligibility.png)
+
 ## Why the free tiers matter more than the discounts
 
 The interesting development of 2026 is not the discounts. It is that the free tiers got good enough that paying became optional for most student work.

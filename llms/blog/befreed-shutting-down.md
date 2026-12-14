@@ -62,6 +62,8 @@ According to BeFreed, the export includes your **learning history, notes, highli
 
 Notes and highlights are the part worth keeping. They are your record of which ideas mattered to you, and they carry over to any app or notes tool.
 
+![Free and expired BeFreed accounts should export by January 12, 2027 at 11:59 PM Pacific. Other accounts should check their notice. Use Settings, Account, Export my data in the app or the web Help Center. Audio is excluded.](https://tryiro.com/assets/figures/befreed-export-deadline.png)
+
 ## What happens to your subscription, and can you get a refund?
 
 - **Paid plans:** BeFreed says you can keep using your plan's benefits through the period you have already paid for. For your end date, lifetime access or billing questions, it asks you to contact its support team.
@@ -89,6 +91,8 @@ Pick by the job BeFreed was doing for you. Most people used it for one of three 
 - **A goal about AI:** if the plan you built in BeFreed was about ChatGPT, prompting or AI at work, a practice app teaches it faster than summaries do. That is what Iro AI does.
 
 The full comparison, with prices and free tiers, is in [the best BeFreed alternatives](/blog/befreed-alternatives). For the whole category by job, see [the best microlearning apps](/blog/best-microlearning-apps).
+
+![Move to Blinkist or Headway for summaries, Khan Academy for free courses or Iro for AI practice at work.](https://tryiro.com/assets/figures/befreed-replacements-after-closure.png)
 
 ## The alternative we make
 

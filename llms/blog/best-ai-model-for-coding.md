@@ -68,6 +68,8 @@ The spread on SWE-bench Verified: 96.2%, 95.0%, 93.4% across the top three, is w
 
 **Regulated environments or air-gapped work.** Kimi K3 is the only open-weight option on this list, though self-hosting it needs roughly 594GB of VRAM. See [the full breakdown](/blog/kimi-k3) before planning around it.
 
+![Grok 4.5 for quick edits, Claude Opus 5 for features across files, GPT-5.6 Sol for migrations, Claude Fable 5 for hard bugs and Kimi K3 for front ends.](https://tryiro.com/assets/figures/ai-coding-models-by-task.png)
+
 ## How to read coding benchmarks without being misled
 
 Coding benchmarks are the most-cited and least-understood numbers in AI. Four things worth knowing:

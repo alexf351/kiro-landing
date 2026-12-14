@@ -236,8 +236,10 @@ const localScreen = (name, lang) =>
   fs.existsSync(path.join(ROOT, `assets/screens/${lang}/${name}.webp`)) ? `/assets/screens/${lang}/${name}.webp` : `/assets/screens/${name}.webp`;
 const og = (slug) => `${D}/assets/og/${slug}.png`;
 // Generated hero art (blog-engine/tools/gen-hero-images.mjs) sets post.hero = {slug, alt, widths, width, height, fallback}.
-// Rendered as a <picture> with a WebP srcset and a JPEG fallback; preloaded in <head> because it is the LCP element.
+// Rendered as a <picture> with a WebP srcset and a PNG or JPEG fallback; preloaded in <head> because it is the LCP element.
 const HERO_SIZES = '(max-width: 760px) calc(100vw - 40px), 720px';
+const socialCoverMeta = (post) => post.hero && post.ogImage?.endsWith('.png')
+  ? `\n<meta property="og:image:type" content="image/png"/>\n<meta name="twitter:image:alt" content="${esc(post.hero.alt)}"/>` : '';
 const heroSrcset = (h) => h.widths.map((w) => `/assets/hero/${h.slug}-${w}.webp ${w}w`).join(', ');
 const heroPicture = (h) => `<picture><source type="image/webp" srcset="${heroSrcset(h)}" sizes="${HERO_SIZES}"/><img class="hero-img" src="${h.fallback}" alt="${esc(h.alt)}" width="${h.width}" height="${h.height}" fetchpriority="high" decoding="async"/></picture>`;
 const heroPreload = (h) => `<link rel="preload" as="image" type="image/webp" imagesrcset="${heroSrcset(h)}" imagesizes="${HERO_SIZES}" fetchpriority="high"/>`;
@@ -695,7 +697,7 @@ ${T ? '' : `<link rel="alternate" type="text/markdown" title="Post in Markdown" 
 <meta name="twitter:site" content="${cfg.twitterSite}"/>
 <meta name="twitter:title" content="${esc(metaTitle)}"/>
 <meta name="twitter:description" content="${esc(desc)}"/>
-<meta name="twitter:image" content="${ogImg}"/>${post.hero ? `\n<meta property="og:image:alt" content="${esc(post.hero.alt)}"/>\n${heroPreload(post.hero)}` : ''}
+<meta name="twitter:image" content="${ogImg}"/>${socialCoverMeta(post)}${post.hero ? `\n<meta property="og:image:alt" content="${esc(post.hero.alt)}"/>\n${heroPreload(post.hero)}` : ''}
 ${HEAD_ICONS}
 <script type="application/ld+json">${jsonld(blogPosting)}</script>
 <script type="application/ld+json">${jsonld(breadcrumb)}</script>
@@ -930,6 +932,7 @@ function renderIndex() {
     '@id': D + '/blog#blog',
     name: 'Iro AI Blog',
     url: D + '/blog',
+    image: D + b.ogImage,
     description: b.description,
     inLanguage: 'en-US',
     publisher: { '@type': 'Organization', '@id': D + '/#organization', name: 'Iro AI', url: D },
@@ -948,6 +951,7 @@ function renderIndex() {
     '@type': 'WebPage',
     name: 'The Iro AI blog',
     url: D + '/blog',
+    image: D + b.ogImage,
     description: b.description,
     isPartOf: { '@id': D + '/#website' },
     speakable: { '@type': 'SpeakableSpecification', cssSelector: ['h1', 'h2'] },
@@ -982,12 +986,17 @@ function renderIndex() {
   const SECTION_ART = { 'AI fluency': ['section-ai-fluency', 'section-ai-fluency-2', 'section-ai-fluency-3'], 'AI tools': ['section-ai-tools', 'section-ai-tools-2', 'section-ai-tools-3'], 'AI agents': ['section-ai-agents'], 'Prompt engineering': ['section-prompt-engineering'], 'AI fundamentals': ['section-ai-fundamentals'] };
   const artCounter = {};
   const artFor = (p) => {
-    if (p.hero) return p.hero.slug;
     const list = SECTION_ART[p.articleSection] || ['blog-hub'];
     const n = artCounter[p.articleSection] = (artCounter[p.articleSection] || 0) + 1;
     return list[(n - 1) % list.length];
   };
-  const thumb = (p) => `<picture><source type="image/webp" srcset="/assets/hero/${artFor(p)}-640.webp"/><img src="/assets/hero/${artFor(p)}-1000.jpg" alt="" width="640" height="360" loading="lazy" decoding="async"/></picture>`;
+  const thumb = (p) => {
+    // Preserve the existing index rotation for other articles. A generic card
+    // has historically consumed two slots (its WebP and its JPEG fallback).
+    if (p.hero?.replacesSectionArt) artCounter[p.articleSection] = (artCounter[p.articleSection] || 0) + 2;
+    if (p.hero) return `<picture><source type="image/webp" srcset="/assets/hero/${p.hero.slug}-640.webp"/><img src="${p.hero.fallback}" alt="" width="640" height="${Math.round(640 * p.hero.height / p.hero.width)}" loading="lazy" decoding="async"/></picture>`;
+    return `<picture><source type="image/webp" srcset="/assets/hero/${artFor(p)}-640.webp"/><img src="/assets/hero/${artFor(p)}-1000.jpg" alt="" width="640" height="360" loading="lazy" decoding="async"/></picture>`;
+  };
   const fmtDate = (d) => new Date(`${d}T00:00:00Z`).toLocaleDateString('en-US', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' });
   const sectionKey = (name) => String(name || 'Other').toLowerCase().replace(/[^a-z0-9]+/g, '-');
 
@@ -1001,10 +1010,10 @@ function renderIndex() {
   const lastUpdated = sorted.reduce((m, p) => ((p.dateModified || p.datePublished) > m ? p.dateModified || p.datePublished : m), '');
 
   const heroArt = b.hero
-    ? `<figure class="hub-hero-art"><picture><source type="image/webp" srcset="/assets/hero/${b.hero.slug}-640.webp 640w, /assets/hero/${b.hero.slug}-1000.webp 1000w, /assets/hero/${b.hero.slug}-1400.webp 1400w" sizes="(max-width: 900px) calc(100vw - 40px), 560px"/><img src="/assets/hero/${b.hero.slug}-1000.jpg" alt="${esc(b.hero.alt)}" width="1400" height="788" fetchpriority="high" decoding="async"/></picture></figure>`
+    ? `<figure class="hub-hero-art"><picture><source type="image/webp" srcset="${heroSrcset(b.hero)}" sizes="(max-width: 900px) calc(100vw - 40px), 560px"/><img src="${b.ogImage}" alt="${esc(b.hero.alt)}" width="1200" height="630" fetchpriority="high" decoding="async"/></picture></figure>`
     : '';
   const heroPreload = b.hero
-    ? `<link rel="preload" as="image" type="image/webp" imagesrcset="/assets/hero/${b.hero.slug}-640.webp 640w, /assets/hero/${b.hero.slug}-1000.webp 1000w, /assets/hero/${b.hero.slug}-1400.webp 1400w" imagesizes="(max-width: 900px) calc(100vw - 40px), 560px" fetchpriority="high"/>`
+    ? `<link rel="preload" as="image" type="image/webp" imagesrcset="${heroSrcset(b.hero)}" imagesizes="(max-width: 900px) calc(100vw - 40px), 560px" fetchpriority="high"/>`
     : '';
   const pillarCards = pillars
     .map((p) => `<a class="hub-pillar" href="/blog/${p.slug}"><b>${p.title}</b><span>${esc(p.tagline)}</span><i>${p.posts.length} posts</i></a>`)
@@ -1087,7 +1096,8 @@ ${heroPreload}
 <meta name="twitter:site" content="${cfg.twitterSite}"/>
 <meta name="twitter:title" content="The Iro AI Blog"/>
 <meta name="twitter:description" content="${esc(b.description)}"/>
-<meta name="twitter:image" content="${D}${b.ogImage}"/>
+<meta name="twitter:image" content="${D}${b.ogImage}"/>${socialCoverMeta(b)}
+<meta property="og:image:alt" content="${esc(b.hero.alt)}"/>
 ${HEAD_ICONS}
 <script type="application/ld+json">${jsonld(blogLd)}</script>
 <script type="application/ld+json">${jsonld(breadcrumb)}</script>

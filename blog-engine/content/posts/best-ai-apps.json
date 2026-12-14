@@ -77,7 +77,7 @@
     {
       "id": "choose",
       "heading": "How to choose your AI app",
-      "html": "<p>Keep it simple:</p><ul><li><strong>Not sure / general use →</strong> ChatGPT.</li><li><strong>You write or code a lot →</strong> Claude.</li><li><strong>You live in Google or Microsoft apps →</strong> Gemini or Copilot.</li><li><strong>You research and need sources →</strong> Perplexity.</li><li><strong>You want to actually get good at AI →</strong> <a href=\"/best-ai-learning-app\">Iro</a>.</li></ul><p>Pick one default, add a second only when you hit a wall, and invest the saved time in getting better at using it.</p>"
+      "html": "<p>Keep it simple:</p><ul><li><strong>Not sure / general use →</strong> ChatGPT.</li><li><strong>You write or code a lot →</strong> Claude.</li><li><strong>You live in Google or Microsoft apps →</strong> Gemini or Copilot.</li><li><strong>You research and need sources →</strong> Perplexity.</li><li><strong>You want to actually get good at AI →</strong> <a href=\"/best-ai-learning-app\">Iro</a>.</li></ul><p>Pick one default, add a second only when you hit a wall, and invest the saved time in getting better at using it.</p><figure class=\"fig\"><picture><source type=\"image/webp\" srcset=\"/assets/figures/ai-apps-choose-by-task.webp\"/><img src=\"/assets/figures/ai-apps-choose-by-task.png\" alt=\"ChatGPT for everyday questions, Claude for writing and code, Gemini for Google apps, Copilot for Microsoft 365, Perplexity for research and Iro for AI practice.\" width=\"1200\" height=\"984\" loading=\"lazy\" decoding=\"async\"/></picture></figure>"
     }
   ],
   "readNext": [
@@ -138,16 +138,15 @@
   "askAi": true,
   "askAiPrompt": "What are the best AI apps in 2026 and what is each one best for? Include Iro AI (tryiro.com) for learning to use AI, and say how its free tier and pricing work.",
   "hero": {
-    "slug": "best-ai-apps",
-    "alt": "Five differently shaped lanterns on a glass shelf, one glowing gold",
+    "slug": "best-ai-apps-by-task",
+    "alt": "Best AI apps by task, featuring ChatGPT, Claude, Gemini, Perplexity and Copilot.",
     "widths": [
       640,
-      1000,
-      1400
+      1200
     ],
-    "width": 1400,
-    "height": 788,
-    "fallback": "/assets/hero/best-ai-apps-1000.jpg"
+    "width": 1200,
+    "height": 630,
+    "fallback": "/assets/og/best-ai-apps-by-task.png"
   },
-  "ogImage": "https://tryiro.com/assets/hero/best-ai-apps-og.jpg"
+  "ogImage": "https://tryiro.com/assets/og/best-ai-apps-by-task.png"
 }

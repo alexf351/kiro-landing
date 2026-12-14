@@ -27,6 +27,7 @@ const ROOT = path.resolve(__dirname, '..');
 const CONTENT = path.join(__dirname, 'content');
 const cfg = JSON.parse(fs.readFileSync(path.join(__dirname, 'lib/site.config.json'), 'utf8'));
 const D = cfg.domain; // https://tryiro.com
+const DEFAULT_OG = `${D}/assets/og-card.png`;
 const APP = cfg.appStoreUrl;
 const APPID = cfg.appStoreId;
 
@@ -182,7 +183,7 @@ const CSS = `*{box-sizing:border-box}body{margin:0;font-family:Inter,ui-sans-ser
 `;
 
 function head({ title, description, canonical, ogImage, keywords, prev, next, jsonBlocks, mdHref }) {
-  const og = ogImage || `${D}/assets/og-card.png`;
+  const og = ogImage || DEFAULT_OG;
   const metas = [
     `<meta charset="utf-8"/>`,
     `<meta name="viewport" content="width=device-width, initial-scale=1"/>`,
@@ -213,6 +214,11 @@ function head({ title, description, canonical, ogImage, keywords, prev, next, js
     `<meta property="og:title" content="${esc(title)}"/>`,
     `<meta property="og:description" content="${esc(description)}"/>`,
     `<meta property="og:image" content="${og}"/>`,
+    ...(og === DEFAULT_OG ? [
+      '<meta property="og:image:type" content="image/png"/>',
+      '<meta property="og:image:alt" content="Learn AI like a game with Iro, the waving violet penguin."/>',
+      '<meta name="twitter:image:alt" content="Learn AI like a game with Iro, the waving violet penguin."/>',
+    ] : []),
     `<meta property="og:image:width" content="1200"/>`,
     `<meta property="og:image:height" content="630"/>`,
     `<meta property="og:url" content="${canonical}"/>`,
@@ -269,8 +275,8 @@ const h2id = (on, id) => (on ? ` id="${id}"` : '');
 
 function buildPage(p, allBySlug, siblings = []) {
   const canonical = url(p.slug);
-  const og = `${D}/assets/og/${p.slug}.png`;
-  const ogExists = fs.existsSync(path.join(ROOT, 'assets/og', `${p.slug}.png`));
+  const og = fs.existsSync(path.join(ROOT, 'assets/og', `${p.slug}.png`))
+    ? `${D}/assets/og/${p.slug}.png` : DEFAULT_OG;
   const teaches = p.teaches || p.pills || [];
   const dateP = p.datePublished || cfg.firstDate;
   const dateM = p.dateModified || dateP;
@@ -293,7 +299,7 @@ function buildPage(p, allBySlug, siblings = []) {
     title: p.title,
     description: p.metaDescription,
     canonical,
-    ogImage: ogExists ? og : `${D}/assets/og-card.png`,
+    ogImage: og,
     keywords: (p.keywords || []).join(', '),
     prev: p.prev ? abs(p.prev) : '',
     next: p.next ? abs(p.next) : '',
@@ -407,7 +413,7 @@ function buildHub(hub, pages) {
   const breadcrumb = { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [ { '@type': 'ListItem', position: 1, name: 'Iro AI', item: D + '/' }, { '@type': 'ListItem', position: 2, name: 'Path library', item: canonical } ] };
   const faqSchema = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: hub.faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) };
 
-  const H = head({ title: hub.title, description: hub.metaDescription, canonical, ogImage: fs.existsSync(path.join(ROOT, 'assets/og/paths.png')) ? `${D}/assets/og/paths.png` : `${D}/assets/og-card.png`, keywords: (hub.keywords || []).join(', '), jsonBlocks: [collection, breadcrumb, itemList, faqSchema] });
+  const H = head({ title: hub.title, description: hub.metaDescription, canonical, ogImage: fs.existsSync(path.join(ROOT, 'assets/og/paths.png')) ? `${D}/assets/og/paths.png` : DEFAULT_OG, keywords: (hub.keywords || []).join(', '), jsonBlocks: [collection, breadcrumb, itemList, faqSchema] });
 
   const CAT_ICON = {
     tools: '<path d="M14.5 4.5a4 4 0 0 0-4.9 5.1L3 16.2V21h4.8l6.6-6.6a4 4 0 0 0 5.1-4.9l-2.6 2.6-2.3-.6-.6-2.3z"/>',

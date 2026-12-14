@@ -86,7 +86,7 @@
     {
       "id": "choose",
       "heading": "Which Brilliant alternative should you choose?",
-      "html": "<ul><li>Want to <strong>use AI</strong> better at work: Iro AI.</li><li>Want to <strong>understand AI</strong> concepts free: Elements of AI or Khan Academy.</li><li>Want to <strong>build with AI</strong> or code: Sololearn, Mimo, Codecademy or DataCamp.</li><li>Want <strong>certificates</strong>: Coursera / DeepLearning.AI.</li><li>Shopping <strong>for a child</strong>: Prodigy Math or Art of Problem Solving.</li></ul>"
+      "html": "<ul><li>Want to <strong>use AI</strong> better at work: Iro AI.</li><li>Want to <strong>understand AI</strong> concepts free: Elements of AI or Khan Academy.</li><li>Want to <strong>build with AI</strong> or code: Sololearn, Mimo, Codecademy or DataCamp.</li><li>Want <strong>certificates</strong>: Coursera / DeepLearning.AI.</li><li>Shopping <strong>for a child</strong>: Prodigy Math or Art of Problem Solving.</li></ul><figure class=\"fig\"><picture><source type=\"image/webp\" srcset=\"/assets/figures/brilliant-alternatives-by-skill.webp\"/><img src=\"/assets/figures/brilliant-alternatives-by-skill.png\" alt=\"Iro and Synapse for AI practice. Mimo, Sololearn, Codecademy and DataCamp for coding or data. Elements of AI, Coursera and DeepLearning.AI for courses. Khan Academy, Prodigy Math and Art of Problem Solving for maths.\" width=\"1200\" height=\"1143\" loading=\"lazy\" decoding=\"async\"/></picture></figure>"
     },
     {
       "id": "sources",
@@ -144,5 +144,18 @@
     "/blog/coursiv-alternatives",
     "/learn-ai-in-5-minutes-a-day"
   ],
-  "notice": "<strong>Updated for 2027.</strong> We rechecked every price at the source on December 12, 2026. Brilliant's App Store plans now run $19.99 to $149.99, DataCamp Premium was on sale at $14 a month billed yearly, and Synapse added a $79.99 yearly plan."
+  "notice": "<strong>Updated for 2027.</strong> We rechecked every price at the source on December 12, 2026. Brilliant's App Store plans now run $19.99 to $149.99, DataCamp Premium was on sale at $14 a month billed yearly, and Synapse added a $79.99 yearly plan.",
+  "hero": {
+    "slug": "brilliant-alternatives-2027",
+    "alt": "Brilliant alternatives for 2027, including Khan Academy and Codecademy.",
+    "widths": [
+      640,
+      1200
+    ],
+    "width": 1200,
+    "height": 630,
+    "fallback": "/assets/og/brilliant-alternatives-2027.png",
+    "replacesSectionArt": true
+  },
+  "ogImage": "https://tryiro.com/assets/og/brilliant-alternatives-2027.png"
 }

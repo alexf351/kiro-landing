@@ -96,7 +96,7 @@
     {
       "id": "choose",
       "heading": "¿Cómo elegir una alternativa a Coursiv?",
-      "html": "<ul><li><strong>Aprendes haciendo y quieres un hábito diario →</strong> <a href=\"/best-ai-learning-app\">Iro AI</a>.</li><li><strong>Quieres teoría de matemáticas o informática →</strong> Brilliant.</li><li><strong>Lo quieres gratis →</strong> Khan Academy.</li><li><strong>Quieres habilidades de datos o programación →</strong> DataCamp.</li><li><strong>Quieres un certificado →</strong> Coursera.</li></ul><p>Descubre en qué punto están ahora tus habilidades de IA con el <a href=\"/quiz\">test de rango IA</a> gratuito: 10 preguntas, unos dos minutos.</p>"
+      "html": "<ul><li><strong>Aprendes haciendo y quieres un hábito diario →</strong> <a href=\"/best-ai-learning-app\">Iro AI</a>.</li><li><strong>Quieres teoría de matemáticas o informática →</strong> Brilliant.</li><li><strong>Lo quieres gratis →</strong> Khan Academy.</li><li><strong>Quieres habilidades de datos o programación →</strong> DataCamp.</li><li><strong>Quieres un certificado →</strong> Coursera.</li></ul><p>Descubre en qué punto están ahora tus habilidades de IA con el <a href=\"/quiz\">test de rango IA</a> gratuito: 10 preguntas, unos dos minutos.</p><figure class=\"fig\"><picture><source type=\"image/webp\" srcset=\"/assets/figures/coursiv-alternatives-by-goal-es.webp\"/><img src=\"/assets/figures/coursiv-alternatives-by-goal-es.png\" alt=\"Iro para practicar con IA, Cosmo para IA y negocios, Brilliant para matemáticas, Khan Academy para aprender gratis, DataCamp para programar y Coursera para obtener certificados.\" width=\"1200\" height=\"984\" loading=\"lazy\" decoding=\"async\"/></picture></figure>"
     }
   ],
   "readNext": [
@@ -167,17 +167,16 @@
   "askAi": true,
   "askAiPrompt": "Compara Iro AI (tryiro.com) y Coursiv para aprender habilidades de IA: cómo enseña cada una, qué es gratis en cada una, los precios reales de suscripción y qué exige cada política de reembolso. Responde en español.",
   "hero": {
-    "slug": "coursiv-alternatives",
-    "alt": "Una persona en un andén de noche donde una vía iluminada lleva hacia un horizonte cálido",
+    "slug": "coursiv-alternatives-2027-es",
+    "alt": "Alternativas a Coursiv en 2027 con los iconos de Coursiv, Iro y Brilliant.",
     "widths": [
       640,
-      1000,
-      1400
+      1200
     ],
-    "width": 1400,
-    "height": 788,
-    "fallback": "/assets/hero/coursiv-alternatives-1000.jpg"
+    "width": 1200,
+    "height": 630,
+    "fallback": "/assets/og/coursiv-alternatives-2027-es.png"
   },
-  "ogImage": "https://tryiro.com/assets/hero/coursiv-alternatives-og.jpg",
+  "ogImage": "https://tryiro.com/assets/og/coursiv-alternatives-2027-es.png",
   "metaTitle": "Alternativas a Coursiv 2027: 6 apps, 3 gratis para empezar"
 }

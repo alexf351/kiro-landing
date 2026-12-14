@@ -50,6 +50,8 @@ Before anything else, work out who actually holds your subscription, because it 
 
 To check on iPhone: open Settings, tap your name, tap Subscriptions. If Coursiv is listed, it is an Apple subscription. If it is not there, it is a web subscription. Most people who arrive here from the quiz funnel have a web subscription.
 
+![Cancel at least 24 hours before renewal. Use Subscriptions or Payment in your Coursiv account on the web, Subscriptions in Apple Settings, or Payments and subscriptions in Google Play.](https://tryiro.com/assets/figures/coursiv-cancel-by-platform.png)
+
 ## How do I cancel Coursiv on the website?
 
 This is the common case, because Coursiv's main funnel runs on the web rather than the app stores.
@@ -99,6 +101,8 @@ Read that as a filter. If you subscribed, opened one lesson and decided it was n
 Two other things worth knowing while you are working out what you agreed to. Coursiv's pricing runs through a quiz-based funnel, and the intro offer commonly lands somewhere around $6 to $20 before recurring charges reported at roughly **$19.95 for the first four weeks and about $39.95 every four weeks after**, so the number you remember agreeing to may not be the number on your statement. And the policy above applies to subscriptions bought on the website. An App Store or Play Store purchase runs on Apple's or Google's rules instead, which is good news, as the next section explains.
 
 Policy details are from Coursiv's refund policy page (last updated October 18, 2026), checked December 1, 2026. Third-party prices are US figures at the time of writing and change without notice.
+
+![For a web purchase, request a refund within 14 days with no activity beyond onboarding. Usually only the initial payment qualifies. Coursiv may decline unless the law requires a refund.](https://tryiro.com/assets/figures/coursiv-web-refund-checklist.png)
 
 ## How do I get a refund from Coursiv?
 

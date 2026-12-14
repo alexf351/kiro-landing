@@ -1,0 +1,36 @@
+.night  { --paper:#171239; --ink:#fffaf5; --accent:#ffda58; --disc:#7651ed }
+.violet { --paper:#4b27bf; --ink:white; --accent:#ffdf66; --disc:#9572ff }
+.cream  { --paper:#fff4d8; --ink:#1a103a; --accent:#5630ca; --disc:#ffd059 }
+.mint   { --paper:#dbfaeb; --ink:#0d2830; --accent:#4f2bd0; --disc:#72e6b9 }
+.lilac  { --paper:#f0eaff; --ink:#221140; --accent:#5f31cc; --disc:#bda0ff }
+.ice    { --paper:#e4f2ff; --ink:#14143c; --accent:#5324c6; --disc:#91c7ff }
+.peach  { --paper:#ffe4d7; --ink:#231534; --accent:#913520; --disc:#ff9164 }
+.cover{position:relative;overflow:hidden;width:1200px;height:630px;color:var(--ink);background:var(--paper)}
+.cover>*{position:absolute}
+.signature{left:63px;top:53px;display:flex;align-items:center;gap:14px;font:800 49px/1 Outfit;letter-spacing:-2px}
+.signature img{width:66px;border-radius:24%}
+.title{left:58px;top:155px;height:410px;display:flex;flex-direction:column;justify-content:center;align-items:start;font:850 115px/.99 Geist;}
+.title>div{white-space:nowrap;letter-spacing:-.042em}
+.title>div:last-child{color:var(--accent)}
+.halo{position:absolute;left:696px;top:68px;width:496px;height:496px;border-radius:50%;background:var(--disc);box-shadow:0 0 0 27px var(--paper),0 0 0 31px var(--disc),0 0 0 67px var(--paper),0 0 0 69px var(--disc)}
+.tile{border-radius:23%;aspect-ratio:1;background:white;box-shadow:0 4px 0 3px #fff,0 11px 0 3px #161338,0 18px 24px #1613382b}
+.lens .halo{left:673px;top:19px}
+.lens .title>div:last-child:nth-child(2), .pair .title>div:last-child{font-size:157px}
+.cut .title>div:last-child{font-size:66px;margin-top:16px}
+.switch .title>div:first-child{font-size:132px}
+.switch .title>div:last-child{margin-top:18px;font-size:95px}
+.rings{inset:0;mask-image:linear-gradient(to right,transparent 653px,black 726px)}
+.lens .rings{mask-image:linear-gradient(to right,transparent 628px,black 692px)}
+.trio .rings{mask-image:linear-gradient(to right,transparent 688px,black 745px)}
+.tile[src^="data:image/svg"]{padding:24px}
+.export .title>div:last-child{margin-top:24px;font-size:76px}
+.chat .title>div:last-child{font-size:145px}
+.night.lens .title>div:last-child:nth-child(3){font-size:151px}
+.device{width:384px;top:30px;left:775px;border-radius:57px;transform:rotate(7deg);border:10px solid #150f31;outline:4px solid #bbabfd}
+.coach{width:320px;left:570px;bottom:29px}
+.mascot{width:547px;left:665px;top:32px}
+.lesson .title>div:nth-child(2){color:#45efc2}
+.lesson .title>div:last-child{color:white}
+.score .title>div:first-child{font-size:72px;margin-bottom:15px}
+.score .title>div:nth-child(2){color:#ffda58;font-size:145px}
+.score .title>div:last-child{color:white;font-size:146px}

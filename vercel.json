@@ -796,6 +796,10 @@
       "destination": "/ai-info.html"
     },
     {
+      "source": "/quiz/share/:score(10|[0-9])",
+      "destination": "/quiz/share/:score.html"
+    },
+    {
       "source": "/quiz",
       "destination": "/quiz.html"
     },

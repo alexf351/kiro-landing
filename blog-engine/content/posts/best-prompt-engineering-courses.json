@@ -138,7 +138,7 @@
     {
       "id": "pick",
       "heading": "Which should you pick?",
-      "html": "<ul><li><strong>New to AI and want a certificate:</strong> Google Prompting Essentials, plus five minutes a day in Iro.</li><li><strong>Want to go deep for free:</strong> Anthropic's interactive tutorial, then Vanderbilt's course.</li><li><strong>A developer:</strong> DeepLearning.AI's short course, then Anthropic's tutorial.</li><li><strong>Short on time:</strong> skip the long course. Start with Iro and read our <a href=\"/blog/prompt-engineering-exercises\">20 prompt engineering exercises</a>.</li></ul>"
+      "html": "<ul><li><strong>New to AI and want a certificate:</strong> Google Prompting Essentials, plus five minutes a day in Iro.</li><li><strong>Want to go deep for free:</strong> Anthropic's interactive tutorial, then Vanderbilt's course.</li><li><strong>A developer:</strong> DeepLearning.AI's short course, then Anthropic's tutorial.</li><li><strong>Short on time:</strong> skip the long course. Start with Iro and read our <a href=\"/blog/prompt-engineering-exercises\">20 prompt engineering exercises</a>.</li></ul><figure class=\"fig\"><picture><source type=\"image/webp\" srcset=\"/assets/figures/prompt-courses-by-format.webp\"/><img src=\"/assets/figures/prompt-courses-by-format.png\" alt=\"Google for a certificate and Vanderbilt for prompt patterns on Coursera. Anthropic for exercises and AI Fluency, DeepLearning.AI for developers, Learn Prompting for reference and Iro for daily practice.\" width=\"1200\" height=\"1253\" loading=\"lazy\" decoding=\"async\"/></picture></figure>"
     }
   ],
   "itemList": {
@@ -226,5 +226,18 @@
     "/prompt-engineering-app",
     "/learn-ai-on-iphone"
   ],
-  "notice": "<strong>Updated for 2027.</strong> We rechecked every course at the source on December 12, 2026. Prices and ratings held; Anthropic's AI Fluency course is now listed as 10 modules on Coursera."
+  "notice": "<strong>Updated for 2027.</strong> We rechecked every course at the source on December 12, 2026. Prices and ratings held; Anthropic's AI Fluency course is now listed as 10 modules on Coursera.",
+  "hero": {
+    "slug": "prompt-engineering-courses-2027",
+    "alt": "Best prompt engineering courses for 2027, including Google, Anthropic and Vanderbilt.",
+    "widths": [
+      640,
+      1200
+    ],
+    "width": 1200,
+    "height": 630,
+    "fallback": "/assets/og/prompt-engineering-courses-2027.png",
+    "replacesSectionArt": true
+  },
+  "ogImage": "https://tryiro.com/assets/og/prompt-engineering-courses-2027.png"
 }

@@ -72,7 +72,7 @@ Blinkist and Headway figures are from their US App Store listings and Blinkist's
 
 **YouTube is better when you want to watch something being done; Blinkist is better when you want a book's argument in 15 minutes without the padding.** Most people end up using both, for different moments.
 
-![Blinkist vs YouTube compared: Blinkist offers 9,000+ book summaries of about 15 minutes, one free title a day and Premium around $80 to $120 a year; YouTube is free with ads, unlimited and best for seeing a task done.](https://tryiro.com/assets/figures/blinkist-vs-youtube.png)
+![Blinkist offers 15-minute book summaries, one hand-picked title a day free and US Premium for about $80 to $120 a year. YouTube offers free videos with ads and demonstrations of varying lengths.](https://tryiro.com/assets/figures/blinkist-vs-youtube.png)
 
 *Blinkist figures from Blinkist's own site and App Store listing, checked December 1, 2026.*
 
@@ -103,6 +103,8 @@ One question, honestly answered: **do you want to know about something, or be ab
 Both are legitimate. Knowing about behavioural economics makes you better company and occasionally better at your job. Being able to write a prompt that gets a usable answer changes your Tuesday. They are different products and the mistake is buying one while wanting the other.
 
 If the answer is know about, stay in the summary category and pick on interface and library. If the answer is be able to do, pick the app that specialises in the skill you named, and check that its free tier lets you try the actual thing rather than a tour of it.
+
+![Choose Headway for book summaries, Iro for using AI, Brilliant for maths and logic, or Khan Academy for free academic foundations.](https://tryiro.com/assets/figures/blinkist-swaps-by-goal.png)
 
 ## FAQ
 

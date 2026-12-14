@@ -83,7 +83,7 @@
     {
       "id": "three",
       "heading": "Three jobs that keep getting confused",
-      "html": "<h3>Summary libraries</h3><p>They compress a book into fifteen minutes. Genuinely good at what they do: broad exposure, fast, excellent for deciding what deserves the full read. <strong>Their honest limit is transfer.</strong> A summary hands you an argument, and arguments do not become habits on their own. If you have finished forty summaries and changed nothing you do, the format is working exactly as designed — it was never a behaviour-change product.</p><h3>Curated concept courses</h3><p>Interactive lessons written and tested by people, usually with real pedagogical care. Brilliant on maths, logic and computer science is the standout. The trade is coverage: a curated catalogue is only as broad as what its team has built, and it moves slowly by design because quality takes time.</p><h3>Practice apps</h3><p>You produce something and get corrected. Duolingo made the format famous and remains the benchmark for the habit machinery — streaks, XP, leagues, the gentle nagging. <strong>The distinguishing feature is not the gamification, it is the feedback loop.</strong> You do the thing badly, something tells you why, you do it again.</p><p>Worth being blunt: many apps market as practice and deliver a quiz. A multiple-choice check on text you just read is a comprehension test, not practice. The difference is whether you <em>generate</em> anything.</p>"
+      "html": "<h3>Summary libraries</h3><p>They compress a book into fifteen minutes. Genuinely good at what they do: broad exposure, fast, excellent for deciding what deserves the full read. <strong>Their honest limit is transfer.</strong> A summary hands you an argument, and arguments do not become habits on their own. If you have finished forty summaries and changed nothing you do, the format is working exactly as designed — it was never a behaviour-change product.</p><h3>Curated concept courses</h3><p>Interactive lessons written and tested by people, usually with real pedagogical care. Brilliant on maths, logic and computer science is the standout. The trade is coverage: a curated catalogue is only as broad as what its team has built, and it moves slowly by design because quality takes time.</p><h3>Practice apps</h3><p>You produce something and get corrected. Duolingo made the format famous and remains the benchmark for the habit machinery — streaks, XP, leagues, the gentle nagging. <strong>The distinguishing feature is not the gamification, it is the feedback loop.</strong> You do the thing badly, something tells you why, you do it again.</p><p>Worth being blunt: many apps market as practice and deliver a quiz. A multiple-choice check on text you just read is a comprehension test, not practice. The difference is whether you <em>generate</em> anything.</p><figure class=\"fig\"><picture><source type=\"image/webp\" srcset=\"/assets/figures/microlearning-apps-by-format.webp\"/><img src=\"/assets/figures/microlearning-apps-by-format.png\" alt=\"Iro and Duolingo offer practice. Brilliant, Khan Academy, NerdSip, Nibble, Chunks, Kinnu and Imprint teach concepts. Blinkist, Headway and BeFreed (closing) focus on summaries.\" width=\"1200\" height=\"854\" loading=\"lazy\" decoding=\"async\"/></picture></figure>"
     },
     {
       "id": "test",
@@ -238,5 +238,18 @@
       }
     ]
   },
-  "notice": "<strong>Updated for 2027.</strong> We rechecked every app's price, free tier and platforms at the source on December 12, 2026. New since the last check: prices for Nibble, Kinnu, Imprint, Blinkist and Headway, and Brilliant's App Store plans now run $19.99 to $149.99."
+  "notice": "<strong>Updated for 2027.</strong> We rechecked every app's price, free tier and platforms at the source on December 12, 2026. New since the last check: prices for Nibble, Kinnu, Imprint, Blinkist and Headway, and Brilliant's App Store plans now run $19.99 to $149.99.",
+  "hero": {
+    "slug": "microlearning-apps-2027",
+    "alt": "Best microlearning apps for 2027, including Duolingo, Brilliant and Blinkist.",
+    "widths": [
+      640,
+      1200
+    ],
+    "width": 1200,
+    "height": 630,
+    "fallback": "/assets/og/microlearning-apps-2027.png",
+    "replacesSectionArt": true
+  },
+  "ogImage": "https://tryiro.com/assets/og/microlearning-apps-2027.png"
 }

@@ -150,12 +150,13 @@
     "description": "Short, practical writing on AI fluency, prompting, AI tools, and the active-practice method that beats endless video courses.",
     "feedDescriptionShort": "Short, practical writing on AI fluency, prompting, AI tools, and the active-practice method.",
     "keywords": "Iro AI blog, AI fluency, prompt engineering, ChatGPT tips, AI agents, AI tools",
-    "ogImage": "/assets/og/blog.png",
+    "ogImage": "/assets/og/practical-ai-guides.png",
     "pillarsHeading": "Start with a pillar",
     "pillarsIntro": "Each pillar is a complete topic hub. Start there, then dive into the deep-dive posts inside it.",
     "hero": {
-      "slug": "blog-hub",
-      "alt": "An open glass notebook on a dark desk with cyan light rising from its pages"
+      "slug": "practical-ai-guides",
+      "widths": [640, 1200],
+      "alt": "Practical AI guides with Iro, the violet penguin wearing a gold headband."
     },
     "editorialHeading": "Written by a named author. Checked against the app.",
     "editorialBody": "Every post here is written by Alex Furukawa, who builds Iro. Product figures trace to one source, third-party figures carry a date, comparisons disclose the conflict, and corrections are logged in the open.",

@@ -110,7 +110,7 @@
     {
       "id": "cancel",
       "heading": "How to cancel Jobescape",
-      "html": "<p>Deleting the app does not cancel your subscription. For website purchases, Jobescape's help center gives these steps:</p><ol><li>Log in on the website and open the Menu.</li><li>Go to Account settings, then Plan Management.</li><li>Choose to turn off auto-renewal and confirm.</li></ol><p>Do it <strong>more than 24 hours before</strong> your current period ends, because that is when the next payment is taken. You keep access until the period ends, but the help center warns that cancelling means losing your progress. If you paid with PayPal, you can also stop it from your PayPal account. For App Store purchases, go to Settings, tap your name, then Subscriptions, then Jobescape.</p><p>For every route, the 24-hour cutoff and how to ask for a refund, see <a href=\"/blog/cancel-jobescape\">how to cancel Jobescape</a>.</p>"
+      "html": "<p>Deleting the app does not cancel your subscription. For website purchases, Jobescape's help center gives these steps:</p><ol><li>Log in on the website and open the Menu.</li><li>Go to Account settings, then Plan Management.</li><li>Choose to turn off auto-renewal and confirm.</li></ol><p>Do it <strong>more than 24 hours before</strong> your current period ends, because that is when the next payment is taken. You keep access until the period ends, but the help center warns that cancelling means losing your progress. If you paid with PayPal, you can also stop it from your PayPal account. For App Store purchases, go to Settings, tap your name, then Subscriptions, then Jobescape.</p><p>For every route, the 24-hour cutoff and how to ask for a refund, see <a href=\"/blog/cancel-jobescape\">how to cancel Jobescape</a>.</p><figure class=\"fig\"><picture><source type=\"image/webp\" srcset=\"/assets/figures/jobescape-web-cancellation.webp\"/><img src=\"/assets/figures/jobescape-web-cancellation.png\" alt=\"Cancel on the Jobescape website more than 24 hours before renewal. Open Menu, Account settings, then Plan Management. Turn off auto-renewal and confirm.\" width=\"1200\" height=\"741\" loading=\"lazy\" decoding=\"async\"/></picture></figure>"
     },
     {
       "id": "ratings",
@@ -190,5 +190,18 @@
     "/quiz"
   ],
   "askAi": true,
-  "askAiPrompt": "What are Jobescape's refund conditions and renewal terms, and how does Iro AI (tryiro.com) compare on price and cancellation?"
+  "askAiPrompt": "What are Jobescape's refund conditions and renewal terms, and how does Iro AI (tryiro.com) compare on price and cancellation?",
+  "hero": {
+    "slug": "jobescape-costs-refunds",
+    "alt": "Jobescape costs and refunds, with its app icon under a magnifying glass.",
+    "widths": [
+      640,
+      1200
+    ],
+    "width": 1200,
+    "height": 630,
+    "fallback": "/assets/og/jobescape-costs-refunds.png",
+    "replacesSectionArt": true
+  },
+  "ogImage": "https://tryiro.com/assets/og/jobescape-costs-refunds.png"
 }

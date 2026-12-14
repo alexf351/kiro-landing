@@ -102,6 +102,8 @@ Do it **more than 24 hours before** your current period ends, because that is wh
 
 For every route, the 24-hour cutoff and how to ask for a refund, see [how to cancel Jobescape](/blog/cancel-jobescape).
 
+![Cancel on the Jobescape website more than 24 hours before renewal. Open Menu, Account settings, then Plan Management. Turn off auto-renewal and confirm.](https://tryiro.com/assets/figures/jobescape-web-cancellation.png)
+
 ## What the reviews do and don't tell you
 
 Jobescape has thousands of public reviews across the App Store and Trustpilot, and most are positive. Trustpilot notes that the company has not recently invited reviews.

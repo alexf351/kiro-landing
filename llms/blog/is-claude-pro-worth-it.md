@@ -77,6 +77,8 @@ The practical consequence: if your complaint about ChatGPT is answer quality, up
 
 And the obvious point that nobody selling subscriptions makes: **you do not need both.** The free tiers are enough to work out which model suits your writing and thinking. Pick one, pay for it if you hit the ceiling, and stop paying for the other.
 
+![At about $20 a month, Claude Pro adds capacity, priority and Claude Code, while ChatGPT Plus adds reasoning and research tools.](https://tryiro.com/assets/figures/claude-pro-chatgpt-plus.png)
+
 ## Who should pay
 
 **Free is enough if** you use Claude in bursts, a few sessions a week, mostly for drafting, editing, explaining and thinking out loud. This covers most people.
@@ -98,6 +100,8 @@ One honest caveat about all of this: usage limits are expressed in ways that are
 That third point is the one that actually compounds, and it is why we built **Iro AI**, which is our app, so weigh this accordingly. Instead of reading about prompting you write real prompts and get them graded, across Claude, ChatGPT, Gemini and Perplexity. Free to start, Pro is $49.99 a year, which is about two and a half months of Claude Pro.
 
 The skill transfers to every model you will ever use. The subscription does not.
+
+![Stay on Free when limits rarely interrupt you. Consider Pro when waiting disrupts your work. Improve context and examples first if answers feel generic.](https://tryiro.com/assets/figures/claude-pro-upgrade-decision.png)
 
 ## FAQ
 

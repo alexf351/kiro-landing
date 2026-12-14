@@ -54,6 +54,8 @@ Using Grok is like any assistant: ask a clear question and refine. The same prom
 
 Use Grok for real-time, X-flavored questions and a casual vibe; use ChatGPT as the more polished, versatile all-rounder for general work. Many people keep ChatGPT as a default and reach for Grok when they want a live read on a trending topic. See the wider field in [the best AI apps](/blog/best-ai-apps) and [ChatGPT alternatives](/blog/chatgpt-alternatives). Whatever you use, directing it well ([AI fluency](/blog/what-is-ai-fluency)) is the real skill. Check yours with the free [AI IQ test](/quiz).
 
+![Use Grok to follow live discussion on X and ChatGPT for general work such as drafting.](https://tryiro.com/assets/figures/grok-chatgpt-when-to-use.png)
+
 ## FAQ
 
 **What is Grok in simple terms?**

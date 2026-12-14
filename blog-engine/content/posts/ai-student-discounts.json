@@ -58,7 +58,7 @@
     {
       "id": "list",
       "heading": "The verified list",
-      "html": "<div class=\"cmp-wrap\"><table class=\"cmp-table\"><thead><tr><th>Tool</th><th>Student offer</th><th>What you get</th><th>Catch</th></tr></thead><tbody><tr><td><strong>Google Gemini</strong></td><td>Up to 12 months of AI Pro free</td><td>Gemini 3.1 Pro-level access, premium NotebookLM features, 2TB Google One storage</td><td>Verified US college students; verification runs through SheerID</td></tr><tr><td><strong>GitHub Copilot</strong></td><td>Free for verified students</td><td>Unlimited completions and premium model access via the Copilot Student plan</td><td>Requires student verification; most useful if you actually code</td></tr><tr><td><strong>ChatGPT</strong></td><td>None</td><td>—</td><td>The 2025 student promotion ended and has not been replaced</td></tr><tr><td><strong>Claude</strong></td><td>None for individuals</td><td>Claude for Education exists but is sold to universities</td><td>Only helps if your institution has bought it; most have not</td></tr></tbody></table></div><p>Gemini's offer is the outlier in value. Twelve months of a frontier-tier assistant plus 2TB of storage is a real amount of money, and NotebookLM in particular is genuinely well-suited to coursework: it grounds its answers in documents you upload, which is exactly the behaviour you want when working from lecture notes and set readings.</p>"
+      "html": "<div class=\"cmp-wrap\"><table class=\"cmp-table\"><thead><tr><th>Tool</th><th>Student offer</th><th>What you get</th><th>Catch</th></tr></thead><tbody><tr><td><strong>Google Gemini</strong></td><td>Up to 12 months of AI Pro free</td><td>Gemini 3.1 Pro-level access, premium NotebookLM features, 2TB Google One storage</td><td>Verified US college students; verification runs through SheerID</td></tr><tr><td><strong>GitHub Copilot</strong></td><td>Free for verified students</td><td>Unlimited completions and premium model access via the Copilot Student plan</td><td>Requires student verification; most useful if you actually code</td></tr><tr><td><strong>ChatGPT</strong></td><td>None</td><td>—</td><td>The 2025 student promotion ended and has not been replaced</td></tr><tr><td><strong>Claude</strong></td><td>None for individuals</td><td>Claude for Education exists but is sold to universities</td><td>Only helps if your institution has bought it; most have not</td></tr></tbody></table></div><p>Gemini's offer is the outlier in value. Twelve months of a frontier-tier assistant plus 2TB of storage is a real amount of money, and NotebookLM in particular is genuinely well-suited to coursework: it grounds its answers in documents you upload, which is exactly the behaviour you want when working from lecture notes and set readings.</p><figure class=\"fig\"><picture><source type=\"image/webp\" srcset=\"/assets/figures/student-ai-offer-eligibility.webp\"/><img src=\"/assets/figures/student-ai-offer-eligibility.png\" alt=\"Google AI Pro offers up to 12 months free for verified US college students. GitHub Copilot is free for verified students. ChatGPT and Claude have no individual student discount. Check current terms.\" width=\"1200\" height=\"850\" loading=\"lazy\" decoding=\"async\"/></picture></figure>"
     },
     {
       "id": "free",
@@ -116,16 +116,15 @@
     "/quiz"
   ],
   "hero": {
-    "slug": "ai-student-discounts",
-    "alt": "A graduation cap on a stack of books beside a few gold coins",
+    "slug": "student-ai-discounts",
+    "alt": "AI student discounts explained for Gemini, GitHub Copilot, ChatGPT and Claude.",
     "widths": [
       640,
-      1000,
-      1400
+      1200
     ],
-    "width": 1400,
-    "height": 788,
-    "fallback": "/assets/hero/ai-student-discounts-1000.jpg"
+    "width": 1200,
+    "height": 630,
+    "fallback": "/assets/og/student-ai-discounts.png"
   },
-  "ogImage": "https://tryiro.com/assets/hero/ai-student-discounts-og.jpg"
+  "ogImage": "https://tryiro.com/assets/og/student-ai-discounts.png"
 }

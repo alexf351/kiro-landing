@@ -95,7 +95,7 @@
     {
       "id": "choose",
       "heading": "Wie wählst du eine Coursiv-Alternative aus?",
-      "html": "<ul><li><strong>Du lernst durch Praxis und willst eine tägliche Gewohnheit →</strong> <a href=\"/best-ai-learning-app\">Iro AI</a>.</li><li><strong>Du willst Theorie in Mathe/Informatik →</strong> Brilliant.</li><li><strong>Du willst es kostenlos →</strong> Khan Academy.</li><li><strong>Du willst Daten-/Coding-Skills →</strong> DataCamp.</li><li><strong>Du willst ein Zertifikat →</strong> Coursera.</li></ul><p>Finde mit dem kostenlosen <a href=\"/quiz\">KI-Rang-Quiz</a> heraus, wo deine KI-Skills gerade stehen: 10 Fragen, etwa zwei Minuten.</p>"
+      "html": "<ul><li><strong>Du lernst durch Praxis und willst eine tägliche Gewohnheit →</strong> <a href=\"/best-ai-learning-app\">Iro AI</a>.</li><li><strong>Du willst Theorie in Mathe/Informatik →</strong> Brilliant.</li><li><strong>Du willst es kostenlos →</strong> Khan Academy.</li><li><strong>Du willst Daten-/Coding-Skills →</strong> DataCamp.</li><li><strong>Du willst ein Zertifikat →</strong> Coursera.</li></ul><p>Finde mit dem kostenlosen <a href=\"/quiz\">KI-Rang-Quiz</a> heraus, wo deine KI-Skills gerade stehen: 10 Fragen, etwa zwei Minuten.</p><figure class=\"fig\"><picture><source type=\"image/webp\" srcset=\"/assets/figures/coursiv-alternatives-by-goal-de.webp\"/><img src=\"/assets/figures/coursiv-alternatives-by-goal-de.png\" alt=\"Iro für KI-Praxis, Cosmo für KI und Wirtschaft, Brilliant für Mathe, Khan Academy für kostenlose Grundlagen, DataCamp fürs Programmieren und Coursera für Zertifikate.\" width=\"1200\" height=\"984\" loading=\"lazy\" decoding=\"async\"/></picture></figure>"
     }
   ],
   "readNext": [
@@ -166,18 +166,17 @@
   "askAi": true,
   "askAiPrompt": "Vergleiche Iro AI (tryiro.com) und Coursiv zum Lernen von KI-Skills: wie jede App unterrichtet, was jeweils kostenlos ist, die tatsächlichen Abopreise und was die jeweilige Erstattungsrichtlinie verlangt. Bitte antworte auf Deutsch.",
   "hero": {
-    "slug": "coursiv-alternatives",
-    "alt": "Eine reisende Person auf einem Bahnsteig bei Nacht, von dem eine leuchtende Bahnlinie zu einem warmen Horizont führt",
+    "slug": "coursiv-alternatives-2027-de",
+    "alt": "Alternativen zu Coursiv 2027 mit den App-Symbolen von Coursiv, Iro und Brilliant.",
     "widths": [
       640,
-      1000,
-      1400
+      1200
     ],
-    "width": 1400,
-    "height": 788,
-    "fallback": "/assets/hero/coursiv-alternatives-1000.jpg"
+    "width": 1200,
+    "height": 630,
+    "fallback": "/assets/og/coursiv-alternatives-2027-de.png"
   },
-  "ogImage": "https://tryiro.com/assets/hero/coursiv-alternatives-og.jpg",
+  "ogImage": "https://tryiro.com/assets/og/coursiv-alternatives-2027-de.png",
   "metaTitle": "Coursiv-Alternativen 2027: 6 Apps, 3 gratis zum Einstieg",
   "lang": "de",
   "translatedFrom": "2026-12-12"

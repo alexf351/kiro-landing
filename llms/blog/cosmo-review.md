@@ -71,6 +71,8 @@ VentureBeat's launch report put Cosmo+ at **$24.99 a month or $149.99 a year**, 
 
 Cosmo+ is sold in the app through Apple or Google. That matters: the store shows the renewal terms at checkout, and you manage or cancel the subscription in your phone's settings.
 
+![Cosmo offers free courses with energy limits on practice. Cosmo+ removes the wait for energy to refill. Check the app store renewal terms.](https://tryiro.com/assets/figures/cosmo-free-vs-plus.png)
+
 ## What the terms say
 
 The App Store listing links to CodeSignal's general Terms of Use, effective August 20, 2025. They do not mention Cosmo by name, but they cover paid services and in-app purchases. The points worth knowing:

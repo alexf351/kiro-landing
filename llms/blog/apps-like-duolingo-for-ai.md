@@ -56,6 +56,8 @@ Not everything with a streak counter will actually teach you. Four things separa
 - **Coverage of the tools you use.** ChatGPT, Claude, Gemini, prompting, agents: the skills should map to what you touch at work.
 - **Honest pricing.** Watch for intro offers that auto-renew. Know what the free tier includes and what the paid plan renews at.
 
+![Iro and Synapse for AI practice, Mimo, Sololearn and Enki for coding and data, Coursiv for a course challenge, Brilliant for maths and Duolingo for languages.](https://tryiro.com/assets/figures/gamified-ai-apps-by-subject.png)
+
 ## The best gamified ways to learn AI right now
 
 | Option | Best for | Price (US) | Watch-out |

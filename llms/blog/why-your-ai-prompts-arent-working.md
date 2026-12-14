@@ -62,6 +62,8 @@ Most failed prompts break one of those five rules. A reliable opener that covers
 
 The fastest way to internalise it is reps. Iro AI's [Prompt Lab](/prompt-engineering-app) grades your real prompts and shows you exactly which of these mistakes you are making; the [ChatGPT path](/learn-chatgpt) applies the same moves inside the tool.
 
+![Make the goal specific, give a role and context, request a format, ask for a critique and rewrite, and supply examples of your preferred style.](https://tryiro.com/assets/figures/five-prompt-fixes.png)
+
 ## FAQ
 
 **Why does ChatGPT give me generic answers?**

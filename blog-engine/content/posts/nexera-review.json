@@ -102,7 +102,7 @@
     {
       "id": "refunds",
       "heading": "Can you get a refund from Nexera?",
-      "html": "<p>This is where Nexera is better than many apps like it. For <strong>purchases on its website</strong>, Nexera's terms offer a <strong>28-day money-back guarantee</strong>: you can ask for a full refund of payments made within 28 calendar days of your purchase time. The clock starts when your trial payment (or, with no trial, your first subscription payment) is charged, not when you sign up or first open the app. You ask by emailing support@nexera-app.com from the address on your account.</p><p>The terms set no usage condition on that guarantee, unlike Coursiv's, which pays out only if you used the app enough (see <a href=\"/blog/cancel-coursiv\">how to cancel Coursiv</a>). Nexera says refunds are issued within two business days and can take up to ten to reach your card. After 28 days, the terms say web purchases are final except where local law gives you more.</p><p><strong>App Store and Google Play purchases are different.</strong> Nexera's terms say it cannot refund in-app purchases at all, because Apple and Google process them. You ask Apple at reportaproblem.apple.com or Google through your Play order history, and they decide under their own rules.</p>"
+      "html": "<p>This is where Nexera is better than many apps like it. For <strong>purchases on its website</strong>, Nexera's terms offer a <strong>28-day money-back guarantee</strong>: you can ask for a full refund of payments made within 28 calendar days of your purchase time. The clock starts when your trial payment (or, with no trial, your first subscription payment) is charged, not when you sign up or first open the app. You ask by emailing support@nexera-app.com from the address on your account.</p><p>The terms set no usage condition on that guarantee, unlike Coursiv's, which pays out only if you used the app enough (see <a href=\"/blog/cancel-coursiv\">how to cancel Coursiv</a>). Nexera says refunds are issued within two business days and can take up to ten to reach your card. After 28 days, the terms say web purchases are final except where local law gives you more.</p><p><strong>App Store and Google Play purchases are different.</strong> Nexera's terms say it cannot refund in-app purchases at all, because Apple and Google process them. You ask Apple at reportaproblem.apple.com or Google through your Play order history, and they decide under their own rules.</p><figure class=\"fig\"><picture><source type=\"image/webp\" srcset=\"/assets/figures/nexera-refunds-by-seller.webp\"/><img src=\"/assets/figures/nexera-refunds-by-seller.png\" alt=\"For Nexera web purchases, email support@nexera-app.com within 28 days of the trial or first subscription charge. Request in-app refunds from Apple or Google Play.\" width=\"1200\" height=\"959\" loading=\"lazy\" decoding=\"async\"/></picture></figure>"
     },
     {
       "id": "ratings",
@@ -202,5 +202,18 @@
     "/quiz"
   ],
   "askAi": true,
-  "askAiPrompt": "Is the Nexera AI learning app legit, what does it cost, what are its refund terms, and how does Iro AI (tryiro.com) compare on price and billing?"
+  "askAiPrompt": "Is the Nexera AI learning app legit, what does it cost, what are its refund terms, and how does Iro AI (tryiro.com) compare on price and billing?",
+  "hero": {
+    "slug": "nexera-legit-review",
+    "alt": "Is Nexera legit? The Nexera app icon under a magnifying glass.",
+    "widths": [
+      640,
+      1200
+    ],
+    "width": 1200,
+    "height": 630,
+    "fallback": "/assets/og/nexera-legit-review.png",
+    "replacesSectionArt": true
+  },
+  "ogImage": "https://tryiro.com/assets/og/nexera-legit-review.png"
 }
