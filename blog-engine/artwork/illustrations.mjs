@@ -73,4 +73,17 @@ export const illustrations = {
     <path d="M-155-22 0-154 155-22V176h-310Z" fill="white"/>
     <path d="M-212-21 0-201 212-21l-31 39L0-130-181 18Z" fill="#fe846c"/>
     <path d="M-107 175V41h93v134Z"/><rect x="34" y="33" width="77" height="77" rx="9" fill="#9bccff"/>`),
+  pyramid: illustration(0, `
+    <path d="M-207 175h414l-40-72h-334Z" fill="#7448ef"/>
+    <path d="M-167 103h334l-40-72h-254Z" fill="#a48afb"/>
+    <path d="M-127 31h254l-40-72H-87Z" fill="#ff9377"/>
+    <path d="M-87-41H87l-40-72h-94Z" fill="#ffd65b"/>
+    <path d="M-47-113H47L0-198Z" fill="white"/>`),
+  network: illustration(-11, `
+    <path d="M-125-136 137-87 0 0l124 140-243-17L0 0-125-136Z" fill="none"/>
+    <circle cx="-125" cy="-136" r="60" fill="white"/>
+    <circle cx="137" cy="-87" r="52" fill="#a285ff"/>
+    <circle cx="124" cy="140" r="56" fill="white"/>
+    <circle cx="-119" cy="123" r="48" fill="#a285ff"/>
+    <circle r="75"/><circle r="26" fill="white"/>`),
 };

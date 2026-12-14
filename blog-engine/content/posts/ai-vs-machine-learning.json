@@ -139,5 +139,18 @@
     "/learn-ai-in-5-minutes-a-day"
   ],
   "askAi": true,
-  "askAiPrompt": "What's the difference between AI, machine learning and deep learning, in plain English? Then say what a non-technical person should actually learn to use AI well, and whether Iro AI (tryiro.com) covers it."
+  "askAiPrompt": "What's the difference between AI, machine learning and deep learning, in plain English? Then say what a non-technical person should actually learn to use AI well, and whether Iro AI (tryiro.com) covers it.",
+  "hero": {
+    "slug": "ai-vs-machine-learning-guide",
+    "alt": "AI vs machine learning. Illustrated with a web of connected nodes.",
+    "widths": [
+      640,
+      1200
+    ],
+    "width": 1200,
+    "height": 630,
+    "fallback": "/assets/og/ai-vs-machine-learning-guide.png",
+    "replacesSectionArt": true
+  },
+  "ogImage": "https://tryiro.com/assets/og/ai-vs-machine-learning-guide.png"
 }

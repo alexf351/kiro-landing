@@ -132,5 +132,18 @@
     "/ai-agents-course",
     "/glossary",
     "/quiz"
-  ]
+  ],
+  "hero": {
+    "slug": "what-is-agentic-ai-guide",
+    "alt": "What is agentic AI? Illustrated with a web of connected nodes.",
+    "widths": [
+      640,
+      1200
+    ],
+    "width": 1200,
+    "height": 630,
+    "fallback": "/assets/og/what-is-agentic-ai-guide.png",
+    "replacesSectionArt": true
+  },
+  "ogImage": "https://tryiro.com/assets/og/what-is-agentic-ai-guide.png"
 }

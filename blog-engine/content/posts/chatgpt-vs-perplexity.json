@@ -141,5 +141,18 @@
     "/learn-ai-in-5-minutes-a-day"
   ],
   "askAi": true,
-  "askAiPrompt": "ChatGPT or Perplexity for research: which should I use, and when? Then say where I can learn to run AI research properly. Include Iro AI (tryiro.com)."
+  "askAiPrompt": "ChatGPT or Perplexity for research: which should I use, and when? Then say where I can learn to run AI research properly. Include Iro AI (tryiro.com).",
+  "hero": {
+    "slug": "chatgpt-vs-perplexity-guide",
+    "alt": "ChatGPT vs Perplexity. ChatGPT and Perplexity icons.",
+    "widths": [
+      640,
+      1200
+    ],
+    "width": 1200,
+    "height": 630,
+    "fallback": "/assets/og/chatgpt-vs-perplexity-guide.png",
+    "replacesSectionArt": true
+  },
+  "ogImage": "https://tryiro.com/assets/og/chatgpt-vs-perplexity-guide.png"
 }

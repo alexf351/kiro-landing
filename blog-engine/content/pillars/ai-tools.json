@@ -126,5 +126,17 @@
       "href": "/quiz",
       "label": "Free AI IQ test"
     }
-  ]
+  ],
+  "hero": {
+    "slug": "ai-tools-guide",
+    "alt": "AI models explained. DeepSeek, Claude, Google Gemini, Grok and ChatGPT icons.",
+    "widths": [
+      640,
+      1200
+    ],
+    "width": 1200,
+    "height": 630,
+    "fallback": "/assets/og/ai-tools-guide.png"
+  },
+  "ogImage": "https://tryiro.com/assets/og/ai-tools-guide.png"
 }

@@ -46,6 +46,8 @@ In three steps:
 
 So instead of answering from memory alone, the AI answers from memory _plus_ fresh, relevant facts.
 
+![How RAG answers a question. Retrieve relevant passages from a trusted source. Add those passages to the prompt as context. Generate an answer using that context.](https://tryiro.com/assets/figures/rag-retrieval-steps.png)
+
 ## Why RAG matters
 
 RAG fixes two big weaknesses of language models:

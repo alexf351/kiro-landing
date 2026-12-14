@@ -130,5 +130,18 @@
     "/learn-ai-in-5-minutes-a-day",
     "/become-ai-fluent",
     "/blog/why-is-claude-lazy"
-  ]
+  ],
+  "hero": {
+    "slug": "how-to-use-claude-guide",
+    "alt": "How to use Claude. The Claude icon with a pointer.",
+    "widths": [
+      640,
+      1200
+    ],
+    "width": 1200,
+    "height": 630,
+    "fallback": "/assets/og/how-to-use-claude-guide.png",
+    "replacesSectionArt": true
+  },
+  "ogImage": "https://tryiro.com/assets/og/how-to-use-claude-guide.png"
 }

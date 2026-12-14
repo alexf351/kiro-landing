@@ -51,6 +51,8 @@ pillar: "ai-comparisons"
 
 Always follow your school's AI policy. Plans change. Check each tool.
 
+![Which part of studying? ChatGPT — Explain a concept or try a quiz. Claude — Get feedback on an essay. Gemini — Work inside Docs or Drive. Gemini Notebook — Study your own materials. Perplexity — Check the sources behind an answer.](https://tryiro.com/assets/figures/student-ai-study-tools.png)
+
 ## How students should actually use AI
 
 The highest-value, honest uses:

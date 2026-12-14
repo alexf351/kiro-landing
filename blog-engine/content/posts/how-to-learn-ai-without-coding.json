@@ -156,5 +156,18 @@
     "/blog/average-ai-literacy-score",
     "/become-ai-fluent",
     "/blog/best-ai-coding-tools"
-  ]
+  ],
+  "hero": {
+    "slug": "how-to-learn-ai-without-coding-guide",
+    "alt": "Learn AI without code. Illustrated with two speech bubbles.",
+    "widths": [
+      640,
+      1200
+    ],
+    "width": 1200,
+    "height": 630,
+    "fallback": "/assets/og/how-to-learn-ai-without-coding-guide.png",
+    "replacesSectionArt": true
+  },
+  "ogImage": "https://tryiro.com/assets/og/how-to-learn-ai-without-coding-guide.png"
 }
