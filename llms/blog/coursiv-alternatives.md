@@ -94,6 +94,8 @@ On volume it is not the lightweight option: **34 paths, 522 lessons and 3,000+ e
 
 See where your AI skills stand right now with the free [AI IQ test](/quiz), 10 questions, about two minutes.
 
+![Choose Iro for AI practice, Cosmo for AI and business, Brilliant for maths, Khan Academy for free foundations, DataCamp for coding and Coursera for certificates.](https://tryiro.com/assets/figures/coursiv-alternatives-by-goal.png)
+
 ## FAQ
 
 **What is the best Coursiv alternative?**

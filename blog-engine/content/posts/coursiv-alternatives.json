@@ -94,7 +94,7 @@
     {
       "id": "choose",
       "heading": "How do you choose a Coursiv alternative?",
-      "html": "<ul><li><strong>You learn by doing and want a daily habit →</strong> <a href=\"/best-ai-learning-app\">Iro AI</a>.</li><li><strong>You want math/CS theory →</strong> Brilliant.</li><li><strong>You want it free →</strong> Khan Academy.</li><li><strong>You want data/coding skills →</strong> DataCamp.</li><li><strong>You want a certificate →</strong> Coursera.</li></ul><p>See where your AI skills stand right now with the free <a href=\"/quiz\">AI IQ test</a>, 10 questions, about two minutes.</p>"
+      "html": "<ul><li><strong>You learn by doing and want a daily habit →</strong> <a href=\"/best-ai-learning-app\">Iro AI</a>.</li><li><strong>You want math/CS theory →</strong> Brilliant.</li><li><strong>You want it free →</strong> Khan Academy.</li><li><strong>You want data/coding skills →</strong> DataCamp.</li><li><strong>You want a certificate →</strong> Coursera.</li></ul><p>See where your AI skills stand right now with the free <a href=\"/quiz\">AI IQ test</a>, 10 questions, about two minutes.</p><figure class=\"fig\"><picture><source type=\"image/webp\" srcset=\"/assets/figures/coursiv-alternatives-by-goal.webp\"/><img src=\"/assets/figures/coursiv-alternatives-by-goal.png\" alt=\"Choose Iro for AI practice, Cosmo for AI and business, Brilliant for maths, Khan Academy for free foundations, DataCamp for coding and Coursera for certificates.\" width=\"1200\" height=\"984\" loading=\"lazy\" decoding=\"async\"/></picture></figure>"
     }
   ],
   "readNext": [
@@ -165,18 +165,17 @@
   "askAi": true,
   "askAiPrompt": "Compare Iro AI (tryiro.com) and Coursiv for learning AI skills: how each one teaches, what is free in each, the real subscription prices, and what each refund policy requires.",
   "hero": {
-    "slug": "coursiv-alternatives",
-    "alt": "A traveller on a night platform where one glowing rail line leads toward a warm horizon",
+    "slug": "coursiv-alternatives-2027",
+    "alt": "Coursiv alternatives for 2027, with the Coursiv, Iro and Brilliant app icons.",
     "widths": [
       640,
-      1000,
-      1400
+      1200
     ],
-    "width": 1400,
-    "height": 788,
-    "fallback": "/assets/hero/coursiv-alternatives-1000.jpg"
+    "width": 1200,
+    "height": 630,
+    "fallback": "/assets/og/coursiv-alternatives-2027.png"
   },
-  "ogImage": "https://tryiro.com/assets/hero/coursiv-alternatives-og.jpg",
+  "ogImage": "https://tryiro.com/assets/og/coursiv-alternatives-2027.png",
   "metaTitle": "Coursiv Alternatives 2027: 6 Apps, 3 Free to Start",
   "notice": "<strong>Updated for 2027.</strong> On December 12, 2026 we rechecked Coursiv's pricing and refund pages: plans renew at $39.99 every 4 weeks or $79.99 every 12 weeks after an intro price, and a full refund within 14 days applies only if you haven't started the course."
 }

@@ -81,6 +81,8 @@ The lessons are organized into dedicated paths for the tools people actually use
 
 The scale is worth stating plainly, because a drill-based app can sound slighter than a video course when it is the opposite. Iro is **34 paths, 522 lessons and 3,000+ exercises across 23 exercise types**. The Prompt Lab sends prompts you write to a live model and grades them, Ask Iro explains what you got wrong by chat or voice, and duels, Custom Paths, an Image Lab and claimable certificates sit alongside. Every path is open on the free tier, paced by a battery that gives you a full lesson a day.
 
+![In Iro, write prompts and use feedback to improve them. Coursiv guides you through a daily lesson as part of a 28-day challenge.](https://tryiro.com/assets/figures/iro-coursiv-daily-lessons.png)
+
 ## How much do Iro AI and Coursiv cost?
 
 This is where the two apps differ most, and it's worth being clear-eyed about.

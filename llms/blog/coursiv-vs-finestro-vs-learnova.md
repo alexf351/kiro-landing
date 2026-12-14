@@ -68,6 +68,8 @@ Learnova is the hardest of the three to pin down, which is itself the finding. I
 
 We are not going to invent numbers to fill the row. If you are considering Learnova, open the App Store listing, tap through to the subscription details before you subscribe, and screenshot the renewal price and date. If a price is hard to find before you pay, treat that as information.
 
+![Coursiv web refunds require a request within 14 days and no use beyond onboarding. Finestro reviews requests individually. Learnova terms could not be verified. Apple handles Iro App Store refunds.](https://tryiro.com/assets/figures/coursiv-finestro-learnova-refund-terms.png)
+
 ## Side by side
 
 | App | Pricing shape | What the refund policy requires | How you learn |

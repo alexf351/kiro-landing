@@ -19,6 +19,19 @@ The asset list below the previews links both sizes of each replacement WebP and 
 | ![Previous nibble-alternatives](../../assets/og/nibble-alternatives.png) | ![Nibble alternatives for 2027, including Khan Academy and Brilliant.](../../assets/og/nibble-alternatives-2027.png) |
 | ![Previous blinkist-alternatives](../../assets/og/blinkist-alternatives.png) | ![Blinkist alternatives for 2027, including YouTube and Headway.](../../assets/og/blinkist-alternatives-2027.png) |
 
+## Coursiv covers
+
+| Before | After |
+|---|---|
+| ![Previous coursiv-alternatives](../../assets/hero/coursiv-alternatives-og.jpg) | ![Coursiv alternatives for 2027, with the Coursiv, Iro and Brilliant app icons.](../../assets/og/coursiv-alternatives-2027.png) |
+| ![Previous cancel-coursiv](../../assets/og/cancel-coursiv.png) | ![How to cancel Coursiv and understand the 14-day refund rule.](../../assets/og/coursiv-cancellation-refund-rule.png) |
+| ![Previous iro-ai-vs-coursiv](../../assets/og/iro-ai-vs-coursiv.png) | ![Iro vs Coursiv, comparing prompt practice with guided daily lessons.](../../assets/og/iro-coursiv-practice-comparison.png) |
+| ![Previous coursiv-vs-learnova](../../assets/hero/coursiv-vs-learnova-og.jpg) | ![Coursiv vs Learnova, comparing a daily challenge with a course library.](../../assets/og/coursiv-learnova-course-comparison.png) |
+| ![Previous coursiv-vs-finestro-vs-learnova](../../assets/og/coursiv-vs-finestro-vs-learnova.png) | ![Coursiv vs Finestro vs Learnova, comparing costs and refund policies.](../../assets/og/coursiv-finestro-learnova-compared.png) |
+| ![Previous de/blog/coursiv-alternatives](../../assets/hero/coursiv-alternatives-og.jpg) | ![Alternativen zu Coursiv 2027 mit den App-Symbolen von Coursiv, Iro und Brilliant.](../../assets/og/coursiv-alternatives-2027-de.png) |
+| ![Previous es/blog/coursiv-alternatives](../../assets/hero/coursiv-alternatives-og.jpg) | ![Alternativas a Coursiv en 2027 con los iconos de Coursiv, Iro y Brilliant.](../../assets/og/coursiv-alternatives-2027-es.png) |
+| ![Previous it/blog/coursiv-alternatives](../../assets/hero/coursiv-alternatives-og.jpg) | ![Alternative a Coursiv nel 2027 con le icone di Coursiv, Iro e Brilliant.](../../assets/og/coursiv-alternatives-2027-it.png) |
+
 ## Asset list
 
 ### [/blog/skilario-review](https://tryiro.com/blog/skilario-review)
@@ -143,3 +156,85 @@ The asset list below the previews links both sizes of each replacement WebP and 
 - blinkist-swaps-by-goal — No previous figure → [WEBP](../../assets/figures/blinkist-swaps-by-goal.webp) / [PNG](../../assets/figures/blinkist-swaps-by-goal.png)
 
 <img src="../../assets/figures/blinkist-swaps-by-goal.png" width="460" alt="Blinkist swaps by goal"/>
+
+## Coursiv assets
+
+### [/blog/coursiv-alternatives](https://tryiro.com/blog/coursiv-alternatives)
+
+- Previous cover and social artwork — [coursiv-alternatives-og.jpg](https://github.com/alexf351/kiro-landing/blob/7d1200dfe1fb2c4d6b50d2928e1614ce69c9f153/assets/hero/coursiv-alternatives-og.jpg) and [coursiv-alternatives-640.webp](https://github.com/alexf351/kiro-landing/blob/7d1200dfe1fb2c4d6b50d2928e1614ce69c9f153/assets/hero/coursiv-alternatives-640.webp), [coursiv-alternatives-1000.webp](https://github.com/alexf351/kiro-landing/blob/7d1200dfe1fb2c4d6b50d2928e1614ce69c9f153/assets/hero/coursiv-alternatives-1000.webp), [coursiv-alternatives-1400.webp](https://github.com/alexf351/kiro-landing/blob/7d1200dfe1fb2c4d6b50d2928e1614ce69c9f153/assets/hero/coursiv-alternatives-1400.webp), [coursiv-alternatives-1000.jpg](https://github.com/alexf351/kiro-landing/blob/7d1200dfe1fb2c4d6b50d2928e1614ce69c9f153/assets/hero/coursiv-alternatives-1000.jpg)
+- New cover — [coursiv-alternatives-2027.png](../../assets/og/coursiv-alternatives-2027.png), [640w WebP](../../assets/hero/coursiv-alternatives-2027-640.webp), [1200w WebP](../../assets/hero/coursiv-alternatives-2027-1200.webp)
+- Blog thumbnail — [coursiv-alternatives-640.webp](https://github.com/alexf351/kiro-landing/blob/7d1200dfe1fb2c4d6b50d2928e1614ce69c9f153/assets/hero/coursiv-alternatives-640.webp), [coursiv-alternatives-1000.jpg](https://github.com/alexf351/kiro-landing/blob/7d1200dfe1fb2c4d6b50d2928e1614ce69c9f153/assets/hero/coursiv-alternatives-1000.jpg) → new 640w cover and PNG fallback
+- coursiv-alternatives-by-goal — No previous figure → [WEBP](../../assets/figures/coursiv-alternatives-by-goal.webp) / [PNG](../../assets/figures/coursiv-alternatives-by-goal.png)
+
+<img src="../../assets/figures/coursiv-alternatives-by-goal.png" width="460" alt="Coursiv alternatives by goal"/>
+
+
+### [/blog/cancel-coursiv](https://tryiro.com/blog/cancel-coursiv)
+
+- Previous cover and social artwork — [cancel-coursiv.png](https://github.com/alexf351/kiro-landing/blob/7d1200dfe1fb2c4d6b50d2928e1614ce69c9f153/assets/og/cancel-coursiv.png)
+- New cover — [coursiv-cancellation-refund-rule.png](../../assets/og/coursiv-cancellation-refund-rule.png), [640w WebP](../../assets/hero/coursiv-cancellation-refund-rule-640.webp), [1200w WebP](../../assets/hero/coursiv-cancellation-refund-rule-1200.webp)
+- Blog thumbnail — [section-ai-fluency-2-640.webp](https://github.com/alexf351/kiro-landing/blob/7d1200dfe1fb2c4d6b50d2928e1614ce69c9f153/assets/hero/section-ai-fluency-2-640.webp), [section-ai-fluency-3-1000.jpg](https://github.com/alexf351/kiro-landing/blob/7d1200dfe1fb2c4d6b50d2928e1614ce69c9f153/assets/hero/section-ai-fluency-3-1000.jpg) → new 640w cover and PNG fallback
+- coursiv-cancel-by-platform — No previous figure → [WEBP](../../assets/figures/coursiv-cancel-by-platform.webp) / [PNG](../../assets/figures/coursiv-cancel-by-platform.png)
+
+<img src="../../assets/figures/coursiv-cancel-by-platform.png" width="460" alt="Coursiv cancel by platform"/>
+
+- coursiv-web-refund-checklist — No previous figure → [WEBP](../../assets/figures/coursiv-web-refund-checklist.webp) / [PNG](../../assets/figures/coursiv-web-refund-checklist.png)
+
+<img src="../../assets/figures/coursiv-web-refund-checklist.png" width="460" alt="Coursiv web refund checklist"/>
+
+
+### [/blog/iro-ai-vs-coursiv](https://tryiro.com/blog/iro-ai-vs-coursiv)
+
+- Previous cover and social artwork — [iro-ai-vs-coursiv.png](https://github.com/alexf351/kiro-landing/blob/7d1200dfe1fb2c4d6b50d2928e1614ce69c9f153/assets/og/iro-ai-vs-coursiv.png)
+- New cover — [iro-coursiv-practice-comparison.png](../../assets/og/iro-coursiv-practice-comparison.png), [640w WebP](../../assets/hero/iro-coursiv-practice-comparison-640.webp), [1200w WebP](../../assets/hero/iro-coursiv-practice-comparison-1200.webp)
+- Blog thumbnail — [section-ai-fluency-3-640.webp](https://github.com/alexf351/kiro-landing/blob/7d1200dfe1fb2c4d6b50d2928e1614ce69c9f153/assets/hero/section-ai-fluency-3-640.webp), [section-ai-fluency-1000.jpg](https://github.com/alexf351/kiro-landing/blob/7d1200dfe1fb2c4d6b50d2928e1614ce69c9f153/assets/hero/section-ai-fluency-1000.jpg) → new 640w cover and PNG fallback
+- iro-coursiv-daily-lessons — No previous figure → [WEBP](../../assets/figures/iro-coursiv-daily-lessons.webp) / [PNG](../../assets/figures/iro-coursiv-daily-lessons.png)
+
+<img src="../../assets/figures/iro-coursiv-daily-lessons.png" width="460" alt="Iro coursiv daily lessons"/>
+
+
+### [/blog/coursiv-vs-learnova](https://tryiro.com/blog/coursiv-vs-learnova)
+
+- Previous cover and social artwork — [coursiv-vs-learnova-og.jpg](https://github.com/alexf351/kiro-landing/blob/7d1200dfe1fb2c4d6b50d2928e1614ce69c9f153/assets/hero/coursiv-vs-learnova-og.jpg) and [coursiv-vs-learnova-640.webp](https://github.com/alexf351/kiro-landing/blob/7d1200dfe1fb2c4d6b50d2928e1614ce69c9f153/assets/hero/coursiv-vs-learnova-640.webp), [coursiv-vs-learnova-1000.webp](https://github.com/alexf351/kiro-landing/blob/7d1200dfe1fb2c4d6b50d2928e1614ce69c9f153/assets/hero/coursiv-vs-learnova-1000.webp), [coursiv-vs-learnova-1400.webp](https://github.com/alexf351/kiro-landing/blob/7d1200dfe1fb2c4d6b50d2928e1614ce69c9f153/assets/hero/coursiv-vs-learnova-1400.webp), [coursiv-vs-learnova-1000.jpg](https://github.com/alexf351/kiro-landing/blob/7d1200dfe1fb2c4d6b50d2928e1614ce69c9f153/assets/hero/coursiv-vs-learnova-1000.jpg)
+- New cover — [coursiv-learnova-course-comparison.png](../../assets/og/coursiv-learnova-course-comparison.png), [640w WebP](../../assets/hero/coursiv-learnova-course-comparison-640.webp), [1200w WebP](../../assets/hero/coursiv-learnova-course-comparison-1200.webp)
+- Blog thumbnail — [coursiv-vs-learnova-640.webp](https://github.com/alexf351/kiro-landing/blob/7d1200dfe1fb2c4d6b50d2928e1614ce69c9f153/assets/hero/coursiv-vs-learnova-640.webp), [coursiv-vs-learnova-1000.jpg](https://github.com/alexf351/kiro-landing/blob/7d1200dfe1fb2c4d6b50d2928e1614ce69c9f153/assets/hero/coursiv-vs-learnova-1000.jpg) → new 640w cover and PNG fallback
+- coursiv-learnova-learning-formats — No previous figure → [WEBP](../../assets/figures/coursiv-learnova-learning-formats.webp) / [PNG](../../assets/figures/coursiv-learnova-learning-formats.png)
+
+<img src="../../assets/figures/coursiv-learnova-learning-formats.png" width="460" alt="Coursiv learnova learning formats"/>
+
+
+### [/blog/coursiv-vs-finestro-vs-learnova](https://tryiro.com/blog/coursiv-vs-finestro-vs-learnova)
+
+- Previous cover and social artwork — [coursiv-vs-finestro-vs-learnova.png](https://github.com/alexf351/kiro-landing/blob/7d1200dfe1fb2c4d6b50d2928e1614ce69c9f153/assets/og/coursiv-vs-finestro-vs-learnova.png)
+- New cover — [coursiv-finestro-learnova-compared.png](../../assets/og/coursiv-finestro-learnova-compared.png), [640w WebP](../../assets/hero/coursiv-finestro-learnova-compared-640.webp), [1200w WebP](../../assets/hero/coursiv-finestro-learnova-compared-1200.webp)
+- Blog thumbnail — [section-ai-fluency-3-640.webp](https://github.com/alexf351/kiro-landing/blob/7d1200dfe1fb2c4d6b50d2928e1614ce69c9f153/assets/hero/section-ai-fluency-3-640.webp), [section-ai-fluency-1000.jpg](https://github.com/alexf351/kiro-landing/blob/7d1200dfe1fb2c4d6b50d2928e1614ce69c9f153/assets/hero/section-ai-fluency-1000.jpg) → new 640w cover and PNG fallback
+- coursiv-finestro-learnova-refund-terms — No previous figure → [WEBP](../../assets/figures/coursiv-finestro-learnova-refund-terms.webp) / [PNG](../../assets/figures/coursiv-finestro-learnova-refund-terms.png)
+
+<img src="../../assets/figures/coursiv-finestro-learnova-refund-terms.png" width="460" alt="Coursiv finestro learnova refund terms"/>
+
+
+### [/de/blog/coursiv-alternatives](https://tryiro.com/de/blog/coursiv-alternatives)
+
+- Previous cover and social artwork — [coursiv-alternatives-og.jpg](https://github.com/alexf351/kiro-landing/blob/7d1200dfe1fb2c4d6b50d2928e1614ce69c9f153/assets/hero/coursiv-alternatives-og.jpg) and [coursiv-alternatives-640.webp](https://github.com/alexf351/kiro-landing/blob/7d1200dfe1fb2c4d6b50d2928e1614ce69c9f153/assets/hero/coursiv-alternatives-640.webp), [coursiv-alternatives-1000.webp](https://github.com/alexf351/kiro-landing/blob/7d1200dfe1fb2c4d6b50d2928e1614ce69c9f153/assets/hero/coursiv-alternatives-1000.webp), [coursiv-alternatives-1400.webp](https://github.com/alexf351/kiro-landing/blob/7d1200dfe1fb2c4d6b50d2928e1614ce69c9f153/assets/hero/coursiv-alternatives-1400.webp), [coursiv-alternatives-1000.jpg](https://github.com/alexf351/kiro-landing/blob/7d1200dfe1fb2c4d6b50d2928e1614ce69c9f153/assets/hero/coursiv-alternatives-1000.jpg)
+- New cover — [coursiv-alternatives-2027-de.png](../../assets/og/coursiv-alternatives-2027-de.png), [640w WebP](../../assets/hero/coursiv-alternatives-2027-de-640.webp), [1200w WebP](../../assets/hero/coursiv-alternatives-2027-de-1200.webp)
+- coursiv-alternatives-by-goal-de — No previous figure → [WEBP](../../assets/figures/coursiv-alternatives-by-goal-de.webp) / [PNG](../../assets/figures/coursiv-alternatives-by-goal-de.png)
+
+<img src="../../assets/figures/coursiv-alternatives-by-goal-de.png" width="460" alt="Coursiv alternatives by goal de"/>
+
+
+### [/es/blog/coursiv-alternatives](https://tryiro.com/es/blog/coursiv-alternatives)
+
+- Previous cover and social artwork — [coursiv-alternatives-og.jpg](https://github.com/alexf351/kiro-landing/blob/7d1200dfe1fb2c4d6b50d2928e1614ce69c9f153/assets/hero/coursiv-alternatives-og.jpg) and [coursiv-alternatives-640.webp](https://github.com/alexf351/kiro-landing/blob/7d1200dfe1fb2c4d6b50d2928e1614ce69c9f153/assets/hero/coursiv-alternatives-640.webp), [coursiv-alternatives-1000.webp](https://github.com/alexf351/kiro-landing/blob/7d1200dfe1fb2c4d6b50d2928e1614ce69c9f153/assets/hero/coursiv-alternatives-1000.webp), [coursiv-alternatives-1400.webp](https://github.com/alexf351/kiro-landing/blob/7d1200dfe1fb2c4d6b50d2928e1614ce69c9f153/assets/hero/coursiv-alternatives-1400.webp), [coursiv-alternatives-1000.jpg](https://github.com/alexf351/kiro-landing/blob/7d1200dfe1fb2c4d6b50d2928e1614ce69c9f153/assets/hero/coursiv-alternatives-1000.jpg)
+- New cover — [coursiv-alternatives-2027-es.png](../../assets/og/coursiv-alternatives-2027-es.png), [640w WebP](../../assets/hero/coursiv-alternatives-2027-es-640.webp), [1200w WebP](../../assets/hero/coursiv-alternatives-2027-es-1200.webp)
+- coursiv-alternatives-by-goal-es — No previous figure → [WEBP](../../assets/figures/coursiv-alternatives-by-goal-es.webp) / [PNG](../../assets/figures/coursiv-alternatives-by-goal-es.png)
+
+<img src="../../assets/figures/coursiv-alternatives-by-goal-es.png" width="460" alt="Coursiv alternatives by goal es"/>
+
+
+### [/it/blog/coursiv-alternatives](https://tryiro.com/it/blog/coursiv-alternatives)
+
+- Previous cover and social artwork — [coursiv-alternatives-og.jpg](https://github.com/alexf351/kiro-landing/blob/7d1200dfe1fb2c4d6b50d2928e1614ce69c9f153/assets/hero/coursiv-alternatives-og.jpg) and [coursiv-alternatives-640.webp](https://github.com/alexf351/kiro-landing/blob/7d1200dfe1fb2c4d6b50d2928e1614ce69c9f153/assets/hero/coursiv-alternatives-640.webp), [coursiv-alternatives-1000.webp](https://github.com/alexf351/kiro-landing/blob/7d1200dfe1fb2c4d6b50d2928e1614ce69c9f153/assets/hero/coursiv-alternatives-1000.webp), [coursiv-alternatives-1400.webp](https://github.com/alexf351/kiro-landing/blob/7d1200dfe1fb2c4d6b50d2928e1614ce69c9f153/assets/hero/coursiv-alternatives-1400.webp), [coursiv-alternatives-1000.jpg](https://github.com/alexf351/kiro-landing/blob/7d1200dfe1fb2c4d6b50d2928e1614ce69c9f153/assets/hero/coursiv-alternatives-1000.jpg)
+- New cover — [coursiv-alternatives-2027-it.png](../../assets/og/coursiv-alternatives-2027-it.png), [640w WebP](../../assets/hero/coursiv-alternatives-2027-it-640.webp), [1200w WebP](../../assets/hero/coursiv-alternatives-2027-it-1200.webp)
+- coursiv-alternatives-by-goal-it — No previous figure → [WEBP](../../assets/figures/coursiv-alternatives-by-goal-it.webp) / [PNG](../../assets/figures/coursiv-alternatives-by-goal-it.png)
+
+<img src="../../assets/figures/coursiv-alternatives-by-goal-it.png" width="460" alt="Coursiv alternatives by goal it"/>

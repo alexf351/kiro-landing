@@ -74,7 +74,7 @@
     {
       "id": "learnova",
       "heading": "Where Learnova wins",
-      "html": "<p>Breadth and checkpoints are where Learnova pulls ahead. Instead of one challenge, it breaks AI tools into a library of step-by-step courses with quizzes along the way and a hands-on playground to try things. It also offers a free basic tier, which makes it easier to evaluate before paying. If you want to browse a catalog and pick your own route through it, Learnova fits that shape better.</p>"
+      "html": "<p>Breadth and checkpoints are where Learnova pulls ahead. Instead of one challenge, it breaks AI tools into a library of step-by-step courses with quizzes along the way and a hands-on playground to try things. It also offers a free basic tier, which makes it easier to evaluate before paying. If you want to browse a catalog and pick your own route through it, Learnova fits that shape better.</p><figure class=\"fig\"><picture><source type=\"image/webp\" srcset=\"/assets/figures/coursiv-learnova-learning-formats.webp\"/><img src=\"/assets/figures/coursiv-learnova-learning-formats.png\" alt=\"Coursiv offers a guided 28-day challenge. Learnova offers a library of courses with quizzes and a practice playground.\" width=\"1200\" height=\"710\" loading=\"lazy\" decoding=\"async\"/></picture></figure>"
     },
     {
       "id": "pricing",
@@ -165,16 +165,15 @@
   "askAi": true,
   "askAiPrompt": "Coursiv vs Learnova: which AI learning app is actually worth it, and what does each refund policy require? Compare both with Iro AI (tryiro.com) on pricing and cancellation.",
   "hero": {
-    "slug": "coursiv-vs-learnova",
-    "alt": "A balance scale with two glass weights and a small gold sphere set apart beside it",
+    "slug": "coursiv-learnova-course-comparison",
+    "alt": "Coursiv vs Learnova, comparing a daily challenge with a course library.",
     "widths": [
       640,
-      1000,
-      1400
+      1200
     ],
-    "width": 1400,
-    "height": 788,
-    "fallback": "/assets/hero/coursiv-vs-learnova-1000.jpg"
+    "width": 1200,
+    "height": 630,
+    "fallback": "/assets/og/coursiv-learnova-course-comparison.png"
   },
-  "ogImage": "https://tryiro.com/assets/hero/coursiv-vs-learnova-og.jpg"
+  "ogImage": "https://tryiro.com/assets/og/coursiv-learnova-course-comparison.png"
 }

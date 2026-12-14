@@ -13,6 +13,14 @@ export const covers = {
   'ai-learning-apps-2027': ['night', ['Best AI', 'learning apps', '2027'], 'trio', 'Iro', 'Brilliant', 'DataCamp'],
   'nibble-alternatives-2027': ['lilac', ['Nibble', 'alternatives', '2027'], 'switch', 'Nibble', 'Khan Academy', 'Brilliant'],
   'blinkist-alternatives-2027': ['mint', ['Blinkist', 'alternatives', '2027'], 'switch', 'Blinkist', 'YouTube', 'Headway'],
+  'coursiv-alternatives-2027': ['cream', ['Coursiv', 'alternatives', '2027'], 'switch', 'Coursiv', 'Iro', 'Brilliant'],
+  'coursiv-cancellation-refund-rule': ['lilac', ['Cancel', 'Coursiv', '14-day refund rule'], 'cut', 'Coursiv'],
+  'iro-coursiv-practice-comparison': ['violet', ['Iro vs', 'Coursiv'], 'pair', 'Iro', 'Coursiv'],
+  'coursiv-learnova-course-comparison': ['mint', ['Coursiv vs', 'Learnova'], 'pair', 'Coursiv', 'Learnova'],
+  'coursiv-finestro-learnova-compared': ['ice', ['Coursiv', 'vs Finestro', 'vs Learnova'], 'trio', 'Coursiv', 'Finestro', 'Learnova'],
+  'coursiv-alternatives-2027-de': ['cream', ['Alternativen', 'zu Coursiv', '2027'], 'switch', 'Coursiv', 'Iro', 'Brilliant'],
+  'coursiv-alternatives-2027-es': ['cream', ['Alternativas', 'a Coursiv', '2027'], 'switch', 'Coursiv', 'Iro', 'Brilliant'],
+  'coursiv-alternatives-2027-it': ['cream', ['Alternative', 'a Coursiv', '2027'], 'switch', 'Coursiv', 'Iro', 'Brilliant'],
 };
 
 const layouts = {
