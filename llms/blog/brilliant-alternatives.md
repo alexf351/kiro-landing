@@ -118,6 +118,8 @@ A game-based math world for grades 1-8.
 - Want **certificates**: Coursera / DeepLearning.AI.
 - Shopping **for a child**: Prodigy Math or Art of Problem Solving.
 
+![Iro and Synapse for AI practice. Mimo, Sololearn, Codecademy and DataCamp for coding or data. Elements of AI, Coursera and DeepLearning.AI for courses. Khan Academy, Prodigy Math and Art of Problem Solving for maths.](https://tryiro.com/assets/figures/brilliant-alternatives-by-skill.png)
+
 ## Sources
 
 Prices and features are from each app's own website or App Store listing, checked December 12, 2026. Brilliant pricing is from its App Store listing. Prices change, so check before you buy. For the wider field of AI learning apps, see [the best app to learn AI in 2027](/best-ai-learning-app).

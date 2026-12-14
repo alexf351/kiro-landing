@@ -107,6 +107,8 @@ Interactive lessons in maths, logic and computer science, including how neural n
 
 New to all of it? Our [30-day AI plan for beginners](/blog/ai-for-beginners-30-day-plan) lays out what to do each week, and the [free AI rank quiz](/quiz) shows where you are starting from.
 
+![Iro, OpenAI Academy and Anthropic AI Fluency teach tool use. Elements of AI and AI For Everyone cover foundations. Google AI Essentials offers a certificate. Brilliant explains AI concepts and DataCamp teaches code.](https://tryiro.com/assets/figures/datacamp-alternatives-by-goal.png)
+
 ## Sources
 
 DataCamp details are from its pricing page, its Black Friday page, its AI Fundamentals track page, its artificial intelligence course catalogue and its US App Store listing, all checked November 21, 2026. Other courses' details are from each provider's own page, checked October and November 2026; Brilliant pricing is from its App Store listing. Iro AI details are from our own App Store listing. Prices change, so check before you buy.

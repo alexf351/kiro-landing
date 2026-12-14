@@ -34,9 +34,27 @@ These local inputs are excluded from deployment. The Iro mark is the existing Ro
 | Udemy | [Udemy: Build Career Skills](https://apps.apple.com/us/app/id562413829) |
 | Unrot AI | [Build Fast With AI](https://apps.apple.com/us/app/id6762194853) |
 | YouTube | [YouTube](https://apps.apple.com/us/app/id544007664) |
+| Adobe Firefly | [Adobe Firefly: AI Generator](https://apps.apple.com/us/app/id6742595426) |
+| Claude Duet | [Claude Duet by Anthropic](https://apps.apple.com/us/app/id6803276000) |
+| Codecademy | [Codecademy Go](https://apps.apple.com/us/app/id1376029326) |
+| Enki | [Enki: Learn Coding, Python, AI](https://apps.apple.com/us/app/id993753145) |
+| Google | [Google](https://apps.apple.com/us/app/id284815942) |
+| Grammarly | [Grammarly: AI Keyboard & Voice](https://apps.apple.com/us/app/id1158877342) |
+| Grok Bot | [Grok Bot](https://apps.apple.com/us/app/id6794501026) |
+| Grok | [Grok](https://apps.apple.com/us/app/id6670324846) |
+| Muse Meta | [Muse from Meta](https://apps.apple.com/us/app/id6760173601) |
+| Nexera | [Nexera: Learn AI Tools](https://apps.apple.com/us/app/id6759315582) |
+| Prodigy Math | [Prodigy Math Game](https://apps.apple.com/us/app/id950795722) |
+| Vanderbilt University | [Vanderbilt University](https://apps.apple.com/us/app/id1468103367) |
+| Wispr Flow | [Wispr Flow](https://apps.apple.com/us/app/id6497229487) |
 
 Other publisher assets
 
+- [Instinct](https://instinct.com/apple-touch-icon.png)
+- [Anthropic](https://www.anthropic.com/images/icons/apple-touch-icon.png)
+- [OpenAI](https://openai.com/apple-icon.png?apple-icon.3o0tf8iy4mx7y.png)
+- [Art of Problem Solving](https://artofproblemsolving.com/assets/images/favicons/online/online-android-chrome-192x192.png?v=6)
+- [Learn Prompting](https://learnprompting.org/_next/static/media/logo.65e728da.webp), publisher wordmark resized to PNG
 - [Kaggle](https://www.kaggle.com/static/images/kaggle-k-gradient-192.png)
 - [Elements of AI](https://www.elementsofai.com/apple-touch-icon.png)
 - [GitHub Copilot](https://github.com/primer/octicons/blob/main/icons/copilot-24.svg) from [Octicons](https://github.com/primer/octicons/blob/main/LICENSE)

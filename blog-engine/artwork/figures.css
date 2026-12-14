@@ -23,3 +23,4 @@ nav img{width:68px}
 .flow:before{content:'';position:absolute;left:14px;top:27px;bottom:26px;width:6px;background:#bfb2ef}
 .flow div{position:relative;padding:15px 0;font-size:47px}
 .flow div:before{content:'';position:absolute;left:-60px;top:27px;background:#6736db;width:30px;height:30px;border-radius:50%}
+section>img[alt="Learn Prompting"]{width:395px;height:auto;aspect-ratio:auto;border-radius:0;background:transparent;margin-right:94px}

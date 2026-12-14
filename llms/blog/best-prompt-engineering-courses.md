@@ -108,6 +108,8 @@ Iro is not a course. It is where you practice what a course teaches. Each lesson
 - **A developer:** DeepLearning.AI's short course, then Anthropic's tutorial.
 - **Short on time:** skip the long course. Start with Iro and read our [20 prompt engineering exercises](/blog/prompt-engineering-exercises).
 
+![Google for a certificate and Vanderbilt for prompt patterns on Coursera. Anthropic for exercises and AI Fluency, DeepLearning.AI for developers, Learn Prompting for reference and Iro for daily practice.](https://tryiro.com/assets/figures/prompt-courses-by-format.png)
+
 ## FAQ
 
 **What is the best free prompt engineering course?**

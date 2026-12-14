@@ -77,7 +77,7 @@
     {
       "id": "each",
       "heading": "What is each personal AI agent best at?",
-      "html": "<ul><li><strong>Instinct: errands by text.</strong> You don't install anything. You text or call it, and it uses its own phone number and computer to book trains, order groceries, send flowers or make reservations. TechCrunch reports a concierge feature that phones businesses with no online booking. Access is by invitation, and the company raised $1 billion at a $10 billion valuation in September.</li><li><strong>Muse: everyday life, free.</strong> Meta pitches it at long-term goals that it turns into plans and then works on: booking travel, filling in forms, sending emails, even negotiating. It plugs into Instagram (a saved recipe reel can become a grocery list) and lives inside WhatsApp. It runs on Meta's own Muse Spark model, which we covered in <a href=\"/blog/meta-muse-spark\">our Muse Spark explainer</a>.</li><li><strong>Grok Bot: work across tools.</strong> SpaceXAI frames Bots as AI teammates. They sign in to the tools you already use, including ones without an API, learn a routine by watching you do it once, and run it on a schedule. You can run several Bots, including a chief-of-staff Bot that oversees specialists. Our <a href=\"/blog/grok-bot\">Grok Bot guide</a> goes deeper.</li><li><strong>Claude Duet: a daily brief and admin.</strong> Duet sends a morning brief, checks your connected apps every few hours and messages you only when something needs you. Anthropic's examples are mostly small-business admin: unpaid invoices, payroll prep, contracts. It connects to more than 6,000 connectors and plugins. See <a href=\"/blog/claude-duet\">our Claude Duet explainer</a>.</li><li><strong>ChatGPT dots: ongoing projects.</strong> A dot handles ongoing responsibilities between conversations: it tracks progress, runs background tasks in parallel and can hand work to ChatGPT's Work and Codex tools. It can also connect to your own computer if you allow it. It inherits your ChatGPT memory, so it starts out knowing what ChatGPT already knows about you.</li></ul>"
+      "html": "<ul><li><strong>Instinct: errands by text.</strong> You don't install anything. You text or call it, and it uses its own phone number and computer to book trains, order groceries, send flowers or make reservations. TechCrunch reports a concierge feature that phones businesses with no online booking. Access is by invitation, and the company raised $1 billion at a $10 billion valuation in September.</li><li><strong>Muse: everyday life, free.</strong> Meta pitches it at long-term goals that it turns into plans and then works on: booking travel, filling in forms, sending emails, even negotiating. It plugs into Instagram (a saved recipe reel can become a grocery list) and lives inside WhatsApp. It runs on Meta's own Muse Spark model, which we covered in <a href=\"/blog/meta-muse-spark\">our Muse Spark explainer</a>.</li><li><strong>Grok Bot: work across tools.</strong> SpaceXAI frames Bots as AI teammates. They sign in to the tools you already use, including ones without an API, learn a routine by watching you do it once, and run it on a schedule. You can run several Bots, including a chief-of-staff Bot that oversees specialists. Our <a href=\"/blog/grok-bot\">Grok Bot guide</a> goes deeper.</li><li><strong>Claude Duet: a daily brief and admin.</strong> Duet sends a morning brief, checks your connected apps every few hours and messages you only when something needs you. Anthropic's examples are mostly small-business admin: unpaid invoices, payroll prep, contracts. It connects to more than 6,000 connectors and plugins. See <a href=\"/blog/claude-duet\">our Claude Duet explainer</a>.</li><li><strong>ChatGPT dots: ongoing projects.</strong> A dot handles ongoing responsibilities between conversations: it tracks progress, runs background tasks in parallel and can hand work to ChatGPT's Work and Codex tools. It can also connect to your own computer if you allow it. It inherits your ChatGPT memory, so it starts out knowing what ChatGPT already knows about you.</li></ul><figure class=\"fig\"><picture><source type=\"image/webp\" srcset=\"/assets/figures/personal-ai-agents-by-task.webp\"/><img src=\"/assets/figures/personal-ai-agents-by-task.png\" alt=\"Instinct handles errands, Muse helps with trips and forms, Grok Bot repeats routines across apps, Claude Duet prepares briefs and ChatGPT dots tracks projects. Check approval rules before connecting accounts.\" width=\"1200\" height=\"1008\" loading=\"lazy\" decoding=\"async\"/></picture></figure>"
     },
     {
       "id": "approvals",
@@ -145,5 +145,18 @@
     "/blog/ai-agents",
     "/blog/gpt-6-astra",
     "/quiz"
-  ]
+  ],
+  "hero": {
+    "slug": "personal-ai-agent-comparison",
+    "alt": "Personal AI agents compared, with icons for Muse, Grok Bot, Claude Duet, Instinct and ChatGPT.",
+    "widths": [
+      640,
+      1200
+    ],
+    "width": 1200,
+    "height": 630,
+    "fallback": "/assets/og/personal-ai-agent-comparison.png",
+    "replacesSectionArt": true
+  },
+  "ogImage": "https://tryiro.com/assets/og/personal-ai-agent-comparison.png"
 }

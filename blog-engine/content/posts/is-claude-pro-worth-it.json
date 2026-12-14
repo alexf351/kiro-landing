@@ -79,7 +79,7 @@
     {
       "id": "vs",
       "heading": "Claude Pro versus ChatGPT Plus",
-      "html": "<p>Both cost about $20. They are not sold on the same axis.</p><p><strong>ChatGPT's paid tiers sell capability as well as volume.</strong> Its cheaper paid plan runs the same base model as free, so paying $8 there buys headroom and not better answers, while $20 unlocks the reasoning model and the research tools. We covered that in detail in <a href=\"/blog/is-chatgpt-plus-worth-it\">is ChatGPT Plus worth it</a>.</p><p><strong>Claude's paid tiers mostly sell volume.</strong> The step from free to Pro is largely about capacity and priority, with the top model and coding tools included.</p><p>The practical consequence: if your complaint about ChatGPT is answer quality, upgrading might help. If your complaint about Claude is answer quality, upgrading probably will not, and you should look at how you are prompting instead. If your complaint about either is that you keep hitting a wall mid-task, that is what the money fixes.</p><p>And the obvious point that nobody selling subscriptions makes: <strong>you do not need both.</strong> The free tiers are enough to work out which model suits your writing and thinking. Pick one, pay for it if you hit the ceiling, and stop paying for the other.</p>"
+      "html": "<p>Both cost about $20. They are not sold on the same axis.</p><p><strong>ChatGPT's paid tiers sell capability as well as volume.</strong> Its cheaper paid plan runs the same base model as free, so paying $8 there buys headroom and not better answers, while $20 unlocks the reasoning model and the research tools. We covered that in detail in <a href=\"/blog/is-chatgpt-plus-worth-it\">is ChatGPT Plus worth it</a>.</p><p><strong>Claude's paid tiers mostly sell volume.</strong> The step from free to Pro is largely about capacity and priority, with the top model and coding tools included.</p><p>The practical consequence: if your complaint about ChatGPT is answer quality, upgrading might help. If your complaint about Claude is answer quality, upgrading probably will not, and you should look at how you are prompting instead. If your complaint about either is that you keep hitting a wall mid-task, that is what the money fixes.</p><p>And the obvious point that nobody selling subscriptions makes: <strong>you do not need both.</strong> The free tiers are enough to work out which model suits your writing and thinking. Pick one, pay for it if you hit the ceiling, and stop paying for the other.</p><figure class=\"fig\"><picture><source type=\"image/webp\" srcset=\"/assets/figures/claude-pro-chatgpt-plus.webp\"/><img src=\"/assets/figures/claude-pro-chatgpt-plus.png\" alt=\"At about $20 a month, Claude Pro adds capacity, priority and Claude Code, while ChatGPT Plus adds reasoning and research tools.\" width=\"1200\" height=\"769\" loading=\"lazy\" decoding=\"async\"/></picture></figure>"
     },
     {
       "id": "who",
@@ -89,7 +89,7 @@
     {
       "id": "decide",
       "heading": "Decide in 60 seconds",
-      "html": "<ol><li><strong>Did the free tier stop you this week?</strong> If no, keep your $20. Everything else is hypothetical.</li><li><strong>When it stopped you, did it matter?</strong> Waiting two hours while you do something else is not the same as losing your thread mid-task.</li><li><strong>Is your complaint quality rather than quantity?</strong> Then upgrading is the wrong fix. Add context to your prompts: who it is for, what format, what constraints, what a good answer looks like.</li></ol><p>That third point is the one that actually compounds, and it is why we built <strong>Iro AI</strong>, which is our app, so weigh this accordingly. Instead of reading about prompting you write real prompts and get them graded, across Claude, ChatGPT, Gemini and Perplexity. Free to start, Pro is $49.99 a year, which is about two and a half months of Claude Pro.</p><p>The skill transfers to every model you will ever use. The subscription does not.</p>"
+      "html": "<ol><li><strong>Did the free tier stop you this week?</strong> If no, keep your $20. Everything else is hypothetical.</li><li><strong>When it stopped you, did it matter?</strong> Waiting two hours while you do something else is not the same as losing your thread mid-task.</li><li><strong>Is your complaint quality rather than quantity?</strong> Then upgrading is the wrong fix. Add context to your prompts: who it is for, what format, what constraints, what a good answer looks like.</li></ol><p>That third point is the one that actually compounds, and it is why we built <strong>Iro AI</strong>, which is our app, so weigh this accordingly. Instead of reading about prompting you write real prompts and get them graded, across Claude, ChatGPT, Gemini and Perplexity. Free to start, Pro is $49.99 a year, which is about two and a half months of Claude Pro.</p><p>The skill transfers to every model you will ever use. The subscription does not.</p><figure class=\"fig\"><picture><source type=\"image/webp\" srcset=\"/assets/figures/claude-pro-upgrade-decision.webp\"/><img src=\"/assets/figures/claude-pro-upgrade-decision.png\" alt=\"Stay on Free when limits rarely interrupt you. Consider Pro when waiting disrupts your work. Improve context and examples first if answers feel generic.\" width=\"1200\" height=\"959\" loading=\"lazy\" decoding=\"async\"/></picture></figure>"
     }
   ],
   "faq": [
@@ -140,5 +140,18 @@
     "/learn-claude",
     "/quiz",
     "/blog/why-is-claude-lazy"
-  ]
+  ],
+  "hero": {
+    "slug": "claude-pro-worth-20-dollars",
+    "alt": "Is Claude Pro worth $20? A closer look at the paid plan.",
+    "widths": [
+      640,
+      1200
+    ],
+    "width": 1200,
+    "height": 630,
+    "fallback": "/assets/og/claude-pro-worth-20-dollars.png",
+    "replacesSectionArt": true
+  },
+  "ogImage": "https://tryiro.com/assets/og/claude-pro-worth-20-dollars.png"
 }

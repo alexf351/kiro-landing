@@ -21,9 +21,27 @@ export const covers = {
   'coursiv-alternatives-2027-de': ['cream', ['Alternativen', 'zu Coursiv', '2027'], 'switch', 'Coursiv', 'Iro', 'Brilliant'],
   'coursiv-alternatives-2027-es': ['cream', ['Alternativas', 'a Coursiv', '2027'], 'switch', 'Coursiv', 'Iro', 'Brilliant'],
   'coursiv-alternatives-2027-it': ['cream', ['Alternative', 'a Coursiv', '2027'], 'switch', 'Coursiv', 'Iro', 'Brilliant'],
+  'befreed-shutdown-export-2027': ['night', ['BeFreed', 'shutdown 2027', 'Save your data'], 'export', 'BeFreed'],
+  'personal-ai-agent-comparison': ['ice', ['Personal', 'AI agents', 'compared'], 'five', 'Muse Meta', 'Grok Bot', 'Claude Duet', 'Instinct', 'ChatGPT'],
+  'nexera-legit-review': ['lilac', ['Is Nexera', 'legit?'], 'lens', 'Nexera'],
+  'brilliant-alternatives-2027': ['mint', ['Brilliant', 'alternatives', '2027'], 'switch', 'Brilliant', 'Khan Academy', 'Codecademy'],
+  'duolingo-style-ai-apps-2027': ['violet', ['Duolingo-style', 'AI apps', '2027'], 'trio', 'Duolingo', 'Iro', 'Synapse Learn AI'],
+  'iphone-ai-apps-2027': ['night', ['Best AI apps', 'for iPhone', '2027'], 'five', 'Claude', 'Perplexity', 'Google Gemini', 'Adobe Firefly', 'ChatGPT'],
+  'ai-writing-models-compared': ['cream', ['Best AI', 'model for', 'writing'], 'pair', 'Claude', 'ChatGPT'],
+  'finestro-legit-review': ['peach', ['Is Finestro', 'legit?'], 'lens', 'Finestro'],
+  'cosmo-codesignal-review': ['ice', ['Is Cosmo', 'worth it?'], 'lens', 'Cosmo CodeSignal'],
+  'datacamp-no-code-alternatives': ['lilac', ['DataCamp', 'alternatives', 'No coding'], 'switch', 'DataCamp', 'Iro', 'Brilliant'],
+  'chatgpt-beginners-guide': ['mint', ['How to use', 'ChatGPT'], 'chat', 'ChatGPT'],
+  'fix-weak-ai-prompts': ['violet', ['5 fixes for', 'weak AI', 'prompts'], 'pencil'],
+  'headway-book-summary-alternatives': ['cream', ['Best', 'Headway', 'alternatives'], 'switch', 'Headway', 'Blinkist', 'Khan Academy'],
+  'claude-pro-worth-20-dollars': ['night', ['Is Claude', 'Pro worth', '$20?'], 'lens', 'Claude'],
+  'prompt-engineering-courses-2027': ['ice', ['Best prompt', 'engineering', 'courses 2027'], 'trio', 'Google', 'Anthropic', 'Vanderbilt University'],
 };
 
 const layouts = {
+  export: [[925, 232, 255, -7]],
+  chat: [[896, 306, 292, -7]],
+  pencil: [],
   lens: [[921, 267, 268, -9]],
   switch: [[858, 199, 231, -9], [833, 463, 177, -6], [1040, 435, 177, 9]],
   trio: [[923, 223, 260, 7], [831, 458, 184, -9], [1042, 438, 180, 8]],
@@ -33,6 +51,18 @@ const layouts = {
   cut: [[913, 302, 286, 8]],
 };
 const motifs = {
+  export: '<g stroke="var(--ink)" stroke-width="24" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M926 393v95m-57-54 57 56 57-56M792 480v61h267v-61"/></g>',
+  chat: '<path d="M1068 358l100 36-51 26 37 54-33 22-36-54-34 45z" stroke="white" stroke-width="10" stroke-linejoin="round" fill="var(--ink)"/>',
+  pencil: `<g transform="rotate(-9 934 310)" stroke="#1b1441" stroke-width="11" stroke-linejoin="round">
+    <rect x="789" y="125" width="295" height="395" rx="30" fill="#1b1441"/>
+    <rect x="777" y="107" width="295" height="395" rx="30" fill="white"/>
+    <path d="M822 181h200m-200 61h119m-119 61h80" fill="none" stroke-width="24" stroke-linecap="round"/>
+    <path d="M818 435q20-50 48-14t60-20" stroke="#7044eb" stroke-width="15" stroke-linecap="round" fill="none"/>
+    <g transform="translate(966 410) rotate(41)"><path d="M-42-280h84v276L0 78-42-4Z" fill="#ffdc58"/>
+    <path d="M-42-249v-39q0-24 24-24h36q24 0 24 24v39Z" fill="#ff9780"/>
+    <path d="M-42-249h84v34h-84Z" fill="white"/><path d="M-42-4h84L0 78Z" fill="#ffebcf"/><path d="M-14 52h28L0 78Z"/></g>
+    </g>`,
+
   lens: '<path d="M1061 414l140 155" stroke="var(--ink)" stroke-width="78" stroke-linecap="round"/><circle cx="921" cy="267" r="206" fill="var(--disc)" stroke="var(--ink)" stroke-width="23"/>',
   switch: '<path d="M1032 148q106 55 44 167l-18-70m18 70 63-31" stroke="var(--ink)" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" fill="none"/>',
   cut: '<path d="M630 498L1200 148" stroke="var(--paper)" stroke-width="12" stroke-dasharray="23 17"/><path d="M1060 449l77 77m0-77-77 77" stroke="var(--ink)" stroke-width="24" stroke-linecap="round"/>',

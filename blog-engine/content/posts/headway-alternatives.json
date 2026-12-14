@@ -79,7 +79,7 @@
     {
       "id": "why",
       "heading": "Why people look for a Headway alternative",
-      "html": "<p>Three reasons, in roughly the order they come up.</p><ul><li><strong>Billing surprise.</strong> Common across this whole category. Whatever you switch to, find the renewal price and the renewal date before you subscribe.</li><li><strong>Narration.</strong> Some reviewers find the audio delivery flat. That is a matter of taste rather than a defect, but it is a real reason people move, and it is worth sampling the audio before committing.</li><li><strong>Nothing stuck.</strong> The important one. Summaries are excellent at coverage and poor at transfer, because knowing an argument and having a habit are different things.</li></ul>"
+      "html": "<p>Three reasons, in roughly the order they come up.</p><ul><li><strong>Billing surprise.</strong> Common across this whole category. Whatever you switch to, find the renewal price and the renewal date before you subscribe.</li><li><strong>Narration.</strong> Some reviewers find the audio delivery flat. That is a matter of taste rather than a defect, but it is a real reason people move, and it is worth sampling the audio before committing.</li><li><strong>Nothing stuck.</strong> The important one. Summaries are excellent at coverage and poor at transfer, because knowing an argument and having a habit are different things.</li></ul><figure class=\"fig\"><picture><source type=\"image/webp\" srcset=\"/assets/figures/headway-alternatives-by-goal.webp\"/><img src=\"/assets/figures/headway-alternatives-by-goal.png\" alt=\"Choose Blinkist for summaries, Khan Academy for free courses, Brilliant for maths and logic, or Iro for AI practice.\" width=\"1200\" height=\"722\" loading=\"lazy\" decoding=\"async\"/></picture></figure>"
     },
     {
       "id": "compared",
@@ -143,5 +143,18 @@
     "/blog/how-to-choose-an-ai-learning-app",
     "/free-ai-learning-app"
   ],
-  "slug": "headway-alternatives"
+  "slug": "headway-alternatives",
+  "hero": {
+    "slug": "headway-book-summary-alternatives",
+    "alt": "Best Headway alternatives, including Blinkist and Khan Academy.",
+    "widths": [
+      640,
+      1200
+    ],
+    "width": 1200,
+    "height": 630,
+    "fallback": "/assets/og/headway-book-summary-alternatives.png",
+    "replacesSectionArt": true
+  },
+  "ogImage": "https://tryiro.com/assets/og/headway-book-summary-alternatives.png"
 }

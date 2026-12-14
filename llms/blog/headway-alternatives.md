@@ -51,6 +51,8 @@ Three reasons, in roughly the order they come up.
 - **Narration.** Some reviewers find the audio delivery flat. That is a matter of taste rather than a defect, but it is a real reason people move, and it is worth sampling the audio before committing.
 - **Nothing stuck.** The important one. Summaries are excellent at coverage and poor at transfer, because knowing an argument and having a habit are different things.
 
+![Choose Blinkist for summaries, Khan Academy for free courses, Brilliant for maths and logic, or Iro for AI practice.](https://tryiro.com/assets/figures/headway-alternatives-by-goal.png)
+
 ## The alternatives, compared
 
 Grouped by job. The first row is a like-for-like swap; the rest are different products for a different goal.

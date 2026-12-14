@@ -1,5 +1,7 @@
 # Image review
 
+[15 new covers](#search-covers-for-15-more-posts) · [Five low-click pages](#five-low-click-pages) · [New article graphics and files](#assets-for-15-more-posts) · [Coursiv](#coursiv-covers) · [Original batch files](#asset-list)
+
 The left column shows the previous social card. The right shows the new 1200 × 630 cover. Each new cover also supplies the PNG fallback and the Open Graph, Twitter and structured data artwork. The page links below identify the existing articles on tryiro.com.
 
 The asset list below the previews links both sizes of each replacement WebP and every inline figure. Previous versions of figures that kept their filenames link to the baseline commit.
@@ -31,6 +33,30 @@ The asset list below the previews links both sizes of each replacement WebP and 
 | ![Previous de/blog/coursiv-alternatives](../../assets/hero/coursiv-alternatives-og.jpg) | ![Alternativen zu Coursiv 2027 mit den App-Symbolen von Coursiv, Iro und Brilliant.](../../assets/og/coursiv-alternatives-2027-de.png) |
 | ![Previous es/blog/coursiv-alternatives](../../assets/hero/coursiv-alternatives-og.jpg) | ![Alternativas a Coursiv en 2027 con los iconos de Coursiv, Iro y Brilliant.](../../assets/og/coursiv-alternatives-2027-es.png) |
 | ![Previous it/blog/coursiv-alternatives](../../assets/hero/coursiv-alternatives-og.jpg) | ![Alternative a Coursiv nel 2027 con le icone di Coursiv, Iro e Brilliant.](../../assets/og/coursiv-alternatives-2027-it.png) |
+
+## Search covers for 15 more posts
+
+| Before | After |
+|---|---|
+| ![Previous befreed-shutting-down](../../assets/og/befreed-shutting-down.png) | ![BeFreed shutdown in 2027. Save your data before your account closes.](../../assets/og/befreed-shutdown-export-2027.png) |
+| ![Previous personal-ai-agents-compared](../../assets/og/personal-ai-agents-compared.png) | ![Personal AI agents compared, with icons for Muse, Grok Bot, Claude Duet, Instinct and ChatGPT.](../../assets/og/personal-ai-agent-comparison.png) |
+| ![Previous nexera-review](../../assets/og/nexera-review.png) | ![Is Nexera legit? The Nexera app icon under a magnifying glass.](../../assets/og/nexera-legit-review.png) |
+| ![Previous brilliant-alternatives](../../assets/og/brilliant-alternatives.png) | ![Brilliant alternatives for 2027, including Khan Academy and Codecademy.](../../assets/og/brilliant-alternatives-2027.png) |
+| ![Previous apps-like-duolingo-for-ai](../../assets/hero/apps-like-duolingo-for-ai-og.jpg) | ![Duolingo-style AI apps for 2027, with the Duolingo, Iro and Synapse icons.](../../assets/og/duolingo-style-ai-apps-2027.png) |
+| ![Previous best-ai-apps-for-iphone](../../assets/og/best-ai-apps-for-iphone.png) | ![Best AI apps for iPhone in 2027, including Claude, Perplexity, Gemini, Adobe Firefly and ChatGPT.](../../assets/og/iphone-ai-apps-2027.png) |
+| ![Previous best-ai-model-for-writing](../../assets/hero/best-ai-model-for-writing-og.jpg) | ![Best AI model for writing, comparing Claude and GPT for different writing tasks.](../../assets/og/ai-writing-models-compared.png) |
+| ![Previous finestro-review](../../assets/og/finestro-review.png) | ![Is Finestro legit? A magnifying glass highlights the Finestro app icon.](../../assets/og/finestro-legit-review.png) |
+| ![Previous cosmo-review](../../assets/og/cosmo-review.png) | ![Is Cosmo worth it? A closer look at the CodeSignal tutor app.](../../assets/og/cosmo-codesignal-review.png) |
+| ![Previous datacamp-alternatives](../../assets/og/datacamp-alternatives.png) | ![DataCamp alternatives for learning AI without coding, including Iro and Brilliant.](../../assets/og/datacamp-no-code-alternatives.png) |
+## Five low-click pages
+
+| Before | After |
+|---|---|
+| ![Previous how-to-use-chatgpt](../../assets/og/how-to-use-chatgpt.png) | ![How to use ChatGPT, a beginner’s guide to writing a first prompt.](../../assets/og/chatgpt-beginners-guide.png) |
+| ![Previous why-your-ai-prompts-arent-working](../../assets/og/why-your-ai-prompts-arent-working.png) | ![Five fixes for weak AI prompts, illustrated with a pencil revising a draft.](../../assets/og/fix-weak-ai-prompts.png) |
+| ![Previous headway-alternatives](../../assets/og/headway-alternatives.png) | ![Best Headway alternatives, including Blinkist and Khan Academy.](../../assets/og/headway-book-summary-alternatives.png) |
+| ![Previous is-claude-pro-worth-it](../../assets/og/is-claude-pro-worth-it.png) | ![Is Claude Pro worth $20? A closer look at the paid plan.](../../assets/og/claude-pro-worth-20-dollars.png) |
+| ![Previous best-prompt-engineering-courses](../../assets/og/best-prompt-engineering-courses.png) | ![Best prompt engineering courses for 2027, including Google, Anthropic and Vanderbilt.](../../assets/og/prompt-engineering-courses-2027.png) |
 
 ## Asset list
 
@@ -238,3 +264,166 @@ The asset list below the previews links both sizes of each replacement WebP and 
 - coursiv-alternatives-by-goal-it — No previous figure → [WEBP](../../assets/figures/coursiv-alternatives-by-goal-it.webp) / [PNG](../../assets/figures/coursiv-alternatives-by-goal-it.png)
 
 <img src="../../assets/figures/coursiv-alternatives-by-goal-it.png" width="460" alt="Coursiv alternatives by goal it"/>
+
+## Assets for 15 more posts
+
+### [/blog/befreed-shutting-down](https://tryiro.com/blog/befreed-shutting-down)
+
+- Previous cover and social artwork — [befreed-shutting-down.png](https://github.com/alexf351/kiro-landing/blob/7d1200dfe1fb2c4d6b50d2928e1614ce69c9f153/assets/og/befreed-shutting-down.png)
+- New cover — [befreed-shutdown-export-2027.png](../../assets/og/befreed-shutdown-export-2027.png), [640w WebP](../../assets/hero/befreed-shutdown-export-2027-640.webp), [1200w WebP](../../assets/hero/befreed-shutdown-export-2027-1200.webp)
+- Blog thumbnail — [blog-hub-640.webp](https://github.com/alexf351/kiro-landing/blob/7d1200dfe1fb2c4d6b50d2928e1614ce69c9f153/assets/hero/blog-hub-640.webp), [blog-hub-1000.jpg](https://github.com/alexf351/kiro-landing/blob/7d1200dfe1fb2c4d6b50d2928e1614ce69c9f153/assets/hero/blog-hub-1000.jpg) → new 640w cover and PNG fallback
+- befreed-export-deadline — No previous figure → [WEBP](../../assets/figures/befreed-export-deadline.webp) / [PNG](../../assets/figures/befreed-export-deadline.png)
+
+<img src="../../assets/figures/befreed-export-deadline.png" width="460" alt="Befreed export deadline"/>
+
+- befreed-replacements-after-closure — No previous figure → [WEBP](../../assets/figures/befreed-replacements-after-closure.webp) / [PNG](../../assets/figures/befreed-replacements-after-closure.png)
+
+<img src="../../assets/figures/befreed-replacements-after-closure.png" width="460" alt="Befreed replacements after closure"/>
+
+
+### [/blog/personal-ai-agents-compared](https://tryiro.com/blog/personal-ai-agents-compared)
+
+- Previous cover and social artwork — [personal-ai-agents-compared.png](https://github.com/alexf351/kiro-landing/blob/7d1200dfe1fb2c4d6b50d2928e1614ce69c9f153/assets/og/personal-ai-agents-compared.png)
+- New cover — [personal-ai-agent-comparison.png](../../assets/og/personal-ai-agent-comparison.png), [640w WebP](../../assets/hero/personal-ai-agent-comparison-640.webp), [1200w WebP](../../assets/hero/personal-ai-agent-comparison-1200.webp)
+- Blog thumbnail — [section-ai-agents-640.webp](https://github.com/alexf351/kiro-landing/blob/7d1200dfe1fb2c4d6b50d2928e1614ce69c9f153/assets/hero/section-ai-agents-640.webp), [section-ai-agents-1000.jpg](https://github.com/alexf351/kiro-landing/blob/7d1200dfe1fb2c4d6b50d2928e1614ce69c9f153/assets/hero/section-ai-agents-1000.jpg) → new 640w cover and PNG fallback
+- personal-ai-agents-by-task — No previous figure → [WEBP](../../assets/figures/personal-ai-agents-by-task.webp) / [PNG](../../assets/figures/personal-ai-agents-by-task.png)
+
+<img src="../../assets/figures/personal-ai-agents-by-task.png" width="460" alt="Personal ai agents by task"/>
+
+
+### [/blog/nexera-review](https://tryiro.com/blog/nexera-review)
+
+- Previous cover and social artwork — [nexera-review.png](https://github.com/alexf351/kiro-landing/blob/7d1200dfe1fb2c4d6b50d2928e1614ce69c9f153/assets/og/nexera-review.png)
+- New cover — [nexera-legit-review.png](../../assets/og/nexera-legit-review.png), [640w WebP](../../assets/hero/nexera-legit-review-640.webp), [1200w WebP](../../assets/hero/nexera-legit-review-1200.webp)
+- Blog thumbnail — [section-ai-fluency-3-640.webp](https://github.com/alexf351/kiro-landing/blob/7d1200dfe1fb2c4d6b50d2928e1614ce69c9f153/assets/hero/section-ai-fluency-3-640.webp), [section-ai-fluency-1000.jpg](https://github.com/alexf351/kiro-landing/blob/7d1200dfe1fb2c4d6b50d2928e1614ce69c9f153/assets/hero/section-ai-fluency-1000.jpg) → new 640w cover and PNG fallback
+- nexera-refunds-by-seller — No previous figure → [WEBP](../../assets/figures/nexera-refunds-by-seller.webp) / [PNG](../../assets/figures/nexera-refunds-by-seller.png)
+
+<img src="../../assets/figures/nexera-refunds-by-seller.png" width="460" alt="Nexera refunds by seller"/>
+
+
+### [/blog/brilliant-alternatives](https://tryiro.com/blog/brilliant-alternatives)
+
+- Previous cover and social artwork — [brilliant-alternatives.png](https://github.com/alexf351/kiro-landing/blob/7d1200dfe1fb2c4d6b50d2928e1614ce69c9f153/assets/og/brilliant-alternatives.png)
+- New cover — [brilliant-alternatives-2027.png](../../assets/og/brilliant-alternatives-2027.png), [640w WebP](../../assets/hero/brilliant-alternatives-2027-640.webp), [1200w WebP](../../assets/hero/brilliant-alternatives-2027-1200.webp)
+- Blog thumbnail — [section-ai-fluency-640.webp](https://github.com/alexf351/kiro-landing/blob/7d1200dfe1fb2c4d6b50d2928e1614ce69c9f153/assets/hero/section-ai-fluency-640.webp), [section-ai-fluency-2-1000.jpg](https://github.com/alexf351/kiro-landing/blob/7d1200dfe1fb2c4d6b50d2928e1614ce69c9f153/assets/hero/section-ai-fluency-2-1000.jpg) → new 640w cover and PNG fallback
+- brilliant-alternatives-by-skill — No previous figure → [WEBP](../../assets/figures/brilliant-alternatives-by-skill.webp) / [PNG](../../assets/figures/brilliant-alternatives-by-skill.png)
+
+<img src="../../assets/figures/brilliant-alternatives-by-skill.png" width="460" alt="Brilliant alternatives by skill"/>
+
+
+### [/blog/apps-like-duolingo-for-ai](https://tryiro.com/blog/apps-like-duolingo-for-ai)
+
+- Previous cover and social artwork — [apps-like-duolingo-for-ai-og.jpg](https://github.com/alexf351/kiro-landing/blob/7d1200dfe1fb2c4d6b50d2928e1614ce69c9f153/assets/hero/apps-like-duolingo-for-ai-og.jpg) and [apps-like-duolingo-for-ai-640.webp](https://github.com/alexf351/kiro-landing/blob/7d1200dfe1fb2c4d6b50d2928e1614ce69c9f153/assets/hero/apps-like-duolingo-for-ai-640.webp), [apps-like-duolingo-for-ai-1000.webp](https://github.com/alexf351/kiro-landing/blob/7d1200dfe1fb2c4d6b50d2928e1614ce69c9f153/assets/hero/apps-like-duolingo-for-ai-1000.webp), [apps-like-duolingo-for-ai-1400.webp](https://github.com/alexf351/kiro-landing/blob/7d1200dfe1fb2c4d6b50d2928e1614ce69c9f153/assets/hero/apps-like-duolingo-for-ai-1400.webp), [apps-like-duolingo-for-ai-1000.jpg](https://github.com/alexf351/kiro-landing/blob/7d1200dfe1fb2c4d6b50d2928e1614ce69c9f153/assets/hero/apps-like-duolingo-for-ai-1000.jpg)
+- New cover — [duolingo-style-ai-apps-2027.png](../../assets/og/duolingo-style-ai-apps-2027.png), [640w WebP](../../assets/hero/duolingo-style-ai-apps-2027-640.webp), [1200w WebP](../../assets/hero/duolingo-style-ai-apps-2027-1200.webp)
+- Blog thumbnail — [apps-like-duolingo-for-ai-640.webp](https://github.com/alexf351/kiro-landing/blob/7d1200dfe1fb2c4d6b50d2928e1614ce69c9f153/assets/hero/apps-like-duolingo-for-ai-640.webp), [apps-like-duolingo-for-ai-1000.jpg](https://github.com/alexf351/kiro-landing/blob/7d1200dfe1fb2c4d6b50d2928e1614ce69c9f153/assets/hero/apps-like-duolingo-for-ai-1000.jpg) → new 640w cover and PNG fallback
+- gamified-ai-apps-by-subject — No previous figure → [WEBP](../../assets/figures/gamified-ai-apps-by-subject.webp) / [PNG](../../assets/figures/gamified-ai-apps-by-subject.png)
+
+<img src="../../assets/figures/gamified-ai-apps-by-subject.png" width="460" alt="Gamified ai apps by subject"/>
+
+
+### [/blog/best-ai-apps-for-iphone](https://tryiro.com/blog/best-ai-apps-for-iphone)
+
+- Previous cover and social artwork — [best-ai-apps-for-iphone.png](https://github.com/alexf351/kiro-landing/blob/7d1200dfe1fb2c4d6b50d2928e1614ce69c9f153/assets/og/best-ai-apps-for-iphone.png)
+- New cover — [iphone-ai-apps-2027.png](../../assets/og/iphone-ai-apps-2027.png), [640w WebP](../../assets/hero/iphone-ai-apps-2027-640.webp), [1200w WebP](../../assets/hero/iphone-ai-apps-2027-1200.webp)
+- Blog thumbnail — [section-ai-tools-640.webp](https://github.com/alexf351/kiro-landing/blob/7d1200dfe1fb2c4d6b50d2928e1614ce69c9f153/assets/hero/section-ai-tools-640.webp), [section-ai-tools-2-1000.jpg](https://github.com/alexf351/kiro-landing/blob/7d1200dfe1fb2c4d6b50d2928e1614ce69c9f153/assets/hero/section-ai-tools-2-1000.jpg) → new 640w cover and PNG fallback
+- iphone-ai-assistants-by-job — No previous figure → [WEBP](../../assets/figures/iphone-ai-assistants-by-job.webp) / [PNG](../../assets/figures/iphone-ai-assistants-by-job.png)
+
+<img src="../../assets/figures/iphone-ai-assistants-by-job.png" width="460" alt="Iphone ai assistants by job"/>
+
+- iphone-specialist-ai-apps — No previous figure → [WEBP](../../assets/figures/iphone-specialist-ai-apps.webp) / [PNG](../../assets/figures/iphone-specialist-ai-apps.png)
+
+<img src="../../assets/figures/iphone-specialist-ai-apps.png" width="460" alt="Iphone specialist ai apps"/>
+
+
+### [/blog/best-ai-model-for-writing](https://tryiro.com/blog/best-ai-model-for-writing)
+
+- Previous cover and social artwork — [best-ai-model-for-writing-og.jpg](https://github.com/alexf351/kiro-landing/blob/7d1200dfe1fb2c4d6b50d2928e1614ce69c9f153/assets/hero/best-ai-model-for-writing-og.jpg) and [best-ai-model-for-writing-640.webp](https://github.com/alexf351/kiro-landing/blob/7d1200dfe1fb2c4d6b50d2928e1614ce69c9f153/assets/hero/best-ai-model-for-writing-640.webp), [best-ai-model-for-writing-1000.webp](https://github.com/alexf351/kiro-landing/blob/7d1200dfe1fb2c4d6b50d2928e1614ce69c9f153/assets/hero/best-ai-model-for-writing-1000.webp), [best-ai-model-for-writing-1400.webp](https://github.com/alexf351/kiro-landing/blob/7d1200dfe1fb2c4d6b50d2928e1614ce69c9f153/assets/hero/best-ai-model-for-writing-1400.webp), [best-ai-model-for-writing-1000.jpg](https://github.com/alexf351/kiro-landing/blob/7d1200dfe1fb2c4d6b50d2928e1614ce69c9f153/assets/hero/best-ai-model-for-writing-1000.jpg)
+- New cover — [ai-writing-models-compared.png](../../assets/og/ai-writing-models-compared.png), [640w WebP](../../assets/hero/ai-writing-models-compared-640.webp), [1200w WebP](../../assets/hero/ai-writing-models-compared-1200.webp)
+- Blog thumbnail — [best-ai-model-for-writing-640.webp](https://github.com/alexf351/kiro-landing/blob/7d1200dfe1fb2c4d6b50d2928e1614ce69c9f153/assets/hero/best-ai-model-for-writing-640.webp), [best-ai-model-for-writing-1000.jpg](https://github.com/alexf351/kiro-landing/blob/7d1200dfe1fb2c4d6b50d2928e1614ce69c9f153/assets/hero/best-ai-model-for-writing-1000.jpg) → new 640w cover and PNG fallback
+- claude-gpt-writing-tasks — No previous figure → [WEBP](../../assets/figures/claude-gpt-writing-tasks.webp) / [PNG](../../assets/figures/claude-gpt-writing-tasks.png)
+
+<img src="../../assets/figures/claude-gpt-writing-tasks.png" width="460" alt="Claude gpt writing tasks"/>
+
+
+### [/blog/finestro-review](https://tryiro.com/blog/finestro-review)
+
+- Previous cover and social artwork — [finestro-review.png](https://github.com/alexf351/kiro-landing/blob/7d1200dfe1fb2c4d6b50d2928e1614ce69c9f153/assets/og/finestro-review.png)
+- New cover — [finestro-legit-review.png](../../assets/og/finestro-legit-review.png), [640w WebP](../../assets/hero/finestro-legit-review-640.webp), [1200w WebP](../../assets/hero/finestro-legit-review-1200.webp)
+- Blog thumbnail — [section-ai-fluency-3-640.webp](https://github.com/alexf351/kiro-landing/blob/7d1200dfe1fb2c4d6b50d2928e1614ce69c9f153/assets/hero/section-ai-fluency-3-640.webp), [section-ai-fluency-1000.jpg](https://github.com/alexf351/kiro-landing/blob/7d1200dfe1fb2c4d6b50d2928e1614ce69c9f153/assets/hero/section-ai-fluency-1000.jpg) → new 640w cover and PNG fallback
+- finestro-checkout-comparison — No previous figure → [WEBP](../../assets/figures/finestro-checkout-comparison.webp) / [PNG](../../assets/figures/finestro-checkout-comparison.png)
+
+<img src="../../assets/figures/finestro-checkout-comparison.png" width="460" alt="Finestro checkout comparison"/>
+
+
+### [/blog/cosmo-review](https://tryiro.com/blog/cosmo-review)
+
+- Previous cover and social artwork — [cosmo-review.png](https://github.com/alexf351/kiro-landing/blob/7d1200dfe1fb2c4d6b50d2928e1614ce69c9f153/assets/og/cosmo-review.png)
+- New cover — [cosmo-codesignal-review.png](../../assets/og/cosmo-codesignal-review.png), [640w WebP](../../assets/hero/cosmo-codesignal-review-640.webp), [1200w WebP](../../assets/hero/cosmo-codesignal-review-1200.webp)
+- Blog thumbnail — [section-ai-fluency-3-640.webp](https://github.com/alexf351/kiro-landing/blob/7d1200dfe1fb2c4d6b50d2928e1614ce69c9f153/assets/hero/section-ai-fluency-3-640.webp), [section-ai-fluency-1000.jpg](https://github.com/alexf351/kiro-landing/blob/7d1200dfe1fb2c4d6b50d2928e1614ce69c9f153/assets/hero/section-ai-fluency-1000.jpg) → new 640w cover and PNG fallback
+- cosmo-free-vs-plus — No previous figure → [WEBP](../../assets/figures/cosmo-free-vs-plus.webp) / [PNG](../../assets/figures/cosmo-free-vs-plus.png)
+
+<img src="../../assets/figures/cosmo-free-vs-plus.png" width="460" alt="Cosmo free vs plus"/>
+
+
+### [/blog/datacamp-alternatives](https://tryiro.com/blog/datacamp-alternatives)
+
+- Previous cover and social artwork — [datacamp-alternatives.png](https://github.com/alexf351/kiro-landing/blob/7d1200dfe1fb2c4d6b50d2928e1614ce69c9f153/assets/og/datacamp-alternatives.png)
+- New cover — [datacamp-no-code-alternatives.png](../../assets/og/datacamp-no-code-alternatives.png), [640w WebP](../../assets/hero/datacamp-no-code-alternatives-640.webp), [1200w WebP](../../assets/hero/datacamp-no-code-alternatives-1200.webp)
+- Blog thumbnail — [blog-hub-640.webp](https://github.com/alexf351/kiro-landing/blob/7d1200dfe1fb2c4d6b50d2928e1614ce69c9f153/assets/hero/blog-hub-640.webp), [blog-hub-1000.jpg](https://github.com/alexf351/kiro-landing/blob/7d1200dfe1fb2c4d6b50d2928e1614ce69c9f153/assets/hero/blog-hub-1000.jpg) → new 640w cover and PNG fallback
+- datacamp-alternatives-by-goal — No previous figure → [WEBP](../../assets/figures/datacamp-alternatives-by-goal.webp) / [PNG](../../assets/figures/datacamp-alternatives-by-goal.png)
+
+<img src="../../assets/figures/datacamp-alternatives-by-goal.png" width="460" alt="Datacamp alternatives by goal"/>
+
+
+### [/blog/how-to-use-chatgpt](https://tryiro.com/blog/how-to-use-chatgpt)
+
+- Previous cover and social artwork — [how-to-use-chatgpt.png](https://github.com/alexf351/kiro-landing/blob/7d1200dfe1fb2c4d6b50d2928e1614ce69c9f153/assets/og/how-to-use-chatgpt.png)
+- New cover — [chatgpt-beginners-guide.png](../../assets/og/chatgpt-beginners-guide.png), [640w WebP](../../assets/hero/chatgpt-beginners-guide-640.webp), [1200w WebP](../../assets/hero/chatgpt-beginners-guide-1200.webp)
+- Blog thumbnail — [section-ai-tools-2-640.webp](https://github.com/alexf351/kiro-landing/blob/7d1200dfe1fb2c4d6b50d2928e1614ce69c9f153/assets/hero/section-ai-tools-2-640.webp), [section-ai-tools-3-1000.jpg](https://github.com/alexf351/kiro-landing/blob/7d1200dfe1fb2c4d6b50d2928e1614ce69c9f153/assets/hero/section-ai-tools-3-1000.jpg) → new 640w cover and PNG fallback
+- chatgpt-first-prompt — No previous figure → [WEBP](../../assets/figures/chatgpt-first-prompt.webp) / [PNG](../../assets/figures/chatgpt-first-prompt.png)
+
+<img src="../../assets/figures/chatgpt-first-prompt.png" width="460" alt="Chatgpt first prompt"/>
+
+
+### [/blog/why-your-ai-prompts-arent-working](https://tryiro.com/blog/why-your-ai-prompts-arent-working)
+
+- Previous cover and social artwork — [why-your-ai-prompts-arent-working.png](https://github.com/alexf351/kiro-landing/blob/7d1200dfe1fb2c4d6b50d2928e1614ce69c9f153/assets/og/why-your-ai-prompts-arent-working.png)
+- New cover — [fix-weak-ai-prompts.png](../../assets/og/fix-weak-ai-prompts.png), [640w WebP](../../assets/hero/fix-weak-ai-prompts-640.webp), [1200w WebP](../../assets/hero/fix-weak-ai-prompts-1200.webp)
+- Blog thumbnail — [section-ai-fluency-2-640.webp](https://github.com/alexf351/kiro-landing/blob/7d1200dfe1fb2c4d6b50d2928e1614ce69c9f153/assets/hero/section-ai-fluency-2-640.webp), [section-ai-fluency-3-1000.jpg](https://github.com/alexf351/kiro-landing/blob/7d1200dfe1fb2c4d6b50d2928e1614ce69c9f153/assets/hero/section-ai-fluency-3-1000.jpg) → new 640w cover and PNG fallback
+- five-prompt-fixes — No previous figure → [WEBP](../../assets/figures/five-prompt-fixes.webp) / [PNG](../../assets/figures/five-prompt-fixes.png)
+
+<img src="../../assets/figures/five-prompt-fixes.png" width="460" alt="Five prompt fixes"/>
+
+
+### [/blog/headway-alternatives](https://tryiro.com/blog/headway-alternatives)
+
+- Previous cover and social artwork — [headway-alternatives.png](https://github.com/alexf351/kiro-landing/blob/7d1200dfe1fb2c4d6b50d2928e1614ce69c9f153/assets/og/headway-alternatives.png)
+- New cover — [headway-book-summary-alternatives.png](../../assets/og/headway-book-summary-alternatives.png), [640w WebP](../../assets/hero/headway-book-summary-alternatives-640.webp), [1200w WebP](../../assets/hero/headway-book-summary-alternatives-1200.webp)
+- Blog thumbnail — [section-ai-fluency-2-640.webp](https://github.com/alexf351/kiro-landing/blob/7d1200dfe1fb2c4d6b50d2928e1614ce69c9f153/assets/hero/section-ai-fluency-2-640.webp), [section-ai-fluency-3-1000.jpg](https://github.com/alexf351/kiro-landing/blob/7d1200dfe1fb2c4d6b50d2928e1614ce69c9f153/assets/hero/section-ai-fluency-3-1000.jpg) → new 640w cover and PNG fallback
+- headway-alternatives-by-goal — No previous figure → [WEBP](../../assets/figures/headway-alternatives-by-goal.webp) / [PNG](../../assets/figures/headway-alternatives-by-goal.png)
+
+<img src="../../assets/figures/headway-alternatives-by-goal.png" width="460" alt="Headway alternatives by goal"/>
+
+
+### [/blog/is-claude-pro-worth-it](https://tryiro.com/blog/is-claude-pro-worth-it)
+
+- Previous cover and social artwork — [is-claude-pro-worth-it.png](https://github.com/alexf351/kiro-landing/blob/7d1200dfe1fb2c4d6b50d2928e1614ce69c9f153/assets/og/is-claude-pro-worth-it.png)
+- New cover — [claude-pro-worth-20-dollars.png](../../assets/og/claude-pro-worth-20-dollars.png), [640w WebP](../../assets/hero/claude-pro-worth-20-dollars-640.webp), [1200w WebP](../../assets/hero/claude-pro-worth-20-dollars-1200.webp)
+- Blog thumbnail — [section-ai-fluency-2-640.webp](https://github.com/alexf351/kiro-landing/blob/7d1200dfe1fb2c4d6b50d2928e1614ce69c9f153/assets/hero/section-ai-fluency-2-640.webp), [section-ai-fluency-3-1000.jpg](https://github.com/alexf351/kiro-landing/blob/7d1200dfe1fb2c4d6b50d2928e1614ce69c9f153/assets/hero/section-ai-fluency-3-1000.jpg) → new 640w cover and PNG fallback
+- claude-pro-chatgpt-plus — No previous figure → [WEBP](../../assets/figures/claude-pro-chatgpt-plus.webp) / [PNG](../../assets/figures/claude-pro-chatgpt-plus.png)
+
+<img src="../../assets/figures/claude-pro-chatgpt-plus.png" width="460" alt="Claude pro chatgpt plus"/>
+
+- claude-pro-upgrade-decision — No previous figure → [WEBP](../../assets/figures/claude-pro-upgrade-decision.webp) / [PNG](../../assets/figures/claude-pro-upgrade-decision.png)
+
+<img src="../../assets/figures/claude-pro-upgrade-decision.png" width="460" alt="Claude pro upgrade decision"/>
+
+
+### [/blog/best-prompt-engineering-courses](https://tryiro.com/blog/best-prompt-engineering-courses)
+
+- Previous cover and social artwork — [best-prompt-engineering-courses.png](https://github.com/alexf351/kiro-landing/blob/7d1200dfe1fb2c4d6b50d2928e1614ce69c9f153/assets/og/best-prompt-engineering-courses.png)
+- New cover — [prompt-engineering-courses-2027.png](../../assets/og/prompt-engineering-courses-2027.png), [640w WebP](../../assets/hero/prompt-engineering-courses-2027-640.webp), [1200w WebP](../../assets/hero/prompt-engineering-courses-2027-1200.webp)
+- Blog thumbnail — [section-prompt-engineering-640.webp](https://github.com/alexf351/kiro-landing/blob/7d1200dfe1fb2c4d6b50d2928e1614ce69c9f153/assets/hero/section-prompt-engineering-640.webp), [section-prompt-engineering-1000.jpg](https://github.com/alexf351/kiro-landing/blob/7d1200dfe1fb2c4d6b50d2928e1614ce69c9f153/assets/hero/section-prompt-engineering-1000.jpg) → new 640w cover and PNG fallback
+- prompt-courses-by-format — No previous figure → [WEBP](../../assets/figures/prompt-courses-by-format.webp) / [PNG](../../assets/figures/prompt-courses-by-format.png)
+
+<img src="../../assets/figures/prompt-courses-by-format.png" width="460" alt="Prompt courses by format"/>

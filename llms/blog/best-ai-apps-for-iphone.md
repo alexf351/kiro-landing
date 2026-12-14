@@ -72,12 +72,16 @@ Checked against each app's App Store listing, OpenAI's and Anthropic's pricing p
 
 Pick one as your default and give it a month before adding a second. If you're stuck between the big three, our [ChatGPT vs Claude vs Gemini](/blog/chatgpt-vs-claude-vs-gemini) comparison goes task by task.
 
+![Choose ChatGPT for voice or photos, Claude for long documents, Gemini for Gmail, Copilot for Microsoft 365 or Grok for posts on X.](https://tryiro.com/assets/figures/iphone-ai-assistants-by-job.png)
+
 ## Best iPhone apps for research, voice, writing and images
 
 - **Research: Perplexity.** Every answer comes with cited sources, and the app adds Pro Search and Deep Research for bigger questions, plus voice input. It's the one to open when you need to show where a fact came from. The limit: a citation proves a page exists, not that the answer read it correctly. Our guide to [using Perplexity](/blog/how-to-use-perplexity) covers the checking habit.
 - **Voice: Wispr Flow.** A voice keyboard that works inside other apps (Messages, email, Slack, even ChatGPT) and turns rambling speech into clean, formatted text. The free tier has a weekly word limit that Pro removes. If you want AI voices for narration rather than dictation, ElevenLabs has its own iPhone app for that.
 - **Writing: Grammarly.** The Grammarly keyboard checks spelling, grammar and tone in whatever app you're typing in, and can rewrite a whole message in a couple of taps, in 20-plus languages. Vocabulary and clarity suggestions and tone rewrites are Premium only. For long drafts, Claude is the better tool; Grammarly polishes what you type everywhere else.
 - **Images and video: Adobe Firefly.** Firefly's iPhone app puts Adobe's own models next to partner models from Google, OpenAI, Luma and Runway, for images, short videos and edits like background removal. Adobe says its own models are trained on licensed content. Generation runs on credits, though signed-in users without a subscription get some free generations each day. For the wider field, see [the best AI image generators](/blog/best-ai-image-generators).
+
+![Perplexity for research, Wispr Flow for dictation, Grammarly for editing, Adobe Firefly for images and video, and Iro for AI practice.](https://tryiro.com/assets/figures/iphone-specialist-ai-apps.png)
 
 ## What's built into the iPhone: Siri, ChatGPT and the Action button
 

@@ -23,3 +23,6 @@
 .lens .rings{mask-image:linear-gradient(to right,transparent 628px,black 692px)}
 .trio .rings{mask-image:linear-gradient(to right,transparent 688px,black 745px)}
 .tile[src^="data:image/svg"]{padding:24px}
+.export .title>div:last-child{margin-top:24px;font-size:76px}
+.chat .title>div:last-child{font-size:145px}
+.night.lens .title>div:last-child:nth-child(3){font-size:151px}

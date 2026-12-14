@@ -46,6 +46,8 @@ Three steps to your first useful result:
 
 That's it. You don't need any technical knowledge. See [learning AI without coding](/blog/how-to-learn-ai-without-coding) if that's a worry.
 
+![Ask ChatGPT for a polite deadline extension email. Give the recipient, reason and proposed deadline. Ask for a shorter or more formal draft, then check the details.](https://tryiro.com/assets/figures/chatgpt-first-prompt.png)
+
 ## How to write prompts that work
 
 A good prompt usually has four parts:
