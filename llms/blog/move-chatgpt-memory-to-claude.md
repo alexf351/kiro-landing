@@ -40,6 +40,8 @@ So what moves is a summary, not your chats. Your old conversations stay in ChatG
 
 Claude also files memories with a lean toward work. Anthropic's own help page says Claude's memory focuses on work-related topics, so it may not keep personal details that have nothing to do with work, and it calls importing experimental, so not every entry may land. Expect most of your work context to come across, and some personal trivia to drop.
 
+![Ask ChatGPT for saved facts, remove sensitive details, choose Start import in Claude settings, then check what Claude remembers in a new chat.](https://tryiro.com/assets/figures/chatgpt-claude-memory-transfer.png)
+
 ## Step 1: Ask ChatGPT for everything it knows about you
 
 Open a normal chat in ChatGPT (not a Temporary Chat, which doesn't use your memory by default) and send this:

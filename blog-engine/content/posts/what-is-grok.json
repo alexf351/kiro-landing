@@ -78,7 +78,7 @@
     {
       "id": "vs",
       "heading": "Grok vs ChatGPT: which should you use?",
-      "html": "<p>Use Grok for real-time, X-flavored questions and a casual vibe; use ChatGPT as the more polished, versatile all-rounder for general work. Many people keep ChatGPT as a default and reach for Grok when they want a live read on a trending topic. See the wider field in <a href=\"/blog/best-ai-apps\">the best AI apps</a> and <a href=\"/blog/chatgpt-alternatives\">ChatGPT alternatives</a>. Whatever you use, directing it well (<a href=\"/blog/what-is-ai-fluency\">AI fluency</a>) is the real skill. Check yours with the free <a href=\"/quiz\">AI IQ test</a>.</p>"
+      "html": "<p>Use Grok for real-time, X-flavored questions and a casual vibe; use ChatGPT as the more polished, versatile all-rounder for general work. Many people keep ChatGPT as a default and reach for Grok when they want a live read on a trending topic. See the wider field in <a href=\"/blog/best-ai-apps\">the best AI apps</a> and <a href=\"/blog/chatgpt-alternatives\">ChatGPT alternatives</a>. Whatever you use, directing it well (<a href=\"/blog/what-is-ai-fluency\">AI fluency</a>) is the real skill. Check yours with the free <a href=\"/quiz\">AI IQ test</a>.</p><figure class=\"fig\"><picture><source type=\"image/webp\" srcset=\"/assets/figures/grok-chatgpt-when-to-use.webp\"/><img src=\"/assets/figures/grok-chatgpt-when-to-use.png\" alt=\"Use Grok to follow live discussion on X and ChatGPT for general work such as drafting.\" width=\"1200\" height=\"568\" loading=\"lazy\" decoding=\"async\"/></picture></figure>"
     }
   ],
   "readNext": [
@@ -134,5 +134,18 @@
     "/quiz",
     "/blog/how-to-use-grok"
   ],
-  "metaTitle": "What Is Grok? SpaceXAI's Chatbot Explained"
+  "metaTitle": "What Is Grok? SpaceXAI's Chatbot Explained",
+  "hero": {
+    "slug": "grok-ai-explained",
+    "alt": "What is Grok? The Grok app icon under a magnifying glass.",
+    "widths": [
+      640,
+      1200
+    ],
+    "width": 1200,
+    "height": 630,
+    "fallback": "/assets/og/grok-ai-explained.png",
+    "replacesSectionArt": true
+  },
+  "ogImage": "https://tryiro.com/assets/og/grok-ai-explained.png"
 }

@@ -16,10 +16,12 @@ These local inputs are excluded from deployment. The Iro mark is the existing Ro
 | DeepLearning.AI | [DeepLearning.AI](https://apps.apple.com/us/app/id6761054329) |
 | Duolingo | [Duolingo: Learn Languages](https://apps.apple.com/us/app/id570060128) |
 | Finestro | [Finestro: AI Tools Mastery](https://apps.apple.com/us/app/id6756611363) |
+| Gemini Notebook | [Gemini Notebook by Google](https://apps.apple.com/us/app/id6737527615) |
 | Google Gemini | [Google Gemini](https://apps.apple.com/us/app/id6477489729) |
 | Headway | [Headway - Daily Micro Learning](https://apps.apple.com/us/app/id1457185832) |
 | Imprint | [Imprint: Visual Micro Learning](https://apps.apple.com/us/app/id1482780647) |
 | Jobescape | [Jobescape: Learn AI Skills](https://apps.apple.com/us/app/id6752938888) |
+| Kimi | [Kimi by Moonshot](https://apps.apple.com/us/app/id6474233312) |
 | Khan Academy | [Khan Academy](https://apps.apple.com/us/app/id469863705) |
 | Kinnu | [Kinnu - General Knowledge](https://apps.apple.com/us/app/id1625333066) |
 | Learnova | [AI Tools Mastery - Learnova](https://apps.apple.com/us/app/id6755995010) |
@@ -67,8 +69,17 @@ From the repository root, use the same Puppeteer setup as the branded covers too
 ```sh
 node blog-engine/tools/figures.mjs --covers
 node blog-engine/tools/figures.mjs
+node blog-engine/tools/quiz-shares.mjs
 node blog-engine/build.mjs
 node blog-engine/tools/check-images.mjs
 ```
 
 For one cover, append its filename stem after `--covers`. For one figure, pass its stem without that flag. Source artwork and fonts load locally. Keep the height attributes on article figures in sync with the renderer output when editing templates. The normal blog build needs only the checked-in files.
+
+## Homepage and quiz
+
+The homepage social cards use the English and Spanish captures in `assets/screens/{,es/}prompt-builder.webp` and the original `assets/iro/bronze-wave.webp`. The generic social PNG retains its existing `assets/og-card.png` URL. The index uses `gold-proud.webp`. The quiz uses the same five rank mascots as the game.
+
+The quiz has eleven possible scores. The browser selects the corresponding pre-rendered PNG on completion, with a WebP preview and a download link. The Challenge a friend button shares a link and, when supported and ready, the PNG. Link previews read static metadata at `/quiz/share/{score}` before the browser opens the existing `/quiz?score={score}` challenge. These links are public and editable like the previous challenges. They contain no answers or player IDs. They are not verified credentials.
+
+If the quiz length or ranks change, update the score range in `vercel.json`, the artwork definitions and share generator alongside the quiz. Rerun both the cover and share builds, then compare every result with the in-game rank and verify that retaking the quiz changes the download and URL.

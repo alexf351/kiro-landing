@@ -36,9 +36,27 @@ export const covers = {
   'headway-book-summary-alternatives': ['cream', ['Best', 'Headway', 'alternatives'], 'switch', 'Headway', 'Blinkist', 'Khan Academy'],
   'claude-pro-worth-20-dollars': ['night', ['Is Claude', 'Pro worth', '$20?'], 'lens', 'Claude'],
   'prompt-engineering-courses-2027': ['ice', ['Best prompt', 'engineering', 'courses 2027'], 'trio', 'Google', 'Anthropic', 'Vanderbilt University'],
+  'chatgpt-memory-to-claude': ['mint', ['Move ChatGPT', 'memory to', 'Claude'], 'pair', 'ChatGPT', 'Claude'],
+  'seven-ai-skills-2027': ['violet', ['7 AI skills', 'for 2027'], 'pencil'],
+  'gemini-notebook-study-guide': ['ice', ['Study with', 'Gemini', 'Notebook'], 'chat', 'Gemini Notebook'],
+  'finestro-cancel-refund-it': ['night', ['Disdire', 'Finestro', 'e chiedere il rimborso'], 'cut', 'Finestro'],
+  'duolingo-style-ai-apps-es': ['violet', ['Apps de IA', 'tipo', 'Duolingo'], 'trio', 'Duolingo', 'Iro', 'Synapse Learn AI'],
+  'best-ai-apps-by-task': ['night', ['Best AI apps', 'for each', 'task'], 'five', 'Claude', 'Perplexity', 'Google Gemini', 'Microsoft Copilot', 'ChatGPT'],
+  'best-ai-models-for-coding': ['cream', ['Best AI', 'models for', 'coding'], 'four', 'Claude', 'ChatGPT', 'Grok', 'Kimi'],
+  'grok-ai-explained': ['lilac', ['What is', 'Grok?'], 'lens', 'Grok'],
+  'learn-ai-daily': ['night', ['Learn AI.', '5 minutes', 'a day.'], 'lesson', 'screens/prompt-builder.webp'],
+  'learn-ai-daily-es': ['night', ['Aprende IA.', '5 minutos', 'al día.'], 'lesson', 'screens/es/prompt-builder.webp'],
+  'og-card': ['violet', ['Learn AI', 'like a game'], 'portrait', 'bronze-wave'],
+  'practical-ai-guides': ['mint', ['Practical', 'AI guides'], 'portrait', 'gold-proud'],
+  'ai-rank-quiz': ['night', ['What’s', 'your AI', 'rank?'], 'portrait', 'diamond-rest'],
+  ...Object.fromEntries(Array.from({ length: 11 }, (_, score) => {
+    const rank = score < 4 ? 'Bronze' : score < 6 ? 'Silver' : score < 8 ? 'Gold' : score < 10 ? 'Platinum' : 'Diamond';
+    return [`ai-rank-score-${score}`, ['night', ['My AI rank', rank, `${score}/10`], 'score', rank.toLowerCase() + '-rest']];
+  })),
 };
 
 const layouts = {
+  lesson: [], portrait: [], score: [],
   export: [[925, 232, 255, -7]],
   chat: [[896, 306, 292, -7]],
   pencil: [],
@@ -71,11 +89,16 @@ const motifs = {
 export function coverHtml([theme, lines, layout, ...marks], icon) {
   const tiles = layouts[layout].map(([x, y, size, tilt], i) =>
     `<img class="tile" src="${icon(marks[i])}" style="left:${x}px;top:${y}px;width:${size}px;transform:translate(-50%,-50%) rotate(${tilt}deg)">`).join('');
+  const art = layout === 'lesson'
+    ? `<img class="device" src="${icon(marks[0])}"><img class="coach" src="${icon('iro/bronze-wave.webp')}">`
+    : layout === 'portrait' || layout === 'score'
+      ? `<img class="mascot" src="${icon('iro/' + marks[0] + '.webp')}">`
+      : tiles;
   return `<div class="cover ${theme} ${layout}">
     <div class="rings"><div class="halo"></div></div>
     <svg width="1200" height="630">${motifs[layout] || ''}</svg>
     <div class="signature"><img src="${icon('Iro')}">Iro</div>
     <div class="title">${lines.map(line => `<div>${line}</div>`).join('')}</div>
-    ${tiles}
+    ${art}
   </div>`;
 }

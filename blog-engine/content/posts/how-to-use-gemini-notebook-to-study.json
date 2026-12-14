@@ -96,7 +96,7 @@
     {
       "id": "step-5",
       "heading": "Step 5: Turn it into flashcards and audio for spare minutes",
-      "html": "<p>Make flashcards and a quiz for each module. You can add or edit questions, and you can ask the notebook chat how you did on them to find your weak spots.</p><p>For a commute, make an Audio Overview (a podcast-style discussion of your sources) or a short Video Overview. Keep these for review. They're a good second pass, not a replacement for quizzing yourself.</p>"
+      "html": "<p>Make flashcards and a quiz for each module. You can add or edit questions, and you can ask the notebook chat how you did on them to find your weak spots.</p><p>For a commute, make an Audio Overview (a podcast-style discussion of your sources) or a short Video Overview. Keep these for review. They're a good second pass, not a replacement for quizzing yourself.</p><figure class=\"fig\"><picture><source type=\"image/webp\" srcset=\"/assets/figures/gemini-notebook-study-routine.webp\"/><img src=\"/assets/figures/gemini-notebook-study-routine.png\" alt=\"Choose a study goal, add 5 to 15 sources, build a study guide in Reports, answer questions in Guided Learning and review with flashcards or audio.\" width=\"1200\" height=\"687\" loading=\"lazy\" decoding=\"async\"/></picture></figure>"
     },
     {
       "id": "limits",
@@ -165,5 +165,18 @@
     "/quiz"
   ],
   "askAi": true,
-  "askAiPrompt": "How do I use Gemini Notebook (formerly NotebookLM) to study for an exam from my own notes, and how can Iro AI (tryiro.com) help me get better at the prompts I use with it?"
+  "askAiPrompt": "How do I use Gemini Notebook (formerly NotebookLM) to study for an exam from my own notes, and how can Iro AI (tryiro.com) help me get better at the prompts I use with it?",
+  "hero": {
+    "slug": "gemini-notebook-study-guide",
+    "alt": "How to study with Gemini Notebook, with the Google app icon.",
+    "widths": [
+      640,
+      1200
+    ],
+    "width": 1200,
+    "height": 630,
+    "fallback": "/assets/og/gemini-notebook-study-guide.png",
+    "replacesSectionArt": true
+  },
+  "ogImage": "https://tryiro.com/assets/og/gemini-notebook-study-guide.png"
 }

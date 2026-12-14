@@ -26,3 +26,11 @@
 .export .title>div:last-child{margin-top:24px;font-size:76px}
 .chat .title>div:last-child{font-size:145px}
 .night.lens .title>div:last-child:nth-child(3){font-size:151px}
+.device{width:384px;top:30px;left:775px;border-radius:57px;transform:rotate(7deg);border:10px solid #150f31;outline:4px solid #bbabfd}
+.coach{width:320px;left:570px;bottom:29px}
+.mascot{width:547px;left:665px;top:32px}
+.lesson .title>div:nth-child(2){color:#45efc2}
+.lesson .title>div:last-child{color:white}
+.score .title>div:first-child{font-size:72px;margin-bottom:15px}
+.score .title>div:nth-child(2){color:#ffda58;font-size:145px}
+.score .title>div:last-child{color:white;font-size:146px}

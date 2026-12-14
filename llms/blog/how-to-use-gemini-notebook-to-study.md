@@ -84,6 +84,8 @@ Make flashcards and a quiz for each module. You can add or edit questions, and y
 
 For a commute, make an Audio Overview (a podcast-style discussion of your sources) or a short Video Overview. Keep these for review. They're a good second pass, not a replacement for quizzing yourself.
 
+![Choose a study goal, add 5 to 15 sources, build a study guide in Reports, answer questions in Guided Learning and review with flashcards or audio.](https://tryiro.com/assets/figures/gemini-notebook-study-routine.png)
+
 ## What's free, and the limits you'll hit
 
 With a personal Google account, Gemini Notebook is free to use on the web and in the mobile apps. Google's help page lists up to 100 notebooks and 50 sources per notebook on the free plan. Google's education page lists daily caps for the no-cost version: 50 chat questions, 10 quizzes and flashcard sets, and 3 Audio Overviews. Paid Google AI plans raise those limits, and Google marks all of them as subject to change.

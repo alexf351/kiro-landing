@@ -35,7 +35,7 @@ const FONTS = path.join(ROOT, 'assets/fonts');
 const ICON = path.join(ROOT, 'assets/kiro-app-icon-512.png');
 
 const dataURL = (file) => {
-  const type = {'.woff2':'font/woff2', '.jpg':'image/jpeg', '.png':'image/png', '.svg':'image/svg+xml'}[path.extname(file)];
+  const type = {'.webp':'image/webp', '.woff2':'font/woff2', '.jpg':'image/jpeg', '.png':'image/png', '.svg':'image/svg+xml'}[path.extname(file)];
   return 'data:' + type + ';base64,' + fs.readFileSync(file).toString('base64');
 };
 const font = (fam, file, w) =>
@@ -50,6 +50,7 @@ const renderCovers = process.argv.includes('--covers');
 const OUT = path.join(ROOT, renderCovers ? 'assets/og' : 'assets/figures');
 const css = fs.readFileSync(path.join(ART, renderCovers ? 'covers.css' : 'figures.css'), 'utf8');
 const icon = (name) => {
+  if (/^(screens|iro)\//.test(name)) return dataURL(path.join(ROOT, 'assets', name));
   if (name === 'Iro') return dataURL(ICON);
   const file = ['jpg', 'png', 'svg'].map(ext => path.join(ART, 'marks', name + '.' + ext)).find(f => fs.existsSync(f));
   if (!file) throw new Error('Missing artwork for ' + name);
@@ -120,7 +121,7 @@ try {
     });
     const el = await page.$('.fig');
     const box = await el.boundingBox();
-    const out = path.join(OUT, `${name}.png`);
+    const out = path.join(renderCovers && name === 'og-card' ? path.join(ROOT, 'assets') : OUT, `${name}.png`);
     await el.screenshot({ path: out, type: 'png' });
     await page.close();
     const variants = compress(out, name);

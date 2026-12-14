@@ -77,6 +77,8 @@ Keep it simple:
 
 Pick one default, add a second only when you hit a wall, and invest the saved time in getting better at using it.
 
+![ChatGPT for everyday questions, Claude for writing and code, Gemini for Google apps, Copilot for Microsoft 365, Perplexity for research and Iro for AI practice.](https://tryiro.com/assets/figures/ai-apps-choose-by-task.png)
+
 ## FAQ
 
 **What is the best AI app in 2026?**

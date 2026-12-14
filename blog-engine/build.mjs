@@ -932,6 +932,7 @@ function renderIndex() {
     '@id': D + '/blog#blog',
     name: 'Iro AI Blog',
     url: D + '/blog',
+    image: D + b.ogImage,
     description: b.description,
     inLanguage: 'en-US',
     publisher: { '@type': 'Organization', '@id': D + '/#organization', name: 'Iro AI', url: D },
@@ -950,6 +951,7 @@ function renderIndex() {
     '@type': 'WebPage',
     name: 'The Iro AI blog',
     url: D + '/blog',
+    image: D + b.ogImage,
     description: b.description,
     isPartOf: { '@id': D + '/#website' },
     speakable: { '@type': 'SpeakableSpecification', cssSelector: ['h1', 'h2'] },
@@ -1008,10 +1010,10 @@ function renderIndex() {
   const lastUpdated = sorted.reduce((m, p) => ((p.dateModified || p.datePublished) > m ? p.dateModified || p.datePublished : m), '');
 
   const heroArt = b.hero
-    ? `<figure class="hub-hero-art"><picture><source type="image/webp" srcset="/assets/hero/${b.hero.slug}-640.webp 640w, /assets/hero/${b.hero.slug}-1000.webp 1000w, /assets/hero/${b.hero.slug}-1400.webp 1400w" sizes="(max-width: 900px) calc(100vw - 40px), 560px"/><img src="/assets/hero/${b.hero.slug}-1000.jpg" alt="${esc(b.hero.alt)}" width="1400" height="788" fetchpriority="high" decoding="async"/></picture></figure>`
+    ? `<figure class="hub-hero-art"><picture><source type="image/webp" srcset="${heroSrcset(b.hero)}" sizes="(max-width: 900px) calc(100vw - 40px), 560px"/><img src="${b.ogImage}" alt="${esc(b.hero.alt)}" width="1200" height="630" fetchpriority="high" decoding="async"/></picture></figure>`
     : '';
   const heroPreload = b.hero
-    ? `<link rel="preload" as="image" type="image/webp" imagesrcset="/assets/hero/${b.hero.slug}-640.webp 640w, /assets/hero/${b.hero.slug}-1000.webp 1000w, /assets/hero/${b.hero.slug}-1400.webp 1400w" imagesizes="(max-width: 900px) calc(100vw - 40px), 560px" fetchpriority="high"/>`
+    ? `<link rel="preload" as="image" type="image/webp" imagesrcset="${heroSrcset(b.hero)}" imagesizes="(max-width: 900px) calc(100vw - 40px), 560px" fetchpriority="high"/>`
     : '';
   const pillarCards = pillars
     .map((p) => `<a class="hub-pillar" href="/blog/${p.slug}"><b>${p.title}</b><span>${esc(p.tagline)}</span><i>${p.posts.length} posts</i></a>`)
@@ -1094,7 +1096,8 @@ ${heroPreload}
 <meta name="twitter:site" content="${cfg.twitterSite}"/>
 <meta name="twitter:title" content="The Iro AI Blog"/>
 <meta name="twitter:description" content="${esc(b.description)}"/>
-<meta name="twitter:image" content="${D}${b.ogImage}"/>
+<meta name="twitter:image" content="${D}${b.ogImage}"/>${socialCoverMeta(b)}
+<meta property="og:image:alt" content="${esc(b.hero.alt)}"/>
 ${HEAD_ICONS}
 <script type="application/ld+json">${jsonld(blogLd)}</script>
 <script type="application/ld+json">${jsonld(breadcrumb)}</script>

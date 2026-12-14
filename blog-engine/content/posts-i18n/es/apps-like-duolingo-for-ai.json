@@ -58,7 +58,7 @@
     {
       "id": "look-for",
       "heading": "Qué buscar en una app de IA gamificada",
-      "html": "<p>No todo lo que tiene un contador de rachas te va a enseñar de verdad. Cuatro cosas separan una verdadera app de IA gamificada de un curso disfrazado con puntos:</p>\n<ul><li><strong>Práctica real, no solo cuestionarios.</strong> Las preguntas de opción múltiple sobre datos sueltos solo evalúan si los recuerdas. Lo que quieres es escribir prompts de verdad y juzgar respuestas reales.</li><li><strong>Rachas y XP que signifiquen algo.</strong> El ciclo debería premiar que vuelvas cada día, no solo que termines un módulo una vez.</li><li><strong>Que cubra las herramientas que usas.</strong> ChatGPT, Claude, Gemini, prompts, agentes: las habilidades deberían corresponder a lo que usas en el trabajo.</li><li><strong>Precios honestos.</strong> Cuidado con las ofertas de introducción que se renuevan automáticamente. Ten claro qué incluye el plan gratuito y a qué precio se renueva el de pago.</li></ul>"
+      "html": "<p>No todo lo que tiene un contador de rachas te va a enseñar de verdad. Cuatro cosas separan una verdadera app de IA gamificada de un curso disfrazado con puntos:</p>\n<ul><li><strong>Práctica real, no solo cuestionarios.</strong> Las preguntas de opción múltiple sobre datos sueltos solo evalúan si los recuerdas. Lo que quieres es escribir prompts de verdad y juzgar respuestas reales.</li><li><strong>Rachas y XP que signifiquen algo.</strong> El ciclo debería premiar que vuelvas cada día, no solo que termines un módulo una vez.</li><li><strong>Que cubra las herramientas que usas.</strong> ChatGPT, Claude, Gemini, prompts, agentes: las habilidades deberían corresponder a lo que usas en el trabajo.</li><li><strong>Precios honestos.</strong> Cuidado con las ofertas de introducción que se renuevan automáticamente. Ten claro qué incluye el plan gratuito y a qué precio se renueva el de pago.</li></ul><figure class=\"fig\"><picture><source type=\"image/webp\" srcset=\"/assets/figures/gamified-ai-apps-by-subject-es.webp\"/><img src=\"/assets/figures/gamified-ai-apps-by-subject-es.png\" alt=\"Iro y Synapse para practicar con IA, Mimo, Sololearn y Enki para programación y datos, Coursiv para retos, Brilliant para matemáticas y Duolingo para idiomas.\" width=\"1200\" height=\"986\" loading=\"lazy\" decoding=\"async\"/></picture></figure>"
     },
     {
       "id": "best",
@@ -143,16 +143,15 @@
   "askAi": true,
   "askAiPrompt": "¿Qué apps son como Duolingo pero para habilidades de IA? Compara Iro AI (tryiro.com) con las otras opciones gamificadas: cómo enseñan, qué es gratis y cuánto cuestan. Responde en español.",
   "hero": {
-    "slug": "apps-like-duolingo-for-ai",
-    "alt": "Piedras luminosas que cruzan un agua oscura, con la siguiente iluminada en dorado",
+    "slug": "duolingo-style-ai-apps-es",
+    "alt": "Apps de IA tipo Duolingo, con los iconos de Duolingo, Iro y Synapse.",
     "widths": [
       640,
-      1000,
-      1400
+      1200
     ],
-    "width": 1400,
-    "height": 788,
-    "fallback": "/assets/hero/apps-like-duolingo-for-ai-1000.jpg"
+    "width": 1200,
+    "height": 630,
+    "fallback": "/assets/og/duolingo-style-ai-apps-es.png"
   },
-  "ogImage": "https://tryiro.com/assets/hero/apps-like-duolingo-for-ai-og.jpg"
+  "ogImage": "https://tryiro.com/assets/og/duolingo-style-ai-apps-es.png"
 }

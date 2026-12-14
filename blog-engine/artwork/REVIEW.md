@@ -1,6 +1,6 @@
 # Image review
 
-[15 new covers](#search-covers-for-15-more-posts) · [Five low-click pages](#five-low-click-pages) · [New article graphics and files](#assets-for-15-more-posts) · [Coursiv](#coursiv-covers) · [Original batch files](#asset-list)
+[Homepage, quiz and eight posts](#homepage-quiz-and-search-covers) · [15 more covers](#search-covers-for-15-more-posts) · [Five low-click pages](#five-low-click-pages) · [New article graphics and files](#assets-for-15-more-posts) · [Coursiv](#coursiv-covers) · [Original batch files](#asset-list)
 
 The left column shows the previous social card. The right shows the new 1200 × 630 cover. Each new cover also supplies the PNG fallback and the Open Graph, Twitter and structured data artwork. The page links below identify the existing articles on tryiro.com.
 
@@ -57,6 +57,26 @@ The asset list below the previews links both sizes of each replacement WebP and 
 | ![Previous headway-alternatives](../../assets/og/headway-alternatives.png) | ![Best Headway alternatives, including Blinkist and Khan Academy.](../../assets/og/headway-book-summary-alternatives.png) |
 | ![Previous is-claude-pro-worth-it](../../assets/og/is-claude-pro-worth-it.png) | ![Is Claude Pro worth $20? A closer look at the paid plan.](../../assets/og/claude-pro-worth-20-dollars.png) |
 | ![Previous best-prompt-engineering-courses](../../assets/og/best-prompt-engineering-courses.png) | ![Best prompt engineering courses for 2027, including Google, Anthropic and Vanderbilt.](../../assets/og/prompt-engineering-courses-2027.png) |
+
+## Homepage, quiz and search covers
+
+[All changed files by page](#homepage-and-quiz-files) · [Quiz result cards](#quiz-result-cards) · [Article graphics](#eight-posts)
+
+| Page | Previous social image | New social image |
+|---|---|---|
+| / | ![Previous /](../../assets/og/index.png) | ![New /](../../assets/hero/learn-ai-daily-640.webp) |
+| /es | ![Previous /es](../../assets/og/index.png) | ![New /es](../../assets/hero/learn-ai-daily-es-640.webp) |
+| /quiz | ![Previous /quiz](../../assets/og/quiz.png) | ![New /quiz](../../assets/hero/ai-rank-quiz-640.webp) |
+| /blog | ![Previous /blog](../../assets/og/blog.png) | ![New /blog](../../assets/hero/practical-ai-guides-640.webp) |
+| Site fallback | ![Previous Site fallback](https://github.com/alexf351/kiro-landing/blob/7d1200dfe1fb2c4d6b50d2928e1614ce69c9f153/assets/og-card.png?raw=true) | ![New Site fallback](../../assets/hero/og-card-640.webp) |
+| /blog/move-chatgpt-memory-to-claude | ![Previous move-chatgpt-memory-to-claude](../../assets/og/move-chatgpt-memory-to-claude.png) | ![How to move saved ChatGPT memories into Claude, with both app icons.](../../assets/og/chatgpt-memory-to-claude.png) |
+| /blog/ai-skills-to-learn-in-2027 | ![Previous ai-skills-to-learn-in-2027](../../assets/og/ai-skills-to-learn-in-2027.png) | ![Seven AI skills to learn in 2027, illustrated with a pencil and checklist.](../../assets/og/seven-ai-skills-2027.png) |
+| /blog/how-to-use-gemini-notebook-to-study | ![Previous how-to-use-gemini-notebook-to-study](../../assets/og/how-to-use-gemini-notebook-to-study.png) | ![How to study with Gemini Notebook, with the Google app icon.](../../assets/og/gemini-notebook-study-guide.png) |
+| /it/blog/cancel-finestro | ![Previous it/blog/cancel-finestro](../../assets/hero/cancel-finestro-og.jpg) | ![Come disdire Finestro e chiedere il rimborso, con l’icona di Finestro.](../../assets/og/finestro-cancel-refund-it.png) |
+| /es/blog/apps-like-duolingo-for-ai | ![Previous es/blog/apps-like-duolingo-for-ai](../../assets/hero/apps-like-duolingo-for-ai-og.jpg) | ![Apps de IA tipo Duolingo, con los iconos de Duolingo, Iro y Synapse.](../../assets/og/duolingo-style-ai-apps-es.png) |
+| /blog/best-ai-apps | ![Previous best-ai-apps](../../assets/hero/best-ai-apps-og.jpg) | ![Best AI apps by task, featuring ChatGPT, Claude, Gemini, Perplexity and Copilot.](../../assets/og/best-ai-apps-by-task.png) |
+| /blog/best-ai-model-for-coding | ![Previous best-ai-model-for-coding](../../assets/og/best-ai-model-for-coding.png) | ![Best AI models for coding, with the Claude, ChatGPT, Grok and Kimi icons.](../../assets/og/best-ai-models-for-coding.png) |
+| /blog/what-is-grok | ![Previous what-is-grok](../../assets/og/what-is-grok.png) | ![What is Grok? The Grok app icon under a magnifying glass.](../../assets/og/grok-ai-explained.png) |
 
 ## Asset list
 
@@ -427,3 +447,132 @@ The asset list below the previews links both sizes of each replacement WebP and 
 - prompt-courses-by-format — No previous figure → [WEBP](../../assets/figures/prompt-courses-by-format.webp) / [PNG](../../assets/figures/prompt-courses-by-format.png)
 
 <img src="../../assets/figures/prompt-courses-by-format.png" width="460" alt="Prompt courses by format"/>
+
+## Homepage and quiz files
+
+The English and Spanish heroes use the original localized Iro matching exercise. A clock shows the time commitment in place of the XP badge. The animated penguin and landscape stay in place. The Spanish mobile layout hides the decorative streak and rank overlays to leave the answers visible.
+
+### /
+
+- Social artwork — [index.png](https://github.com/alexf351/kiro-landing/blob/7d1200dfe1fb2c4d6b50d2928e1614ce69c9f153/assets/og/index.png) → [learn-ai-daily.png](../../assets/og/learn-ai-daily.png) · [640w WebP](../../assets/hero/learn-ai-daily-640.webp) · [1200w WebP](../../assets/hero/learn-ai-daily-1200.webp)
+- Hero phone — [learning-path.webp](https://github.com/alexf351/kiro-landing/blob/7d1200dfe1fb2c4d6b50d2928e1614ce69c9f153/assets/screens/learning-path.webp), [learning-path.jpg](https://github.com/alexf351/kiro-landing/blob/7d1200dfe1fb2c4d6b50d2928e1614ce69c9f153/assets/screens/learning-path.jpg) → [prompt-builder.webp](../../assets/screens/prompt-builder.webp), [prompt-builder.jpg](../../assets/screens/prompt-builder.jpg)
+
+<img src="../../assets/screens/learning-path.webp" width="140" alt="Previous lesson map"/> → <img src="../../assets/screens/prompt-builder.webp" width="140" alt="New matching exercise"/>
+
+### /es
+
+- Social artwork — [index.png](https://github.com/alexf351/kiro-landing/blob/7d1200dfe1fb2c4d6b50d2928e1614ce69c9f153/assets/og/index.png) → [learn-ai-daily-es.png](../../assets/og/learn-ai-daily-es.png) · [640w WebP](../../assets/hero/learn-ai-daily-es-640.webp) · [1200w WebP](../../assets/hero/learn-ai-daily-es-1200.webp)
+- Hero phone — [learning-path.webp](https://github.com/alexf351/kiro-landing/blob/7d1200dfe1fb2c4d6b50d2928e1614ce69c9f153/assets/screens/es/learning-path.webp), [learning-path.jpg](https://github.com/alexf351/kiro-landing/blob/7d1200dfe1fb2c4d6b50d2928e1614ce69c9f153/assets/screens/es/learning-path.jpg) → [prompt-builder.webp](../../assets/screens/es/prompt-builder.webp), [prompt-builder.jpg](../../assets/screens/es/prompt-builder.jpg)
+
+<img src="../../assets/screens/es/learning-path.webp" width="140" alt="Previous lesson map"/> → <img src="../../assets/screens/es/prompt-builder.webp" width="140" alt="New matching exercise"/>
+
+### /quiz
+
+- Social artwork — [quiz.png](https://github.com/alexf351/kiro-landing/blob/7d1200dfe1fb2c4d6b50d2928e1614ce69c9f153/assets/og/quiz.png) → [ai-rank-quiz.png](../../assets/og/ai-rank-quiz.png) · [640w WebP](../../assets/hero/ai-rank-quiz-640.webp) · [1200w WebP](../../assets/hero/ai-rank-quiz-1200.webp)
+- Score explanation — no image → the new cover above. The existing interactive rank ladder remains in the introduction.
+
+### /blog
+
+- Social artwork — [blog.png](https://github.com/alexf351/kiro-landing/blob/7d1200dfe1fb2c4d6b50d2928e1614ce69c9f153/assets/og/blog.png) → [practical-ai-guides.png](../../assets/og/practical-ai-guides.png) · [640w WebP](../../assets/hero/practical-ai-guides-640.webp) · [1200w WebP](../../assets/hero/practical-ai-guides-1200.webp)
+- Header — [blog-hub-640.webp](https://github.com/alexf351/kiro-landing/blob/7d1200dfe1fb2c4d6b50d2928e1614ce69c9f153/assets/hero/blog-hub-640.webp), [blog-hub-1000.webp](https://github.com/alexf351/kiro-landing/blob/7d1200dfe1fb2c4d6b50d2928e1614ce69c9f153/assets/hero/blog-hub-1000.webp), [blog-hub-1400.webp](https://github.com/alexf351/kiro-landing/blob/7d1200dfe1fb2c4d6b50d2928e1614ce69c9f153/assets/hero/blog-hub-1400.webp), [blog-hub-1000.jpg](https://github.com/alexf351/kiro-landing/blob/7d1200dfe1fb2c4d6b50d2928e1614ce69c9f153/assets/hero/blog-hub-1000.jpg) → the new cover above. The changed thumbnails are listed with their posts.
+
+### Site fallback
+
+- Social artwork — [og-card.png](https://github.com/alexf351/kiro-landing/blob/7d1200dfe1fb2c4d6b50d2928e1614ce69c9f153/assets/og-card.png) → [og-card.png](../../assets/og-card.png) · [640w WebP](../../assets/hero/og-card-640.webp) · [1200w WebP](../../assets/hero/og-card-1200.webp)
+
+## Quiz result cards
+
+Previously the quiz shared text and a query link with a generic quiz preview. The following are the possible card designs. Only the completed score selects a card. Each share route has its own preview metadata and opens the corresponding challenge.
+
+| Link | Preview | New files |
+|---|---|---|
+| [/quiz/share/0](../../quiz/share/0.html) | <img src="../../assets/hero/ai-rank-score-0-640.webp" width="260" alt="Quiz outcome 0 of 10"/> | [ai-rank-score-0.png](../../assets/og/ai-rank-score-0.png) · [640w WebP](../../assets/hero/ai-rank-score-0-640.webp) · [1200w WebP](../../assets/hero/ai-rank-score-0-1200.webp) |
+| [/quiz/share/1](../../quiz/share/1.html) | <img src="../../assets/hero/ai-rank-score-1-640.webp" width="260" alt="Quiz outcome 1 of 10"/> | [ai-rank-score-1.png](../../assets/og/ai-rank-score-1.png) · [640w WebP](../../assets/hero/ai-rank-score-1-640.webp) · [1200w WebP](../../assets/hero/ai-rank-score-1-1200.webp) |
+| [/quiz/share/2](../../quiz/share/2.html) | <img src="../../assets/hero/ai-rank-score-2-640.webp" width="260" alt="Quiz outcome 2 of 10"/> | [ai-rank-score-2.png](../../assets/og/ai-rank-score-2.png) · [640w WebP](../../assets/hero/ai-rank-score-2-640.webp) · [1200w WebP](../../assets/hero/ai-rank-score-2-1200.webp) |
+| [/quiz/share/3](../../quiz/share/3.html) | <img src="../../assets/hero/ai-rank-score-3-640.webp" width="260" alt="Quiz outcome 3 of 10"/> | [ai-rank-score-3.png](../../assets/og/ai-rank-score-3.png) · [640w WebP](../../assets/hero/ai-rank-score-3-640.webp) · [1200w WebP](../../assets/hero/ai-rank-score-3-1200.webp) |
+| [/quiz/share/4](../../quiz/share/4.html) | <img src="../../assets/hero/ai-rank-score-4-640.webp" width="260" alt="Quiz outcome 4 of 10"/> | [ai-rank-score-4.png](../../assets/og/ai-rank-score-4.png) · [640w WebP](../../assets/hero/ai-rank-score-4-640.webp) · [1200w WebP](../../assets/hero/ai-rank-score-4-1200.webp) |
+| [/quiz/share/5](../../quiz/share/5.html) | <img src="../../assets/hero/ai-rank-score-5-640.webp" width="260" alt="Quiz outcome 5 of 10"/> | [ai-rank-score-5.png](../../assets/og/ai-rank-score-5.png) · [640w WebP](../../assets/hero/ai-rank-score-5-640.webp) · [1200w WebP](../../assets/hero/ai-rank-score-5-1200.webp) |
+| [/quiz/share/6](../../quiz/share/6.html) | <img src="../../assets/hero/ai-rank-score-6-640.webp" width="260" alt="Quiz outcome 6 of 10"/> | [ai-rank-score-6.png](../../assets/og/ai-rank-score-6.png) · [640w WebP](../../assets/hero/ai-rank-score-6-640.webp) · [1200w WebP](../../assets/hero/ai-rank-score-6-1200.webp) |
+| [/quiz/share/7](../../quiz/share/7.html) | <img src="../../assets/hero/ai-rank-score-7-640.webp" width="260" alt="Quiz outcome 7 of 10"/> | [ai-rank-score-7.png](../../assets/og/ai-rank-score-7.png) · [640w WebP](../../assets/hero/ai-rank-score-7-640.webp) · [1200w WebP](../../assets/hero/ai-rank-score-7-1200.webp) |
+| [/quiz/share/8](../../quiz/share/8.html) | <img src="../../assets/hero/ai-rank-score-8-640.webp" width="260" alt="Quiz outcome 8 of 10"/> | [ai-rank-score-8.png](../../assets/og/ai-rank-score-8.png) · [640w WebP](../../assets/hero/ai-rank-score-8-640.webp) · [1200w WebP](../../assets/hero/ai-rank-score-8-1200.webp) |
+| [/quiz/share/9](../../quiz/share/9.html) | <img src="../../assets/hero/ai-rank-score-9-640.webp" width="260" alt="Quiz outcome 9 of 10"/> | [ai-rank-score-9.png](../../assets/og/ai-rank-score-9.png) · [640w WebP](../../assets/hero/ai-rank-score-9-640.webp) · [1200w WebP](../../assets/hero/ai-rank-score-9-1200.webp) |
+| [/quiz/share/10](../../quiz/share/10.html) | <img src="../../assets/hero/ai-rank-score-10-640.webp" width="260" alt="Quiz outcome 10 of 10"/> | [ai-rank-score-10.png](../../assets/og/ai-rank-score-10.png) · [640w WebP](../../assets/hero/ai-rank-score-10-640.webp) · [1200w WebP](../../assets/hero/ai-rank-score-10-1200.webp) |
+
+## Eight posts
+
+### [/blog/move-chatgpt-memory-to-claude](https://tryiro.com/blog/move-chatgpt-memory-to-claude)
+
+- Previous cover and social artwork — [move-chatgpt-memory-to-claude.png](https://github.com/alexf351/kiro-landing/blob/7d1200dfe1fb2c4d6b50d2928e1614ce69c9f153/assets/og/move-chatgpt-memory-to-claude.png)
+- New cover — [chatgpt-memory-to-claude.png](../../assets/og/chatgpt-memory-to-claude.png), [640w WebP](../../assets/hero/chatgpt-memory-to-claude-640.webp), [1200w WebP](../../assets/hero/chatgpt-memory-to-claude-1200.webp)
+- Blog thumbnail — [section-ai-tools-640.webp](https://github.com/alexf351/kiro-landing/blob/7d1200dfe1fb2c4d6b50d2928e1614ce69c9f153/assets/hero/section-ai-tools-640.webp), [section-ai-tools-2-1000.jpg](https://github.com/alexf351/kiro-landing/blob/7d1200dfe1fb2c4d6b50d2928e1614ce69c9f153/assets/hero/section-ai-tools-2-1000.jpg) → new 640w cover and PNG fallback
+- chatgpt-claude-memory-transfer — No previous figure → [WEBP](../../assets/figures/chatgpt-claude-memory-transfer.webp) / [PNG](../../assets/figures/chatgpt-claude-memory-transfer.png)
+
+<img src="../../assets/figures/chatgpt-claude-memory-transfer.png" width="460" alt="Chatgpt claude memory transfer"/>
+
+
+### [/blog/ai-skills-to-learn-in-2027](https://tryiro.com/blog/ai-skills-to-learn-in-2027)
+
+- Previous cover and social artwork — [ai-skills-to-learn-in-2027.png](https://github.com/alexf351/kiro-landing/blob/7d1200dfe1fb2c4d6b50d2928e1614ce69c9f153/assets/og/ai-skills-to-learn-in-2027.png)
+- New cover — [seven-ai-skills-2027.png](../../assets/og/seven-ai-skills-2027.png), [640w WebP](../../assets/hero/seven-ai-skills-2027-640.webp), [1200w WebP](../../assets/hero/seven-ai-skills-2027-1200.webp)
+- Blog thumbnail — [section-ai-fluency-640.webp](https://github.com/alexf351/kiro-landing/blob/7d1200dfe1fb2c4d6b50d2928e1614ce69c9f153/assets/hero/section-ai-fluency-640.webp), [section-ai-fluency-2-1000.jpg](https://github.com/alexf351/kiro-landing/blob/7d1200dfe1fb2c4d6b50d2928e1614ce69c9f153/assets/hero/section-ai-fluency-2-1000.jpg) → new 640w cover and PNG fallback
+- ai-skills-four-week-plan — No previous figure → [WEBP](../../assets/figures/ai-skills-four-week-plan.webp) / [PNG](../../assets/figures/ai-skills-four-week-plan.png)
+
+<img src="../../assets/figures/ai-skills-four-week-plan.png" width="460" alt="Ai skills four week plan"/>
+
+
+### [/blog/how-to-use-gemini-notebook-to-study](https://tryiro.com/blog/how-to-use-gemini-notebook-to-study)
+
+- Previous cover and social artwork — [how-to-use-gemini-notebook-to-study.png](https://github.com/alexf351/kiro-landing/blob/7d1200dfe1fb2c4d6b50d2928e1614ce69c9f153/assets/og/how-to-use-gemini-notebook-to-study.png)
+- New cover — [gemini-notebook-study-guide.png](../../assets/og/gemini-notebook-study-guide.png), [640w WebP](../../assets/hero/gemini-notebook-study-guide-640.webp), [1200w WebP](../../assets/hero/gemini-notebook-study-guide-1200.webp)
+- Blog thumbnail — [section-ai-tools-3-640.webp](https://github.com/alexf351/kiro-landing/blob/7d1200dfe1fb2c4d6b50d2928e1614ce69c9f153/assets/hero/section-ai-tools-3-640.webp), [section-ai-tools-1000.jpg](https://github.com/alexf351/kiro-landing/blob/7d1200dfe1fb2c4d6b50d2928e1614ce69c9f153/assets/hero/section-ai-tools-1000.jpg) → new 640w cover and PNG fallback
+- gemini-notebook-study-routine — No previous figure → [WEBP](../../assets/figures/gemini-notebook-study-routine.webp) / [PNG](../../assets/figures/gemini-notebook-study-routine.png)
+
+<img src="../../assets/figures/gemini-notebook-study-routine.png" width="460" alt="Gemini notebook study routine"/>
+
+
+### [/it/blog/cancel-finestro](https://tryiro.com/it/blog/cancel-finestro)
+
+- Previous cover and social artwork — [cancel-finestro-og.jpg](https://github.com/alexf351/kiro-landing/blob/7d1200dfe1fb2c4d6b50d2928e1614ce69c9f153/assets/hero/cancel-finestro-og.jpg) and [cancel-finestro-640.webp](https://github.com/alexf351/kiro-landing/blob/7d1200dfe1fb2c4d6b50d2928e1614ce69c9f153/assets/hero/cancel-finestro-640.webp), [cancel-finestro-1000.webp](https://github.com/alexf351/kiro-landing/blob/7d1200dfe1fb2c4d6b50d2928e1614ce69c9f153/assets/hero/cancel-finestro-1000.webp), [cancel-finestro-1400.webp](https://github.com/alexf351/kiro-landing/blob/7d1200dfe1fb2c4d6b50d2928e1614ce69c9f153/assets/hero/cancel-finestro-1400.webp), [cancel-finestro-1000.jpg](https://github.com/alexf351/kiro-landing/blob/7d1200dfe1fb2c4d6b50d2928e1614ce69c9f153/assets/hero/cancel-finestro-1000.jpg)
+- New cover — [finestro-cancel-refund-it.png](../../assets/og/finestro-cancel-refund-it.png), [640w WebP](../../assets/hero/finestro-cancel-refund-it-640.webp), [1200w WebP](../../assets/hero/finestro-cancel-refund-it-1200.webp)
+- finestro-cancel-by-platform-it — No previous figure → [WEBP](../../assets/figures/finestro-cancel-by-platform-it.webp) / [PNG](../../assets/figures/finestro-cancel-by-platform-it.png)
+
+<img src="../../assets/figures/finestro-cancel-by-platform-it.png" width="460" alt="Finestro cancel by platform it"/>
+
+
+### [/es/blog/apps-like-duolingo-for-ai](https://tryiro.com/es/blog/apps-like-duolingo-for-ai)
+
+- Previous cover and social artwork — [apps-like-duolingo-for-ai-og.jpg](https://github.com/alexf351/kiro-landing/blob/7d1200dfe1fb2c4d6b50d2928e1614ce69c9f153/assets/hero/apps-like-duolingo-for-ai-og.jpg) and [apps-like-duolingo-for-ai-640.webp](https://github.com/alexf351/kiro-landing/blob/7d1200dfe1fb2c4d6b50d2928e1614ce69c9f153/assets/hero/apps-like-duolingo-for-ai-640.webp), [apps-like-duolingo-for-ai-1000.webp](https://github.com/alexf351/kiro-landing/blob/7d1200dfe1fb2c4d6b50d2928e1614ce69c9f153/assets/hero/apps-like-duolingo-for-ai-1000.webp), [apps-like-duolingo-for-ai-1400.webp](https://github.com/alexf351/kiro-landing/blob/7d1200dfe1fb2c4d6b50d2928e1614ce69c9f153/assets/hero/apps-like-duolingo-for-ai-1400.webp), [apps-like-duolingo-for-ai-1000.jpg](https://github.com/alexf351/kiro-landing/blob/7d1200dfe1fb2c4d6b50d2928e1614ce69c9f153/assets/hero/apps-like-duolingo-for-ai-1000.jpg)
+- New cover — [duolingo-style-ai-apps-es.png](../../assets/og/duolingo-style-ai-apps-es.png), [640w WebP](../../assets/hero/duolingo-style-ai-apps-es-640.webp), [1200w WebP](../../assets/hero/duolingo-style-ai-apps-es-1200.webp)
+- gamified-ai-apps-by-subject-es — No previous figure → [WEBP](../../assets/figures/gamified-ai-apps-by-subject-es.webp) / [PNG](../../assets/figures/gamified-ai-apps-by-subject-es.png)
+
+<img src="../../assets/figures/gamified-ai-apps-by-subject-es.png" width="460" alt="Gamified ai apps by subject es"/>
+
+
+### [/blog/best-ai-apps](https://tryiro.com/blog/best-ai-apps)
+
+- Previous cover and social artwork — [best-ai-apps-og.jpg](https://github.com/alexf351/kiro-landing/blob/7d1200dfe1fb2c4d6b50d2928e1614ce69c9f153/assets/hero/best-ai-apps-og.jpg) and [best-ai-apps-640.webp](https://github.com/alexf351/kiro-landing/blob/7d1200dfe1fb2c4d6b50d2928e1614ce69c9f153/assets/hero/best-ai-apps-640.webp), [best-ai-apps-1000.webp](https://github.com/alexf351/kiro-landing/blob/7d1200dfe1fb2c4d6b50d2928e1614ce69c9f153/assets/hero/best-ai-apps-1000.webp), [best-ai-apps-1400.webp](https://github.com/alexf351/kiro-landing/blob/7d1200dfe1fb2c4d6b50d2928e1614ce69c9f153/assets/hero/best-ai-apps-1400.webp), [best-ai-apps-1000.jpg](https://github.com/alexf351/kiro-landing/blob/7d1200dfe1fb2c4d6b50d2928e1614ce69c9f153/assets/hero/best-ai-apps-1000.jpg)
+- New cover — [best-ai-apps-by-task.png](../../assets/og/best-ai-apps-by-task.png), [640w WebP](../../assets/hero/best-ai-apps-by-task-640.webp), [1200w WebP](../../assets/hero/best-ai-apps-by-task-1200.webp)
+- Blog thumbnail — [best-ai-apps-640.webp](https://github.com/alexf351/kiro-landing/blob/7d1200dfe1fb2c4d6b50d2928e1614ce69c9f153/assets/hero/best-ai-apps-640.webp), [best-ai-apps-1000.jpg](https://github.com/alexf351/kiro-landing/blob/7d1200dfe1fb2c4d6b50d2928e1614ce69c9f153/assets/hero/best-ai-apps-1000.jpg) → new 640w cover and PNG fallback
+- ai-apps-choose-by-task — No previous figure → [WEBP](../../assets/figures/ai-apps-choose-by-task.webp) / [PNG](../../assets/figures/ai-apps-choose-by-task.png)
+
+<img src="../../assets/figures/ai-apps-choose-by-task.png" width="460" alt="Ai apps choose by task"/>
+
+
+### [/blog/best-ai-model-for-coding](https://tryiro.com/blog/best-ai-model-for-coding)
+
+- Previous cover and social artwork — [best-ai-model-for-coding.png](https://github.com/alexf351/kiro-landing/blob/7d1200dfe1fb2c4d6b50d2928e1614ce69c9f153/assets/og/best-ai-model-for-coding.png)
+- New cover — [best-ai-models-for-coding.png](../../assets/og/best-ai-models-for-coding.png), [640w WebP](../../assets/hero/best-ai-models-for-coding-640.webp), [1200w WebP](../../assets/hero/best-ai-models-for-coding-1200.webp)
+- Blog thumbnail — [section-ai-tools-3-640.webp](https://github.com/alexf351/kiro-landing/blob/7d1200dfe1fb2c4d6b50d2928e1614ce69c9f153/assets/hero/section-ai-tools-3-640.webp), [section-ai-tools-1000.jpg](https://github.com/alexf351/kiro-landing/blob/7d1200dfe1fb2c4d6b50d2928e1614ce69c9f153/assets/hero/section-ai-tools-1000.jpg) → new 640w cover and PNG fallback
+- ai-coding-models-by-task — No previous figure → [WEBP](../../assets/figures/ai-coding-models-by-task.webp) / [PNG](../../assets/figures/ai-coding-models-by-task.png)
+
+<img src="../../assets/figures/ai-coding-models-by-task.png" width="460" alt="Ai coding models by task"/>
+
+
+### [/blog/what-is-grok](https://tryiro.com/blog/what-is-grok)
+
+- Previous cover and social artwork — [what-is-grok.png](https://github.com/alexf351/kiro-landing/blob/7d1200dfe1fb2c4d6b50d2928e1614ce69c9f153/assets/og/what-is-grok.png)
+- New cover — [grok-ai-explained.png](../../assets/og/grok-ai-explained.png), [640w WebP](../../assets/hero/grok-ai-explained-640.webp), [1200w WebP](../../assets/hero/grok-ai-explained-1200.webp)
+- Blog thumbnail — [section-ai-tools-640.webp](https://github.com/alexf351/kiro-landing/blob/7d1200dfe1fb2c4d6b50d2928e1614ce69c9f153/assets/hero/section-ai-tools-640.webp), [section-ai-tools-2-1000.jpg](https://github.com/alexf351/kiro-landing/blob/7d1200dfe1fb2c4d6b50d2928e1614ce69c9f153/assets/hero/section-ai-tools-2-1000.jpg) → new 640w cover and PNG fallback
+- grok-chatgpt-when-to-use — No previous figure → [WEBP](../../assets/figures/grok-chatgpt-when-to-use.webp) / [PNG](../../assets/figures/grok-chatgpt-when-to-use.png)
+
+<img src="../../assets/figures/grok-chatgpt-when-to-use.png" width="460" alt="Grok chatgpt when to use"/>
