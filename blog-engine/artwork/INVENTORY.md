@@ -2,6 +2,28 @@
 
 [Baseline](https://github.com/alexf351/kiro-landing/tree/b350478b3fef6f4273ec4073989589b3a0e825a2) · English, Spanish and Italian · Newest publication first, with the first Git addition as fallback. A current Google Search Console ranking was unavailable.
 
+## Review galleries
+
+Each gallery compares the previous artwork with the proposed cover and lists the files by page. The PRs are stacked in this order so a reviewer can inspect each batch without seeing earlier changes again.
+
+| Gallery | Focus | Pages | Inline graphics |
+|---|---|---:|---:|
+| [01](REVIEW-01.md) | Recent app comparisons, three hubs, Spanish and Italian guides | 26 | 6 |
+| [02](REVIEW-02.md) | Classroom kit, professional tasks and Italian homepage | 24 | 4 |
+| [03](REVIEW-03.md) | Learning apps and tool guides | 25 | 3 |
+| [04](REVIEW-04.md) | Model guides and professional learning paths | 25 | 2 |
+| [05](REVIEW-05.md) | Tool selection, practical AI and literacy | 25 | 4 |
+| [06](REVIEW-06.md) | Fundamentals, assistant comparisons and student guides | 25 | 5 |
+| [07](REVIEW-07.md) | Prompts, introductory courses and role pages | 23 | 4 |
+| [08](REVIEW-08.md) | Product pages, tool lessons and reference material | 22 | 4 |
+| **Total** | | **195** | **32** |
+
+The 195 unique covers include 127 posts, seven topic hubs, 26 paths and 35 standalone pages. All 649 new public files are under 95 KB. Each 1200 × 630 cover has a PNG and two WebP sizes. See [artwork sources and rendering instructions](README.md).
+
+The page checks compare copy, links, canonical URLs and structured data against the baseline. Chromium loaded the artwork at 360 and 1366 pixels. The Italian homepage uses a localized time badge and exercise. The literacy score post now uses the site's scroll containers for two existing tables. Article text and table cells are unchanged.
+
+## Page inventory
+
 The blog build emits 179 English pages (171 posts, seven topic hubs and the index), three Spanish posts and three Italian posts. Its three German translations are recorded separately as outside the requested languages. The path generator and standalone pages are included below. Utility pages, legal notices, verification files and other locales are excluded. The eleven noindex score redirects from PR #253 are unchanged.
 
 Prior covers were checked against PR #253 and the artwork history, including the original hero commissions, the path hub, the two GPT-6 illustrations and the branded covers in PRs #200 and #201. A translated article still showing generic English artwork needs a localized cover. Dates show publication, not revision. Each gallery appears in its corresponding branch and subsequent branches.
@@ -247,32 +269,32 @@ Prior covers were checked against PR #253 and the artwork history, including the
 | `/ai-for-managers` | en | Standalone | 2026-05-24 | [ai-for-managers.png](../../assets/og/ai-for-managers.png) | [Batch 07](REVIEW-07.md) |
 | `/ai-for-marketing` | en | Standalone | 2026-05-24 | [ai-for-marketing.png](../../assets/og/ai-for-marketing.png) | [Batch 07](REVIEW-07.md) |
 | `/ai-for-students` | en | Standalone | 2026-05-24 | [ai-for-students.png](../../assets/og/ai-for-students.png) | [Batch 07](REVIEW-07.md) |
-| `/ai-for-work` | en | Standalone | 2026-05-24 | [ai-for-work.png](../../assets/og/ai-for-work.png) | Batch 08 |
-| `/ai-image-generation-course` | en | Standalone | 2026-05-24 | [ai-image-generation-course.png](../../assets/og/ai-image-generation-course.png) | Batch 08 |
-| `/ai-job-hunting` | en | Standalone | 2026-05-24 | [ai-job-hunting.png](../../assets/og/ai-job-hunting.png) | Batch 08 |
-| `/ai-learning-app-for-beginners` | en | Standalone | 2026-05-24 | [ai-learning-app-for-beginners.png](../../assets/og/ai-learning-app-for-beginners.png) | Batch 08 |
-| `/ai-video-generation-course` | en | Standalone | 2026-05-24 | [ai-video-generation-course.png](../../assets/og/ai-video-generation-course.png) | Batch 08 |
+| `/ai-for-work` | en | Standalone | 2026-05-24 | [ai-for-work.png](../../assets/og/ai-for-work.png) | [Batch 08](REVIEW-08.md) |
+| `/ai-image-generation-course` | en | Standalone | 2026-05-24 | [ai-image-generation-course.png](../../assets/og/ai-image-generation-course.png) | [Batch 08](REVIEW-08.md) |
+| `/ai-job-hunting` | en | Standalone | 2026-05-24 | [ai-job-hunting.png](../../assets/og/ai-job-hunting.png) | [Batch 08](REVIEW-08.md) |
+| `/ai-learning-app-for-beginners` | en | Standalone | 2026-05-24 | [ai-learning-app-for-beginners.png](../../assets/og/ai-learning-app-for-beginners.png) | [Batch 08](REVIEW-08.md) |
+| `/ai-video-generation-course` | en | Standalone | 2026-05-24 | [ai-video-generation-course.png](../../assets/og/ai-video-generation-course.png) | [Batch 08](REVIEW-08.md) |
 | `/best-ai-learning-app` | en | Standalone | 2026-05-24 | [ai-learning-apps-2027.png](../../assets/og/ai-learning-apps-2027.png) | Already covered in PR #253 |
-| `/blog/ai-agents-explained` | en | build.mjs · Blog | 2026-05-24 | [ai-agents-explained.png](../../assets/og/ai-agents-explained.png) | Batch 08 |
-| `/blog/best-free-ai-tools-2026` | en | build.mjs · Blog | 2026-05-24 | [best-free-ai-tools-2026.png](../../assets/og/best-free-ai-tools-2026.png) | Batch 08 |
-| `/blog/how-to-learn-chatgpt-in-2026` | en | build.mjs · Blog | 2026-05-24 | [how-to-learn-chatgpt-in-2026.png](../../assets/og/how-to-learn-chatgpt-in-2026.png) | Batch 08 |
+| `/blog/ai-agents-explained` | en | build.mjs · Blog | 2026-05-24 | [ai-agents-explained.png](../../assets/og/ai-agents-explained.png) | [Batch 08](REVIEW-08.md) |
+| `/blog/best-free-ai-tools-2026` | en | build.mjs · Blog | 2026-05-24 | [best-free-ai-tools-2026.png](../../assets/og/best-free-ai-tools-2026.png) | [Batch 08](REVIEW-08.md) |
+| `/blog/how-to-learn-chatgpt-in-2026` | en | build.mjs · Blog | 2026-05-24 | [how-to-learn-chatgpt-in-2026.png](../../assets/og/how-to-learn-chatgpt-in-2026.png) | [Batch 08](REVIEW-08.md) |
 | `/blog` | en | build.mjs · Blog | 2026-05-24 | [practical-ai-guides.png](../../assets/og/practical-ai-guides.png) | Already covered in PR #253 |
-| `/blog/prompt-engineering-patterns` | en | build.mjs · Blog | 2026-05-24 | [prompt-engineering-patterns.png](../../assets/og/prompt-engineering-patterns.png) | Batch 08 |
-| `/blog/spot-ai-hallucinations` | en | build.mjs · Blog | 2026-05-24 | [spot-ai-hallucinations.png](../../assets/og/spot-ai-hallucinations.png) | Batch 08 |
-| `/changelog` | en | Standalone | 2026-05-24 | [changelog.png](../../assets/og/changelog.png) | Batch 08 |
+| `/blog/prompt-engineering-patterns` | en | build.mjs · Blog | 2026-05-24 | [prompt-engineering-patterns.png](../../assets/og/prompt-engineering-patterns.png) | [Batch 08](REVIEW-08.md) |
+| `/blog/spot-ai-hallucinations` | en | build.mjs · Blog | 2026-05-24 | [spot-ai-hallucinations.png](../../assets/og/spot-ai-hallucinations.png) | [Batch 08](REVIEW-08.md) |
+| `/changelog` | en | Standalone | 2026-05-24 | [changelog.png](../../assets/og/changelog.png) | [Batch 08](REVIEW-08.md) |
 | `/duolingo-for-ai` | en | Standalone | 2026-05-24 | [duolingo-for-ai-iro.png](../../assets/og/duolingo-for-ai-iro.png) | Already covered in PR #253 |
-| `/faq` | en | Standalone | 2026-05-24 | [faq.png](../../assets/og/faq.png) | Batch 08 |
-| `/glossary` | en | Standalone | 2026-05-24 | [glossary.png](../../assets/og/glossary.png) | Batch 08 |
-| `/iro-ai-vs-video-courses` | en | Standalone | 2026-05-24 | [iro-ai-vs-video-courses.png](../../assets/og/iro-ai-vs-video-courses.png) | Batch 08 |
-| `/learn-ai-on-iphone` | en | Standalone | 2026-05-24 | [learn-ai-on-iphone.png](../../assets/og/learn-ai-on-iphone.png) | Batch 08 |
-| `/learn-chatgpt` | en | Standalone | 2026-05-24 | [learn-chatgpt.png](../../assets/og/learn-chatgpt.png) | Batch 08 |
-| `/learn-claude` | en | Standalone | 2026-05-24 | [learn-claude.png](../../assets/og/learn-claude.png) | Batch 08 |
-| `/learn-gemini` | en | Standalone | 2026-05-24 | [learn-gemini.png](../../assets/og/learn-gemini.png) | Batch 08 |
-| `/learn-perplexity` | en | Standalone | 2026-05-24 | [learn-perplexity.png](../../assets/og/learn-perplexity.png) | Batch 08 |
-| `/prompt-engineering-app` | en | Standalone | 2026-05-24 | [prompt-engineering-app.png](../../assets/og/prompt-engineering-app.png) | Batch 08 |
-| `/vibe-coding-course` | en | Standalone | 2026-05-24 | [vibe-coding-course.png](../../assets/og/vibe-coding-course.png) | Batch 08 |
+| `/faq` | en | Standalone | 2026-05-24 | [faq.png](../../assets/og/faq.png) | [Batch 08](REVIEW-08.md) |
+| `/glossary` | en | Standalone | 2026-05-24 | [glossary.png](../../assets/og/glossary.png) | [Batch 08](REVIEW-08.md) |
+| `/iro-ai-vs-video-courses` | en | Standalone | 2026-05-24 | [iro-ai-vs-video-courses.png](../../assets/og/iro-ai-vs-video-courses.png) | [Batch 08](REVIEW-08.md) |
+| `/learn-ai-on-iphone` | en | Standalone | 2026-05-24 | [learn-ai-on-iphone.png](../../assets/og/learn-ai-on-iphone.png) | [Batch 08](REVIEW-08.md) |
+| `/learn-chatgpt` | en | Standalone | 2026-05-24 | [learn-chatgpt.png](../../assets/og/learn-chatgpt.png) | [Batch 08](REVIEW-08.md) |
+| `/learn-claude` | en | Standalone | 2026-05-24 | [learn-claude.png](../../assets/og/learn-claude.png) | [Batch 08](REVIEW-08.md) |
+| `/learn-gemini` | en | Standalone | 2026-05-24 | [learn-gemini.png](../../assets/og/learn-gemini.png) | [Batch 08](REVIEW-08.md) |
+| `/learn-perplexity` | en | Standalone | 2026-05-24 | [learn-perplexity.png](../../assets/og/learn-perplexity.png) | [Batch 08](REVIEW-08.md) |
+| `/prompt-engineering-app` | en | Standalone | 2026-05-24 | [prompt-engineering-app.png](../../assets/og/prompt-engineering-app.png) | [Batch 08](REVIEW-08.md) |
+| `/vibe-coding-course` | en | Standalone | 2026-05-24 | [vibe-coding-course.png](../../assets/og/vibe-coding-course.png) | [Batch 08](REVIEW-08.md) |
 | `/download` | en | Standalone | 2026-05-19 | — | Utility / legal |
-| `/about` | en | Standalone | 2026-05-18 | [about.png](../../assets/og/about.png) | Batch 08 |
+| `/about` | en | Standalone | 2026-05-18 | [about.png](../../assets/og/about.png) | [Batch 08](REVIEW-08.md) |
 | `/delete-account` | en | Standalone | 2026-04-15 | [delete-account.png](../../assets/og/delete-account.png) | Utility / legal |
 | `/` | en | Standalone | 2026-03-16 | [learn-ai-daily.png](../../assets/og/learn-ai-daily.png) | Already covered in PR #253 |
 | `/privacy` | en | Standalone | 2026-03-16 | [privacy.png](../../assets/og/privacy.png) | Utility / legal |

@@ -88,7 +88,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
     <image:image>
-      <image:loc>https://tryiro.com/assets/og/how-to-learn-chatgpt-in-2026.png</image:loc>
+      <image:loc>https://tryiro.com/assets/og/how-to-learn-chatgpt-in-guide.png</image:loc>
       <image:title>How to actually learn ChatGPT in 2026</image:title>
     </image:image>
   </url>
@@ -98,7 +98,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
     <image:image>
-      <image:loc>https://tryiro.com/assets/og/prompt-engineering-patterns.png</image:loc>
+      <image:loc>https://tryiro.com/assets/og/prompt-engineering-patterns-guide.png</image:loc>
       <image:title>The 7 prompt patterns that work everywhere</image:title>
     </image:image>
   </url>
@@ -108,7 +108,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
     <image:image>
-      <image:loc>https://tryiro.com/assets/og/spot-ai-hallucinations.png</image:loc>
+      <image:loc>https://tryiro.com/assets/og/spot-ai-hallucinations-guide.png</image:loc>
       <image:title>How to spot AI hallucinations in 5 seconds</image:title>
     </image:image>
   </url>
@@ -118,7 +118,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
     <image:image>
-      <image:loc>https://tryiro.com/assets/og/ai-agents-explained.png</image:loc>
+      <image:loc>https://tryiro.com/assets/og/ai-agents-explained-guide.png</image:loc>
       <image:title>AI agents, explained without the jargon</image:title>
     </image:image>
   </url>
@@ -128,7 +128,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
     <image:image>
-      <image:loc>https://tryiro.com/assets/og/best-free-ai-tools-2026.png</image:loc>
+      <image:loc>https://tryiro.com/assets/og/best-free-ai-tools-guide.png</image:loc>
       <image:title>The best free AI tools for daily work in 2026</image:title>
     </image:image>
   </url>

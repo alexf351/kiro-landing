@@ -71,7 +71,7 @@
     {
       "id": "five-second",
       "heading": "The 5-second checks",
-      "html": "<p>Run these first. They catch most of what matters.</p><ol><li><strong>Does the answer contain a name, date, statistic, or citation?</strong> If yes, treat it as a hypothesis, not a fact. Verify before quoting.</li><li><strong>Is the model's confidence higher than its data should allow?</strong> Watch for sweeping claims about recent events, niche topics, internal company info, none of which the model could actually know.</li><li><strong>Does the answer feel suspiciously well-suited to your question?</strong> Hallucinations often \"give you what you wanted to hear.\" Real answers push back.</li><li><strong>Are the URLs and titles plausible-but-unfamiliar?</strong> Made-up citations look correct on the surface: real journal, real-sounding title, plausible authors, fake DOI. Click through before trusting.</li><li><strong>Does it cite a specific person?</strong> Search the quote. If it doesn't exist verbatim somewhere, the model wrote it.</li></ol>"
+      "html": "<p>Run these first. They catch most of what matters.</p><ol><li><strong>Does the answer contain a name, date, statistic, or citation?</strong> If yes, treat it as a hypothesis, not a fact. Verify before quoting.</li><li><strong>Is the model's confidence higher than its data should allow?</strong> Watch for sweeping claims about recent events, niche topics, internal company info, none of which the model could actually know.</li><li><strong>Does the answer feel suspiciously well-suited to your question?</strong> Hallucinations often \"give you what you wanted to hear.\" Real answers push back.</li><li><strong>Are the URLs and titles plausible-but-unfamiliar?</strong> Made-up citations look correct on the surface: real journal, real-sounding title, plausible authors, fake DOI. Click through before trusting.</li><li><strong>Does it cite a specific person?</strong> Search the quote. If it doesn't exist verbatim somewhere, the model wrote it.</li></ol><figure class=\"fig\"><picture><source type=\"image/webp\" srcset=\"/assets/figures/ai-answer-verification.webp\"/><img src=\"/assets/figures/ai-answer-verification.png\" alt=\"Before quoting an AI answer. Flag names, dates, statistics and citations. Question confident claims about recent events. Check that the cited links and titles exist. Cross-check important facts with another source.\" width=\"1200\" height=\"575\" loading=\"lazy\" decoding=\"async\"/></picture></figure>"
     },
     {
       "id": "deeper",
@@ -148,5 +148,18 @@
     "/become-ai-fluent",
     "/blog/average-ai-literacy-score",
     "/blog/what-is-a-context-window"
-  ]
+  ],
+  "hero": {
+    "slug": "spot-ai-hallucinations-guide",
+    "alt": "Spot AI hallucinations. Illustrated with a magnifying glass over a document.",
+    "widths": [
+      640,
+      1200
+    ],
+    "width": 1200,
+    "height": 630,
+    "fallback": "/assets/og/spot-ai-hallucinations-guide.png",
+    "replacesSectionArt": true
+  },
+  "ogImage": "https://tryiro.com/assets/og/spot-ai-hallucinations-guide.png"
 }
