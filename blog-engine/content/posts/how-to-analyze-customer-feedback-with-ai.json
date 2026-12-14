@@ -67,7 +67,7 @@
     {
       "id": "answer",
       "heading": "How do you analyze customer feedback with AI?",
-      "html": "<p><strong>Give every piece of feedback an ID, have the AI tag each item against a list of themes you've checked, count the tags yourself, and read a sample under every theme before anything reaches the roadmap.</strong></p><p>The shortcut most people try is pasting 400 survey answers into a chat and asking for a summary. Back come five confident themes. Some will be right, and you can't tell which, because nothing points to the feedback behind them.</p><p>So the goal isn't a summary. It's an audit trail: every theme with a count, every count built from tagged items, every quote traceable to an ID you can open. The same approach works for survey free text, support tickets, app reviews, interview notes and sales call notes.</p><p>Our <a href=\"/ai-for-product-managers\">AI for product managers</a> guide starts here too, because the PRD, the prioritization and the stakeholder update all inherit whatever the themes got wrong.</p>"
+      "html": "<p><strong>Give every piece of feedback an ID, have the AI tag each item against a list of themes you've checked, count the tags yourself, and read a sample under every theme before anything reaches the roadmap.</strong></p><p>The shortcut most people try is pasting 400 survey answers into a chat and asking for a summary. Back come five confident themes. Some will be right, and you can't tell which, because nothing points to the feedback behind them.</p><p>So the goal isn't a summary. It's an audit trail: every theme with a count, every count built from tagged items, every quote traceable to an ID you can open. The same approach works for survey free text, support tickets, app reviews, interview notes and sales call notes.</p><p>Our <a href=\"/ai-for-product-managers\">AI for product managers</a> guide starts here too, because the PRD, the prioritization and the stakeholder update all inherit whatever the themes got wrong.</p><figure class=\"fig\"><picture><source type=\"image/webp\" srcset=\"/assets/figures/feedback-theme-audit.webp\"/><img src=\"/assets/figures/feedback-theme-audit.png\" alt=\"Trace themes back to feedback. Give each comment an ID. Check the list of themes. Tag each comment with AI. Count the tags yourself. Read a sample from every theme.\" width=\"1200\" height=\"660\" loading=\"lazy\" decoding=\"async\"/></picture></figure>"
     },
     {
       "id": "prepare",
@@ -152,5 +152,18 @@
     "/blog/spot-ai-hallucinations",
     "/blog/how-to-use-ai-to-summarize-a-document",
     "/blog/how-to-check-ai-generated-sql"
-  ]
+  ],
+  "hero": {
+    "slug": "how-to-analyze-customer-feedback-with-ai-guide",
+    "alt": "Analyze feedback with AI. Illustrated with two speech bubbles.",
+    "widths": [
+      640,
+      1200
+    ],
+    "width": 1200,
+    "height": 630,
+    "fallback": "/assets/og/how-to-analyze-customer-feedback-with-ai-guide.png",
+    "replacesSectionArt": true
+  },
+  "ogImage": "https://tryiro.com/assets/og/how-to-analyze-customer-feedback-with-ai-guide.png"
 }

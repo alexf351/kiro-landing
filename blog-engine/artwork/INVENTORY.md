@@ -59,40 +59,40 @@ Prior covers were checked against PR #253 and the artwork history, including the
 | `/blog/best-ai-literacy-resources-for-teachers` | en | build.mjs · Blog | 2026-11-06 | [best-ai-literacy-resources-for-teachers.png](../../assets/og/best-ai-literacy-resources-for-teachers.png) | Already covered in 04a6f0d6 |
 | `/blog/cosmo-review` | en | build.mjs · Blog | 2026-11-04 | [cosmo-codesignal-review.png](../../assets/og/cosmo-codesignal-review.png) | Already covered in PR #253 |
 | `/blog/jobescape-review` | en | build.mjs · Blog | 2026-11-04 | [jobescape-costs-refunds.png](../../assets/og/jobescape-costs-refunds.png) | Already covered in PR #253 |
-| `/ai-literacy-classroom-kit` | en | Standalone | 2026-11-03 | [for-educators.png](../../assets/og/for-educators.png) | Batch 02 |
+| `/ai-literacy-classroom-kit` | en | Standalone | 2026-11-03 | [for-educators.png](../../assets/og/for-educators.png) | [Batch 02](REVIEW-02.md) |
 | `/blog/google-ai-essentials-alternatives` | en | build.mjs · Blog | 2026-10-30 | [google-ai-essentials-alternatives.png](../../assets/og/google-ai-essentials-alternatives.png) | Already covered in 8e3d882e |
-| `/blog/iro-ai-vs-sololearn` | en | build.mjs · Blog | 2026-10-30 | [iro-ai-vs-sololearn.png](../../assets/og/iro-ai-vs-sololearn.png) | Batch 02 |
-| `/which-ai-should-i-use` | en | Standalone | 2026-10-30 | [ai-tools-comparison-og.jpg](../../assets/hero/ai-tools-comparison-og.jpg) | Batch 02 |
-| `/blog/air-canada-chatbot-case` | en | build.mjs · Blog | 2026-10-27 | [air-canada-chatbot-case.png](../../assets/og/air-canada-chatbot-case.png) | Batch 02 |
-| `/blog/how-to-analyze-customer-feedback-with-ai` | en | build.mjs · Blog | 2026-10-27 | [how-to-analyze-customer-feedback-with-ai.png](../../assets/og/how-to-analyze-customer-feedback-with-ai.png) | Batch 02 |
-| `/blog/how-to-make-a-mood-board-with-ai` | en | build.mjs · Blog | 2026-10-27 | [how-to-make-a-mood-board-with-ai.png](../../assets/og/how-to-make-a-mood-board-with-ai.png) | Batch 02 |
-| `/blog/ai-cold-email-that-doesnt-sound-like-ai` | en | build.mjs · Blog | 2026-10-23 | [ai-cold-email-that-doesnt-sound-like-ai.png](../../assets/og/ai-cold-email-that-doesnt-sound-like-ai.png) | Batch 02 |
-| `/blog/ai-fake-case-citations` | en | build.mjs · Blog | 2026-10-23 | [ai-fake-case-citations.png](../../assets/og/ai-fake-case-citations.png) | Batch 02 |
-| `/blog/ai-for-performance-reviews` | en | build.mjs · Blog | 2026-10-23 | [ai-for-performance-reviews.png](../../assets/og/ai-for-performance-reviews.png) | Batch 02 |
+| `/blog/iro-ai-vs-sololearn` | en | build.mjs · Blog | 2026-10-30 | [iro-ai-vs-sololearn.png](../../assets/og/iro-ai-vs-sololearn.png) | [Batch 02](REVIEW-02.md) |
+| `/which-ai-should-i-use` | en | Standalone | 2026-10-30 | [ai-tools-comparison-og.jpg](../../assets/hero/ai-tools-comparison-og.jpg) | [Batch 02](REVIEW-02.md) |
+| `/blog/air-canada-chatbot-case` | en | build.mjs · Blog | 2026-10-27 | [air-canada-chatbot-case.png](../../assets/og/air-canada-chatbot-case.png) | [Batch 02](REVIEW-02.md) |
+| `/blog/how-to-analyze-customer-feedback-with-ai` | en | build.mjs · Blog | 2026-10-27 | [how-to-analyze-customer-feedback-with-ai.png](../../assets/og/how-to-analyze-customer-feedback-with-ai.png) | [Batch 02](REVIEW-02.md) |
+| `/blog/how-to-make-a-mood-board-with-ai` | en | build.mjs · Blog | 2026-10-27 | [how-to-make-a-mood-board-with-ai.png](../../assets/og/how-to-make-a-mood-board-with-ai.png) | [Batch 02](REVIEW-02.md) |
+| `/blog/ai-cold-email-that-doesnt-sound-like-ai` | en | build.mjs · Blog | 2026-10-23 | [ai-cold-email-that-doesnt-sound-like-ai.png](../../assets/og/ai-cold-email-that-doesnt-sound-like-ai.png) | [Batch 02](REVIEW-02.md) |
+| `/blog/ai-fake-case-citations` | en | build.mjs · Blog | 2026-10-23 | [ai-fake-case-citations.png](../../assets/og/ai-fake-case-citations.png) | [Batch 02](REVIEW-02.md) |
+| `/blog/ai-for-performance-reviews` | en | build.mjs · Blog | 2026-10-23 | [ai-for-performance-reviews.png](../../assets/og/ai-for-performance-reviews.png) | [Batch 02](REVIEW-02.md) |
 | `/blog/best-ai-apps-for-iphone` | en | build.mjs · Blog | 2026-10-23 | [iphone-ai-apps-2027.png](../../assets/og/iphone-ai-apps-2027.png) | Already covered in PR #253 |
-| `/blog/claude-duet` | en | build.mjs · Blog | 2026-10-23 | [claude-duet.png](../../assets/og/claude-duet.png) | Batch 02 |
-| `/blog/client-data-in-chatgpt` | en | build.mjs · Blog | 2026-10-23 | [client-data-in-chatgpt.png](../../assets/og/client-data-in-chatgpt.png) | Batch 02 |
-| `/blog/gamma-vs-canva-vs-chatgpt-slides` | en | build.mjs · Blog | 2026-10-23 | [gamma-vs-canva-vs-chatgpt-slides.png](../../assets/og/gamma-vs-canva-vs-chatgpt-slides.png) | Batch 02 |
-| `/blog/gemini-4-argon` | en | build.mjs · Blog | 2026-10-23 | [gemini-4-argon.png](../../assets/og/gemini-4-argon.png) | Batch 02 |
-| `/blog/gpt-6-pro-parallel-agents` | en | build.mjs · Blog | 2026-10-23 | [gpt-6-pro-parallel-agents.png](../../assets/og/gpt-6-pro-parallel-agents.png) | Batch 02 |
-| `/blog/how-to-check-ai-generated-sql` | en | build.mjs · Blog | 2026-10-23 | [how-to-check-ai-generated-sql.png](../../assets/og/how-to-check-ai-generated-sql.png) | Batch 02 |
-| `/blog/notion-ai-vs-chatgpt` | en | build.mjs · Blog | 2026-10-23 | [notion-ai-vs-chatgpt.png](../../assets/og/notion-ai-vs-chatgpt.png) | Batch 02 |
+| `/blog/claude-duet` | en | build.mjs · Blog | 2026-10-23 | [claude-duet.png](../../assets/og/claude-duet.png) | [Batch 02](REVIEW-02.md) |
+| `/blog/client-data-in-chatgpt` | en | build.mjs · Blog | 2026-10-23 | [client-data-in-chatgpt.png](../../assets/og/client-data-in-chatgpt.png) | [Batch 02](REVIEW-02.md) |
+| `/blog/gamma-vs-canva-vs-chatgpt-slides` | en | build.mjs · Blog | 2026-10-23 | [gamma-vs-canva-vs-chatgpt-slides.png](../../assets/og/gamma-vs-canva-vs-chatgpt-slides.png) | [Batch 02](REVIEW-02.md) |
+| `/blog/gemini-4-argon` | en | build.mjs · Blog | 2026-10-23 | [gemini-4-argon.png](../../assets/og/gemini-4-argon.png) | [Batch 02](REVIEW-02.md) |
+| `/blog/gpt-6-pro-parallel-agents` | en | build.mjs · Blog | 2026-10-23 | [gpt-6-pro-parallel-agents.png](../../assets/og/gpt-6-pro-parallel-agents.png) | [Batch 02](REVIEW-02.md) |
+| `/blog/how-to-check-ai-generated-sql` | en | build.mjs · Blog | 2026-10-23 | [how-to-check-ai-generated-sql.png](../../assets/og/how-to-check-ai-generated-sql.png) | [Batch 02](REVIEW-02.md) |
+| `/blog/notion-ai-vs-chatgpt` | en | build.mjs · Blog | 2026-10-23 | [notion-ai-vs-chatgpt.png](../../assets/og/notion-ai-vs-chatgpt.png) | [Batch 02](REVIEW-02.md) |
 | `/zh-hans` | zh-hans | Homepage locale | 2026-10-23 | [index.png](../../assets/og/index.png) | Other locale |
-| `/blog/cancel-skilario` | en | build.mjs · Blog | 2026-09-28 | [cancel-skilario.png](../../assets/og/cancel-skilario.png) | Batch 02 |
-| `/blog/skilario-alternatives` | en | build.mjs · Blog | 2026-09-28 | [skilario-alternatives.png](../../assets/og/skilario-alternatives.png) | Batch 02 |
+| `/blog/cancel-skilario` | en | build.mjs · Blog | 2026-09-28 | [cancel-skilario.png](../../assets/og/cancel-skilario.png) | [Batch 02](REVIEW-02.md) |
+| `/blog/skilario-alternatives` | en | build.mjs · Blog | 2026-09-28 | [skilario-alternatives.png](../../assets/og/skilario-alternatives.png) | [Batch 02](REVIEW-02.md) |
 | `/blog/skilario-review` | en | build.mjs · Blog | 2026-09-28 | [skilario-legit-review.png](../../assets/og/skilario-legit-review.png) | Already covered in PR #253 |
-| `/it` | it | Homepage locale | 2026-09-23 | [index.png](../../assets/og/index.png) | Batch 02 |
+| `/it` | it | Homepage locale | 2026-09-23 | [index.png](../../assets/og/index.png) | [Batch 02](REVIEW-02.md) |
 | `/pt-br` | pt-br | Homepage locale | 2026-09-23 | [index.png](../../assets/og/index.png) | Other locale |
 | `/blog/gpt-6-astra` | en | build.mjs · Blog | 2026-09-12 | [gpt-6-astra-og.jpg](../../assets/hero/gpt-6-astra-og.jpg) | Already covered in 77c2e577 |
 | `/blog/how-to-read-ai-benchmarks` | en | build.mjs · Blog | 2026-09-12 | [how-to-read-ai-benchmarks-og.jpg](../../assets/hero/how-to-read-ai-benchmarks-og.jpg) | Already covered in 77c2e577 |
 | `/404` | en | Standalone | 2026-09-01 | — | Utility / legal |
-| `/blog/teach-ai-literacy-high-school` | en | build.mjs · Blog | 2026-09-01 | [teach-ai-literacy-high-school.png](../../assets/og/teach-ai-literacy-high-school.png) | Batch 02 |
-| `/editorial-policy` | en | Standalone | 2026-09-01 | [editorial-policy.png](../../assets/og/editorial-policy.png) | Batch 02 |
-| `/for-educators` | en | Standalone | 2026-09-01 | [for-educators.png](../../assets/og/for-educators.png) | Batch 02 |
+| `/blog/teach-ai-literacy-high-school` | en | build.mjs · Blog | 2026-09-01 | [teach-ai-literacy-high-school.png](../../assets/og/teach-ai-literacy-high-school.png) | [Batch 02](REVIEW-02.md) |
+| `/editorial-policy` | en | Standalone | 2026-09-01 | [editorial-policy.png](../../assets/og/editorial-policy.png) | [Batch 02](REVIEW-02.md) |
+| `/for-educators` | en | Standalone | 2026-09-01 | [for-educators.png](../../assets/og/for-educators.png) | [Batch 02](REVIEW-02.md) |
 | `/blog/befreed-alternatives` | en | build.mjs · Blog | 2026-08-21 | [befreed-alternatives-2027.png](../../assets/og/befreed-alternatives-2027.png) | Already covered in PR #253 |
-| `/blog/best-learning-apps` | en | build.mjs · Blog | 2026-08-21 | [best-learning-apps.png](../../assets/og/best-learning-apps.png) | Batch 02 |
+| `/blog/best-learning-apps` | en | build.mjs · Blog | 2026-08-21 | [best-learning-apps.png](../../assets/og/best-learning-apps.png) | [Batch 02](REVIEW-02.md) |
 | `/blog/best-microlearning-apps` | en | build.mjs · Blog | 2026-08-21 | [microlearning-apps-2027.png](../../assets/og/microlearning-apps-2027.png) | Already covered in PR #253 |
-| `/blog/deepseek-v4` | en | build.mjs · Blog | 2026-08-21 | [deepseek-v4.png](../../assets/og/deepseek-v4.png) | Batch 02 |
+| `/blog/deepseek-v4` | en | build.mjs · Blog | 2026-08-21 | [deepseek-v4.png](../../assets/og/deepseek-v4.png) | [Batch 02](REVIEW-02.md) |
 | `/blog/gemini-3-7-flash` | en | build.mjs · Blog | 2026-08-21 | [gemini-3-7-flash.png](../../assets/og/gemini-3-7-flash.png) | Batch 03 |
 | `/blog/grok-imagine-image-2` | en | build.mjs · Blog | 2026-08-21 | [grok-imagine-image-2.png](../../assets/og/grok-imagine-image-2.png) | Batch 03 |
 | `/blog/how-to-use-microsoft-copilot` | en | build.mjs · Blog | 2026-08-21 | [how-to-use-microsoft-copilot.png](../../assets/og/how-to-use-microsoft-copilot.png) | Batch 03 |

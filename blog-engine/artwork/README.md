@@ -50,6 +50,11 @@ These local inputs are excluded from deployment. The Iro mark is the existing Ro
 | Vanderbilt University | [Vanderbilt University](https://apps.apple.com/us/app/id1468103367) |
 | Wispr Flow | [Wispr Flow](https://apps.apple.com/us/app/id6497229487) |
 | Uxcel | [Uxcel: Learn AI Skills](https://apps.apple.com/us/app/id6448016672) |
+| Air Canada | [Air Canada + Aeroplan](https://apps.apple.com/us/app/id326459697) |
+| Gamma | [Gamma: AI Slides & Design](https://apps.apple.com/us/app/id6768404578) |
+| Canva | [Canva: AI Video & Photo Editor](https://apps.apple.com/us/app/id897446215) |
+| Notion | [Notion: Notes, Tasks, AI](https://apps.apple.com/us/app/id1232780281) |
+| DeepSeek | [DeepSeek - AI Assistant](https://apps.apple.com/us/app/id6737597349) |
 
 Other publisher assets
 

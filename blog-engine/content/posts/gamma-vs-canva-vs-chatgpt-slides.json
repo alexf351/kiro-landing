@@ -68,7 +68,7 @@
     {
       "id": "answer",
       "heading": "Gamma vs Canva vs ChatGPT: the short answer",
-      "html": "<p><strong>Use Gamma for the fastest complete first draft, Canva when the deck has to look like your brand, and ChatGPT when the hard part is the thinking and the file has to end up in PowerPoint or Google Slides.</strong></p><p>All three can now turn a prompt into a full deck, so \"can it make slides?\" no longer separates them. What does is how much the AI asks before it builds, how tightly you can hold a brand, how cleanly the file leaves the app, and which plan you need. One gate catches people out: ChatGPT's collaborative Slides editor is on Pro, Business and Enterprise plans, not Plus.</p><p>None of them will fix a talk with no argument, which is why the last section matters more than the comparison. For the wider tool landscape, see <a href=\"/blog/best-ai-apps\">the best AI apps</a>.</p>"
+      "html": "<p><strong>Use Gamma for the fastest complete first draft, Canva when the deck has to look like your brand, and ChatGPT when the hard part is the thinking and the file has to end up in PowerPoint or Google Slides.</strong></p><p>All three can now turn a prompt into a full deck, so \"can it make slides?\" no longer separates them. What does is how much the AI asks before it builds, how tightly you can hold a brand, how cleanly the file leaves the app, and which plan you need. One gate catches people out: ChatGPT's collaborative Slides editor is on Pro, Business and Enterprise plans, not Plus.</p><p>None of them will fix a talk with no argument, which is why the last section matters more than the comparison. For the wider tool landscape, see <a href=\"/blog/best-ai-apps\">the best AI apps</a>.</p><figure class=\"fig\"><picture><source type=\"image/webp\" srcset=\"/assets/figures/choose-ai-slide-maker.webp\"/><img src=\"/assets/figures/choose-ai-slide-maker.png\" alt=\"What is the hardest part? Gamma — Get a complete first draft quickly. Canva — Keep slides on brand. ChatGPT — Work through the argument before exporting.\" width=\"1200\" height=\"630\" loading=\"lazy\" decoding=\"async\"/></picture></figure>"
     },
     {
       "id": "table",
@@ -152,5 +152,18 @@
     "/blog/best-ai-apps",
     "/blog/how-to-write-a-prompt",
     "/learn-chatgpt"
-  ]
+  ],
+  "hero": {
+    "slug": "gamma-vs-canva-vs-chatgpt-slides-guide",
+    "alt": "Gamma vs Canva vs ChatGPT. Gamma, Canva and ChatGPT icons.",
+    "widths": [
+      640,
+      1200
+    ],
+    "width": 1200,
+    "height": 630,
+    "fallback": "/assets/og/gamma-vs-canva-vs-chatgpt-slides-guide.png",
+    "replacesSectionArt": true
+  },
+  "ogImage": "https://tryiro.com/assets/og/gamma-vs-canva-vs-chatgpt-slides-guide.png"
 }

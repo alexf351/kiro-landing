@@ -1163,7 +1163,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
     <image:image>
-      <image:loc>https://tryiro.com/assets/og/deepseek-v4.png</image:loc>
+      <image:loc>https://tryiro.com/assets/og/deepseek-v4-guide.png</image:loc>
       <image:title>DeepSeek V4: what open weights actually mean for you</image:title>
     </image:image>
   </url>
@@ -1203,7 +1203,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
     <image:image>
-      <image:loc>https://tryiro.com/assets/og/best-learning-apps.png</image:loc>
+      <image:loc>https://tryiro.com/assets/og/best-learning-apps-guide.png</image:loc>
       <image:title>The best apps to learn something new in 2026</image:title>
     </image:image>
   </url>
@@ -1213,7 +1213,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
     <image:image>
-      <image:loc>https://tryiro.com/assets/og/teach-ai-literacy-high-school.png</image:loc>
+      <image:loc>https://tryiro.com/assets/og/teach-ai-literacy-high-school-guide.png</image:loc>
       <image:title>How to teach AI literacy to high school students</image:title>
     </image:image>
   </url>
@@ -1253,7 +1253,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
     <image:image>
-      <image:loc>https://tryiro.com/assets/og/cancel-skilario.png</image:loc>
+      <image:loc>https://tryiro.com/assets/og/cancel-skilario-guide.png</image:loc>
       <image:title>How to cancel Skilario and try to get your money back</image:title>
     </image:image>
   </url>
@@ -1263,7 +1263,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
     <image:image>
-      <image:loc>https://tryiro.com/assets/og/skilario-alternatives.png</image:loc>
+      <image:loc>https://tryiro.com/assets/og/skilario-alternatives-guide.png</image:loc>
       <image:title>The best Skilario alternatives in 2026</image:title>
     </image:image>
   </url>
@@ -1273,7 +1273,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
     <image:image>
-      <image:loc>https://tryiro.com/assets/og/gemini-4-argon.png</image:loc>
+      <image:loc>https://tryiro.com/assets/og/gemini-4-argon-guide.png</image:loc>
       <image:title>Gemini 4 Argon: what it is, who actually has it, and what the numbers mean</image:title>
     </image:image>
   </url>
@@ -1283,7 +1283,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
     <image:image>
-      <image:loc>https://tryiro.com/assets/og/claude-duet.png</image:loc>
+      <image:loc>https://tryiro.com/assets/og/claude-duet-guide.png</image:loc>
       <image:title>Claude Duet: what Anthropic's background agent does, and what to check first</image:title>
     </image:image>
   </url>
@@ -1293,7 +1293,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
     <image:image>
-      <image:loc>https://tryiro.com/assets/og/gpt-6-pro-parallel-agents.png</image:loc>
+      <image:loc>https://tryiro.com/assets/og/gpt-6-pro-parallel-agents-guide.png</image:loc>
       <image:title>GPT-6 Pro parallel agents: what they are, who gets them, and when they help</image:title>
     </image:image>
   </url>
@@ -1303,7 +1303,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
     <image:image>
-      <image:loc>https://tryiro.com/assets/og/ai-fake-case-citations.png</image:loc>
+      <image:loc>https://tryiro.com/assets/og/ai-fake-case-citations-guide.png</image:loc>
       <image:title>AI fake case citations: what happened to the lawyers, and how to avoid it</image:title>
     </image:image>
   </url>
@@ -1323,7 +1323,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
     <image:image>
-      <image:loc>https://tryiro.com/assets/og/client-data-in-chatgpt.png</image:loc>
+      <image:loc>https://tryiro.com/assets/og/client-data-in-chatgpt-guide.png</image:loc>
       <image:title>Is it safe to put client data in ChatGPT? A guide for accountants, lawyers and HR</image:title>
     </image:image>
   </url>
@@ -1333,7 +1333,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
     <image:image>
-      <image:loc>https://tryiro.com/assets/og/how-to-check-ai-generated-sql.png</image:loc>
+      <image:loc>https://tryiro.com/assets/og/how-to-check-ai-generated-sql-guide.png</image:loc>
       <image:title>How to check AI-generated SQL before you trust the numbers</image:title>
     </image:image>
   </url>
@@ -1343,7 +1343,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
     <image:image>
-      <image:loc>https://tryiro.com/assets/og/ai-for-performance-reviews.png</image:loc>
+      <image:loc>https://tryiro.com/assets/og/ai-for-performance-reviews-guide.png</image:loc>
       <image:title>How to use AI for performance reviews without letting it judge anyone</image:title>
     </image:image>
   </url>
@@ -1353,7 +1353,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
     <image:image>
-      <image:loc>https://tryiro.com/assets/og/gamma-vs-canva-vs-chatgpt-slides.png</image:loc>
+      <image:loc>https://tryiro.com/assets/og/gamma-vs-canva-vs-chatgpt-slides-guide.png</image:loc>
       <image:title>Gamma vs Canva vs ChatGPT for slides: which AI should make your deck?</image:title>
     </image:image>
   </url>
@@ -1363,7 +1363,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
     <image:image>
-      <image:loc>https://tryiro.com/assets/og/ai-cold-email-that-doesnt-sound-like-ai.png</image:loc>
+      <image:loc>https://tryiro.com/assets/og/ai-cold-email-that-doesnt-sound-like-ai-guide.png</image:loc>
       <image:title>How to write an AI cold email that doesn't sound like AI</image:title>
     </image:image>
   </url>
@@ -1373,7 +1373,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
     <image:image>
-      <image:loc>https://tryiro.com/assets/og/notion-ai-vs-chatgpt.png</image:loc>
+      <image:loc>https://tryiro.com/assets/og/notion-ai-vs-chatgpt-guide.png</image:loc>
       <image:title>Notion AI vs ChatGPT: which to use, and is Notion AI worth it?</image:title>
     </image:image>
   </url>
@@ -1383,7 +1383,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
     <image:image>
-      <image:loc>https://tryiro.com/assets/og/air-canada-chatbot-case.png</image:loc>
+      <image:loc>https://tryiro.com/assets/og/air-canada-chatbot-case-guide.png</image:loc>
       <image:title>The Air Canada chatbot case: what happened, and how to stop a support bot inventing policy</image:title>
     </image:image>
   </url>
@@ -1393,7 +1393,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
     <image:image>
-      <image:loc>https://tryiro.com/assets/og/how-to-make-a-mood-board-with-ai.png</image:loc>
+      <image:loc>https://tryiro.com/assets/og/how-to-make-a-mood-board-with-ai-guide.png</image:loc>
       <image:title>How to make a mood board with AI: directions, not final art</image:title>
     </image:image>
   </url>
@@ -1403,7 +1403,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
     <image:image>
-      <image:loc>https://tryiro.com/assets/og/how-to-analyze-customer-feedback-with-ai.png</image:loc>
+      <image:loc>https://tryiro.com/assets/og/how-to-analyze-customer-feedback-with-ai-guide.png</image:loc>
       <image:title>How to analyze customer feedback with AI and get themes you can trust</image:title>
     </image:image>
   </url>
@@ -1423,7 +1423,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
     <image:image>
-      <image:loc>https://tryiro.com/assets/og/iro-ai-vs-sololearn.png</image:loc>
+      <image:loc>https://tryiro.com/assets/og/iro-ai-vs-sololearn-guide.png</image:loc>
       <image:title>Iro AI vs Sololearn Learn AI: which teaches AI better?</image:title>
     </image:image>
   </url>

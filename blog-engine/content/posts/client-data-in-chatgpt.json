@@ -152,5 +152,18 @@
     "/blog/how-to-use-ai-at-work",
     "/learn-chatgpt",
     "/blog/ai-fake-case-citations"
-  ]
+  ],
+  "hero": {
+    "slug": "client-data-in-chatgpt-guide",
+    "alt": "Client data in ChatGPT? The ChatGPT icon with a magnifying glass.",
+    "widths": [
+      640,
+      1200
+    ],
+    "width": 1200,
+    "height": 630,
+    "fallback": "/assets/og/client-data-in-chatgpt-guide.png",
+    "replacesSectionArt": true
+  },
+  "ogImage": "https://tryiro.com/assets/og/client-data-in-chatgpt-guide.png"
 }

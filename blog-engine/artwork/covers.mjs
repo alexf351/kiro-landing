@@ -1,3 +1,5 @@
+import { illustrations } from './illustrations.mjs';
+
 // The lines, palette, layout and marks are art-directed separately for each article.
 // Coordinates are centers on a 1200 × 630 canvas. Text and logos are never generated.
 export const covers = {
@@ -75,6 +77,30 @@ export const covers = {
   'ai-learning-apps-guide': ["cream", ["AI learning", "apps", "reviewed"], "portrait", "gold-proud"],
   'finestro-cancel-refund-es': ["night", ["Cancelar", "Finestro", "y pedir un reembolso"], "cut", "Finestro"],
   'duolingo-style-ai-apps-it': ["violet", ["App di IA", "come", "Duolingo"], "trio", "Duolingo", "Iro", "Synapse Learn AI"],
+  'ai-literacy-classroom-kit-guide': ["violet", ["AI literacy", "classroom", "kit"], "pencil"],
+  'iro-ai-vs-sololearn-guide': ["mint", ["Iro vs", "Sololearn"], "pair", "Iro", "Sololearn"],
+  'which-ai-should-i-use-guide': ["night", ["Find your", "AI tool"], "five", "Claude", "Perplexity", "Google Gemini", "Microsoft Copilot", "ChatGPT"],
+  'air-canada-chatbot-case-guide': ["ice", ["Air Canada’s", "chatbot", "mistake"], "lens", "Air Canada"],
+  'how-to-analyze-customer-feedback-with-ai-guide': ["cream", ["Analyze", "feedback", "with AI"], "dialog"],
+  'how-to-make-a-mood-board-with-ai-guide': ["violet", ["Make an AI", "mood board"], "photo"],
+  'ai-cold-email-that-doesnt-sound-like-ai-guide': ["mint", ["Write better", "cold emails", "with AI"], "mail"],
+  'ai-fake-case-citations-guide': ["peach", ["Spot fake", "AI legal", "citations"], "scale"],
+  'ai-for-performance-reviews-guide': ["ice", ["AI for", "performance", "reviews"], "pencil"],
+  'claude-duet-guide': ["night", ["Claude", "Duet", "explained"], "chat", "Claude Duet"],
+  'client-data-in-chatgpt-guide': ["lilac", ["Client data", "in ChatGPT?"], "lens", "ChatGPT"],
+  'gamma-vs-canva-vs-chatgpt-slides-guide': ["cream", ["Gamma vs", "Canva vs", "ChatGPT"], "trio", "Gamma", "Canva", "ChatGPT"],
+  'gemini-4-argon-guide': ["ice", ["Gemini 4", "Argon", "explained"], "chat", "Google Gemini"],
+  'gpt-6-pro-parallel-agents-guide': ["violet", ["GPT-6 Pro", "parallel", "agents"], "lens", "ChatGPT"],
+  'how-to-check-ai-generated-sql-guide': ["mint", ["Verify", "AI-generated", "SQL"], "code"],
+  'notion-ai-vs-chatgpt-guide': ["peach", ["Notion AI", "vs ChatGPT"], "pair", "Notion", "ChatGPT"],
+  'cancel-skilario-guide': ["night", ["Cancel", "Skilario", "& request a refund"], "cut", "Skilario"],
+  'skilario-alternatives-guide': ["ice", ["Best Skilario", "alternatives"], "switch", "Skilario", "Iro", "DataCamp"],
+  'learn-ai-daily-it': ["night", ["Impara l’IA.", "5 minuti", "al giorno."], "lesson", "screens/it/prompt-builder.webp"],
+  'teach-ai-literacy-high-school-guide': ["cream", ["Teach AI", "in high", "school"], "books"],
+  'editorial-policy-guide': ["lilac", ["How Iro", "fact-checks", "articles"], "pencil"],
+  'for-educators-guide': ["violet", ["Iro for", "schools"], "portrait", "bronze-wave"],
+  'best-learning-apps-guide': ["night", ["Best apps", "for learning"], "five", "Duolingo", "Brilliant", "Blinkist", "Coursera", "Iro"],
+  'deepseek-v4-guide': ["ice", ["DeepSeek", "V4", "explained"], "lens", "DeepSeek"],
   ...Object.fromEntries(Array.from({ length: 11 }, (_, score) => {
     const rank = score < 4 ? 'Bronze' : score < 6 ? 'Silver' : score < 8 ? 'Gold' : score < 10 ? 'Platinum' : 'Diamond';
     return [`ai-rank-score-${score}`, ['night', ['My AI rank', rank, `${score}/10`], 'score', rank.toLowerCase() + '-rest']];
@@ -96,6 +122,7 @@ const layouts = {
   cut: [[913, 302, 286, 8]],
 };
 const motifs = {
+  ...illustrations,
   audio: `<g transform="rotate(9 936 310)" stroke="#191338" stroke-linejoin="round" stroke-width="14">
     <path d="M748 352V285a188 188 0 0 1 376 0v67h-39v-67a149 149 0 1 0-298 0v67Z" fill="#ffdd63"/>
     <rect x="724" y="286" width="84" height="175" rx="40" fill="#fff"/>
@@ -126,7 +153,7 @@ const motifs = {
 };
 
 export function coverHtml([theme, lines, layout, ...marks], icon) {
-  const tiles = layouts[layout].map(([x, y, size, tilt], i) =>
+  const tiles = (illustrations[layout] ? [] : layouts[layout]).map(([x, y, size, tilt], i) =>
     `<img class="tile" src="${icon(marks[i])}" style="left:${x}px;top:${y}px;width:${size}px;transform:translate(-50%,-50%) rotate(${tilt}deg)">`).join('');
   const art = layout === 'lesson'
     ? `<img class="device" src="${icon(marks[0])}"><img class="coach" src="${icon('iro/bronze-wave.webp')}">`

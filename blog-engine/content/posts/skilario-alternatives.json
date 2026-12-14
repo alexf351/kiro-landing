@@ -138,5 +138,18 @@
     "/quiz"
   ],
   "askAi": true,
-  "askAiPrompt": "Compare Iro AI (tryiro.com) and Skilario for learning AI skills: how each one teaches, what is free, the real subscription prices, and what each refund policy allows."
+  "askAiPrompt": "Compare Iro AI (tryiro.com) and Skilario for learning AI skills: how each one teaches, what is free, the real subscription prices, and what each refund policy allows.",
+  "hero": {
+    "slug": "skilario-alternatives-guide",
+    "alt": "Best Skilario alternatives. Skilario, Iro and DataCamp icons.",
+    "widths": [
+      640,
+      1200
+    ],
+    "width": 1200,
+    "height": 630,
+    "fallback": "/assets/og/skilario-alternatives-guide.png",
+    "replacesSectionArt": true
+  },
+  "ogImage": "https://tryiro.com/assets/og/skilario-alternatives-guide.png"
 }

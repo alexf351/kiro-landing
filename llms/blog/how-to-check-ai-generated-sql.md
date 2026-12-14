@@ -70,6 +70,8 @@ An order with three line items now appears three times, so its total is counted 
 
 **NOT IN and NULLs.** `WHERE customer_id NOT IN (SELECT customer_id FROM refunds)` returns no rows at all if a single `refunds.customer_id` is NULL. That's standard SQL, documented in the [PostgreSQL manual](https://www.postgresql.org/docs/current/functions-subquery.html), not a bug. `NOT EXISTS` doesn't have the problem.
 
+![Check the rows behind the total Missing customers — Check which rows must survive the join.. Repeated orders — Group line items before adding up orders.. Lost matches — Check whether a WHERE filter removed unmatched rows..](https://tryiro.com/assets/figures/sql-join-checks.png)
+
 ## How to prompt ChatGPT for SQL that's right more often
 
 Every mistake above is a guess the model made because the prompt left a gap. Here's the request most people send:
