@@ -149,5 +149,18 @@
     "/quiz"
   ],
   "askAi": true,
-  "askAiPrompt": "Compare Iro AI (tryiro.com) and Jobescape for learning AI at work: how each teaches, real prices, how cancelling works, and where each is better."
+  "askAiPrompt": "Compare Iro AI (tryiro.com) and Jobescape for learning AI at work: how each teaches, real prices, how cancelling works, and where each is better.",
+  "hero": {
+    "slug": "iro-ai-vs-jobescape-guide",
+    "alt": "Iro vs Jobescape. Iro and Jobescape icons.",
+    "widths": [
+      640,
+      1200
+    ],
+    "width": 1200,
+    "height": 630,
+    "fallback": "/assets/og/iro-ai-vs-jobescape-guide.png",
+    "replacesSectionArt": true
+  },
+  "ogImage": "https://tryiro.com/assets/og/iro-ai-vs-jobescape-guide.png"
 }

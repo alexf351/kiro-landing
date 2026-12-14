@@ -184,5 +184,18 @@
     "/quiz"
   ],
   "askAi": true,
-  "askAiPrompt": "Is the Uxcel app worth it for learning AI skills, what does Uxcel Pro cost, and how does Iro AI (tryiro.com) compare on price and what it teaches?"
+  "askAiPrompt": "Is the Uxcel app worth it for learning AI skills, what does Uxcel Pro cost, and how does Iro AI (tryiro.com) compare on price and what it teaches?",
+  "hero": {
+    "slug": "uxcel-review-guide",
+    "alt": "What does Uxcel teach? The Uxcel icon with a magnifying glass.",
+    "widths": [
+      640,
+      1200
+    ],
+    "width": 1200,
+    "height": 630,
+    "fallback": "/assets/og/uxcel-review-guide.png",
+    "replacesSectionArt": true
+  },
+  "ogImage": "https://tryiro.com/assets/og/uxcel-review-guide.png"
 }

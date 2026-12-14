@@ -114,5 +114,18 @@
     "/blog/ai-learning-apps",
     "/learn-chatgpt",
     "/blog/how-to-learn-ai-without-coding"
-  ]
+  ],
+  "hero": {
+    "slug": "turn-youtube-video-or-pdf-into-a-course-guide",
+    "alt": "Turn YouTube videos into courses. YouTube and Iro icons.",
+    "widths": [
+      640,
+      1200
+    ],
+    "width": 1200,
+    "height": 630,
+    "fallback": "/assets/og/turn-youtube-video-or-pdf-into-a-course-guide.png",
+    "replacesSectionArt": true
+  },
+  "ogImage": "https://tryiro.com/assets/og/turn-youtube-video-or-pdf-into-a-course-guide.png"
 }

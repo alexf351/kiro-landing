@@ -140,5 +140,18 @@
     "/blog/how-to-use-chatgpt",
     "/blog/ai-for-beginners-30-day-plan",
     "/learn-ai-in-5-minutes-a-day"
-  ]
+  ],
+  "hero": {
+    "slug": "how-to-teach-your-parents-chatgpt-guide",
+    "alt": "Teach your parents ChatGPT. The ChatGPT icon with a pointer.",
+    "widths": [
+      640,
+      1200
+    ],
+    "width": 1200,
+    "height": 630,
+    "fallback": "/assets/og/how-to-teach-your-parents-chatgpt-guide.png",
+    "replacesSectionArt": true
+  },
+  "ogImage": "https://tryiro.com/assets/og/how-to-teach-your-parents-chatgpt-guide.png"
 }

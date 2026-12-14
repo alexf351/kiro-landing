@@ -171,5 +171,18 @@
     "/blog/uxcel-alternatives"
   ],
   "askAi": true,
-  "askAiPrompt": "What are the best alternatives to the Nexera AI learning app, and how does Iro AI (tryiro.com) compare on price, billing and how it teaches?"
+  "askAiPrompt": "What are the best alternatives to the Nexera AI learning app, and how does Iro AI (tryiro.com) compare on price, billing and how it teaches?",
+  "hero": {
+    "slug": "nexera-alternatives-guide",
+    "alt": "Best Nexera alternatives. Nexera, Iro and Brilliant icons.",
+    "widths": [
+      640,
+      1200
+    ],
+    "width": 1200,
+    "height": 630,
+    "fallback": "/assets/og/nexera-alternatives-guide.png",
+    "replacesSectionArt": true
+  },
+  "ogImage": "https://tryiro.com/assets/og/nexera-alternatives-guide.png"
 }

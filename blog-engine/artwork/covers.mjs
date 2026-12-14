@@ -49,6 +49,32 @@ export const covers = {
   'og-card': ['violet', ['Learn AI', 'like a game'], 'portrait', 'bronze-wave'],
   'practical-ai-guides': ['mint', ['Practical', 'AI guides'], 'portrait', 'gold-proud'],
   'ai-rank-quiz': ['night', ['What’s', 'your AI', 'rank?'], 'portrait', 'diamond-rest'],
+  'claude-academy-vs-openai-academy-guide': ["violet", ["Claude vs", "OpenAI", "vs Google"], "trio", "Claude", "OpenAI", "Google"],
+  'how-to-make-ai-sound-human-guide': ["mint", ["Make AI", "writing", "sound human"], "pencil"],
+  'why-is-claude-lazy-guide': ["night", ["Fix short", "Claude", "answers"], "chat", "Claude"],
+  'enki-alternatives-guide': ["lilac", ["Best Enki", "alternatives"], "switch", "Enki", "Iro", "DataCamp"],
+  'enki-review-guide': ["cream", ["Is Enki", "worth it?"], "lens", "Enki"],
+  'iro-ai-vs-enki-guide': ["ice", ["Iro vs", "Enki"], "pair", "Iro", "Enki"],
+  'iro-ai-vs-uxcel-guide': ["peach", ["Iro vs", "Uxcel"], "pair", "Iro", "Uxcel"],
+  'uxcel-alternatives-guide': ["night", ["Best Uxcel", "alternatives"], "switch", "Uxcel", "Iro", "Coursera"],
+  'uxcel-review-guide': ["mint", ["What does", "Uxcel", "teach?"], "lens", "Uxcel"],
+  'app-that-teaches-ai-as-podcasts-guide': ["violet", ["Learn AI", "with", "podcasts"], "audio"],
+  'how-to-teach-your-parents-chatgpt-guide': ["cream", ["Teach your", "parents", "ChatGPT"], "chat", "ChatGPT"],
+  'turn-youtube-video-or-pdf-into-a-course-guide': ["ice", ["Turn YouTube", "videos into", "courses"], "pair", "YouTube", "Iro"],
+  'cancel-jobescape-guide': ["night", ["Cancel", "Jobescape", "& request a refund"], "cut", "Jobescape"],
+  'cancel-nexera-guide': ["lilac", ["Cancel", "Nexera", "& request a refund"], "cut", "Nexera"],
+  'cosmo-alternatives-guide': ["peach", ["7 Cosmo", "alternatives", "to try"], "switch", "Cosmo CodeSignal", "Iro", "Brilliant"],
+  'iro-ai-vs-cosmo-guide': ["violet", ["Iro vs", "Cosmo"], "pair", "Iro", "Cosmo CodeSignal"],
+  'iro-ai-vs-datacamp-guide': ["cream", ["Iro vs", "DataCamp"], "pair", "Iro", "DataCamp"],
+  'iro-ai-vs-finestro-guide': ["ice", ["Iro vs", "Finestro"], "pair", "Iro", "Finestro"],
+  'iro-ai-vs-jobescape-guide': ["night", ["Iro vs", "Jobescape"], "pair", "Iro", "Jobescape"],
+  'jobescape-alternatives-guide': ["mint", ["Best", "Jobescape", "alternatives"], "switch", "Jobescape", "Iro", "Coursera"],
+  'nexera-alternatives-guide': ["lilac", ["Best Nexera", "alternatives"], "switch", "Nexera", "Iro", "Brilliant"],
+  'ai-at-work-guide': ["ice", ["AI for", "work and", "school"], "case"],
+  'ai-comparisons-guide': ["violet", ["Which AI", "should", "you use?"], "five", "Claude", "Perplexity", "Google Gemini", "Microsoft Copilot", "ChatGPT"],
+  'ai-learning-apps-guide': ["cream", ["AI learning", "apps", "reviewed"], "portrait", "gold-proud"],
+  'finestro-cancel-refund-es': ["night", ["Cancelar", "Finestro", "y pedir un reembolso"], "cut", "Finestro"],
+  'duolingo-style-ai-apps-it': ["violet", ["App di IA", "come", "Duolingo"], "trio", "Duolingo", "Iro", "Synapse Learn AI"],
   ...Object.fromEntries(Array.from({ length: 11 }, (_, score) => {
     const rank = score < 4 ? 'Bronze' : score < 6 ? 'Silver' : score < 8 ? 'Gold' : score < 10 ? 'Platinum' : 'Diamond';
     return [`ai-rank-score-${score}`, ['night', ['My AI rank', rank, `${score}/10`], 'score', rank.toLowerCase() + '-rest']];
@@ -56,6 +82,7 @@ export const covers = {
 };
 
 const layouts = {
+  audio: [], case: [],
   lesson: [], portrait: [], score: [],
   export: [[925, 232, 255, -7]],
   chat: [[896, 306, 292, -7]],
@@ -69,6 +96,18 @@ const layouts = {
   cut: [[913, 302, 286, 8]],
 };
 const motifs = {
+  audio: `<g transform="rotate(9 936 310)" stroke="#191338" stroke-linejoin="round" stroke-width="14">
+    <path d="M748 352V285a188 188 0 0 1 376 0v67h-39v-67a149 149 0 1 0-298 0v67Z" fill="#ffdd63"/>
+    <rect x="724" y="286" width="84" height="175" rx="40" fill="#fff"/>
+    <rect x="1064" y="286" width="84" height="175" rx="40" fill="#fff"/>
+    <circle cx="936" cy="398" r="102" fill="#52ebbd"/>
+    <path d="M911 349v98l75-49Z" fill="#191338" stroke-width="9"/></g>`,
+  case: `<g transform="rotate(-9 936 310)" stroke="#191338" stroke-linejoin="round" stroke-width="13">
+    <rect x="855" y="117" width="159" height="119" rx="30" fill="#fff"/><rect x="889" y="151" width="92" height="70" rx="7" fill="var(--disc)"/>
+    <rect x="733" y="197" width="408" height="299" rx="38" fill="#734ce7"/>
+    <path d="M733 236q0-40 40-40h328q40 0 40 40v84q-200 80-408 0Z" fill="#ad93ff"/>
+    <rect x="896" y="324" width="82" height="80" rx="13" fill="#ffdc59"/></g>`,
+
   export: '<g stroke="var(--ink)" stroke-width="24" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M926 393v95m-57-54 57 56 57-56M792 480v61h267v-61"/></g>',
   chat: '<path d="M1068 358l100 36-51 26 37 54-33 22-36-54-34 45z" stroke="white" stroke-width="10" stroke-linejoin="round" fill="var(--ink)"/>',
   pencil: `<g transform="rotate(-9 934 310)" stroke="#1b1441" stroke-width="11" stroke-linejoin="round">

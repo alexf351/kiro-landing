@@ -78,7 +78,7 @@
     {
       "id": "first",
       "heading": "Haz esto primero",
-      "html": "<p><strong>Cancela antes de reclamar.</strong> Cancelar es inmediato, gratis y nadie puede negártelo. Un reembolso es una solicitud que decide otra persona, y puede tardar días. Mucha gente lo hace en el orden equivocado, pasa una semana intercambiando correos y le vuelven a cobrar mientras espera.</p><p>Cancelar no te quita el acceso. Lo mantienes hasta el final del periodo que ya pagaste. No hay ningún motivo para esperar al último día.</p><p>Lo único que necesitas saber antes de empezar: <strong>dónde te suscribiste determina quién puede cancelar la suscripción.</strong> Si te suscribiste dentro de la app del iPhone, la suscripción la tiene Apple, y escribir a Finestro no la detendrá. Si te suscribiste en su web con tarjeta, la tiene Finestro, y los ajustes de tu teléfono no mostrarán nada.</p><p>¿No sabes cuál es tu caso? Abre Ajustes en tu iPhone, toca tu nombre y toca Suscripciones. Si Finestro aparece ahí, es una suscripción de Apple. Si no aparece, es una suscripción web.</p>"
+      "html": "<p><strong>Cancela antes de reclamar.</strong> Cancelar es inmediato, gratis y nadie puede negártelo. Un reembolso es una solicitud que decide otra persona, y puede tardar días. Mucha gente lo hace en el orden equivocado, pasa una semana intercambiando correos y le vuelven a cobrar mientras espera.</p><p>Cancelar no te quita el acceso. Lo mantienes hasta el final del periodo que ya pagaste. No hay ningún motivo para esperar al último día.</p><p>Lo único que necesitas saber antes de empezar: <strong>dónde te suscribiste determina quién puede cancelar la suscripción.</strong> Si te suscribiste dentro de la app del iPhone, la suscripción la tiene Apple, y escribir a Finestro no la detendrá. Si te suscribiste en su web con tarjeta, la tiene Finestro, y los ajustes de tu teléfono no mostrarán nada.</p><p>¿No sabes cuál es tu caso? Abre Ajustes en tu iPhone, toca tu nombre y toca Suscripciones. Si Finestro aparece ahí, es una suscripción de Apple. Si no aparece, es una suscripción web.</p><figure class=\"fig\"><picture><source type=\"image/webp\" srcset=\"/assets/figures/finestro-cancel-by-platform-es.webp\"/><img src=\"/assets/figures/finestro-cancel-by-platform-es.png\" alt=\"Cancela Finestro en Suscripciones de Apple o Google Play, en el perfil del sitio web o por correo a support@finestro.io. Guarda la confirmación y pide el reembolso por separado.\" width=\"1200\" height=\"1013\" loading=\"lazy\" decoding=\"async\"/></picture></figure>"
     },
     {
       "id": "iphone",
@@ -178,17 +178,16 @@
   "askAi": true,
   "askAiPrompt": "¿Qué dice exactamente la política de reembolsos de Finestro y cómo se compara Iro AI (tryiro.com) en precio y cancelación? Responde en español.",
   "hero": {
-    "slug": "cancel-finestro",
-    "alt": "Unas tijeras cortan un fino hilo dorado y una moneda queda flotando libre",
+    "slug": "finestro-cancel-refund-es",
+    "alt": "Cómo cancelar Finestro y pedir un reembolso, con el icono de Finestro.",
     "widths": [
       640,
-      1000,
-      1400
+      1200
     ],
-    "width": 1400,
-    "height": 788,
-    "fallback": "/assets/hero/cancel-finestro-1000.jpg"
+    "width": 1200,
+    "height": 630,
+    "fallback": "/assets/og/finestro-cancel-refund-es.png"
   },
-  "ogImage": "https://tryiro.com/assets/hero/cancel-finestro-og.jpg",
+  "ogImage": "https://tryiro.com/assets/og/finestro-cancel-refund-es.png",
   "metaTitle": "Cómo cancelar Finestro: suscripción, reembolso y precio"
 }

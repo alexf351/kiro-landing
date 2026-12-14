@@ -1,5 +1,7 @@
 # Image review
 
+[Complete page inventory and follow-up batches](INVENTORY.md)
+
 [Homepage, quiz and eight posts](#homepage-quiz-and-search-covers) · [15 more covers](#search-covers-for-15-more-posts) · [Five low-click pages](#five-low-click-pages) · [New article graphics and files](#assets-for-15-more-posts) · [Coursiv](#coursiv-covers) · [Original batch files](#asset-list)
 
 The left column shows the previous social card. The right shows the new 1200 × 630 cover. Each new cover also supplies the PNG fallback and the Open Graph, Twitter and structured data artwork. The page links below identify the existing articles on tryiro.com.

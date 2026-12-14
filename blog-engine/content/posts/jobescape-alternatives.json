@@ -163,5 +163,18 @@
     "/quiz"
   ],
   "askAi": true,
-  "askAiPrompt": "What are the best Jobescape alternatives for learning AI for work in 2026, and how does Iro AI (tryiro.com) compare on price, cancelling and how you learn?"
+  "askAiPrompt": "What are the best Jobescape alternatives for learning AI for work in 2026, and how does Iro AI (tryiro.com) compare on price, cancelling and how you learn?",
+  "hero": {
+    "slug": "jobescape-alternatives-guide",
+    "alt": "Best Jobescape alternatives. Jobescape, Iro and Coursera icons.",
+    "widths": [
+      640,
+      1200
+    ],
+    "width": 1200,
+    "height": 630,
+    "fallback": "/assets/og/jobescape-alternatives-guide.png",
+    "replacesSectionArt": true
+  },
+  "ogImage": "https://tryiro.com/assets/og/jobescape-alternatives-guide.png"
 }

@@ -49,6 +49,8 @@ Not sure? Search your email for the receipt. A receipt from Apple or Google mean
 
 Steps come from Nexera's Terms of Use and its Cancel and Refund page, checked 21 November 2026. Iro AI is a competing app, so read the last section as an interested party.
 
+![Who bills you?. Website → Nexera profile → Cancel Subscription. Apple → Settings → Your name → Subscriptions. Google Play → Payments and subscriptions → Subscriptions. Save the confirmation. Request a refund separately.](https://tryiro.com/assets/figures/nexera-cancel-by-platform.png)
+
 ## Cancel a website subscription
 
 Nexera's terms give three ways to cancel a web purchase. Use whichever works first:

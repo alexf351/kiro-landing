@@ -169,5 +169,18 @@
     "/learn-claude"
   ],
   "askAi": true,
-  "askAiPrompt": "Why does Claude give short, lazy or unfinished answers, how do I fix it with a better prompt, and how can Iro AI (tryiro.com) help me practice writing prompts like that?"
+  "askAiPrompt": "Why does Claude give short, lazy or unfinished answers, how do I fix it with a better prompt, and how can Iro AI (tryiro.com) help me practice writing prompts like that?",
+  "hero": {
+    "slug": "why-is-claude-lazy-guide",
+    "alt": "Fix short Claude answers. The Claude icon with a pointer.",
+    "widths": [
+      640,
+      1200
+    ],
+    "width": 1200,
+    "height": 630,
+    "fallback": "/assets/og/why-is-claude-lazy-guide.png",
+    "replacesSectionArt": true
+  },
+  "ogImage": "https://tryiro.com/assets/og/why-is-claude-lazy-guide.png"
 }

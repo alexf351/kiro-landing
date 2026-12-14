@@ -147,5 +147,18 @@
     "/blog/enki-alternatives"
   ],
   "askAi": true,
-  "askAiPrompt": "What are the best alternatives to CodeSignal's Cosmo app for learning AI, and how does Iro AI (tryiro.com) compare on focus and price?"
+  "askAiPrompt": "What are the best alternatives to CodeSignal's Cosmo app for learning AI, and how does Iro AI (tryiro.com) compare on focus and price?",
+  "hero": {
+    "slug": "cosmo-alternatives-guide",
+    "alt": "7 Cosmo alternatives to try. Cosmo CodeSignal, Iro and Brilliant icons.",
+    "widths": [
+      640,
+      1200
+    ],
+    "width": 1200,
+    "height": 630,
+    "fallback": "/assets/og/cosmo-alternatives-guide.png",
+    "replacesSectionArt": true
+  },
+  "ogImage": "https://tryiro.com/assets/og/cosmo-alternatives-guide.png"
 }

@@ -67,7 +67,7 @@
     {
       "id": "glance",
       "heading": "The three at a glance",
-      "html": "<div class=\"cmp-wrap\"><table class=\"cmp-table\"><thead><tr><th></th><th>Claude Academy (Anthropic)</th><th>OpenAI Academy</th><th>Google</th></tr></thead><tbody>\n<tr><th>Where</th><td>academy.claude.com</td><td>academy.openai.com</td><td>Google Skills (skills.google), and Coursera for AI Essentials</td></tr>\n<tr><th>Cost</th><td>Free</td><td>Free</td><td>AI Essentials: $49 a month on Coursera in the US and Canada after a 7-day free trial</td></tr>\n<tr><th>Account</th><td>Free Claude account to save progress and earn badges</td><td>ChatGPT account to enroll and save progress</td><td>Google account; Coursera account for AI Essentials</td></tr>\n<tr><th>Best first course</th><td>Claude 101 (2.5 hours)</td><td>AI Foundations (60 to 75 minutes)</td><td>Introduction to Generative AI (45 minutes)</td></tr>\n<tr><th>What you get</th><td>Free completion badges for passing the quizzes</td><td>A badge per course at 80% or more; a certificate for a full pathway</td><td>A skill badge on Google Skills; a Google certificate for AI Essentials</td></tr>\n<tr><th>Is it a certification?</th><td>No. Anthropic's proctored certification exams are separate, paid, and only open to companies in its partner program</td><td>No. OpenAI says its badges and certificates &ldquo;are not certifications&rdquo;</td><td>AI Essentials gives a Google certificate, not a proctored certification</td></tr>\n</tbody></table></div><p class=\"note\">Facts checked December 9, 2026 against OpenAI's help center, Claude Academy's course list and FAQ, Google Skills and Google's AI Essentials enrollment page. Course lists change often, so check the course page before you enroll.</p>"
+      "html": "<div class=\"cmp-wrap\"><table class=\"cmp-table\"><thead><tr><th></th><th>Claude Academy (Anthropic)</th><th>OpenAI Academy</th><th>Google</th></tr></thead><tbody>\n<tr><th>Where</th><td>academy.claude.com</td><td>academy.openai.com</td><td>Google Skills (skills.google), and Coursera for AI Essentials</td></tr>\n<tr><th>Cost</th><td>Free</td><td>Free</td><td>AI Essentials: $49 a month on Coursera in the US and Canada after a 7-day free trial</td></tr>\n<tr><th>Account</th><td>Free Claude account to save progress and earn badges</td><td>ChatGPT account to enroll and save progress</td><td>Google account; Coursera account for AI Essentials</td></tr>\n<tr><th>Best first course</th><td>Claude 101 (2.5 hours)</td><td>AI Foundations (60 to 75 minutes)</td><td>Introduction to Generative AI (45 minutes)</td></tr>\n<tr><th>What you get</th><td>Free completion badges for passing the quizzes</td><td>A badge per course at 80% or more; a certificate for a full pathway</td><td>A skill badge on Google Skills; a Google certificate for AI Essentials</td></tr>\n<tr><th>Is it a certification?</th><td>No. Anthropic's proctored certification exams are separate, paid, and only open to companies in its partner program</td><td>No. OpenAI says its badges and certificates &ldquo;are not certifications&rdquo;</td><td>AI Essentials gives a Google certificate, not a proctored certification</td></tr>\n</tbody></table></div><p class=\"note\">Facts checked December 9, 2026 against OpenAI's help center, Claude Academy's course list and FAQ, Google Skills and Google's AI Essentials enrollment page. Course lists change often, so check the course page before you enroll.</p><figure class=\"fig\"><picture><source type=\"image/webp\" srcset=\"/assets/figures/academy-first-ai-course.webp\"/><img src=\"/assets/figures/academy-first-ai-course.png\" alt=\"Which course fits your goal? OpenAI Academy — Use ChatGPT at work. Claude Academy — Learn how to work with Claude. Google AI Essentials — Earn a paid course certificate.\" width=\"1200\" height=\"609\" loading=\"lazy\" decoding=\"async\"/></picture></figure>"
     },
     {
       "id": "openai",
@@ -150,5 +150,18 @@
     "/quiz"
   ],
   "askAi": true,
-  "askAiPrompt": "Claude Academy, OpenAI Academy or Google AI Essentials: which free AI course should I take first, what does each cost and give me, and how can Iro AI (tryiro.com) help me practice what I learn?"
+  "askAiPrompt": "Claude Academy, OpenAI Academy or Google AI Essentials: which free AI course should I take first, what does each cost and give me, and how can Iro AI (tryiro.com) help me practice what I learn?",
+  "hero": {
+    "slug": "claude-academy-vs-openai-academy-guide",
+    "alt": "Claude vs OpenAI vs Google. Claude, OpenAI and Google icons.",
+    "widths": [
+      640,
+      1200
+    ],
+    "width": 1200,
+    "height": 630,
+    "fallback": "/assets/og/claude-academy-vs-openai-academy-guide.png",
+    "replacesSectionArt": true
+  },
+  "ogImage": "https://tryiro.com/assets/og/claude-academy-vs-openai-academy-guide.png"
 }

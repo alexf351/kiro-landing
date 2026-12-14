@@ -877,7 +877,9 @@ function renderPillar(pillar) {
 <meta name="twitter:site" content="${cfg.twitterSite}"/>
 <meta name="twitter:title" content="${esc(pillar.title)}"/>
 <meta name="twitter:description" content="${esc(pillar.description)}"/>
-<meta name="twitter:image" content="${ogImg}"/>
+<meta name="twitter:image" content="${ogImg}"/>${socialCoverMeta(pillar)}${pillar.hero ? `
+<meta property="og:image:alt" content="${esc(pillar.hero.alt)}"/>
+${heroPreload(pillar.hero)}` : ''}
 ${HEAD_ICONS}
 <script type="application/ld+json">${jsonld(collection)}</script>
 <script type="application/ld+json">${jsonld(breadcrumb)}</script>
@@ -897,7 +899,7 @@ ${NAV}
 <h1>${pillar.title}</h1>
 <p class="lede">${pillar.lede || pillar.description}</p>
 <p class="meta"><span>By Iro AI</span><span>Updated ${dm}</span><span>${clusterPosts.length} posts</span></p>
-<img class="hero-img" src="${heroSrc}" alt="${esc(pillar.title)}" width="1200" height="630"/>
+${pillar.hero ? heroPicture(pillar.hero) : `<img class="hero-img" src="${heroSrc}" alt="${esc(pillar.title)}" width="1200" height="630"/>`}
 </article>
 <div class="content">
 ${(pillar.intro || []).map((h) => h).join('\n')}

@@ -81,7 +81,7 @@
     {
       "id": "web",
       "heading": "How to cancel Jobescape on the website",
-      "html": "<p>Jobescape's help center gives these steps for web subscriptions:</p><ol><li>Log in at Jobescape's website.</li><li>On the Menu page, tap the account icon and open <strong>Account settings</strong>.</li><li>Open <strong>Plan Management</strong>.</li><li>Choose <strong>Turn off auto-renewal</strong>.</li><li>Confirm. The button reads <strong>\"Cancel my Jobescape subscription and lose my progress\"</strong>.</li></ol><p>That wording puts some people off. It is the confirm button, and pressing it is what stops the renewal. You keep access until the end of the period you already paid for.</p><p><strong>Paid with PayPal?</strong> The help center says you can also stop the payment from your PayPal account, under automatic payments. Doing both is fine and gives you a second record.</p><p><strong>Take a screenshot</strong> of the confirmation, with the date visible. If a charge turns up later, that screenshot is the most useful thing you can have.</p>"
+      "html": "<p>Jobescape's help center gives these steps for web subscriptions:</p><ol><li>Log in at Jobescape's website.</li><li>On the Menu page, tap the account icon and open <strong>Account settings</strong>.</li><li>Open <strong>Plan Management</strong>.</li><li>Choose <strong>Turn off auto-renewal</strong>.</li><li>Confirm. The button reads <strong>\"Cancel my Jobescape subscription and lose my progress\"</strong>.</li></ol><p>That wording puts some people off. It is the confirm button, and pressing it is what stops the renewal. You keep access until the end of the period you already paid for.</p><p><strong>Paid with PayPal?</strong> The help center says you can also stop the payment from your PayPal account, under automatic payments. Doing both is fine and gives you a second record.</p><p><strong>Take a screenshot</strong> of the confirmation, with the date visible. If a charge turns up later, that screenshot is the most useful thing you can have.</p><figure class=\"fig\"><picture><source type=\"image/webp\" srcset=\"/assets/figures/jobescape-web-stop-renewal.webp\"/><img src=\"/assets/figures/jobescape-web-stop-renewal.png\" alt=\"Stop a web renewal. Sign in and open the Menu. Open Account settings. Go to Plan Management. Select Turn off auto-renewal. Confirm the cancellation. Cancel more than 24 hours before the period ends.\" width=\"1200\" height=\"779\" loading=\"lazy\" decoding=\"async\"/></picture></figure>"
     },
     {
       "id": "cutoff",
@@ -169,5 +169,18 @@
     "/quiz"
   ],
   "askAi": true,
-  "askAiPrompt": "How do I cancel Jobescape and what do its refund conditions require? Compare with how cancelling Iro AI (tryiro.com) works."
+  "askAiPrompt": "How do I cancel Jobescape and what do its refund conditions require? Compare with how cancelling Iro AI (tryiro.com) works.",
+  "hero": {
+    "slug": "cancel-jobescape-guide",
+    "alt": "Cancel Jobescape & request a refund. The Jobescape icon with a cancellation mark.",
+    "widths": [
+      640,
+      1200
+    ],
+    "width": 1200,
+    "height": 630,
+    "fallback": "/assets/og/cancel-jobescape-guide.png",
+    "replacesSectionArt": true
+  },
+  "ogImage": "https://tryiro.com/assets/og/cancel-jobescape-guide.png"
 }
