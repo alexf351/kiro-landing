@@ -85,7 +85,7 @@
     {
       "id": "youtube",
       "heading": "Blinkist vs YouTube: which is better?",
-      "html": "<p><strong>YouTube is better when you want to watch something being done; Blinkist is better when you want a book's argument in 15 minutes without the padding.</strong> Most people end up using both, for different moments.</p><figure class=\"fig\"><picture><source type=\"image/webp\" srcset=\"/assets/figures/blinkist-vs-youtube.webp\"/><img src=\"/assets/figures/blinkist-vs-youtube.png\" alt=\"Blinkist vs YouTube compared: Blinkist offers 9,000+ book summaries of about 15 minutes, one free title a day and Premium around $80 to $120 a year; YouTube is free with ads, unlimited and best for seeing a task done.\" width=\"1200\" height=\"873\" loading=\"lazy\" decoding=\"async\"/></picture><figcaption>Blinkist figures from Blinkist's own site and App Store listing, checked December 1, 2026.</figcaption></figure><ul><li><strong>Cost:</strong> YouTube is free with ads. Blinkist gives you one hand-picked title a day free, and Premium costs about $80 to $120 a year in the US, with a 7-day trial when one is offered.</li><li><strong>What you get:</strong> Blinkist has 9,000+ titles, each condensed to about 15 minutes of text or audio by its editors. YouTube has every format imaginable, including book summary channels, but the length and quality vary from video to video.</li><li><strong>Best for:</strong> YouTube wins for anything visual, like software walkthroughs, cooking or a workout. Blinkist wins when you want the ideas of a specific nonfiction book, quickly, in a consistent format.</li><li><strong>The catch with both:</strong> watching or listening is passive. Neither checks whether you can now do the thing, which is the gap a practice app fills.</li></ul><p>If the subject you keep watching tutorials about is ChatGPT or Claude, that is the case Iro is built for: a five-minute exercise where you write the prompt yourself and get it scored, instead of a video where someone else does.</p>"
+      "html": "<p><strong>YouTube is better when you want to watch something being done; Blinkist is better when you want a book's argument in 15 minutes without the padding.</strong> Most people end up using both, for different moments.</p><figure class=\"fig\"><picture><source type=\"image/webp\" srcset=\"/assets/figures/blinkist-vs-youtube.webp\"/><img src=\"/assets/figures/blinkist-vs-youtube.png\" alt=\"Blinkist offers 15-minute book summaries, one hand-picked title a day free and US Premium for about $80 to $120 a year. YouTube offers free videos with ads and demonstrations of varying lengths.\" width=\"1200\" height=\"804\" loading=\"lazy\" decoding=\"async\"/></picture><figcaption>Blinkist figures from Blinkist's own site and App Store listing, checked December 1, 2026.</figcaption></figure><ul><li><strong>Cost:</strong> YouTube is free with ads. Blinkist gives you one hand-picked title a day free, and Premium costs about $80 to $120 a year in the US, with a 7-day trial when one is offered.</li><li><strong>What you get:</strong> Blinkist has 9,000+ titles, each condensed to about 15 minutes of text or audio by its editors. YouTube has every format imaginable, including book summary channels, but the length and quality vary from video to video.</li><li><strong>Best for:</strong> YouTube wins for anything visual, like software walkthroughs, cooking or a workout. Blinkist wins when you want the ideas of a specific nonfiction book, quickly, in a consistent format.</li><li><strong>The catch with both:</strong> watching or listening is passive. Neither checks whether you can now do the thing, which is the gap a practice app fills.</li></ul><p>If the subject you keep watching tutorials about is ChatGPT or Claude, that is the case Iro is built for: a five-minute exercise where you write the prompt yourself and get it scored, instead of a video where someone else does.</p>"
     },
     {
       "id": "iro",
@@ -95,7 +95,7 @@
     {
       "id": "choose",
       "heading": "How to choose",
-      "html": "<p>One question, honestly answered: <strong>do you want to know about something, or be able to do it?</strong></p><p>Both are legitimate. Knowing about behavioural economics makes you better company and occasionally better at your job. Being able to write a prompt that gets a usable answer changes your Tuesday. They are different products and the mistake is buying one while wanting the other.</p><p>If the answer is know about, stay in the summary category and pick on interface and library. If the answer is be able to do, pick the app that specialises in the skill you named, and check that its free tier lets you try the actual thing rather than a tour of it.</p>"
+      "html": "<p>One question, honestly answered: <strong>do you want to know about something, or be able to do it?</strong></p><p>Both are legitimate. Knowing about behavioural economics makes you better company and occasionally better at your job. Being able to write a prompt that gets a usable answer changes your Tuesday. They are different products and the mistake is buying one while wanting the other.</p><p>If the answer is know about, stay in the summary category and pick on interface and library. If the answer is be able to do, pick the app that specialises in the skill you named, and check that its free tier lets you try the actual thing rather than a tour of it.</p><figure class=\"fig\"><picture><source type=\"image/webp\" srcset=\"/assets/figures/blinkist-swaps-by-goal.webp\"/><img src=\"/assets/figures/blinkist-swaps-by-goal.png\" alt=\"Choose Headway for book summaries, Iro for using AI, Brilliant for maths and logic, or Khan Academy for free academic foundations.\" width=\"1200\" height=\"722\" loading=\"lazy\" decoding=\"async\"/></picture></figure>"
     }
   ],
   "faq": [
@@ -150,5 +150,18 @@
     "/blog/befreed-shutting-down"
   ],
   "slug": "blinkist-alternatives",
-  "notice": "<strong>Updated for 2027.</strong> We rechecked Blinkist and Headway at the source on December 12, 2026. Blinkist is now rated 4.8 from 160K on the US App Store, and its Premium plans run about $80 to $120 a year."
+  "notice": "<strong>Updated for 2027.</strong> We rechecked Blinkist and Headway at the source on December 12, 2026. Blinkist is now rated 4.8 from 160K on the US App Store, and its Premium plans run about $80 to $120 a year.",
+  "hero": {
+    "slug": "blinkist-alternatives-2027",
+    "alt": "Blinkist alternatives for 2027, including YouTube and Headway.",
+    "widths": [
+      640,
+      1200
+    ],
+    "width": 1200,
+    "height": 630,
+    "fallback": "/assets/og/blinkist-alternatives-2027.png",
+    "replacesSectionArt": true
+  },
+  "ogImage": "https://tryiro.com/assets/og/blinkist-alternatives-2027.png"
 }

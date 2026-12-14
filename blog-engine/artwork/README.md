@@ -1,0 +1,56 @@
+# Editorial image sources
+
+These local inputs are excluded from deployment. The Iro mark is the existing Royal Violet 4.0 icon in the site's asset library. Publisher icons below are unmodified downloads of artworkUrl512 from Apple's US lookup API, linked to the corresponding official listings. The filenames describe the products as named in the articles.
+
+| Artwork | Publisher listing |
+|---|---|
+| Blinkist | [Blinkist: Book Summaries Daily](https://apps.apple.com/us/app/id568839295) |
+| Brilliant | [Brilliant: Learn Math & Coding](https://apps.apple.com/us/app/id913335252) |
+| ChatGPT | [ChatGPT](https://apps.apple.com/us/app/id6448311069) |
+| Chunks | [Chunks: History & Fun Facts](https://apps.apple.com/us/app/id6692632196) |
+| Claude | [Claude by Anthropic](https://apps.apple.com/us/app/id6473753684) |
+| Cosmo CodeSignal | [Cosmo: Learn GenAI & More](https://apps.apple.com/us/app/id6744418707) |
+| Coursera | [Coursera: Grow your career](https://apps.apple.com/us/app/id736535961) |
+| Coursiv | [Coursiv - AI Certificates](https://apps.apple.com/us/app/id6758934906) |
+| DataCamp | [DataCamp: Learn AI/Python/Code](https://apps.apple.com/us/app/id1263413087) |
+| DeepLearning.AI | [DeepLearning.AI](https://apps.apple.com/us/app/id6761054329) |
+| Duolingo | [Duolingo: Learn Languages](https://apps.apple.com/us/app/id570060128) |
+| Finestro | [Finestro: AI Tools Mastery](https://apps.apple.com/us/app/id6756611363) |
+| Google Gemini | [Google Gemini](https://apps.apple.com/us/app/id6477489729) |
+| Headway | [Headway - Daily Micro Learning](https://apps.apple.com/us/app/id1457185832) |
+| Imprint | [Imprint: Visual Micro Learning](https://apps.apple.com/us/app/id1482780647) |
+| Jobescape | [Jobescape: Learn AI Skills](https://apps.apple.com/us/app/id6752938888) |
+| Khan Academy | [Khan Academy](https://apps.apple.com/us/app/id469863705) |
+| Kinnu | [Kinnu - General Knowledge](https://apps.apple.com/us/app/id1625333066) |
+| Learnova | [AI Tools Mastery - Learnova](https://apps.apple.com/us/app/id6755995010) |
+| Microsoft Copilot | [Microsoft Copilot](https://apps.apple.com/us/app/id541164041) |
+| Mimo | [Mimo: Learn Python Coding & AI](https://apps.apple.com/us/app/id1133960732) |
+| NerdSip | [NerdSip - Microlearning App](https://apps.apple.com/us/app/id6756797708) |
+| Nibble | [Nibble: Daily Learning & Quiz](https://apps.apple.com/us/app/id6444046612) |
+| Perplexity | [Perplexity: AI Agent & Search](https://apps.apple.com/us/app/id1668000334) |
+| Skilario | [Skilario: Learn AI Skills](https://apps.apple.com/us/app/id6780402624) |
+| Sololearn | [Sololearn: Learn Python & Code](https://apps.apple.com/us/app/id1210079064) |
+| Synapse Learn AI | [Synapse: Learn AI & Prompting](https://apps.apple.com/us/app/id6760946880) |
+| Udemy | [Udemy: Build Career Skills](https://apps.apple.com/us/app/id562413829) |
+| Unrot AI | [Build Fast With AI](https://apps.apple.com/us/app/id6762194853) |
+| YouTube | [YouTube](https://apps.apple.com/us/app/id544007664) |
+
+Other publisher assets
+
+- [Kaggle](https://www.kaggle.com/static/images/kaggle-k-gradient-192.png)
+- [Elements of AI](https://www.elementsofai.com/apple-touch-icon.png)
+- [GitHub Copilot](https://github.com/primer/octicons/blob/main/icons/copilot-24.svg) from [Octicons](https://github.com/primer/octicons/blob/main/LICENSE)
+- BeFreed's site icon is a cached copy. Its listing was unavailable and the publisher site refused direct download. [DuckDuckGo](https://icons.duckduckgo.com/ip3/www.befreed.ai.ico) and [Google](https://www.google.com/s2/favicons?domain=befreed.ai&sz=256) returned matching pixels for the publisher domain.
+
+## Rebuild the graphics
+
+From the repository root, use the same Puppeteer setup as the branded covers tool, with Python 3 and Pillow installed. Set `CHROME_PATH` to your Chromium binary or install `@sparticuz/chromium` alongside `puppeteer-core`. Set `COVER_DEPS` if those packages live outside this repository.
+
+```sh
+node blog-engine/tools/figures.mjs --covers
+node blog-engine/tools/figures.mjs
+node blog-engine/build.mjs
+node blog-engine/tools/check-images.mjs
+```
+
+For one cover, append its filename stem after `--covers`. For one figure, pass its stem without that flag. Source artwork and fonts load locally. Keep the height attributes on article figures in sync with the renderer output when editing templates. The normal blog build needs only the checked-in files.

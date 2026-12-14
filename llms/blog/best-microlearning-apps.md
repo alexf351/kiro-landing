@@ -60,6 +60,8 @@ You produce something and get corrected. Duolingo made the format famous and rem
 
 Worth being blunt: many apps market as practice and deliver a quiz. A multiple-choice check on text you just read is a comprehension test, not practice. The difference is whether you _generate_ anything.
 
+![Iro and Duolingo offer practice. Brilliant, Khan Academy, NerdSip, Nibble, Chunks, Kinnu and Imprint teach concepts. Blinkist, Headway and BeFreed (closing) focus on summaries.](https://tryiro.com/assets/figures/microlearning-apps-by-format.png)
+
 ## The ten-minute test
 
 Ignore the feature lists, install two, and run this. It is faster than reading reviews and far more predictive.

@@ -236,8 +236,10 @@ const localScreen = (name, lang) =>
   fs.existsSync(path.join(ROOT, `assets/screens/${lang}/${name}.webp`)) ? `/assets/screens/${lang}/${name}.webp` : `/assets/screens/${name}.webp`;
 const og = (slug) => `${D}/assets/og/${slug}.png`;
 // Generated hero art (blog-engine/tools/gen-hero-images.mjs) sets post.hero = {slug, alt, widths, width, height, fallback}.
-// Rendered as a <picture> with a WebP srcset and a JPEG fallback; preloaded in <head> because it is the LCP element.
+// Rendered as a <picture> with a WebP srcset and a PNG or JPEG fallback; preloaded in <head> because it is the LCP element.
 const HERO_SIZES = '(max-width: 760px) calc(100vw - 40px), 720px';
+const socialCoverMeta = (post) => post.hero && post.ogImage?.endsWith('.png')
+  ? `\n<meta property="og:image:type" content="image/png"/>\n<meta name="twitter:image:alt" content="${esc(post.hero.alt)}"/>` : '';
 const heroSrcset = (h) => h.widths.map((w) => `/assets/hero/${h.slug}-${w}.webp ${w}w`).join(', ');
 const heroPicture = (h) => `<picture><source type="image/webp" srcset="${heroSrcset(h)}" sizes="${HERO_SIZES}"/><img class="hero-img" src="${h.fallback}" alt="${esc(h.alt)}" width="${h.width}" height="${h.height}" fetchpriority="high" decoding="async"/></picture>`;
 const heroPreload = (h) => `<link rel="preload" as="image" type="image/webp" imagesrcset="${heroSrcset(h)}" imagesizes="${HERO_SIZES}" fetchpriority="high"/>`;
@@ -695,7 +697,7 @@ ${T ? '' : `<link rel="alternate" type="text/markdown" title="Post in Markdown" 
 <meta name="twitter:site" content="${cfg.twitterSite}"/>
 <meta name="twitter:title" content="${esc(metaTitle)}"/>
 <meta name="twitter:description" content="${esc(desc)}"/>
-<meta name="twitter:image" content="${ogImg}"/>${post.hero ? `\n<meta property="og:image:alt" content="${esc(post.hero.alt)}"/>\n${heroPreload(post.hero)}` : ''}
+<meta name="twitter:image" content="${ogImg}"/>${socialCoverMeta(post)}${post.hero ? `\n<meta property="og:image:alt" content="${esc(post.hero.alt)}"/>\n${heroPreload(post.hero)}` : ''}
 ${HEAD_ICONS}
 <script type="application/ld+json">${jsonld(blogPosting)}</script>
 <script type="application/ld+json">${jsonld(breadcrumb)}</script>
@@ -982,12 +984,17 @@ function renderIndex() {
   const SECTION_ART = { 'AI fluency': ['section-ai-fluency', 'section-ai-fluency-2', 'section-ai-fluency-3'], 'AI tools': ['section-ai-tools', 'section-ai-tools-2', 'section-ai-tools-3'], 'AI agents': ['section-ai-agents'], 'Prompt engineering': ['section-prompt-engineering'], 'AI fundamentals': ['section-ai-fundamentals'] };
   const artCounter = {};
   const artFor = (p) => {
-    if (p.hero) return p.hero.slug;
     const list = SECTION_ART[p.articleSection] || ['blog-hub'];
     const n = artCounter[p.articleSection] = (artCounter[p.articleSection] || 0) + 1;
     return list[(n - 1) % list.length];
   };
-  const thumb = (p) => `<picture><source type="image/webp" srcset="/assets/hero/${artFor(p)}-640.webp"/><img src="/assets/hero/${artFor(p)}-1000.jpg" alt="" width="640" height="360" loading="lazy" decoding="async"/></picture>`;
+  const thumb = (p) => {
+    // Preserve the existing index rotation for other articles. A generic card
+    // has historically consumed two slots (its WebP and its JPEG fallback).
+    if (p.hero?.replacesSectionArt) artCounter[p.articleSection] = (artCounter[p.articleSection] || 0) + 2;
+    if (p.hero) return `<picture><source type="image/webp" srcset="/assets/hero/${p.hero.slug}-640.webp"/><img src="${p.hero.fallback}" alt="" width="640" height="${Math.round(640 * p.hero.height / p.hero.width)}" loading="lazy" decoding="async"/></picture>`;
+    return `<picture><source type="image/webp" srcset="/assets/hero/${artFor(p)}-640.webp"/><img src="/assets/hero/${artFor(p)}-1000.jpg" alt="" width="640" height="360" loading="lazy" decoding="async"/></picture>`;
+  };
   const fmtDate = (d) => new Date(`${d}T00:00:00Z`).toLocaleDateString('en-US', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' });
   const sectionKey = (name) => String(name || 'Other').toLowerCase().replace(/[^a-z0-9]+/g, '-');
 

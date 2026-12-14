@@ -96,6 +96,8 @@ Then run the free tier properly. Not whether one exists — whether it lets you 
 
 The longer version of that test is in [the best microlearning apps](/blog/best-microlearning-apps), which compares the whole category by the job each app actually does.
 
+![Replace BeFreed with Blinkist or Headway for summaries, Khan Academy or Brilliant for subject courses, or Iro for AI practice.](https://tryiro.com/assets/figures/befreed-replacements-by-goal.png)
+
 ## FAQ
 
 **Is BeFreed shutting down?**

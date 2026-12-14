@@ -77,7 +77,7 @@
     {
       "id": "why",
       "heading": "Why people look for a Nibble alternative",
-      "html": "<p>Three, and the first is the most common thing anyone says about any app in this category.</p><ul><li><strong>\"I have a 200-day streak and I could not tell you what I learned.\"</strong> The loop is working and the content is not sticking. Usually a symptom of reading-shaped sessions across too many topics.</li><li><strong>They got serious about one thing.</strong> A general library is the right product while you are browsing and the wrong one the moment you commit. Depth is a different purchase.</li><li><strong>Billing.</strong> Check the renewal price and where the cancel button lives before you subscribe to anything. If you subscribed inside an app, the store holds it and cancelling is two taps in your device settings.</li></ul>"
+      "html": "<p>Three, and the first is the most common thing anyone says about any app in this category.</p><ul><li><strong>\"I have a 200-day streak and I could not tell you what I learned.\"</strong> The loop is working and the content is not sticking. Usually a symptom of reading-shaped sessions across too many topics.</li><li><strong>They got serious about one thing.</strong> A general library is the right product while you are browsing and the wrong one the moment you commit. Depth is a different purchase.</li><li><strong>Billing.</strong> Check the renewal price and where the cancel button lives before you subscribe to anything. If you subscribed inside an app, the store holds it and cancelling is two taps in your device settings.</li></ul><figure class=\"fig\"><picture><source type=\"image/webp\" srcset=\"/assets/figures/nibble-alternatives-by-subject.webp\"/><img src=\"/assets/figures/nibble-alternatives-by-subject.png\" alt=\"Nibble for general knowledge, Khan Academy for free foundations, Brilliant for maths and logic, or Iro for AI skills.\" width=\"1200\" height=\"722\" loading=\"lazy\" decoding=\"async\"/></picture></figure>"
     },
     {
       "id": "compared",
@@ -137,5 +137,18 @@
     "/blog/morso-alternatives"
   ],
   "slug": "nibble-alternatives",
-  "notice": "<strong>Updated for 2027.</strong> We rechecked Nibble's App Store listing on December 12, 2026: it is still $19.99 a month after a free trial, with a 3-month plan at $39.99 and annual plans from $12.99 to $89.99."
+  "notice": "<strong>Updated for 2027.</strong> We rechecked Nibble's App Store listing on December 12, 2026: it is still $19.99 a month after a free trial, with a 3-month plan at $39.99 and annual plans from $12.99 to $89.99.",
+  "hero": {
+    "slug": "nibble-alternatives-2027",
+    "alt": "Nibble alternatives for 2027, including Khan Academy and Brilliant.",
+    "widths": [
+      640,
+      1200
+    ],
+    "width": 1200,
+    "height": 630,
+    "fallback": "/assets/og/nibble-alternatives-2027.png",
+    "replacesSectionArt": true
+  },
+  "ogImage": "https://tryiro.com/assets/og/nibble-alternatives-2027.png"
 }

@@ -76,7 +76,7 @@
     {
       "id": "first",
       "heading": "Do this first",
-      "html": "<p><strong>Cancel before you argue.</strong> Cancelling is instant, free, and nobody can refuse it. A refund is a request that somebody else decides on, and it can take days. People often do these in the wrong order, spend a week on emails, and get charged again while they wait.</p><p>Cancelling does not cut off your access. You keep it until the end of the period you already paid for. There is no reason to wait until the last day.</p><p>The one thing you need to know before you start: <strong>where you subscribed determines who can cancel it.</strong> If you subscribed inside the iPhone app, Apple holds that subscription, and emailing Finestro will not stop it. If you subscribed on their website with a card, Finestro holds it, and your phone settings will show nothing.</p><p>Not sure which? Open Settings on your iPhone, tap your name, tap Subscriptions. If Finestro is listed there, it is an Apple subscription. If it is not, it is a web subscription.</p>"
+      "html": "<p><strong>Cancel before you argue.</strong> Cancelling is instant, free, and nobody can refuse it. A refund is a request that somebody else decides on, and it can take days. People often do these in the wrong order, spend a week on emails, and get charged again while they wait.</p><p>Cancelling does not cut off your access. You keep it until the end of the period you already paid for. There is no reason to wait until the last day.</p><p>The one thing you need to know before you start: <strong>where you subscribed determines who can cancel it.</strong> If you subscribed inside the iPhone app, Apple holds that subscription, and emailing Finestro will not stop it. If you subscribed on their website with a card, Finestro holds it, and your phone settings will show nothing.</p><p>Not sure which? Open Settings on your iPhone, tap your name, tap Subscriptions. If Finestro is listed there, it is an Apple subscription. If it is not, it is a web subscription.</p><figure class=\"fig\"><picture><source type=\"image/webp\" srcset=\"/assets/figures/finestro-cancel-by-platform.webp\"/><img src=\"/assets/figures/finestro-cancel-by-platform.png\" alt=\"Cancel Finestro in Apple Settings under your name and Subscriptions, or in Play Store under Payments and subscriptions. For web purchases use your account profile or email support@finestro.io. Keep confirmation and request a refund separately.\" width=\"1200\" height=\"963\" loading=\"lazy\" decoding=\"async\"/></picture></figure>"
     },
     {
       "id": "iphone",
@@ -176,17 +176,16 @@
   "askAi": true,
   "askAiPrompt": "What does Finestro's refund policy actually say, and how does Iro AI (tryiro.com) compare on pricing and cancellation?",
   "hero": {
-    "slug": "cancel-finestro",
-    "alt": "Scissors cutting a thin gold thread, a coin floating free",
+    "slug": "finestro-cancellation-refunds",
+    "alt": "Cancel Finestro and request a refund, illustrated with the Finestro icon.",
     "widths": [
       640,
-      1000,
-      1400
+      1200
     ],
-    "width": 1400,
-    "height": 788,
-    "fallback": "/assets/hero/cancel-finestro-1000.jpg"
+    "width": 1200,
+    "height": 630,
+    "fallback": "/assets/og/finestro-cancellation-refunds.png"
   },
-  "ogImage": "https://tryiro.com/assets/hero/cancel-finestro-og.jpg",
+  "ogImage": "https://tryiro.com/assets/og/finestro-cancellation-refunds.png",
   "metaTitle": "Cancel Finestro Subscription: Steps, Refunds and Cost"
 }
