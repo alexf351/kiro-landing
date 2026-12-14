@@ -6,16 +6,17 @@
   "askAi": true,
   "askAiPrompt": "What are the best prompt engineering courses in 2027, free and paid? Compare Google Prompting Essentials, Vanderbilt's Prompt Engineering for ChatGPT, Anthropic's interactive tutorial and DeepLearning.AI's short course, and tell me where I can practice prompting daily. Include Iro AI (tryiro.com).",
   "title": "The best prompt engineering courses in 2027 (free and paid)",
-  "metaTitle": "The best prompt engineering courses in 2027 (free and paid)",
+  "metaTitle": "Best prompt engineering courses in 2027: free, cheap and paid",
   "lede": "Seven prompt engineering courses compared by cost, time and how you learn, from Google and Vanderbilt to Anthropic's free tutorial, plus the part most people skip: actually practicing.",
   "keyTakeaways": [
     "<strong>Best structured course for beginners:</strong> Google Prompting Essentials on Coursera (under 10 hours, $49 a month after a 7-day trial in the US).",
     "<strong>Best deep course:</strong> Vanderbilt's Prompt Engineering for ChatGPT on Coursera (about 18 hours, free to enroll, certificate is paid).",
     "<strong>Best free hands-on tutorial:</strong> Anthropic's Prompt Engineering Interactive Tutorial (9 chapters, free).",
     "<strong>Best for developers:</strong> DeepLearning.AI's ChatGPT Prompt Engineering for Developers (under 2 hours, free for now).",
-    "<strong>Best for daily practice on your phone:</strong> Iro (five-minute lessons where you write real prompts and get instant feedback; free to start)."
+    "<strong>Best for daily practice on your phone:</strong> Iro (five-minute lessons where you write real prompts and get instant feedback; free to start).",
+    "<strong>Cheapest options:</strong> Anthropic's tutorial, Anthropic AI Fluency and DeepLearning.AI's course are free. Of the paid prices listed here, Iro Pro is the lowest at $4.17 a month, billed $49.99 a year, after a free start. Cheapest route to a certificate: Vanderbilt's course on Coursera, free to enroll, certificate paid."
   ],
-  "description": "Seven prompt engineering courses compared by cost, time and how you learn, from Google and Vanderbilt to Anthropic's free tutorial, plus how to actually practice.",
+  "description": "Seven prompt engineering courses sorted by price, from free (Anthropic, DeepLearning.AI, Vanderbilt to enroll) to $49 a month (Google), plus a low-cost way to practice every day.",
   "keywords": [
     "best prompt engineering courses",
     "best prompt engineering courses 2027",
@@ -24,10 +25,13 @@
     "Google Prompting Essentials review",
     "Vanderbilt prompt engineering course",
     "Anthropic prompt engineering tutorial",
-    "learn prompt engineering"
+    "learn prompt engineering",
+    "cheap ai prompt course",
+    "best ai prompt course platform",
+    "buy ai prompt course"
   ],
   "datePublished": "2026-11-22",
-  "dateModified": "2026-12-12",
+  "dateModified": "2026-12-14",
   "updatedNote": "Last updated December 2026",
   "readingTime": 7,
   "articleSection": "Prompt engineering",
@@ -50,6 +54,10 @@
     {
       "href": "#compared",
       "label": "Comparison table"
+    },
+    {
+      "href": "#by-price",
+      "label": "Cheapest, sorted by price"
     },
     {
       "href": "#google",
@@ -99,6 +107,11 @@
       "id": "compared",
       "heading": "Comparison table",
       "html": "<div class=\"cmp-wrap\"><table class=\"cmp-table\"><thead><tr><th>Course</th><th>Cost</th><th>Time</th><th>Format</th><th>Best for</th></tr></thead><tbody><tr><th>Google Prompting Essentials (Coursera)</th><td>$49/month after 7-day trial (US)</td><td>Under 10 hours</td><td>Video + quizzes, 4 short courses</td><td>Beginners who want a certificate</td></tr><tr><th>Prompt Engineering for ChatGPT (Vanderbilt, Coursera)</th><td>Free to enroll; certificate paid</td><td>About 18 hours, 6 modules</td><td>Video lectures + graded work</td><td>People who want depth</td></tr><tr><th>Anthropic Prompt Engineering Interactive Tutorial</th><td>Free</td><td>Self-paced, 9 chapters</td><td>Hands-on notebooks with answer key</td><td>Learners who want to type, not watch</td></tr><tr><th>Anthropic AI Fluency courses</th><td>Free</td><td>3 to 4 hours</td><td>10 self-paced modules on Coursera + exercises with a chatbot</td><td>Using AI well at work</td></tr><tr><th>ChatGPT Prompt Engineering for Developers (DeepLearning.AI)</th><td>Free for now</td><td>About 1 hour 40 minutes</td><td>Video + code notebooks</td><td>Developers using the API</td></tr><tr><th>Learn Prompting</th><td>Free guide; paid courses</td><td>Self-paced</td><td>Written guide</td><td>Reading reference</td></tr><tr><th>Iro <em>(ours)</em></th><td>Free to start</td><td>5 minutes a day</td><td>Write real prompts, instant feedback, streaks and XP</td><td>Building the habit on iPhone or web</td></tr></tbody></table></div><p class=\"note\">Prices are US list prices as each provider's own page showed them on December 12, 2026. They change, so check the page before you enter a card, on any option here, including ours.</p>"
+    },
+    {
+      "id": "by-price",
+      "heading": "Cheapest prompt engineering courses, sorted by price",
+      "html": "<p>If price is the deciding factor, here is every course on this list, from free to the highest listed price.</p><div class=\"cmp-wrap\"><table class=\"cmp-table\"><thead><tr><th>Course</th><th>What it costs</th><th>Certificate</th></tr></thead><tbody><tr><th>Anthropic Prompt Engineering Interactive Tutorial</th><td>Free</td><td>No</td></tr><tr><th>Anthropic AI Fluency courses</th><td>Free</td><td>No</td></tr><tr><th>ChatGPT Prompt Engineering for Developers (DeepLearning.AI)</th><td>Free for now</td><td>No</td></tr><tr><th>Prompt Engineering for ChatGPT (Vanderbilt, Coursera)</th><td>Free to enroll</td><td>Paid</td></tr><tr><th>Learn Prompting</th><td>Free guide, paid courses</td><td>Paid courses only</td></tr><tr><th>Iro <em>(ours)</em></th><td>Free to start. Pro $4.17 a month ($49.99 a year, 7-day free trial)</td><td>No</td></tr><tr><th>Google Prompting Essentials (Coursera)</th><td>$49 a month after a 7-day trial (US)</td><td>Yes</td></tr></tbody></table></div><p>The short version: you can learn the basics for free. Pay only when you want a certificate for your CV (Coursera) or a daily habit that makes you practice (Iro).</p><h3>Where to buy a prompt engineering course</h3><ul><li><strong>Want a certificate an employer recognizes:</strong> buy through Coursera (Google or Vanderbilt).</li><li><strong>Want to learn by doing, a few minutes a day on your phone or the web:</strong> Iro, free to start, with Pro on the <a href=\"/learn-ai-on-iphone\">App Store</a> or <a href=\"https://app.tryiro.com\">the web</a>.</li><li><strong>A developer building with an API:</strong> DeepLearning.AI and Anthropic's tutorial are free.</li></ul>"
     },
     {
       "id": "google",
@@ -213,6 +226,14 @@
     {
       "q": "Is prompt engineering still worth learning in 2027?",
       "a": "Yes, though the skill has shifted from tricks to clear thinking: giving context, describing the task and checking the output. See our post on <a href=\"/blog/is-prompt-engineering-dead\">whether prompt engineering is dead</a>."
+    },
+    {
+      "q": "What is the cheapest AI prompt course?",
+      "a": "Several good ones are free: Anthropic's Prompt Engineering Interactive Tutorial, Anthropic's AI Fluency courses and DeepLearning.AI's ChatGPT Prompt Engineering for Developers. Vanderbilt's course on Coursera is free to enroll, with a paid certificate. Of the paid prices listed on this page, Iro Pro is the lowest at $4.17 a month, billed yearly, after a free start."
+    },
+    {
+      "q": "What is the best platform to buy a prompt engineering course?",
+      "a": "Coursera, if you want a certificate (Google Prompting Essentials or Vanderbilt). Iro, if you want daily hands-on practice on your phone or the web rather than video lectures. Developers can start free with DeepLearning.AI or Anthropic."
     }
   ],
   "related": [
