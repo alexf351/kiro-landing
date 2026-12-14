@@ -232,5 +232,17 @@
   "ctaBody": "Iro turns grounded prompting across Word, Excel, Outlook, and Teams into five-minute reps with feedback, so Copilot saves you time instead of generating filler.",
   "datePublished": "2026-07-09",
   "dateModified": "2026-11-25",
-  "lessonsHeading": "All 16 lessons in the Copilot path"
+  "lessonsHeading": "All 16 lessons in the Copilot path",
+  "hero": {
+    "slug": "learn-copilot-guide",
+    "alt": "Learn Microsoft Copilot. The Microsoft Copilot icon with a magnifying glass.",
+    "widths": [
+      640,
+      1200
+    ],
+    "width": 1200,
+    "height": 630,
+    "fallback": "/assets/og/learn-copilot-guide.png"
+  },
+  "ogImage": "https://tryiro.com/assets/og/learn-copilot-guide.png"
 }

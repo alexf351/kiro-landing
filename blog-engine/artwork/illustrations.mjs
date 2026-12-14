@@ -63,4 +63,14 @@ export const illustrations = {
     <path d="M126 94l68 97" stroke-width="55"/>
     <circle cx="70" cy="24" r="107" fill="#8be2ff" stroke-width="19"/>
     <path d="M22 14A55 55 0 0 1 76-31" stroke="white" stroke-width="17" fill="none"/>`),
+  pieces: illustration(-11, `
+    <rect x="-191" y="-155" width="235" height="136" rx="26" fill="white"/>
+    <rect x="77" y="-155" width="115" height="136" rx="26" fill="#63ecc2"/>
+    <rect x="-191" y="18" width="136" height="136" rx="26"/>
+    <rect x="-23" y="18" width="215" height="136" rx="26" fill="#a488ff"/>
+    <path d="M-140-87h126m130 0h38M-151 86h54m122 0h115" stroke-width="23"/>`),
+  house: illustration(-7, `
+    <path d="M-155-22 0-154 155-22V176h-310Z" fill="white"/>
+    <path d="M-212-21 0-201 212-21l-31 39L0-130-181 18Z" fill="#fe846c"/>
+    <path d="M-107 175V41h93v134Z"/><rect x="34" y="33" width="77" height="77" rx="9" fill="#9bccff"/>`),
 };

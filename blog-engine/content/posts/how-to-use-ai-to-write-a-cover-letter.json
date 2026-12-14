@@ -131,5 +131,18 @@
       "href": "/quiz",
       "label": "AI IQ test"
     }
-  ]
+  ],
+  "hero": {
+    "slug": "how-to-use-ai-to-write-a-cover-letter-guide",
+    "alt": "Write a cover letter with AI. Illustrated with an envelope with a check mark.",
+    "widths": [
+      640,
+      1200
+    ],
+    "width": 1200,
+    "height": 630,
+    "fallback": "/assets/og/how-to-use-ai-to-write-a-cover-letter-guide.png",
+    "replacesSectionArt": true
+  },
+  "ogImage": "https://tryiro.com/assets/og/how-to-use-ai-to-write-a-cover-letter-guide.png"
 }

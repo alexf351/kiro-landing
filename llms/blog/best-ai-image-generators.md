@@ -51,6 +51,8 @@ pillar: "ai-comparisons"
 
 Capabilities and pricing change fast. Check each tool. Last reviewed June 2026.
 
+![What do you want to make? Midjourney — Images with a distinctive style. ChatGPT — Images you can refine in a chat. Gemini — Quick images inside Google. Adobe Firefly — Work inside Adobe tools.](https://tryiro.com/assets/figures/image-generator-selection.png)
+
 ## The tools, one by one
 
 - **Midjourney**: the go-to for striking, artistic images and fine style control. Its prompt-and-parameter syntax rewards a little study; see [learning Midjourney](/learn-midjourney) for prompts, parameters, and style.

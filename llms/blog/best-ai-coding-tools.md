@@ -43,6 +43,8 @@ pillar: "ai-comparisons"
 - **ChatGPT**: a versatile all-rounder for generating, debugging, and explaining code. See [learning ChatGPT](/learn-chatgpt).
 - **Gemini**: capable and tightly integrated with Google's ecosystem. See [learning Gemini](/learn-gemini).
 
+![Where do you need help? GitHub Copilot — Suggestions as you type. Cursor — Edits across multiple files. Claude — Reason through a coding problem.](https://tryiro.com/assets/figures/coding-tool-selection.png)
+
 ## How to pick the right one
 
 Match the tool to the job. Want suggestions as you type? Copilot. Want an AI that edits across files and takes multi-step actions? Cursor or an agentic setup. Stuck on a gnarly bug or a design decision? Claude or ChatGPT in chat. Most working developers end up using two or three together rather than betting on one. For the broader model trade-offs, see [ChatGPT vs Claude](/blog/chatgpt-vs-claude).
