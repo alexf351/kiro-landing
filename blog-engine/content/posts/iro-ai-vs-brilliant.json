@@ -62,7 +62,7 @@
     {
       "id": "at-a-glance",
       "heading": "How do Iro AI and Brilliant compare at a glance?",
-      "html": "<p>The quick version, before the detail:</p><div class=\"cmp-wrap\"><table class=\"cmp-table\"><thead><tr><th></th><th>Iro AI</th><th>Brilliant</th></tr></thead><tbody><tr><th>What it teaches</th><td>Using AI tools: prompting, ChatGPT, Claude, Gemini, agents</td><td>Math, logic, CS, and the concepts behind AI/ML</td></tr><tr><th>Goal</th><td>Practical AI fluency for work and daily life</td><td>Deep conceptual understanding of how things work</td></tr><tr><th>Format</th><td>Game-like drills, streaks, rank tiers, mobile-first</td><td>Interactive, hands-on problem-solving, mobile-first</td></tr><tr><th>Best for</th><td>Getting results from AI tools today</td><td>Building first-principles understanding</td></tr><tr><th>Pricing style</th><td>One annual price + 7-day free trial; free AI IQ test</td><td>Subscription with a free trial</td></tr></tbody></table></div><p class=\"note\">Brilliant details reflect publicly available information and may change, so always check current terms before subscribing to any app, including ours.</p>"
+      "html": "<p>The quick version, before the detail:</p><div class=\"cmp-wrap\"><table class=\"cmp-table\"><thead><tr><th></th><th>Iro AI</th><th>Brilliant</th></tr></thead><tbody><tr><th>What it teaches</th><td>Using AI tools: prompting, ChatGPT, Claude, Gemini, agents</td><td>Math, logic, CS, and the concepts behind AI/ML</td></tr><tr><th>Goal</th><td>Practical AI fluency for work and daily life</td><td>Deep conceptual understanding of how things work</td></tr><tr><th>Format</th><td>Game-like drills, streaks, rank tiers, mobile-first</td><td>Interactive, hands-on problem-solving, mobile-first</td></tr><tr><th>Best for</th><td>Getting results from AI tools today</td><td>Building first-principles understanding</td></tr><tr><th>Pricing style</th><td>One annual price + 7-day free trial; free AI IQ test</td><td>Subscription with a free trial</td></tr></tbody></table></div><p class=\"note\">Brilliant details reflect publicly available information and may change, so always check current terms before subscribing to any app, including ours.</p><figure class=\"fig\"><picture><source type=\"image/webp\" srcset=\"/assets/figures/iro-brilliant-what-you-practice.webp\"/><img src=\"/assets/figures/iro-brilliant-what-you-practice.png\" alt=\"What will you practice? Iro — Prompting, AI tools and agents. Brilliant — Math, logic and computer science.\" width=\"1200\" height=\"480\" loading=\"lazy\" decoding=\"async\"/></picture></figure>"
     },
     {
       "id": "brilliant",
@@ -139,5 +139,18 @@
     "/blog/brilliant-alternatives"
   ],
   "askAi": true,
-  "askAiPrompt": "Iro AI vs Brilliant: which should I use to get good at AI specifically? Compare what each teaches, how each one teaches it, and what each costs."
+  "askAiPrompt": "Iro AI vs Brilliant: which should I use to get good at AI specifically? Compare what each teaches, how each one teaches it, and what each costs.",
+  "hero": {
+    "slug": "iro-ai-vs-brilliant-guide",
+    "alt": "Iro vs Brilliant. Iro and Brilliant icons.",
+    "widths": [
+      640,
+      1200
+    ],
+    "width": 1200,
+    "height": 630,
+    "fallback": "/assets/og/iro-ai-vs-brilliant-guide.png",
+    "replacesSectionArt": true
+  },
+  "ogImage": "https://tryiro.com/assets/og/iro-ai-vs-brilliant-guide.png"
 }

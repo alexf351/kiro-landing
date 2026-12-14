@@ -38,6 +38,8 @@ pillar: "ai-comparisons"
 
 One honest point most comparisons skip: the gap between the two matters far less than the gap between a good prompt and a lazy one. How you ask shapes the answer more than which logo is at the top. That skill ([prompt engineering](/blog/what-is-prompt-engineering)) transfers across both.
 
+![Which assistant fits the job? ChatGPT — A mix of everyday tasks. Claude — Writing, long documents and code.](https://tryiro.com/assets/figures/chatgpt-claude-by-job.png)
+
 ## At a glance
 
 |  | ChatGPT | Claude |

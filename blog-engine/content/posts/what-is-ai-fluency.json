@@ -149,5 +149,18 @@
     "/blog/what-is-prompt-engineering",
     "/become-ai-fluent",
     "/blog/average-ai-literacy-score"
-  ]
+  ],
+  "hero": {
+    "slug": "what-is-ai-fluency-guide",
+    "alt": "What is AI fluency? Illustrated with Iro, the violet penguin.",
+    "widths": [
+      640,
+      1200
+    ],
+    "width": 1200,
+    "height": 630,
+    "fallback": "/assets/og/what-is-ai-fluency-guide.png",
+    "replacesSectionArt": true
+  },
+  "ogImage": "https://tryiro.com/assets/og/what-is-ai-fluency-guide.png"
 }

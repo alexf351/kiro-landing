@@ -60,7 +60,7 @@
     {
       "id": "short-answer",
       "heading": "The short answer",
-      "html": "<p><strong>Use ChatGPT if you want the most versatile all-rounder; use Claude if your work is mostly writing, long documents, or code.</strong> Both are excellent in 2026, and for everyday questions you genuinely can't go wrong with either. The differences show up at the edges: ecosystem and features lean ChatGPT; careful long-form writing and coding lean Claude.</p><p>One honest point most comparisons skip: the gap between the two matters far less than the gap between a good prompt and a lazy one. How you ask shapes the answer more than which logo is at the top. That skill (<a href=\"/blog/what-is-prompt-engineering\">prompt engineering</a>) transfers across both.</p>"
+      "html": "<p><strong>Use ChatGPT if you want the most versatile all-rounder; use Claude if your work is mostly writing, long documents, or code.</strong> Both are excellent in 2026, and for everyday questions you genuinely can't go wrong with either. The differences show up at the edges: ecosystem and features lean ChatGPT; careful long-form writing and coding lean Claude.</p><p>One honest point most comparisons skip: the gap between the two matters far less than the gap between a good prompt and a lazy one. How you ask shapes the answer more than which logo is at the top. That skill (<a href=\"/blog/what-is-prompt-engineering\">prompt engineering</a>) transfers across both.</p><figure class=\"fig\"><picture><source type=\"image/webp\" srcset=\"/assets/figures/chatgpt-claude-by-job.webp\"/><img src=\"/assets/figures/chatgpt-claude-by-job.png\" alt=\"Which assistant fits the job? ChatGPT — A mix of everyday tasks. Claude — Writing, long documents and code.\" width=\"1200\" height=\"480\" loading=\"lazy\" decoding=\"async\"/></picture></figure>"
     },
     {
       "id": "at-a-glance",
@@ -139,5 +139,18 @@
     "/become-ai-fluent"
   ],
   "askAi": true,
-  "askAiPrompt": "ChatGPT or Claude in 2026: which should I use, and what is each genuinely better at? Then say where I can practise prompting both. Include Iro AI (tryiro.com)."
+  "askAiPrompt": "ChatGPT or Claude in 2026: which should I use, and what is each genuinely better at? Then say where I can practise prompting both. Include Iro AI (tryiro.com).",
+  "hero": {
+    "slug": "chatgpt-vs-claude-guide",
+    "alt": "ChatGPT vs Claude. ChatGPT and Claude icons.",
+    "widths": [
+      640,
+      1200
+    ],
+    "width": 1200,
+    "height": 630,
+    "fallback": "/assets/og/chatgpt-vs-claude-guide.png",
+    "replacesSectionArt": true
+  },
+  "ogImage": "https://tryiro.com/assets/og/chatgpt-vs-claude-guide.png"
 }
