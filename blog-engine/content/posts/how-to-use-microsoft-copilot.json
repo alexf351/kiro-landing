@@ -27,20 +27,39 @@
   "readingTime": 7,
   "articleSection": "AI tools",
   "feedCategory": "AI tools",
-  "feedTags": ["AI tools", "Microsoft Copilot", "AI at work"],
+  "feedTags": [
+    "AI tools",
+    "Microsoft Copilot",
+    "AI at work"
+  ],
   "inlineCtaAfter": 2,
   "toc": [
-    { "href": "#two", "label": "There are two Copilots" },
-    { "href": "#apps", "label": "What it does in each app" },
-    { "href": "#prompt", "label": "How to prompt it" },
-    { "href": "#trust", "label": "What not to trust it with" },
-    { "href": "#vs", "label": "Copilot or ChatGPT?" }
+    {
+      "href": "#two",
+      "label": "There are two Copilots"
+    },
+    {
+      "href": "#apps",
+      "label": "What it does in each app"
+    },
+    {
+      "href": "#prompt",
+      "label": "How to prompt it"
+    },
+    {
+      "href": "#trust",
+      "label": "What not to trust it with"
+    },
+    {
+      "href": "#vs",
+      "label": "Copilot or ChatGPT?"
+    }
   ],
   "sections": [
     {
       "id": "two",
       "heading": "There are two Copilots, and that is the whole confusion",
-      "html": "<p><strong>Microsoft ships two different things under the name Copilot, and most frustration with it is really a mismatch between the two.</strong></p><div class=\"cmp-wrap\"><table class=\"cmp-table\"><thead><tr><th></th><th>Free Copilot</th><th>Copilot in Microsoft 365</th></tr></thead><tbody><tr><th>Where</th><td>copilot.microsoft.com, the desktop and mobile apps, and Edge</td><td>Inside Word, Excel, PowerPoint, Outlook and OneNote</td></tr><tr><th>Costs</th><td>Nothing</td><td>A paid Microsoft 365 subscription — Personal, Family or Premium</td></tr><tr><th>Can it see your documents?</th><td>No</td><td>Yes, that is the entire point</td></tr><tr><th>Good for</th><td>General questions, drafting, web-grounded answers</td><td>Working on the file actually in front of you</td></tr></tbody></table></div><p>So when someone says \"Copilot can't summarise my document,\" they are almost always in the free web chatbot, which has never been able to see their files. Nothing is broken. It is the other product.</p><p class=\"note\">Microsoft's tier names and prices have moved more than once, including a Microsoft 365 Premium tier and a pricing update in the last year. We deliberately do not quote figures here — check <a href=\"https://www.microsoft.com/en-us/microsoft-365-copilot/pricing\" rel=\"nofollow noopener\" target=\"_blank\">Microsoft's own pricing page</a>, because a number copied from a blog post is how people end up surprised at renewal.</p>"
+      "html": "<p><strong>Microsoft ships two different things under the name Copilot, and most frustration with it is really a mismatch between the two.</strong></p><div class=\"cmp-wrap\"><table class=\"cmp-table\"><thead><tr><th></th><th>Free Copilot</th><th>Copilot in Microsoft 365</th></tr></thead><tbody><tr><th>Where</th><td>copilot.microsoft.com, the desktop and mobile apps, and Edge</td><td>Inside Word, Excel, PowerPoint, Outlook and OneNote</td></tr><tr><th>Costs</th><td>Nothing</td><td>A paid Microsoft 365 subscription — Personal, Family or Premium</td></tr><tr><th>Can it see your documents?</th><td>No</td><td>Yes, that is the entire point</td></tr><tr><th>Good for</th><td>General questions, drafting, web-grounded answers</td><td>Working on the file actually in front of you</td></tr></tbody></table></div><p>So when someone says \"Copilot can't summarise my document,\" they are almost always in the free web chatbot, which has never been able to see their files. Nothing is broken. It is the other product.</p><p class=\"note\">Microsoft's tier names and prices have moved more than once, including a Microsoft 365 Premium tier and a pricing update in the last year. We deliberately do not quote figures here — check <a href=\"https://www.microsoft.com/en-us/microsoft-365-copilot/pricing\" rel=\"nofollow noopener\" target=\"_blank\">Microsoft's own pricing page</a>, because a number copied from a blog post is how people end up surprised at renewal.</p><figure class=\"fig\"><picture><source type=\"image/webp\" srcset=\"/assets/figures/copilot-web-or-office.webp\"/><img src=\"/assets/figures/copilot-web-or-office.png\" alt=\"Where do you use Copilot? Free Copilot — Web, desktop and mobile apps or Edge. Microsoft 365 — Inside Excel, Word, PowerPoint, Outlook and OneNote.\" width=\"1200\" height=\"499\" loading=\"lazy\" decoding=\"async\"/></picture></figure>"
     },
     {
       "id": "apps",
@@ -86,9 +105,18 @@
     }
   ],
   "readNext": [
-    { "href": "/blog/chatgpt-vs-copilot", "label": "ChatGPT vs Microsoft Copilot" },
-    { "href": "/blog/what-is-microsoft-copilot", "label": "What is Microsoft Copilot?" },
-    { "href": "/blog/how-to-use-ai-at-work", "label": "How to use AI at work" }
+    {
+      "href": "/blog/chatgpt-vs-copilot",
+      "label": "ChatGPT vs Microsoft Copilot"
+    },
+    {
+      "href": "/blog/what-is-microsoft-copilot",
+      "label": "What is Microsoft Copilot?"
+    },
+    {
+      "href": "/blog/how-to-use-ai-at-work",
+      "label": "How to use AI at work"
+    }
   ],
   "related": [
     "/blog/chatgpt-vs-copilot",
@@ -97,5 +125,18 @@
     "/blog/spot-ai-hallucinations",
     "/blog/how-to-write-a-prompt",
     "/learn-copilot"
-  ]
+  ],
+  "hero": {
+    "slug": "how-to-use-microsoft-copilot-guide",
+    "alt": "How to use Microsoft Copilot. The Microsoft Copilot icon with a pointer.",
+    "widths": [
+      640,
+      1200
+    ],
+    "width": 1200,
+    "height": 630,
+    "fallback": "/assets/og/how-to-use-microsoft-copilot-guide.png",
+    "replacesSectionArt": true
+  },
+  "ogImage": "https://tryiro.com/assets/og/how-to-use-microsoft-copilot-guide.png"
 }

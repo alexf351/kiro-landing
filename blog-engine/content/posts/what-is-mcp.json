@@ -123,5 +123,18 @@
     "/blog/new-ai-models-2026",
     "/ai-agents-course",
     "/quiz"
-  ]
+  ],
+  "hero": {
+    "slug": "what-is-mcp-guide",
+    "alt": "What is MCP? The MCP icon with a pointer.",
+    "widths": [
+      640,
+      1200
+    ],
+    "width": 1200,
+    "height": 630,
+    "fallback": "/assets/og/what-is-mcp-guide.png",
+    "replacesSectionArt": true
+  },
+  "ogImage": "https://tryiro.com/assets/og/what-is-mcp-guide.png"
 }

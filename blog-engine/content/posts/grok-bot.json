@@ -149,5 +149,18 @@
     "/blog/ai-automation-for-beginners",
     "/ai-agents-course",
     "/quiz"
-  ]
+  ],
+  "hero": {
+    "slug": "grok-bot-guide",
+    "alt": "What can Grok Bot do? The Grok Bot icon with a magnifying glass.",
+    "widths": [
+      640,
+      1200
+    ],
+    "width": 1200,
+    "height": 630,
+    "fallback": "/assets/og/grok-bot-guide.png",
+    "replacesSectionArt": true
+  },
+  "ogImage": "https://tryiro.com/assets/og/grok-bot-guide.png"
 }

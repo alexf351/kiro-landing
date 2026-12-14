@@ -55,9 +55,18 @@ These local inputs are excluded from deployment. The Iro mark is the existing Ro
 | Canva | [Canva: AI Video & Photo Editor](https://apps.apple.com/us/app/id897446215) |
 | Notion | [Notion: Notes, Tasks, AI](https://apps.apple.com/us/app/id1232780281) |
 | DeepSeek | [DeepSeek - AI Assistant](https://apps.apple.com/us/app/id6737597349) |
+| Morso | [Micro Learning App: Morso](https://apps.apple.com/us/app/id6823091663) |
+| Wondering | [Wondering - Learn Anything](https://apps.apple.com/us/app/id6754904253) |
+| ElevenLabs | [ElevenLabs: AI Voice Generator](https://apps.apple.com/us/app/id6743162587) |
+| Suno | [Suno - AI Songs & Music Maker](https://apps.apple.com/us/app/id6480136315) |
+| Kling AI | [Kling AI: AI Image&Video Maker](https://apps.apple.com/us/app/id6738049229) |
+| Runway | [Runway: AI Image & Video](https://apps.apple.com/us/app/id1665024375) |
 
 Other publisher assets
 
+- [Veo](https://storage.googleapis.com/gdm-deepmind-com-prod-public/icons/google_deepmind_2x_96dp.png)
+- [MCP](https://modelcontextprotocol.io/mintlify-assets/_mintlify/favicons/mcp/ebiVJzri-bsiCfVZ/_generated/favicon/android-chrome-192x192.png)
+- [Cursor](https://cursor.com/marketing-static/icon-192x192-light.png)
 - [Instinct](https://instinct.com/apple-touch-icon.png)
 - [Anthropic](https://www.anthropic.com/images/icons/apple-touch-icon.png)
 - [OpenAI](https://openai.com/apple-icon.png?apple-icon.3o0tf8iy4mx7y.png)

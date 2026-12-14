@@ -63,7 +63,7 @@
     {
       "id": "compare",
       "heading": "The four leading options, compared",
-      "html": "<div class=\"cmp-wrap\"><table class=\"cmp-table\"><thead><tr><th>Model</th><th>Best for</th><th>Standout spec</th><th>Watch-out</th></tr></thead><tbody><tr><td><strong>Google Veo 3.1</strong></td><td>Overall quality; the safest pick for organisations</td><td>True 4K up to 60fps with native 48kHz audio</td><td>Clips cap around 8 seconds, short for storytelling</td></tr><tr><td><strong>Kling 3.0</strong></td><td>Value, motion control, human performance</td><td>~$0.10 per second, 4–7x cheaper than rivals</td><td>Less polished audio story than Veo</td></tr><tr><td><strong>Sora 2</strong></td><td>Physical realism and longer single takes</td><td>15-second clips, most convincing motion physics</td><td>Consumer app closed 26 April 2026; API sunsets 24 September 2026</td></tr><tr><td><strong>Runway Gen-4.5</strong></td><td>Creative control and iteration</td><td>Fine-grained direction rather than one-shot prompts</td><td>More of a craft tool: steeper learning curve</td></tr></tbody></table></div><p>Notice that the interesting differences are not really about who has \"the best model.\" They are about clip length, whether audio is generated natively, price per second, and how much control you get after the first generation. Those are workflow questions, and they matter more than a quality leaderboard.</p>"
+      "html": "<div class=\"cmp-wrap\"><table class=\"cmp-table\"><thead><tr><th>Model</th><th>Best for</th><th>Standout spec</th><th>Watch-out</th></tr></thead><tbody><tr><td><strong>Google Veo 3.1</strong></td><td>Overall quality; the safest pick for organisations</td><td>True 4K up to 60fps with native 48kHz audio</td><td>Clips cap around 8 seconds, short for storytelling</td></tr><tr><td><strong>Kling 3.0</strong></td><td>Value, motion control, human performance</td><td>~$0.10 per second, 4–7x cheaper than rivals</td><td>Less polished audio story than Veo</td></tr><tr><td><strong>Sora 2</strong></td><td>Physical realism and longer single takes</td><td>15-second clips, most convincing motion physics</td><td>Consumer app closed 26 April 2026; API sunsets 24 September 2026</td></tr><tr><td><strong>Runway Gen-4.5</strong></td><td>Creative control and iteration</td><td>Fine-grained direction rather than one-shot prompts</td><td>More of a craft tool: steeper learning curve</td></tr></tbody></table></div><p>Notice that the interesting differences are not really about who has \"the best model.\" They are about clip length, whether audio is generated natively, price per second, and how much control you get after the first generation. Those are workflow questions, and they matter more than a quality leaderboard.</p><figure class=\"fig\"><picture><source type=\"image/webp\" srcset=\"/assets/figures/video-models-by-priority.webp\"/><img src=\"/assets/figures/video-models-by-priority.png\" alt=\"Which video tool fits the job? Google Veo — Overall quality and native audio. Kling — Value and motion control. Runway — Direct and refine each shot.\" width=\"1200\" height=\"591\" loading=\"lazy\" decoding=\"async\"/></picture></figure>"
     },
     {
       "id": "sora",
@@ -125,5 +125,18 @@
     "/quiz"
   ],
   "askAi": true,
-  "askAiPrompt": "Which AI video generator should I use in 2026, and which ones are risky to build a workflow on? Then say where I can learn to prompt them. Include Iro AI (tryiro.com)."
+  "askAiPrompt": "Which AI video generator should I use in 2026, and which ones are risky to build a workflow on? Then say where I can learn to prompt them. Include Iro AI (tryiro.com).",
+  "hero": {
+    "slug": "best-ai-video-generators-guide",
+    "alt": "Best AI video generators. Google DeepMind, Kling AI and Runway icons.",
+    "widths": [
+      640,
+      1200
+    ],
+    "width": 1200,
+    "height": 630,
+    "fallback": "/assets/og/best-ai-video-generators-guide.png",
+    "replacesSectionArt": true
+  },
+  "ogImage": "https://tryiro.com/assets/og/best-ai-video-generators-guide.png"
 }

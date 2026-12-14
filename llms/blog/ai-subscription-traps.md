@@ -46,6 +46,8 @@ Two of these apps ship under names built on the same phrase, _AI Tools Mastery_,
 
 So this page is about the mechanics rather than the brands. Learn the shape and you can evaluate the next one on your own.
 
+![Before starting a trial. Find the introductory price. Check what you will pay at renewal. Look up the next billing date. Find where to cancel.](https://tryiro.com/assets/figures/ai-trial-renewal-check.png)
+
 ## Why there is always a quiz
 
 The quiz feels like assessment. It is mostly commitment.

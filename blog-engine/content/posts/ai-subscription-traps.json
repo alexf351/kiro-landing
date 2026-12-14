@@ -65,7 +65,7 @@
     {
       "id": "pattern",
       "heading": "The pattern, in four steps",
-      "html": "<p>Put the sign-up flows of several AI learning apps side by side and the same structure appears each time:</p><ol><li><strong>A quiz.</strong> Ten or so questions about your job, your goals and your confidence, producing a personalised plan with your name on it.</li><li><strong>A cheap first period.</strong> Usually a few dollars for a week, presented as the headline number.</li><li><strong>A much larger recurring charge</strong> once that period ends. Five to fifty times the intro price is the normal range.</li><li><strong>Refund conditions set at sign-up</strong> that are easy to skim past and hard to satisfy later.</li></ol><p>Two of these apps ship under names built on the same phrase, <em>AI Tools Mastery</em>, from unrelated developers. That is the clearest sign that this is a template being copied rather than a coincidence, which means more of them are coming and the specific brand names in any article will date fast.</p><p>So this page is about the mechanics rather than the brands. Learn the shape and you can evaluate the next one on your own.</p>"
+      "html": "<p>Put the sign-up flows of several AI learning apps side by side and the same structure appears each time:</p><ol><li><strong>A quiz.</strong> Ten or so questions about your job, your goals and your confidence, producing a personalised plan with your name on it.</li><li><strong>A cheap first period.</strong> Usually a few dollars for a week, presented as the headline number.</li><li><strong>A much larger recurring charge</strong> once that period ends. Five to fifty times the intro price is the normal range.</li><li><strong>Refund conditions set at sign-up</strong> that are easy to skim past and hard to satisfy later.</li></ol><p>Two of these apps ship under names built on the same phrase, <em>AI Tools Mastery</em>, from unrelated developers. That is the clearest sign that this is a template being copied rather than a coincidence, which means more of them are coming and the specific brand names in any article will date fast.</p><p>So this page is about the mechanics rather than the brands. Learn the shape and you can evaluate the next one on your own.</p><figure class=\"fig\"><picture><source type=\"image/webp\" srcset=\"/assets/figures/ai-trial-renewal-check.webp\"/><img src=\"/assets/figures/ai-trial-renewal-check.png\" alt=\"Before starting a trial. Find the introductory price. Check what you will pay at renewal. Look up the next billing date. Find where to cancel.\" width=\"1200\" height=\"575\" loading=\"lazy\" decoding=\"async\"/></picture></figure>"
     },
     {
       "id": "quiz",
@@ -137,5 +137,18 @@
     "/blog/how-to-choose-an-ai-learning-app",
     "/best-ai-learning-app",
     "/quiz"
-  ]
+  ],
+  "hero": {
+    "slug": "ai-subscription-traps-guide",
+    "alt": "Avoid AI subscription traps. Illustrated with a closed padlock.",
+    "widths": [
+      640,
+      1200
+    ],
+    "width": 1200,
+    "height": 630,
+    "fallback": "/assets/og/ai-subscription-traps-guide.png",
+    "replacesSectionArt": true
+  },
+  "ogImage": "https://tryiro.com/assets/og/ai-subscription-traps-guide.png"
 }

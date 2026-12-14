@@ -125,5 +125,18 @@
     "/blog/how-to-choose-an-ai-learning-app",
     "/learn-ai-in-5-minutes-a-day"
   ],
-  "slug": "morso-alternatives"
+  "slug": "morso-alternatives",
+  "hero": {
+    "slug": "morso-alternatives-guide",
+    "alt": "Best Morso alternatives. Morso, NerdSip and Iro icons.",
+    "widths": [
+      640,
+      1200
+    ],
+    "width": 1200,
+    "height": 630,
+    "fallback": "/assets/og/morso-alternatives-guide.png",
+    "replacesSectionArt": true
+  },
+  "ogImage": "https://tryiro.com/assets/og/morso-alternatives-guide.png"
 }

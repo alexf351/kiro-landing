@@ -182,7 +182,7 @@ const CSS = `*{box-sizing:border-box}body{margin:0;font-family:Inter,ui-sans-ser
 @media(prefers-reduced-motion:reduce){.hub-card,.hub-card .f i,.lib-jump a{transition:none}}
 `;
 
-function head({ title, description, canonical, ogImage, keywords, prev, next, jsonBlocks, mdHref }) {
+function head({ title, description, canonical, ogImage, imageAlt, keywords, prev, next, jsonBlocks, mdHref }) {
   const og = ogImage || DEFAULT_OG;
   const metas = [
     `<meta charset="utf-8"/>`,
@@ -214,6 +214,11 @@ function head({ title, description, canonical, ogImage, keywords, prev, next, js
     `<meta property="og:title" content="${esc(title)}"/>`,
     `<meta property="og:description" content="${esc(description)}"/>`,
     `<meta property="og:image" content="${og}"/>`,
+    ...(imageAlt ? [
+      '<meta property="og:image:type" content="image/png"/>',
+      `<meta property="og:image:alt" content="${esc(imageAlt)}"/>`,
+      `<meta name="twitter:image:alt" content="${esc(imageAlt)}"/>`,
+    ] : []),
     ...(og === DEFAULT_OG ? [
       '<meta property="og:image:type" content="image/png"/>',
       '<meta property="og:image:alt" content="Learn AI like a game with Iro, the waving violet penguin."/>',
@@ -275,8 +280,8 @@ const h2id = (on, id) => (on ? ` id="${id}"` : '');
 
 function buildPage(p, allBySlug, siblings = []) {
   const canonical = url(p.slug);
-  const og = fs.existsSync(path.join(ROOT, 'assets/og', `${p.slug}.png`))
-    ? `${D}/assets/og/${p.slug}.png` : DEFAULT_OG;
+  const og = p.ogImage || (fs.existsSync(path.join(ROOT, 'assets/og', `${p.slug}.png`))
+    ? `${D}/assets/og/${p.slug}.png` : DEFAULT_OG);
   const teaches = p.teaches || p.pills || [];
   const dateP = p.datePublished || cfg.firstDate;
   const dateM = p.dateModified || dateP;
@@ -300,6 +305,7 @@ function buildPage(p, allBySlug, siblings = []) {
     description: p.metaDescription,
     canonical,
     ogImage: og,
+    imageAlt: p.hero?.alt,
     keywords: (p.keywords || []).join(', '),
     prev: p.prev ? abs(p.prev) : '',
     next: p.next ? abs(p.next) : '',
@@ -310,7 +316,10 @@ function buildPage(p, allBySlug, siblings = []) {
   // ---- body ----
   const pills = (p.pills || []).map((x) => `<span class="pill">${esc(x)}</span>`).join('');
   const crumb = `<nav class="crumb" aria-label="Breadcrumb"><a href="/">Home</a><span>›</span><a href="/paths">Path library</a><span>›</span>${esc(p.eyebrow)}</nav>`;
-  const hero = `<section class="hero"><p class="eyebrow">${esc(p.eyebrow)}</p><h1>${esc(p.h1)}</h1><p>${esc(p.lede)}</p><p class="byline-top">By <a href="${AU.url}" rel="author">${esc(AU.name)}</a>, ${esc(AU.jobTitle)} · Last updated <time datetime="${dateM}">${enDate(dateM)}</time></p>${pills ? `<div class="pill-list">${pills}</div>` : ''}<div class="cta-row"><a class="btn" href="${CTA_UTM(p.slug, 'hero')}" data-cta="app_store">Download Iro free</a><a class="btn secondary" href="/quiz">Take the AI IQ test</a></div><p class="note">iOS now. Android is in development. Join the waitlist on the home page. Free to start; optional Pro upgrade is managed through Apple. Prefer your desktop? Iro also runs in your browser at <a href="https://app.tryiro.com">app.tryiro.com</a>.</p></section>`;
+  const cover = p.hero
+    ? `<picture class="hero-art"><source type="image/webp" srcset="${p.hero.widths.map(w => `/assets/hero/${p.hero.slug}-${w}.webp ${w}w`).join(', ')}" sizes="(max-width: 900px) calc(100vw - 40px), 480px"/><img src="${p.hero.fallback}" width="${p.hero.width}" height="${p.hero.height}" alt="${esc(p.hero.alt)}" fetchpriority="high" decoding="async"/></picture>`
+    : '';
+  const hero = `${cover ? '<section class="hero hero-split"><div class="hero-copy">' : '<section class="hero">'}<p class="eyebrow">${esc(p.eyebrow)}</p><h1>${esc(p.h1)}</h1><p>${esc(p.lede)}</p><p class="byline-top">By <a href="${AU.url}" rel="author">${esc(AU.name)}</a>, ${esc(AU.jobTitle)} · Last updated <time datetime="${dateM}">${enDate(dateM)}</time></p>${pills ? `<div class="pill-list">${pills}</div>` : ''}<div class="cta-row"><a class="btn" href="${CTA_UTM(p.slug, 'hero')}" data-cta="app_store">Download Iro free</a><a class="btn secondary" href="/quiz">Take the AI IQ test</a></div><p class="note">iOS now. Android is in development. Join the waitlist on the home page. Free to start; optional Pro upgrade is managed through Apple. Prefer your desktop? Iro also runs in your browser at <a href="https://app.tryiro.com">app.tryiro.com</a>.</p>${cover ? '</div>' + cover : ''}</section>`;
 
   const answer = `<div class="answer"><div class="box"><p class="lbl">The short version</p><p>${esc(p.tldr.answer)}</p><ul>${p.tldr.bullets.map((b) => `<li>${esc(b)}</li>`).join('')}</ul></div></div>`;
 
