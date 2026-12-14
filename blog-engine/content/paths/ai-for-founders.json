@@ -183,5 +183,17 @@
   "ctaHeading": "Practice the founder AI playbook.",
   "ctaBody": "Iro turns these moves into five-minute exercises with feedback — so the next time you research a market or draft a deck, it's a rep you've already done.",
   "datePublished": "2026-07-09",
-  "dateModified": "2026-08-18"
+  "dateModified": "2026-08-18",
+  "hero": {
+    "slug": "ai-for-founders-guide",
+    "alt": "AI for founders. Illustrated with a work bag with a brass clasp.",
+    "widths": [
+      640,
+      1200
+    ],
+    "width": 1200,
+    "height": 630,
+    "fallback": "/assets/og/ai-for-founders-guide.png"
+  },
+  "ogImage": "https://tryiro.com/assets/og/ai-for-founders-guide.png"
 }

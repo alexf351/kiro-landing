@@ -723,7 +723,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
     <image:image>
-      <image:loc>https://tryiro.com/assets/og/new-ai-models-2026.png</image:loc>
+      <image:loc>https://tryiro.com/assets/og/new-ai-models-guide.png</image:loc>
       <image:title>New AI models in 2026: every major release, tracked</image:title>
     </image:image>
   </url>
@@ -733,7 +733,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
     <image:image>
-      <image:loc>https://tryiro.com/assets/og/claude-opus-5.png</image:loc>
+      <image:loc>https://tryiro.com/assets/og/claude-opus-5-guide.png</image:loc>
       <image:title>Claude Opus 5: what actually changed, and who it's for</image:title>
     </image:image>
   </url>
@@ -743,7 +743,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
     <image:image>
-      <image:loc>https://tryiro.com/assets/og/gpt-5-6.png</image:loc>
+      <image:loc>https://tryiro.com/assets/og/gpt-5-6-guide.png</image:loc>
       <image:title>GPT-5.6 Luna vs Terra vs Sol: which tier should you actually use?</image:title>
     </image:image>
   </url>
@@ -753,7 +753,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
     <image:image>
-      <image:loc>https://tryiro.com/assets/og/grok-4-5.png</image:loc>
+      <image:loc>https://tryiro.com/assets/og/grok-4-5-guide.png</image:loc>
       <image:title>Grok 4.5: SpaceXAI's coding model, reviewed honestly</image:title>
     </image:image>
   </url>
@@ -763,7 +763,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
     <image:image>
-      <image:loc>https://tryiro.com/assets/og/meta-muse-spark.png</image:loc>
+      <image:loc>https://tryiro.com/assets/og/meta-muse-spark-guide.png</image:loc>
       <image:title>Meta Muse Spark: the free model most people haven't tried</image:title>
     </image:image>
   </url>
@@ -998,7 +998,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
     <image:image>
-      <image:loc>https://tryiro.com/assets/og/ai-app-vs-ai-bootcamp.png</image:loc>
+      <image:loc>https://tryiro.com/assets/og/ai-app-vs-ai-bootcamp-guide.png</image:loc>
       <image:title>AI learning app vs AI bootcamp: which is worth it?</image:title>
     </image:image>
   </url>
@@ -1043,7 +1043,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
     <image:image>
-      <image:loc>https://tryiro.com/assets/og/does-duolingo-teach-ai.png</image:loc>
+      <image:loc>https://tryiro.com/assets/og/does-duolingo-teach-ai-guide.png</image:loc>
       <image:title>Does Duolingo teach AI?</image:title>
     </image:image>
   </url>

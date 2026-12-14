@@ -147,5 +147,18 @@
     "/blog/ai-trends-2026",
     "/ai-tools-comparison",
     "/quiz"
-  ]
+  ],
+  "hero": {
+    "slug": "new-ai-models-guide",
+    "alt": "New AI models compared. Claude, Grok, Google Gemini, Kimi and ChatGPT icons.",
+    "widths": [
+      640,
+      1200
+    ],
+    "width": 1200,
+    "height": 630,
+    "fallback": "/assets/og/new-ai-models-guide.png",
+    "replacesSectionArt": true
+  },
+  "ogImage": "https://tryiro.com/assets/og/new-ai-models-guide.png"
 }

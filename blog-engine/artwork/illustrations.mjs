@@ -43,4 +43,24 @@ export const illustrations = {
     <path d="M-145-88H145M-145-22H-4M-145 49h66" stroke-width="22"/>
     <path d="M62 97 37 204l57-22 54 22-11-114Z" fill="#ff8066"/>
     <circle cx="100" cy="69" r="78"/><circle cx="100" cy="69" r="41" fill="#fff3ad"/>`),
+  clock: illustration(8, `
+    <circle r="194"/><circle r="156" fill="white"/>
+    <path d="M0-104V0l83 55" fill="none" stroke-width="24"/><circle r="22" fill="#8c6bff"/>`),
+  calculator: illustration(-10, `
+    <rect x="-145" y="-205" width="290" height="410" rx="40" fill="#a68aff"/>
+    <rect x="-103" y="-160" width="206" height="80" rx="10" fill="white"/>
+    <path d="M-98-17h44M-76-39V5M42-17h44M-94 76l36 36m-36 0 36-36" stroke-width="16"/>
+    <rect x="9" y="43" width="98" height="111" rx="20"/><path d="M36 84h44m-44 28h44"/>`),
+  slides: illustration(-6, `
+    <path d="M0 77v89m-80 32L0 155l80 43" fill="none"/>
+    <rect x="-190" y="-152" width="380" height="269" rx="16" fill="#fff"/>
+    <rect x="-210" y="-181" width="420" height="44" rx="13"/>
+    <path d="M-123 59v-73m86 73V-58m86 117v-98" stroke="#7750ef" stroke-width="36"/>
+    <path d="M70 5 104 158l24-53 53 62 31-29-55-62 58-14Z" fill="#73e0be"/>`),
+  search: illustration(-11, `
+    <rect x="-155" y="-197" width="292" height="380" rx="22" fill="white"/>
+    <path d="M-101-126H69M-101-63H-9M-101 0h71M-101 63h44" stroke-width="18"/>
+    <path d="M126 94l68 97" stroke-width="55"/>
+    <circle cx="70" cy="24" r="107" fill="#8be2ff" stroke-width="19"/>
+    <path d="M22 14A55 55 0 0 1 76-31" stroke="white" stroke-width="17" fill="none"/>`),
 };

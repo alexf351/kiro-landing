@@ -183,5 +183,17 @@
   "ctaBody": "Iro turns formula-writing, guidance summaries, and verification into five-minute exercises with feedback — so the habits that keep your numbers right are reps you've already done.",
   "datePublished": "2026-07-09",
   "dateModified": "2026-11-25",
-  "lessonsHeading": "Six lessons accountants use most in Iro's AI for Finance path"
+  "lessonsHeading": "Six lessons accountants use most in Iro's AI for Finance path",
+  "hero": {
+    "slug": "ai-for-accountants-guide",
+    "alt": "AI for accountants. Illustrated with a violet calculator.",
+    "widths": [
+      640,
+      1200
+    ],
+    "width": 1200,
+    "height": 630,
+    "fallback": "/assets/og/ai-for-accountants-guide.png"
+  },
+  "ogImage": "https://tryiro.com/assets/og/ai-for-accountants-guide.png"
 }

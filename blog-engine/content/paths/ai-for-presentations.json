@@ -188,5 +188,17 @@
   "ctaHeading": "Practice building talks that land.",
   "ctaBody": "Iro turns presentation structure and slide prompting into five-minute exercises with feedback, so your next talk has a clear arc and one message that sticks.",
   "datePublished": "2026-07-09",
-  "dateModified": "2026-08-18"
+  "dateModified": "2026-08-18",
+  "hero": {
+    "slug": "ai-for-presentations-guide",
+    "alt": "Build better slides with AI. Illustrated with a presentation screen and pointer.",
+    "widths": [
+      640,
+      1200
+    ],
+    "width": 1200,
+    "height": 630,
+    "fallback": "/assets/og/ai-for-presentations-guide.png"
+  },
+  "ogImage": "https://tryiro.com/assets/og/ai-for-presentations-guide.png"
 }

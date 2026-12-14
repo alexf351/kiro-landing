@@ -195,5 +195,17 @@
   "ctaBody": "Iro turns formula-writing, cleanup, and error-fixing into five-minute exercises with feedback — so the next messy sheet is a rep you've already done.",
   "datePublished": "2026-07-09",
   "dateModified": "2026-11-25",
-  "lessonsHeading": "The six lessons in Iro's Excel + AI path"
+  "lessonsHeading": "The six lessons in Iro's Excel + AI path",
+  "hero": {
+    "slug": "ai-for-excel-guide",
+    "alt": "Excel formulas with AI. The Microsoft Excel icon with a pointer.",
+    "widths": [
+      640,
+      1200
+    ],
+    "width": 1200,
+    "height": 630,
+    "fallback": "/assets/og/ai-for-excel-guide.png"
+  },
+  "ogImage": "https://tryiro.com/assets/og/ai-for-excel-guide.png"
 }
