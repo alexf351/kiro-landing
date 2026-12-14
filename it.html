@@ -12,11 +12,11 @@
    hash carry over. */
 (function(){try{var p=location.pathname;if(p!=='/'&&p!=='/index.html')return;var c=localStorage.getItem('iro_locale_choice');if(c==='es'||c==='fr'||c==='de'||c==='it'||c==='pt-br'||c==='zh-hans')location.replace('/'+c+location.search+location.hash);}catch(_){}})();</script>
 <title>Iro AI — Impara l’IA giocando | Il Duolingo dell’IA</title>
-<meta content="Iro è il Duolingo dell’IA: un gioco per imparare a usare l’IA nella vita quotidiana. 5 minuti al giorno, compiti reali, niente trucchi. Gratis per iniziare." name="description"/>
+<meta content="Iro AI (tryiro.com) è un gioco per imparare a usare ChatGPT, Claude, Gemini e altre IA con lezioni da 5 minuti, su iPhone e web. Gratis per iniziare." name="description"/>
 <meta name="google-site-verification" content="uONlEdikz9IkC7fxQdpFSi6ewOEyp0gsyNWDiMSVRVc"/>
 <meta content="#0B0920" name="theme-color"/>
 <meta property="og:title" content="Iro AI — Impara l’IA giocando | Il Duolingo dell’IA"/>
-<meta property="og:description" content="Un gioco che insegna a chiunque a usare l’IA in modo efficace nella vita di tutti i giorni. 5 minuti al giorno, compiti reali, non giochi di prestigio."/>
+<meta property="og:description" content="Un gioco che ti insegna a usare ChatGPT, Claude, Gemini e altri strumenti di IA con lezioni da 5 minuti, su iPhone e sul web. Gratis per iniziare."/>
 <meta property="og:image" content="https://tryiro.com/assets/og/learn-ai-daily-it.png"/>
 <meta property="og:image:type" content="image/png"/>
 <meta property="og:image:width" content="1200"/>
@@ -42,7 +42,7 @@
 <link rel="alternate" hreflang="x-default" href="https://tryiro.com/"/>
 <meta name="twitter:card" content="summary_large_image"/>
 <meta name="twitter:title" content="Iro AI — Impara l’IA giocando | Il Duolingo dell’IA"/>
-<meta name="twitter:description" content="Un gioco che insegna a chiunque a usare l’IA in modo efficace nella vita di tutti i giorni. 5 minuti al giorno, compiti reali, non giochi di prestigio."/>
+<meta name="twitter:description" content="Un gioco che ti insegna a usare ChatGPT, Claude, Gemini e altri strumenti di IA con lezioni da 5 minuti, su iPhone e sul web. Gratis per iniziare."/>
 <meta name="twitter:image" content="https://tryiro.com/assets/og/learn-ai-daily-it.png"/>
 <meta name="twitter:image:alt" content="Iro saluta accanto a una lezione di 5 minuti sugli strumenti di IA."/>
 <link href="assets/favicon-64.png" rel="icon" type="image/png"/>
@@ -1674,7 +1674,7 @@ main>section .sec-head::before{content:'';display:block;width:11px;height:55px;m
         <p class="hero-badge"><b>Novità</b><span>Iro 4.0 è arrivato, con un intero mondo in cui allenarti</span></p>
         <h1>Impara l’IA <br/><span class="accent">come un gioco.</span></h1>
         <p class="hero-sub">Padroneggia ChatGPT, Claude e i migliori strumenti di IA al mondo con lezioni interattive da 5 minuti. Sviluppa competenze reali, guadagna ricompense e sali di livello.</p>
-        <div class="android-banner" id="androidBanner">
+        <div class="android-banner" id="androidBanner" data-nosnippet>
           <p class="android-banner-msg"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 18a1 1 0 0 0 1 1h1v3.5a1.5 1.5 0 0 0 3 0V19h2v3.5a1.5 1.5 0 0 0 3 0V19h1a1 1 0 0 0 1-1V8H6zM3.5 8A1.5 1.5 0 0 0 2 9.5v6a1.5 1.5 0 0 0 3 0v-6A1.5 1.5 0 0 0 3.5 8m17 0A1.5 1.5 0 0 0 19 9.5v6a1.5 1.5 0 0 0 3 0v-6A1.5 1.5 0 0 0 20.5 8M15.53 2.16l1.3-1.3a.5.5 0 0 0-.7-.7l-1.48 1.47A6 6 0 0 0 12 1a6 6 0 0 0-2.65.63L7.87.16a.5.5 0 1 0-.7.7l1.3 1.3A5.98 5.98 0 0 0 6 7h12a5.98 5.98 0 0 0-2.47-4.84M9.5 5a1 1 0 1 1 0-2 1 1 0 0 1 0 2m5 0a1 1 0 1 1 0-2 1 1 0 0 1 0 2"/></svg><span><b>Hai Android?</b> Per ora l’app è solo per iOS, ma Iro funziona in qualsiasi browser Android su <a href="https://app.tryiro.com" data-cta="hero-android">app.tryiro.com</a>: inizia oggi, gratis. Ti avvisiamo quando esce l’app:</span></p>
           <form class="android-notify" id="androidForm" action="https://formspree.io/f/mbdzpzzp" method="POST" novalidate>
             <input type="email" id="androidEmail" name="email" required placeholder="tu@email.com" aria-label="La tua email" autocomplete="email" autocapitalize="none" spellcheck="false" enterkeyhint="send"/>
@@ -1724,7 +1724,7 @@ main>section .sec-head::before{content:'';display:block;width:11px;height:55px;m
     <div class="hero-vis" id="heroVis">
       <div class="hero-rig">
       <div class="hero-ground" aria-hidden="true"></div>
-      <div class="device hero-device" id="heroDevice"><div class="island"></div><div class="screen"><img src="assets/screens/it/prompt-builder.webp" alt="App Iro: abbina ogni strumento di IA a ciò che sa fare meglio" width="900" height="1951" fetchpriority="high" decoding="async" onerror="if(/\.webp$/.test(this.src))this.src=this.src.replace('.webp','.jpg')"/></div><div class="glare"></div></div>
+      <div class="device hero-device" id="heroDevice"><div class="island"></div><div class="screen"><img src="assets/screens/it/learning-path.webp" alt="La mappa di apprendimento di Iro: un sentiero tortuoso di lezioni con contatore di serie e XP" width="900" height="1951" fetchpriority="high" decoding="async" onerror="if(/\.webp$/.test(this.src))this.src=this.src.replace('.webp','.jpg')"/></div><div class="glare"></div></div>
       <div class="hud hud-time" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 6v6l4 2"/></svg><b>5 min al giorno</b></div>
       <div class="hud hud-streak" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.2 2c.6 3.4 4.8 5.2 4.8 10.200a5 5 0 0 1-10 0c0-1.9.8-3.2 1.7-4.1.3 1.6 1.1 2.4 2 2.400C10.5 7.8 10.6 4.6 12.2 2z"/></svg><span><b>45</b>giorni di serie</span></div>
       <div class="hud hud-rank" aria-hidden="true"><img src="assets/ranks/gold.webp" alt="" width="44" height="44" decoding="async"/><span><small>Nuovo grado</small><b>Oro</b></span></div>
@@ -2124,7 +2124,7 @@ main>section .sec-head::before{content:'';display:block;width:11px;height:55px;m
     </div>
     <a class="hero-web-link" href="https://app.tryiro.com" data-cta="final">Prova Iro nel browser. La tua serie e i tuoi progressi si sincronizzano con l’app →</a>
 
-    <div class="android reveal" data-d="4">
+    <div class="android reveal" data-d="4" data-nosnippet>
       <div class="android-row">
         <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 18a1 1 0 0 0 1 1h1v3.5a1.5 1.5 0 0 0 3 0V19h2v3.5a1.5 1.5 0 0 0 3 0V19h1a1 1 0 0 0 1-1V8H6zM3.5 8A1.5 1.5 0 0 0 2 9.5v6a1.5 1.5 0 0 0 3 0v-6A1.5 1.5 0 0 0 3.5 8m17 0A1.5 1.5 0 0 0 19 9.5v6a1.5 1.5 0 0 0 3 0v-6A1.5 1.5 0 0 0 20.5 8M15.53 2.16l1.3-1.3a.5.5 0 0 0-.7-.7l-1.48 1.47A6 6 0 0 0 12 1a6 6 0 0 0-2.65.63L7.87.16a.5.5 0 1 0-.7.7l1.3 1.3A5.98 5.98 0 0 0 6 7h12a5.98 5.98 0 0 0-2.47-4.84M9.5 5a1 1 0 1 1 0-2 1 1 0 0 1 0 2m5 0a1 1 0 1 1 0-2 1 1 0 0 1 0 2"/></svg>
         <span><b>Android in arrivo.</b> Nel frattempo Iro funziona in qualsiasi browser Android su <a href="https://app.tryiro.com" data-cta="final-android">app.tryiro.com</a>. Ti avvisiamo il giorno in cui esce l’app.</span>
