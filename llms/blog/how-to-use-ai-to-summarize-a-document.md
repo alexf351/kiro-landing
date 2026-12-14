@@ -39,6 +39,8 @@ A good default is to ask for a shape, like: _"Summarize this document in 5 bulle
 
 Then spend thirty seconds spot-checking the summary against the sections that matter (the numbers, dates, and commitments), because that is exactly where AI summaries slip. Upload or paste, ask for a shape, spot-check. Everything below is detail on those three steps.
 
+![Ask for a useful summary. Paste or upload the document. Ask for the main points in 5 bullets. Request the 3 key decisions. List anything you need to act on.](https://tryiro.com/assets/figures/document-summary-prompt.png)
+
 ## Prompts that actually work
 
 The difference between summaries is the prompt. Four moves turn a generic recap into something you can act on.

@@ -156,37 +156,37 @@ Prior covers were checked against PR #253 and the artwork history, including the
 | `/blog/ai-learning-app-for-professionals` | en | build.mjs · Blog | 2026-07-09 | [ai-learning-app-for-professionals-og.jpg](../../assets/hero/ai-learning-app-for-professionals-og.jpg) | Already covered in fbb73737 |
 | `/blog/apps-like-duolingo-for-ai` | en | build.mjs · Blog | 2026-07-09 | [duolingo-style-ai-apps-2027.png](../../assets/og/duolingo-style-ai-apps-2027.png) | Already covered in PR #253 |
 | `/blog/does-duolingo-teach-ai` | en | build.mjs · Blog | 2026-07-09 | [does-duolingo-teach-ai.png](../../assets/og/does-duolingo-teach-ai.png) | [Batch 04](REVIEW-04.md) |
-| `/blog/how-to-choose-an-ai-learning-app` | en | build.mjs · Blog | 2026-07-09 | [how-to-choose-an-ai-learning-app.png](../../assets/og/how-to-choose-an-ai-learning-app.png) | Batch 05 |
-| `/blog/how-to-use-ai-to-summarize-a-document` | en | build.mjs · Blog | 2026-07-09 | [how-to-use-ai-to-summarize-a-document.png](../../assets/og/how-to-use-ai-to-summarize-a-document.png) | Batch 05 |
-| `/blog/how-to-use-ai-to-write-a-cover-letter` | en | build.mjs · Blog | 2026-07-09 | [how-to-use-ai-to-write-a-cover-letter.png](../../assets/og/how-to-use-ai-to-write-a-cover-letter.png) | Batch 05 |
-| `/learn-canva-ai` | en | build-paths.mjs | 2026-07-09 | [learn-canva-ai.png](../../assets/og/learn-canva-ai.png) | Batch 05 |
-| `/learn-copilot` | en | build-paths.mjs | 2026-07-09 | [learn-copilot.png](../../assets/og/learn-copilot.png) | Batch 05 |
-| `/learn-midjourney` | en | build-paths.mjs | 2026-07-09 | [learn-midjourney.png](../../assets/og/learn-midjourney.png) | Batch 05 |
-| `/learn-notion-ai` | en | build-paths.mjs | 2026-07-09 | [learn-notion-ai.png](../../assets/og/learn-notion-ai.png) | Batch 05 |
+| `/blog/how-to-choose-an-ai-learning-app` | en | build.mjs · Blog | 2026-07-09 | [how-to-choose-an-ai-learning-app.png](../../assets/og/how-to-choose-an-ai-learning-app.png) | [Batch 05](REVIEW-05.md) |
+| `/blog/how-to-use-ai-to-summarize-a-document` | en | build.mjs · Blog | 2026-07-09 | [how-to-use-ai-to-summarize-a-document.png](../../assets/og/how-to-use-ai-to-summarize-a-document.png) | [Batch 05](REVIEW-05.md) |
+| `/blog/how-to-use-ai-to-write-a-cover-letter` | en | build.mjs · Blog | 2026-07-09 | [how-to-use-ai-to-write-a-cover-letter.png](../../assets/og/how-to-use-ai-to-write-a-cover-letter.png) | [Batch 05](REVIEW-05.md) |
+| `/learn-canva-ai` | en | build-paths.mjs | 2026-07-09 | [learn-canva-ai.png](../../assets/og/learn-canva-ai.png) | [Batch 05](REVIEW-05.md) |
+| `/learn-copilot` | en | build-paths.mjs | 2026-07-09 | [learn-copilot.png](../../assets/og/learn-copilot.png) | [Batch 05](REVIEW-05.md) |
+| `/learn-midjourney` | en | build-paths.mjs | 2026-07-09 | [learn-midjourney.png](../../assets/og/learn-midjourney.png) | [Batch 05](REVIEW-05.md) |
+| `/learn-notion-ai` | en | build-paths.mjs | 2026-07-09 | [learn-notion-ai.png](../../assets/og/learn-notion-ai.png) | [Batch 05](REVIEW-05.md) |
 | `/paths` | en | build-paths.mjs | 2026-07-09 | [paths.png](../../assets/og/paths.png) | Already covered in 64eaca82 |
 | `/blog/coursiv-vs-learnova` | en | build.mjs · Blog | 2026-07-08 | [coursiv-learnova-course-comparison.png](../../assets/og/coursiv-learnova-course-comparison.png) | Already covered in PR #253 |
-| `/blog/best-ai-coding-tools` | en | build.mjs · Blog | 2026-06-22 | [best-ai-coding-tools.png](../../assets/og/best-ai-coding-tools.png) | Batch 05 |
-| `/blog/how-to-use-deepseek` | en | build.mjs · Blog | 2026-06-22 | [how-to-use-deepseek.png](../../assets/og/how-to-use-deepseek.png) | Batch 05 |
-| `/blog/how-to-use-grok` | en | build.mjs · Blog | 2026-06-22 | [how-to-use-grok.png](../../assets/og/how-to-use-grok.png) | Batch 05 |
-| `/blog/is-prompt-engineering-dead` | en | build.mjs · Blog | 2026-06-22 | [is-prompt-engineering-dead.png](../../assets/og/is-prompt-engineering-dead.png) | Batch 05 |
-| `/blog/what-are-tokens-in-ai` | en | build.mjs · Blog | 2026-06-22 | [what-are-tokens-in-ai.png](../../assets/og/what-are-tokens-in-ai.png) | Batch 05 |
-| `/blog/what-is-a-context-window` | en | build.mjs · Blog | 2026-06-22 | [what-is-a-context-window.png](../../assets/og/what-is-a-context-window.png) | Batch 05 |
+| `/blog/best-ai-coding-tools` | en | build.mjs · Blog | 2026-06-22 | [best-ai-coding-tools.png](../../assets/og/best-ai-coding-tools.png) | [Batch 05](REVIEW-05.md) |
+| `/blog/how-to-use-deepseek` | en | build.mjs · Blog | 2026-06-22 | [how-to-use-deepseek.png](../../assets/og/how-to-use-deepseek.png) | [Batch 05](REVIEW-05.md) |
+| `/blog/how-to-use-grok` | en | build.mjs · Blog | 2026-06-22 | [how-to-use-grok.png](../../assets/og/how-to-use-grok.png) | [Batch 05](REVIEW-05.md) |
+| `/blog/is-prompt-engineering-dead` | en | build.mjs · Blog | 2026-06-22 | [is-prompt-engineering-dead.png](../../assets/og/is-prompt-engineering-dead.png) | [Batch 05](REVIEW-05.md) |
+| `/blog/what-are-tokens-in-ai` | en | build.mjs · Blog | 2026-06-22 | [what-are-tokens-in-ai.png](../../assets/og/what-are-tokens-in-ai.png) | [Batch 05](REVIEW-05.md) |
+| `/blog/what-is-a-context-window` | en | build.mjs · Blog | 2026-06-22 | [what-is-a-context-window.png](../../assets/og/what-is-a-context-window.png) | [Batch 05](REVIEW-05.md) |
 | `/become-ai-fluent` | en | Standalone | 2026-06-20 | [become-ai-fluent-og.jpg](../../assets/hero/become-ai-fluent-og.jpg) | Already covered in fbb73737 |
-| `/blog/average-ai-literacy-score` | en | build.mjs · Blog | 2026-06-20 | [average-ai-literacy-score.png](../../assets/og/average-ai-literacy-score.png) | Batch 05 |
+| `/blog/average-ai-literacy-score` | en | build.mjs · Blog | 2026-06-20 | [average-ai-literacy-score.png](../../assets/og/average-ai-literacy-score.png) | [Batch 05](REVIEW-05.md) |
 | `/free-ai-learning-app` | en | Standalone | 2026-06-20 | [learn-ai-for-free.png](../../assets/og/learn-ai-for-free.png) | Already covered in PR #253 |
-| `/is-learning-ai-worth-it` | en | Standalone | 2026-06-20 | [is-learning-ai-worth-it.png](../../assets/og/is-learning-ai-worth-it.png) | Batch 05 |
-| `/learn-ai-in-5-minutes-a-day` | en | Standalone | 2026-06-20 | [learn-ai-in-5-minutes-a-day.png](../../assets/og/learn-ai-in-5-minutes-a-day.png) | Batch 05 |
-| `/blog/ai-for-real-estate` | en | build.mjs · Blog | 2026-06-14 | [ai-for-real-estate.png](../../assets/og/ai-for-real-estate.png) | Batch 05 |
-| `/blog/chatgpt-vs-deepseek` | en | build.mjs · Blog | 2026-06-14 | [chatgpt-vs-deepseek.png](../../assets/og/chatgpt-vs-deepseek.png) | Batch 05 |
-| `/blog/how-to-use-ai-to-write-a-resume` | en | build.mjs · Blog | 2026-06-14 | [how-to-use-ai-to-write-a-resume.png](../../assets/og/how-to-use-ai-to-write-a-resume.png) | Batch 05 |
-| `/blog/what-is-deepseek` | en | build.mjs · Blog | 2026-06-14 | [what-is-deepseek.png](../../assets/og/what-is-deepseek.png) | Batch 05 |
+| `/is-learning-ai-worth-it` | en | Standalone | 2026-06-20 | [is-learning-ai-worth-it.png](../../assets/og/is-learning-ai-worth-it.png) | [Batch 05](REVIEW-05.md) |
+| `/learn-ai-in-5-minutes-a-day` | en | Standalone | 2026-06-20 | [learn-ai-in-5-minutes-a-day.png](../../assets/og/learn-ai-in-5-minutes-a-day.png) | [Batch 05](REVIEW-05.md) |
+| `/blog/ai-for-real-estate` | en | build.mjs · Blog | 2026-06-14 | [ai-for-real-estate.png](../../assets/og/ai-for-real-estate.png) | [Batch 05](REVIEW-05.md) |
+| `/blog/chatgpt-vs-deepseek` | en | build.mjs · Blog | 2026-06-14 | [chatgpt-vs-deepseek.png](../../assets/og/chatgpt-vs-deepseek.png) | [Batch 05](REVIEW-05.md) |
+| `/blog/how-to-use-ai-to-write-a-resume` | en | build.mjs · Blog | 2026-06-14 | [how-to-use-ai-to-write-a-resume.png](../../assets/og/how-to-use-ai-to-write-a-resume.png) | [Batch 05](REVIEW-05.md) |
+| `/blog/what-is-deepseek` | en | build.mjs · Blog | 2026-06-14 | [what-is-deepseek.png](../../assets/og/what-is-deepseek.png) | [Batch 05](REVIEW-05.md) |
 | `/blog/what-is-grok` | en | build.mjs · Blog | 2026-06-14 | [grok-ai-explained.png](../../assets/og/grok-ai-explained.png) | Already covered in PR #253 |
-| `/blog/ai-trends-2026` | en | build.mjs · Blog | 2026-06-13 | [ai-trends-2026.png](../../assets/og/ai-trends-2026.png) | Batch 05 |
-| `/blog/best-ai-image-generators` | en | build.mjs · Blog | 2026-06-13 | [best-ai-image-generators.png](../../assets/og/best-ai-image-generators.png) | Batch 05 |
+| `/blog/ai-trends-2026` | en | build.mjs · Blog | 2026-06-13 | [ai-trends-2026.png](../../assets/og/ai-trends-2026.png) | [Batch 05](REVIEW-05.md) |
+| `/blog/best-ai-image-generators` | en | build.mjs · Blog | 2026-06-13 | [best-ai-image-generators.png](../../assets/og/best-ai-image-generators.png) | [Batch 05](REVIEW-05.md) |
 | `/blog/coursiv-alternatives` | en | build.mjs · Blog | 2026-06-13 | [coursiv-alternatives-2027.png](../../assets/og/coursiv-alternatives-2027.png) | Already covered in PR #253 |
-| `/blog/gemini-vs-perplexity` | en | build.mjs · Blog | 2026-06-13 | [gemini-vs-perplexity.png](../../assets/og/gemini-vs-perplexity.png) | Batch 05 |
-| `/blog/how-to-use-perplexity` | en | build.mjs · Blog | 2026-06-13 | [how-to-use-perplexity.png](../../assets/og/how-to-use-perplexity.png) | Batch 05 |
-| `/blog/learnova-alternatives` | en | build.mjs · Blog | 2026-06-13 | [learnova-alternatives.png](../../assets/og/learnova-alternatives.png) | Batch 05 |
+| `/blog/gemini-vs-perplexity` | en | build.mjs · Blog | 2026-06-13 | [gemini-vs-perplexity.png](../../assets/og/gemini-vs-perplexity.png) | [Batch 05](REVIEW-05.md) |
+| `/blog/how-to-use-perplexity` | en | build.mjs · Blog | 2026-06-13 | [how-to-use-perplexity.png](../../assets/og/how-to-use-perplexity.png) | [Batch 05](REVIEW-05.md) |
+| `/blog/learnova-alternatives` | en | build.mjs · Blog | 2026-06-13 | [learnova-alternatives.png](../../assets/og/learnova-alternatives.png) | [Batch 05](REVIEW-05.md) |
 | `/blog/ai-for-teachers` | en | build.mjs · Blog | 2026-06-11 | [ai-for-teachers.png](../../assets/og/ai-for-teachers.png) | Batch 06 |
 | `/blog/chatgpt-alternatives` | en | build.mjs · Blog | 2026-06-11 | [chatgpt-alternatives.png](../../assets/og/chatgpt-alternatives.png) | Batch 06 |
 | `/blog/chatgpt-vs-copilot` | en | build.mjs · Blog | 2026-06-11 | [chatgpt-vs-copilot.png](../../assets/og/chatgpt-vs-copilot.png) | Batch 06 |

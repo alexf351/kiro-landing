@@ -168,5 +168,17 @@
   "ctaHeading": "Practice Midjourney prompting.",
   "ctaBody": "Iro turns prompt structure, parameters, and iteration into five-minute exercises with feedback, so your next render lands a lot closer to what you pictured.",
   "datePublished": "2026-07-09",
-  "dateModified": "2026-07-09"
+  "dateModified": "2026-07-09",
+  "hero": {
+    "slug": "learn-midjourney-guide",
+    "alt": "Learn Midjourney prompting. The Midjourney icon with a pointer.",
+    "widths": [
+      640,
+      1200
+    ],
+    "width": 1200,
+    "height": 630,
+    "fallback": "/assets/og/learn-midjourney-guide.png"
+  },
+  "ogImage": "https://tryiro.com/assets/og/learn-midjourney-guide.png"
 }

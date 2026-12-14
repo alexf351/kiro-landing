@@ -35,6 +35,8 @@ pillar: "ai-at-work"
 
 **AI can help you write a much sharper resume in minutes, but it works best as an editor, not an author.** Give it your real experience and the job description, and it will tailor your resume, turn weak bullet points into strong ones, and match the keywords that applicant tracking systems look for. What it should never do is invent jobs, titles, dates, or achievements. Used honestly, it's like having a careful resume coach on call.
 
+![Use AI as a résumé editor. Start with your real experience. Add the job description. Ask for sharper bullet points. Check every claim against your experience.](https://tryiro.com/assets/figures/resume-editing-checks.png)
+
 ## How to use AI to write your resume, step by step
 
 - **Start with your real material.** Paste your current resume or a list of your actual roles, achievements, and skills.

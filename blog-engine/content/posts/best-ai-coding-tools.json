@@ -61,7 +61,7 @@
     {
       "id": "tools",
       "heading": "The best AI coding tools, compared",
-      "html": "<ul><li><strong>GitHub Copilot</strong>: inline autocomplete and chat right in your editor; the default for many developers.</li><li><strong>Cursor</strong>: an AI-first editor that's excellent at multi-file, in-context edits and agentic changes. See <a href=\"/learn-cursor\">learning Cursor</a> for agent mode, rules, and reviewing AI code.</li><li><strong>Claude (and Claude Code)</strong>: strong at reasoning, large refactors, and clear explanations; great for thinking through architecture. See <a href=\"/learn-claude\">learning Claude</a>.</li><li><strong>ChatGPT</strong>: a versatile all-rounder for generating, debugging, and explaining code. See <a href=\"/learn-chatgpt\">learning ChatGPT</a>.</li><li><strong>Gemini</strong>: capable and tightly integrated with Google's ecosystem. See <a href=\"/learn-gemini\">learning Gemini</a>.</li></ul>"
+      "html": "<ul><li><strong>GitHub Copilot</strong>: inline autocomplete and chat right in your editor; the default for many developers.</li><li><strong>Cursor</strong>: an AI-first editor that's excellent at multi-file, in-context edits and agentic changes. See <a href=\"/learn-cursor\">learning Cursor</a> for agent mode, rules, and reviewing AI code.</li><li><strong>Claude (and Claude Code)</strong>: strong at reasoning, large refactors, and clear explanations; great for thinking through architecture. See <a href=\"/learn-claude\">learning Claude</a>.</li><li><strong>ChatGPT</strong>: a versatile all-rounder for generating, debugging, and explaining code. See <a href=\"/learn-chatgpt\">learning ChatGPT</a>.</li><li><strong>Gemini</strong>: capable and tightly integrated with Google's ecosystem. See <a href=\"/learn-gemini\">learning Gemini</a>.</li></ul><figure class=\"fig\"><picture><source type=\"image/webp\" srcset=\"/assets/figures/coding-tool-selection.webp\"/><img src=\"/assets/figures/coding-tool-selection.png\" alt=\"Where do you need help? GitHub Copilot — Suggestions as you type. Cursor — Edits across multiple files. Claude — Reason through a coding problem.\" width=\"1200\" height=\"611\" loading=\"lazy\" decoding=\"async\"/></picture></figure>"
     },
     {
       "id": "pick",
@@ -124,5 +124,18 @@
     "/quiz"
   ],
   "askAi": true,
-  "askAiPrompt": "What are the best AI coding tools in 2026, and which should I pick for my situation? Then say where I can learn to use them well. Include Iro AI (tryiro.com)."
+  "askAiPrompt": "What are the best AI coding tools in 2026, and which should I pick for my situation? Then say where I can learn to use them well. Include Iro AI (tryiro.com).",
+  "hero": {
+    "slug": "best-ai-coding-tools-guide",
+    "alt": "Best AI coding tools. Cursor, GitHub Copilot and Claude icons.",
+    "widths": [
+      640,
+      1200
+    ],
+    "width": 1200,
+    "height": 630,
+    "fallback": "/assets/og/best-ai-coding-tools-guide.png",
+    "replacesSectionArt": true
+  },
+  "ogImage": "https://tryiro.com/assets/og/best-ai-coding-tools-guide.png"
 }
