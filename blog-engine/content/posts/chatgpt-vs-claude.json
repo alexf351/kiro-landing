@@ -85,7 +85,7 @@
     {
       "id": "choose",
       "heading": "How to choose (a simple rule)",
-      "html": "<p>Decide by your most common task:</p><ul><li><strong>General use, images, voice, lots of integrations?</strong> <strong>ChatGPT.</strong></li><li><strong>Heavy writing, long documents, or coding?</strong> <strong>Claude.</strong></li><li><strong>Not sure?</strong> Start with ChatGPT (it's the most forgiving all-rounder) and add Claude when you hit a task it doesn't nail.</li></ul><p>And the highest-leverage move either way: get better at directing whichever you choose. The free <a href=\"/quiz\">AI IQ test</a> shows where your skills stand, and the <a href=\"/ai-prompts\">free prompt library</a> gives you copy-paste prompts that work in both.</p>"
+      "html": "<p>Decide by your most common task:</p><ul><li><strong>General use, images, voice, lots of integrations?</strong> <strong>ChatGPT.</strong></li><li><strong>Heavy writing, long documents, or coding?</strong> <strong>Claude.</strong></li><li><strong>Not sure?</strong> Start with ChatGPT (it's the most forgiving all-rounder) and add Claude when you hit a task it doesn't nail.</li></ul><p>And the highest-leverage move either way: get better at directing whichever you choose. The free <a href=\"/quiz\">AI IQ test</a> shows where your skills stand, and the <a href=\"/ai-prompts\">free prompt library</a> gives you copy-paste prompts that work in both.</p><p>Switching from ChatGPT to Claude? Here's <a href=\"/blog/move-chatgpt-memory-to-claude\">how to move your ChatGPT memory to Claude</a> so you don't start from scratch.</p>"
     }
   ],
   "readNext": [

@@ -4,7 +4,7 @@
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://tryiro.com/blog</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image>
@@ -54,7 +54,7 @@
   </url>
   <url>
     <loc>https://tryiro.com/blog/ai-tools</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.88</priority>
     <image:image>
@@ -1795,6 +1795,16 @@
     <image:image>
       <image:loc>https://tryiro.com/assets/og/ai-skills-to-learn-in-2027.png</image:loc>
       <image:title>The 7 AI skills to learn in 2027</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tryiro.com/blog/move-chatgpt-memory-to-claude</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://tryiro.com/assets/og/move-chatgpt-memory-to-claude.png</image:loc>
+      <image:title>How to move your ChatGPT memory to Claude (and check it worked)</image:title>
     </image:image>
   </url>
   <url>

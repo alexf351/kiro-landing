@@ -1988,6 +1988,19 @@
         "career",
         "2027"
       ]
+    },
+    {
+      "id": "https://tryiro.com/blog/move-chatgpt-memory-to-claude",
+      "url": "https://tryiro.com/blog/move-chatgpt-memory-to-claude",
+      "title": "How to move your ChatGPT memory to Claude (and check it worked)",
+      "summary": "Claude can import what ChatGPT knows about you, on every plan including Free. Here's how to export it, clean it, paste it in and test what Claude kept.",
+      "date_published": "2026-12-13T00:00:00Z",
+      "tags": [
+        "AI tools",
+        "Claude",
+        "ChatGPT",
+        "Memory"
+      ]
     }
   ]
 }

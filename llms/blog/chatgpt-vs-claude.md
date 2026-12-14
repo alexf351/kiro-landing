@@ -80,6 +80,8 @@ Decide by your most common task:
 
 And the highest-leverage move either way: get better at directing whichever you choose. The free [AI IQ test](/quiz) shows where your skills stand, and the [free prompt library](/ai-prompts) gives you copy-paste prompts that work in both.
 
+Switching from ChatGPT to Claude? Here's [how to move your ChatGPT memory to Claude](/blog/move-chatgpt-memory-to-claude) so you don't start from scratch.
+
 ## FAQ
 
 **Is Claude better than ChatGPT?**
