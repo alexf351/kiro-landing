@@ -52,6 +52,8 @@ The confusion comes from the word "learn." Both promise to teach you AI, but the
 
 Bootcamp figures are general ranges from publicly available programs and vary widely by provider, length, and format. Always check current terms before enrolling in anything, including our own Pro plan.
 
+![How do you want to study? Learning app — Short sessions around your schedule. Bootcamp — A larger block of time and a higher upfront cost.](https://tryiro.com/assets/figures/ai-bootcamp-or-app.png)
+
 ## When a bootcamp is worth it
 
 A bootcamp is not a scam, and it's a real fit for a specific person. If you're making a genuine career pivot (moving into a machine-learning, data-engineering, or AI-developer role), you need to build things a hiring manager can see: real projects, a portfolio, and enough depth to pass a technical interview. A structured, full-time program with instructors and deadlines is a legitimate way to get there fast.

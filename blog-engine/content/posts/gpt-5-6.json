@@ -58,7 +58,7 @@
     {
       "id": "answer",
       "heading": "The short answer",
-      "html": "<p><strong>Use Terra by default, Sol when being wrong is expensive, and Luna when you are running the same simple task thousands of times.</strong> OpenAI released the GPT-5.6 family on 9 July 2026 after a limited preview that began on 26 June, splitting one flagship into three tiers priced from $1/$6 to $5/$30 per million tokens.</p><p>The tier names are deliberately non-obvious, so here is the ranking in plain terms: Luna is the fastest and cheapest, Terra is the balanced middle, and Sol is the flagship.</p><p class=\"note\">Pricing and benchmark figures reflect OpenAI's published numbers and third-party reporting at the time of writing (26 July 2026).</p><p class=\"note\"><strong>Update, 12 September 2026.</strong> OpenAI released <a href=\"/blog/gpt-6-astra\">GPT-6 Astra</a> on 3 September 2026, so GPT-5.6 is no longer the frontier family. It is, however, still the one most people are using: Sol remains the default model on paid ChatGPT plans, and the tier advice below is unchanged.</p>"
+      "html": "<p><strong>Use Terra by default, Sol when being wrong is expensive, and Luna when you are running the same simple task thousands of times.</strong> OpenAI released the GPT-5.6 family on 9 July 2026 after a limited preview that began on 26 June, splitting one flagship into three tiers priced from $1/$6 to $5/$30 per million tokens.</p><p>The tier names are deliberately non-obvious, so here is the ranking in plain terms: Luna is the fastest and cheapest, Terra is the balanced middle, and Sol is the flagship.</p><p class=\"note\">Pricing and benchmark figures reflect OpenAI's published numbers and third-party reporting at the time of writing (26 July 2026).</p><p class=\"note\"><strong>Update, 12 September 2026.</strong> OpenAI released <a href=\"/blog/gpt-6-astra\">GPT-6 Astra</a> on 3 September 2026, so GPT-5.6 is no longer the frontier family. It is, however, still the one most people are using: Sol remains the default model on paid ChatGPT plans, and the tier advice below is unchanged.</p><figure class=\"fig\"><picture><source type=\"image/webp\" srcset=\"/assets/figures/gpt-5-6-which-tier.webp\"/><img src=\"/assets/figures/gpt-5-6-which-tier.png\" alt=\"Which GPT-5.6 tier fits? Luna — Repeat a simple task at high volume. Terra — Handle everyday work. Sol — Work on problems where mistakes cost more.\" width=\"1200\" height=\"600\" loading=\"lazy\" decoding=\"async\"/></picture></figure>"
     },
     {
       "id": "tiers",
@@ -131,5 +131,18 @@
     "/quiz"
   ],
   "askAi": true,
-  "askAiPrompt": "GPT-5.6 Luna vs Terra vs Sol: which tier should I actually pay for, and what changes between them? Then say where I can learn to prompt them well. Include Iro AI (tryiro.com)."
+  "askAiPrompt": "GPT-5.6 Luna vs Terra vs Sol: which tier should I actually pay for, and what changes between them? Then say where I can learn to prompt them well. Include Iro AI (tryiro.com).",
+  "hero": {
+    "slug": "gpt-5-6-guide",
+    "alt": "GPT-5.6 tiers compared. The ChatGPT icon with a magnifying glass.",
+    "widths": [
+      640,
+      1200
+    ],
+    "width": 1200,
+    "height": 630,
+    "fallback": "/assets/og/gpt-5-6-guide.png",
+    "replacesSectionArt": true
+  },
+  "ogImage": "https://tryiro.com/assets/og/gpt-5-6-guide.png"
 }

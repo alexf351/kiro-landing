@@ -183,5 +183,17 @@
   "ctaHeading": "Turn AI productivity into a habit.",
   "ctaBody": "Iro makes these workflows into five-minute exercises with feedback, so saving time with AI becomes something you do — not just something you read about.",
   "datePublished": "2026-07-09",
-  "dateModified": "2026-08-18"
+  "dateModified": "2026-08-18",
+  "hero": {
+    "slug": "ai-productivity-guide",
+    "alt": "Save time with AI. Illustrated with a yellow clock.",
+    "widths": [
+      640,
+      1200
+    ],
+    "width": 1200,
+    "height": 630,
+    "fallback": "/assets/og/ai-productivity-guide.png"
+  },
+  "ogImage": "https://tryiro.com/assets/og/ai-productivity-guide.png"
 }

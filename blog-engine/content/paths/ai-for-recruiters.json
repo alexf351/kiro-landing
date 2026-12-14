@@ -172,5 +172,17 @@
   "ctaHeading": "Practice the recruiting AI playbook.",
   "ctaBody": "Iro turns JD writing, sourcing, fair summaries, and human-voiced outreach into five-minute reps with feedback — so the AI speeds up your work without taking over the judgment.",
   "datePublished": "2026-07-09",
-  "dateModified": "2026-07-09"
+  "dateModified": "2026-07-09",
+  "hero": {
+    "slug": "ai-for-recruiters-guide",
+    "alt": "Recruiting with AI. Illustrated with an envelope with a check mark.",
+    "widths": [
+      640,
+      1200
+    ],
+    "width": 1200,
+    "height": 630,
+    "fallback": "/assets/og/ai-for-recruiters-guide.png"
+  },
+  "ogImage": "https://tryiro.com/assets/og/ai-for-recruiters-guide.png"
 }

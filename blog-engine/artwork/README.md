@@ -61,6 +61,7 @@ These local inputs are excluded from deployment. The Iro mark is the existing Ro
 | Suno | [Suno - AI Songs & Music Maker](https://apps.apple.com/us/app/id6480136315) |
 | Kling AI | [Kling AI: AI Image&Video Maker](https://apps.apple.com/us/app/id6738049229) |
 | Runway | [Runway: AI Image & Video](https://apps.apple.com/us/app/id1665024375) |
+| Microsoft Excel | [Microsoft Excel](https://apps.apple.com/us/app/id586683407) |
 
 Other publisher assets
 

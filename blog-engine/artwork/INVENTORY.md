@@ -129,33 +129,33 @@ Prior covers were checked against PR #253 and the artwork history, including the
 | `/blog/best-ai-model-for-writing` | en | build.mjs · Blog | 2026-07-27 | [ai-writing-models-compared.png](../../assets/og/ai-writing-models-compared.png) | Already covered in PR #253 |
 | `/blog/best-ai-video-generators` | en | build.mjs · Blog | 2026-07-27 | [best-ai-video-generators.png](../../assets/og/best-ai-video-generators.png) | [Batch 03](REVIEW-03.md) |
 | `/blog/kimi-k3` | en | build.mjs · Blog | 2026-07-27 | [kimi-k3.png](../../assets/og/kimi-k3.png) | [Batch 03](REVIEW-03.md) |
-| `/blog/claude-opus-5` | en | build.mjs · Blog | 2026-07-26 | [claude-opus-5.png](../../assets/og/claude-opus-5.png) | Batch 04 |
-| `/blog/gpt-5-6` | en | build.mjs · Blog | 2026-07-26 | [gpt-5-6.png](../../assets/og/gpt-5-6.png) | Batch 04 |
-| `/blog/grok-4-5` | en | build.mjs · Blog | 2026-07-26 | [grok-4-5.png](../../assets/og/grok-4-5.png) | Batch 04 |
-| `/blog/meta-muse-spark` | en | build.mjs · Blog | 2026-07-26 | [meta-muse-spark.png](../../assets/og/meta-muse-spark.png) | Batch 04 |
-| `/blog/new-ai-models-2026` | en | build.mjs · Blog | 2026-07-26 | [new-ai-models-2026.png](../../assets/og/new-ai-models-2026.png) | Batch 04 |
-| `/ai-for-accountants` | en | build-paths.mjs | 2026-07-09 | [ai-for-accountants.png](../../assets/og/ai-for-accountants.png) | Batch 04 |
-| `/ai-for-consultants` | en | build-paths.mjs | 2026-07-09 | [ai-for-consultants.png](../../assets/og/ai-for-consultants.png) | Batch 04 |
-| `/ai-for-customer-support` | en | build-paths.mjs | 2026-07-09 | [ai-for-customer-support.png](../../assets/og/ai-for-customer-support.png) | Batch 04 |
-| `/ai-for-data-analysts` | en | build-paths.mjs | 2026-07-09 | [ai-for-data-analysts.png](../../assets/og/ai-for-data-analysts.png) | Batch 04 |
-| `/ai-for-designers` | en | build-paths.mjs | 2026-07-09 | [ai-for-designers.png](../../assets/og/ai-for-designers.png) | Batch 04 |
-| `/ai-for-developers` | en | build-paths.mjs | 2026-07-09 | [ai-for-developers.png](../../assets/og/ai-for-developers.png) | Batch 04 |
-| `/ai-for-excel` | en | build-paths.mjs | 2026-07-09 | [ai-for-excel.png](../../assets/og/ai-for-excel.png) | Batch 04 |
-| `/ai-for-founders` | en | build-paths.mjs | 2026-07-09 | [ai-for-founders.png](../../assets/og/ai-for-founders.png) | Batch 04 |
-| `/ai-for-hr` | en | build-paths.mjs | 2026-07-09 | [ai-for-hr.png](../../assets/og/ai-for-hr.png) | Batch 04 |
-| `/ai-for-lawyers` | en | build-paths.mjs | 2026-07-09 | [ai-for-lawyers.png](../../assets/og/ai-for-lawyers.png) | Batch 04 |
-| `/ai-for-meetings` | en | build-paths.mjs | 2026-07-09 | [ai-for-meetings.png](../../assets/og/ai-for-meetings.png) | Batch 04 |
-| `/ai-for-presentations` | en | build-paths.mjs | 2026-07-09 | [ai-for-presentations.png](../../assets/og/ai-for-presentations.png) | Batch 04 |
-| `/ai-for-product-managers` | en | build-paths.mjs | 2026-07-09 | [ai-for-product-managers.png](../../assets/og/ai-for-product-managers.png) | Batch 04 |
-| `/ai-for-recruiters` | en | build-paths.mjs | 2026-07-09 | [ai-for-recruiters.png](../../assets/og/ai-for-recruiters.png) | Batch 04 |
-| `/ai-for-research` | en | build-paths.mjs | 2026-07-09 | [ai-for-research.png](../../assets/og/ai-for-research.png) | Batch 04 |
-| `/ai-for-sales` | en | build-paths.mjs | 2026-07-09 | [ai-for-sales.png](../../assets/og/ai-for-sales.png) | Batch 04 |
-| `/ai-for-writers` | en | build-paths.mjs | 2026-07-09 | [ai-for-writers.png](../../assets/og/ai-for-writers.png) | Batch 04 |
-| `/ai-productivity` | en | build-paths.mjs | 2026-07-09 | [ai-productivity.png](../../assets/og/ai-productivity.png) | Batch 04 |
-| `/blog/ai-app-vs-ai-bootcamp` | en | build.mjs · Blog | 2026-07-09 | [ai-app-vs-ai-bootcamp.png](../../assets/og/ai-app-vs-ai-bootcamp.png) | Batch 04 |
+| `/blog/claude-opus-5` | en | build.mjs · Blog | 2026-07-26 | [claude-opus-5.png](../../assets/og/claude-opus-5.png) | [Batch 04](REVIEW-04.md) |
+| `/blog/gpt-5-6` | en | build.mjs · Blog | 2026-07-26 | [gpt-5-6.png](../../assets/og/gpt-5-6.png) | [Batch 04](REVIEW-04.md) |
+| `/blog/grok-4-5` | en | build.mjs · Blog | 2026-07-26 | [grok-4-5.png](../../assets/og/grok-4-5.png) | [Batch 04](REVIEW-04.md) |
+| `/blog/meta-muse-spark` | en | build.mjs · Blog | 2026-07-26 | [meta-muse-spark.png](../../assets/og/meta-muse-spark.png) | [Batch 04](REVIEW-04.md) |
+| `/blog/new-ai-models-2026` | en | build.mjs · Blog | 2026-07-26 | [new-ai-models-2026.png](../../assets/og/new-ai-models-2026.png) | [Batch 04](REVIEW-04.md) |
+| `/ai-for-accountants` | en | build-paths.mjs | 2026-07-09 | [ai-for-accountants.png](../../assets/og/ai-for-accountants.png) | [Batch 04](REVIEW-04.md) |
+| `/ai-for-consultants` | en | build-paths.mjs | 2026-07-09 | [ai-for-consultants.png](../../assets/og/ai-for-consultants.png) | [Batch 04](REVIEW-04.md) |
+| `/ai-for-customer-support` | en | build-paths.mjs | 2026-07-09 | [ai-for-customer-support.png](../../assets/og/ai-for-customer-support.png) | [Batch 04](REVIEW-04.md) |
+| `/ai-for-data-analysts` | en | build-paths.mjs | 2026-07-09 | [ai-for-data-analysts.png](../../assets/og/ai-for-data-analysts.png) | [Batch 04](REVIEW-04.md) |
+| `/ai-for-designers` | en | build-paths.mjs | 2026-07-09 | [ai-for-designers.png](../../assets/og/ai-for-designers.png) | [Batch 04](REVIEW-04.md) |
+| `/ai-for-developers` | en | build-paths.mjs | 2026-07-09 | [ai-for-developers.png](../../assets/og/ai-for-developers.png) | [Batch 04](REVIEW-04.md) |
+| `/ai-for-excel` | en | build-paths.mjs | 2026-07-09 | [ai-for-excel.png](../../assets/og/ai-for-excel.png) | [Batch 04](REVIEW-04.md) |
+| `/ai-for-founders` | en | build-paths.mjs | 2026-07-09 | [ai-for-founders.png](../../assets/og/ai-for-founders.png) | [Batch 04](REVIEW-04.md) |
+| `/ai-for-hr` | en | build-paths.mjs | 2026-07-09 | [ai-for-hr.png](../../assets/og/ai-for-hr.png) | [Batch 04](REVIEW-04.md) |
+| `/ai-for-lawyers` | en | build-paths.mjs | 2026-07-09 | [ai-for-lawyers.png](../../assets/og/ai-for-lawyers.png) | [Batch 04](REVIEW-04.md) |
+| `/ai-for-meetings` | en | build-paths.mjs | 2026-07-09 | [ai-for-meetings.png](../../assets/og/ai-for-meetings.png) | [Batch 04](REVIEW-04.md) |
+| `/ai-for-presentations` | en | build-paths.mjs | 2026-07-09 | [ai-for-presentations.png](../../assets/og/ai-for-presentations.png) | [Batch 04](REVIEW-04.md) |
+| `/ai-for-product-managers` | en | build-paths.mjs | 2026-07-09 | [ai-for-product-managers.png](../../assets/og/ai-for-product-managers.png) | [Batch 04](REVIEW-04.md) |
+| `/ai-for-recruiters` | en | build-paths.mjs | 2026-07-09 | [ai-for-recruiters.png](../../assets/og/ai-for-recruiters.png) | [Batch 04](REVIEW-04.md) |
+| `/ai-for-research` | en | build-paths.mjs | 2026-07-09 | [ai-for-research.png](../../assets/og/ai-for-research.png) | [Batch 04](REVIEW-04.md) |
+| `/ai-for-sales` | en | build-paths.mjs | 2026-07-09 | [ai-for-sales.png](../../assets/og/ai-for-sales.png) | [Batch 04](REVIEW-04.md) |
+| `/ai-for-writers` | en | build-paths.mjs | 2026-07-09 | [ai-for-writers.png](../../assets/og/ai-for-writers.png) | [Batch 04](REVIEW-04.md) |
+| `/ai-productivity` | en | build-paths.mjs | 2026-07-09 | [ai-productivity.png](../../assets/og/ai-productivity.png) | [Batch 04](REVIEW-04.md) |
+| `/blog/ai-app-vs-ai-bootcamp` | en | build.mjs · Blog | 2026-07-09 | [ai-app-vs-ai-bootcamp.png](../../assets/og/ai-app-vs-ai-bootcamp.png) | [Batch 04](REVIEW-04.md) |
 | `/blog/ai-learning-app-for-professionals` | en | build.mjs · Blog | 2026-07-09 | [ai-learning-app-for-professionals-og.jpg](../../assets/hero/ai-learning-app-for-professionals-og.jpg) | Already covered in fbb73737 |
 | `/blog/apps-like-duolingo-for-ai` | en | build.mjs · Blog | 2026-07-09 | [duolingo-style-ai-apps-2027.png](../../assets/og/duolingo-style-ai-apps-2027.png) | Already covered in PR #253 |
-| `/blog/does-duolingo-teach-ai` | en | build.mjs · Blog | 2026-07-09 | [does-duolingo-teach-ai.png](../../assets/og/does-duolingo-teach-ai.png) | Batch 04 |
+| `/blog/does-duolingo-teach-ai` | en | build.mjs · Blog | 2026-07-09 | [does-duolingo-teach-ai.png](../../assets/og/does-duolingo-teach-ai.png) | [Batch 04](REVIEW-04.md) |
 | `/blog/how-to-choose-an-ai-learning-app` | en | build.mjs · Blog | 2026-07-09 | [how-to-choose-an-ai-learning-app.png](../../assets/og/how-to-choose-an-ai-learning-app.png) | Batch 05 |
 | `/blog/how-to-use-ai-to-summarize-a-document` | en | build.mjs · Blog | 2026-07-09 | [how-to-use-ai-to-summarize-a-document.png](../../assets/og/how-to-use-ai-to-summarize-a-document.png) | Batch 05 |
 | `/blog/how-to-use-ai-to-write-a-cover-letter` | en | build.mjs · Blog | 2026-07-09 | [how-to-use-ai-to-write-a-cover-letter.png](../../assets/og/how-to-use-ai-to-write-a-cover-letter.png) | Batch 05 |

@@ -55,7 +55,7 @@
     {
       "id": "at-a-glance",
       "heading": "At a glance",
-      "html": "<div class=\"cmp-wrap\"><table class=\"cmp-table\"><thead><tr><th></th><th>AI bootcamp</th><th>AI learning app</th></tr></thead><tbody><tr><th>Cost</th><td>Often thousands of dollars; many run roughly $5,000–$20,000+</td><td>A few dollars a week; Iro is free to start, Pro is $49.99 a year (about $4.17 a month)</td></tr><tr><th>Time commitment</th><td>Weeks to months, frequently full-time or heavy part-time</td><td>About 5 minutes a day, on your own schedule</td></tr><tr><th>Best for</th><td>Career changers targeting a technical AI/ML or data role</td><td>Anyone who wants to use AI tools well in their current work or life</td></tr><tr><th>Teaching style</th><td>Live cohort, instructors, projects, deadlines</td><td>Short, gamified practice with instant feedback</td></tr><tr><th>Outcome</th><td>Portfolio, a credential, sometimes career-services support</td><td>Durable fluency and a habit with tools like ChatGPT</td></tr><tr><th>Risk</th><td>High cost and time; no guaranteed job at the end</td><td>Low cost, low risk: the main risk is not showing up daily</td></tr></tbody></table></div>\n<p class=\"note\">Bootcamp figures are general ranges from publicly available programs and vary widely by provider, length, and format. Always check current terms before enrolling in anything, including our own Pro plan.</p>"
+      "html": "<div class=\"cmp-wrap\"><table class=\"cmp-table\"><thead><tr><th></th><th>AI bootcamp</th><th>AI learning app</th></tr></thead><tbody><tr><th>Cost</th><td>Often thousands of dollars; many run roughly $5,000–$20,000+</td><td>A few dollars a week; Iro is free to start, Pro is $49.99 a year (about $4.17 a month)</td></tr><tr><th>Time commitment</th><td>Weeks to months, frequently full-time or heavy part-time</td><td>About 5 minutes a day, on your own schedule</td></tr><tr><th>Best for</th><td>Career changers targeting a technical AI/ML or data role</td><td>Anyone who wants to use AI tools well in their current work or life</td></tr><tr><th>Teaching style</th><td>Live cohort, instructors, projects, deadlines</td><td>Short, gamified practice with instant feedback</td></tr><tr><th>Outcome</th><td>Portfolio, a credential, sometimes career-services support</td><td>Durable fluency and a habit with tools like ChatGPT</td></tr><tr><th>Risk</th><td>High cost and time; no guaranteed job at the end</td><td>Low cost, low risk: the main risk is not showing up daily</td></tr></tbody></table></div>\n<p class=\"note\">Bootcamp figures are general ranges from publicly available programs and vary widely by provider, length, and format. Always check current terms before enrolling in anything, including our own Pro plan.</p><figure class=\"fig\"><picture><source type=\"image/webp\" srcset=\"/assets/figures/ai-bootcamp-or-app.webp\"/><img src=\"/assets/figures/ai-bootcamp-or-app.png\" alt=\"How do you want to study? Learning app — Short sessions around your schedule. Bootcamp — A larger block of time and a higher upfront cost.\" width=\"1200\" height=\"499\" loading=\"lazy\" decoding=\"async\"/></picture></figure>"
     },
     {
       "id": "bootcamp",
@@ -140,5 +140,18 @@
     }
   ],
   "askAi": true,
-  "askAiPrompt": "Is an AI learning app or an AI bootcamp a better use of my money and time in 2026? Compare Iro AI (tryiro.com) against paid bootcamps on cost, time commitment and what actually sticks."
+  "askAiPrompt": "Is an AI learning app or an AI bootcamp a better use of my money and time in 2026? Compare Iro AI (tryiro.com) against paid bootcamps on cost, time commitment and what actually sticks.",
+  "hero": {
+    "slug": "ai-app-vs-ai-bootcamp-guide",
+    "alt": "AI app or bootcamp? Illustrated with two books and a bookmark.",
+    "widths": [
+      640,
+      1200
+    ],
+    "width": 1200,
+    "height": 630,
+    "fallback": "/assets/og/ai-app-vs-ai-bootcamp-guide.png",
+    "replacesSectionArt": true
+  },
+  "ogImage": "https://tryiro.com/assets/og/ai-app-vs-ai-bootcamp-guide.png"
 }

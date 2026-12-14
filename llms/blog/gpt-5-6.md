@@ -42,6 +42,8 @@ Pricing and benchmark figures reflect OpenAI's published numbers and third-party
 
 **Update, 12 September 2026.** OpenAI released [GPT-6 Astra](/blog/gpt-6-astra) on 3 September 2026, so GPT-5.6 is no longer the frontier family. It is, however, still the one most people are using: Sol remains the default model on paid ChatGPT plans, and the tier advice below is unchanged.
 
+![Which GPT-5.6 tier fits? Luna — Repeat a simple task at high volume. Terra — Handle everyday work. Sol — Work on problems where mistakes cost more.](https://tryiro.com/assets/figures/gpt-5-6-which-tier.png)
+
 ## The three tiers, compared
 
 | Tier | Price (in/out per M tokens) | Built for | Skip it when |
