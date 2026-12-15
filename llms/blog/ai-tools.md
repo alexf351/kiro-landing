@@ -4,7 +4,7 @@ canonical_url: "https://tryiro.com/blog/ai-tools"
 site: "Iro AI"
 site_url: "https://tryiro.com"
 language: en-US
-last_updated: "2026-12-13"
+last_updated: "2026-12-15"
 keywords: ["AI tools", "new AI models 2026", "AI models explained", "AI model releases", "how to use ChatGPT", "how to use Claude", "how to use Gemini", "open-weight AI models"]
 author: "Iro AI"
 license: "© 2026 Iro AI"
@@ -16,7 +16,7 @@ type: "content-pillar"
 > New AI models ship every few weeks. Here's what each release actually changed, who can use it and what it costs, plus beginner guides to ChatGPT, Claude, Gemini, Copilot, Perplexity, Grok and DeepSeek.
 
 **Canonical:** https://tryiro.com/blog/ai-tools
-**Last updated:** 2026-12-13
+**Last updated:** 2026-12-15
 
 This hub covers two things. First, the model launches that fill your feed, explained without the hype: what changed, who actually has access, what it costs and whether you'll notice. Second, plain beginner guides to each major assistant, so you can get real work out of the one you already use.
 
@@ -103,7 +103,7 @@ That's the case for treating AI as a skill you practise rather than a product yo
 ## Posts in this pillar
 
 - [How to actually learn ChatGPT in 2026](https://tryiro.com/blog/how-to-learn-chatgpt-in-2026) — Most people learn ChatGPT by random experimentation and hit a ceiling. Here's the active-practice method that builds judgment, not memorised prompts.
-- [How to use ChatGPT: a beginner's guide for 2026](https://tryiro.com/blog/how-to-use-chatgpt) — How to use ChatGPT in 2026: a step-by-step beginner's guide — how to start, what to use it for, how to write prompts that work, and the mistakes to avoid.
+- [How to use ChatGPT: a beginner's guide for 2027](https://tryiro.com/blog/how-to-use-chatgpt) — New to ChatGPT? Sign up free, write your first prompt and get better answers in 10 minutes. Includes 5 starter prompts to copy and the mistakes to skip.
 - [How to use Claude: a beginner's guide for 2026](https://tryiro.com/blog/how-to-use-claude) — How to use Claude in 2026: a beginner's guide to Anthropic's AI (how to start, what it's best at, how to prompt it well, and how it compares to ChatGPT).
 - [How to use Gemini: a beginner's guide for 2026](https://tryiro.com/blog/how-to-use-gemini) — How to use Gemini in 2026: a beginner's guide to Google's AI: how to start, using it inside Google apps, prompting tips, and how it compares to ChatGPT.
 - [How to use Perplexity: a beginner's guide for 2026](https://tryiro.com/blog/how-to-use-perplexity) — A beginner's guide to Perplexity, the AI answer engine: how to start, why it cites sources, what it's best for, and how it compares to ChatGPT.

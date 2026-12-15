@@ -80,7 +80,7 @@
     {
       "id": "when",
       "heading": "When should you use an agent?",
-      "html": "<p>Use an agent for <strong>fuzzy, multi-step tasks that need judgment and can't be fully scripted.</strong> For repeatable, well-defined tasks, simple rule-based <a href=\"/blog/ai-agents-vs-automation\">automation</a> is more reliable. And for a quick one-off answer, a plain prompt is faster. Knowing which to reach for is itself a skill, covered in <a href=\"/blog/ai-skills-for-2026\">the AI skills worth learning in 2026</a>.</p>"
+      "html": "<p>Use an agent for <strong>fuzzy, multi-step tasks that need judgment and can't be fully scripted.</strong> For repeatable, well-defined tasks, simple rule-based <a href=\"/blog/ai-agents-vs-automation\">automation</a> is more reliable. And for a quick one-off answer, a plain prompt is faster. Knowing which to reach for is itself a skill, covered in <a href=\"/blog/ai-skills-to-learn-in-2027\">the AI skills worth learning in 2027</a>.</p>"
     },
     {
       "id": "risks",
@@ -128,7 +128,7 @@
     "/blog/ai-agents-explained",
     "/blog/ai-agents-vs-automation",
     "/blog/what-is-generative-ai",
-    "/blog/ai-skills-for-2026",
+    "/blog/ai-skills-to-learn-in-2027",
     "/ai-agents-course",
     "/glossary",
     "/quiz"

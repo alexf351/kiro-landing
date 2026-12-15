@@ -93,7 +93,7 @@ Start with strong fundamentals (clear instructions, good context, and verifying 
 
 - [AI agents, explained without the jargon](https://tryiro.com/blog/ai-agents-explained)
 - [AI automation for beginners](https://tryiro.com/blog/ai-automation-for-beginners)
-- [The 7 AI skills worth learning in 2026](https://tryiro.com/blog/ai-skills-for-2026)
+- [The 7 AI skills to learn in 2027](https://tryiro.com/blog/ai-skills-to-learn-in-2027)
 - [Take the free AI IQ test](https://tryiro.com/quiz)
 
 ## About the author

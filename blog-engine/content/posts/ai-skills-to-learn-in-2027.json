@@ -126,16 +126,11 @@
       "label": "How to learn AI without coding"
     },
     {
-      "href": "/blog/ai-skills-for-2026",
-      "label": "The 7 AI skills worth learning in 2026"
-    },
-    {
       "href": "/blog/claude-academy-vs-openai-academy",
       "label": "Claude Academy vs OpenAI Academy"
     }
   ],
   "related": [
-    "/blog/ai-skills-for-2026",
     "/blog/what-is-ai-literacy",
     "/blog/prompt-engineering-patterns",
     "/blog/spot-ai-hallucinations",

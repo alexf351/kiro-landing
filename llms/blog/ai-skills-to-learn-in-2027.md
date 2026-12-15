@@ -123,7 +123,6 @@ Short, frequent practice with feedback. Apps like Iro give you 5-minute lessons 
 
 - [What is AI literacy?](https://tryiro.com/blog/what-is-ai-literacy)
 - [How to learn AI without coding](https://tryiro.com/blog/how-to-learn-ai-without-coding)
-- [The 7 AI skills worth learning in 2026](https://tryiro.com/blog/ai-skills-for-2026)
 - [Claude Academy vs OpenAI Academy](https://tryiro.com/blog/claude-academy-vs-openai-academy)
 
 ## About the author

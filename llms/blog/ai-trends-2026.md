@@ -79,7 +79,7 @@ No. Because AI is becoming a baseline skill, learning to use it well is more val
 
 - [What is agentic AI?](https://tryiro.com/blog/what-is-agentic-ai)
 - [Will AI take your job?](https://tryiro.com/blog/will-ai-take-your-job)
-- [The 7 AI skills worth learning in 2026](https://tryiro.com/blog/ai-skills-for-2026)
+- [The 7 AI skills to learn in 2027](https://tryiro.com/blog/ai-skills-to-learn-in-2027)
 - [Take the free AI IQ test](https://tryiro.com/quiz)
 
 ## About the author

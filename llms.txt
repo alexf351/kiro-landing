@@ -233,7 +233,7 @@ Human-readable version of this section: https://tryiro.com/editorial-policy
 - [How to learn AI without coding](https://tryiro.com/blog/how-to-learn-ai-without-coding): the no-code path to AI fluency for non-technical people.
 - [What is an LLM? Large language models explained simply](https://tryiro.com/blog/what-is-an-llm): plain-English definition of large language models, how they work, and how to use them.
 - [How long does it take to learn AI?](https://tryiro.com/blog/how-long-to-learn-ai): a realistic week-by-week timeline for learning to use AI.
-- [The 7 AI skills worth learning in 2026](https://tryiro.com/blog/ai-skills-for-2026): the durable, no-code skills that matter and how to build each.
+- [The 7 AI skills to learn in 2027](https://tryiro.com/blog/ai-skills-to-learn-in-2027): the no-code skills that matter and how to build each.
 - [15 ChatGPT prompts for beginners](https://tryiro.com/blog/chatgpt-prompts-for-beginners): copy-paste prompt templates for work, learning, and everyday life.
 - [AI agents vs. automation](https://tryiro.com/blog/ai-agents-vs-automation): the difference between rule-based automation and goal-driven AI agents, and when to use each.
 - [How to use AI at work](https://tryiro.com/blog/how-to-use-ai-at-work): the best starting tasks and how to use AI responsibly on the job.
@@ -280,7 +280,7 @@ Human-readable version of this section: https://tryiro.com/editorial-policy
 
 ## Every blog post, by topic
 
-171 posts in 7 topic hubs, newest first within each hub. Generated from the published pages on every deploy (scripts/seo-indexes.mjs).
+170 posts in 7 topic hubs, newest first within each hub. Generated from the published pages on every deploy (scripts/seo-indexes.mjs).
 
 ### [Learn AI from scratch](https://tryiro.com/blog/ai-fluency)
 - [The 7 AI skills to learn in 2027](https://tryiro.com/blog/ai-skills-to-learn-in-2027): The WEF's Future of Jobs Report 2027 ranks AI literacy the #1 skill employers want. The 7 AI skills to learn in 2027, no coding needed, and how to practice each.
@@ -295,7 +295,6 @@ Human-readable version of this section: https://tryiro.com/editorial-policy
 - [What is AI literacy? A clear definition for 2026](https://tryiro.com/blog/what-is-ai-literacy): What is AI literacy? A clear 2026 definition: understanding what AI is, how it works, its limits, and how to use it responsibly — and how to build it.
 - [The AI Fluency Pyramid: the 5 levels of getting good at AI](https://tryiro.com/blog/the-ai-fluency-pyramid): A five-level framework for getting good at AI: Access, Operation, Direction, Judgment and Leverage. Find your level and see why most people stall at Level 2.
 - [What is generative AI? A simple explanation with examples](https://tryiro.com/blog/what-is-generative-ai): A plain-English answer: how generative AI works, real examples across text, images, video and code, how it differs from traditional AI, and where it fails.
-- [The 7 AI skills worth learning in 2026](https://tryiro.com/blog/ai-skills-for-2026): Prompting, tool choice, judgment, verification, workflow design, agents, and continuous learning: why these seven skills are durable and how to build each.
 - [How long does it take to learn AI? A realistic timeline](https://tryiro.com/blog/how-long-to-learn-ai): How long does it take to learn AI? With five minutes of daily practice you can be useful in two to three weeks. A realistic week-by-week timeline.
 - [How to learn AI without coding (a no-code path for 2026)](https://tryiro.com/blog/how-to-learn-ai-without-coding): You don't need to code to learn AI. The no-code path, the best app for non-technical beginners, and a five-minute-a-day routine that works.
 - [What is an LLM? Large language models explained simply](https://tryiro.com/blog/what-is-an-llm): What is an LLM? A large language model is an AI trained on text to predict the next word. How LLMs work, examples, and what they're bad at, in plain English.
@@ -369,7 +368,7 @@ Human-readable version of this section: https://tryiro.com/editorial-policy
 ### [Prompt engineering guide](https://tryiro.com/blog/prompt-engineering)
 - [How to make AI writing sound human: 8 prompt fixes that work](https://tryiro.com/blog/how-to-make-ai-sound-human): AI writing sounds like AI because of a few habits. Here are 8 prompt fixes, a copy-paste prompt and a before-and-after example for ChatGPT and Claude.
 - [Why is Claude lazy? 5 fixes for short, unfinished answers](https://tryiro.com/blog/why-is-claude-lazy): Claude cutting corners, leaving placeholders or stopping halfway? Here's why it happens and the copy-paste prompt that makes it finish the whole job.
-- [The best prompt engineering courses in 2027 (free and paid)](https://tryiro.com/blog/best-prompt-engineering-courses): Seven prompt engineering courses compared by cost, time and how you learn, from Google and Vanderbilt to Anthropic's free tutorial, plus how to actually practice.
+- [The best prompt engineering courses in 2027 (free and paid)](https://tryiro.com/blog/best-prompt-engineering-courses): Seven prompt engineering courses sorted by price, from free (Anthropic, DeepLearning.AI, Vanderbilt to enroll) to $49 a month (Google), plus a low-cost way to practice every day.
 - [How to learn prompt engineering in 2026: a practice-first plan](https://tryiro.com/blog/how-to-learn-prompt-engineering): A 4-week, practice-first plan to learn prompt engineering without coding. About 10 minutes a day, free resources, and drills you can start today.
 - [20 prompt engineering exercises, with model answers](https://tryiro.com/blog/prompt-engineering-exercises): Free prompt engineering exercises for beginners and up. Each drill has a weak prompt, a goal and a model answer, so you can practice in 5 minutes a day.
 - [How to make a mood board with AI: directions, not final art](https://tryiro.com/blog/how-to-make-a-mood-board-with-ai): How to make a mood board with AI: write the brief first, generate 3-4 distinct directions, use image prompts that behave, then turn the board into a spec.
@@ -434,7 +433,7 @@ Human-readable version of this section: https://tryiro.com/editorial-policy
 - [How to use Perplexity: a beginner's guide for 2026](https://tryiro.com/blog/how-to-use-perplexity): A beginner's guide to Perplexity, the AI answer engine: how to start, why it cites sources, what it's best for, and how it compares to ChatGPT.
 - [How to use Claude: a beginner's guide for 2026](https://tryiro.com/blog/how-to-use-claude): How to use Claude in 2026: a beginner's guide to Anthropic's AI (how to start, what it's best at, how to prompt it well, and how it compares to ChatGPT).
 - [How to use Gemini: a beginner's guide for 2026](https://tryiro.com/blog/how-to-use-gemini): How to use Gemini in 2026: a beginner's guide to Google's AI: how to start, using it inside Google apps, prompting tips, and how it compares to ChatGPT.
-- [How to use ChatGPT: a beginner's guide for 2026](https://tryiro.com/blog/how-to-use-chatgpt): How to use ChatGPT in 2026: a step-by-step beginner's guide — how to start, what to use it for, how to write prompts that work, and the mistakes to avoid.
+- [How to use ChatGPT: a beginner's guide for 2027](https://tryiro.com/blog/how-to-use-chatgpt): New to ChatGPT? Sign up free, write your first prompt and get better answers in 10 minutes. Includes 5 starter prompts to copy and the mistakes to skip.
 - [How to actually learn ChatGPT in 2026](https://tryiro.com/blog/how-to-learn-chatgpt-in-2026): Most people learn ChatGPT by random experimentation and hit a ceiling. Here's the active-practice method that builds judgment, not memorised prompts.
 
 ### [Using AI at work and school](https://tryiro.com/blog/ai-at-work)

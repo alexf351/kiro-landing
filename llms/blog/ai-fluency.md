@@ -54,7 +54,7 @@ For anything else, the [AI glossary](/glossary) has plain-language definitions, 
 
 ## The skills that matter more than the theory
 
-Concepts help you understand AI. Skills change what you get out of it. The seven that matter most, from [the AI skills worth learning in 2026](/blog/ai-skills-for-2026), are all communication and judgment, not code:
+Concepts help you understand AI. Skills change what you get out of it. The seven that matter most, from [the AI skills worth learning in 2026](/blog/ai-skills-to-learn-in-2027), are all communication and judgment, not code:
 
 - **Prompting**: turning a vague need into clear instructions.
 - **Tool choice**: knowing which assistant fits which job.
@@ -141,7 +141,6 @@ To find your starting point, take the free [AI literacy test](/quiz). It takes a
 - [How to learn AI without coding (a no-code path for 2026)](https://tryiro.com/blog/how-to-learn-ai-without-coding) — You don't need to code to learn AI. The no-code path, the best app for non-technical beginners, and a five-minute-a-day routine that works.
 - [What is an LLM? Large language models explained simply](https://tryiro.com/blog/what-is-an-llm) — What is an LLM? A large language model is an AI trained on text to predict the next word. How LLMs work, examples, and what they're bad at, in plain English.
 - [How long does it take to learn AI? A realistic timeline](https://tryiro.com/blog/how-long-to-learn-ai) — How long does it take to learn AI? With five minutes of daily practice you can be useful in two to three weeks. A realistic week-by-week timeline.
-- [The 7 AI skills worth learning in 2026](https://tryiro.com/blog/ai-skills-for-2026) — Prompting, tool choice, judgment, verification, workflow design, agents, and continuous learning: why these seven skills are durable and how to build each.
 - [What is generative AI? A simple explanation with examples](https://tryiro.com/blog/what-is-generative-ai) — A plain-English answer: how generative AI works, real examples across text, images, video and code, how it differs from traditional AI, and where it fails.
 - [The AI Fluency Pyramid: the 5 levels of getting good at AI](https://tryiro.com/blog/the-ai-fluency-pyramid) — A five-level framework for getting good at AI: Access, Operation, Direction, Judgment and Leverage. Find your level and see why most people stall at Level 2.
 - [What is AI literacy? A clear definition for 2026](https://tryiro.com/blog/what-is-ai-literacy) — What is AI literacy? A clear 2026 definition: understanding what AI is, how it works, its limits, and how to use it responsibly — and how to build it.

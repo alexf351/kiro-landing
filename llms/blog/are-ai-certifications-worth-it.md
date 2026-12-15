@@ -124,7 +124,7 @@ Large employers with automated screening may filter on the keyword, which is the
 
 ## Read next
 
-- [The AI skills worth learning in 2026](https://tryiro.com/blog/ai-skills-for-2026)
+- [The 7 AI skills to learn in 2027](https://tryiro.com/blog/ai-skills-to-learn-in-2027)
 - [Will AI take your job?](https://tryiro.com/blog/will-ai-take-your-job)
 - [AI student discounts worth having](https://tryiro.com/blog/ai-student-discounts)
 - [Google AI Essentials alternatives](https://tryiro.com/blog/google-ai-essentials-alternatives)

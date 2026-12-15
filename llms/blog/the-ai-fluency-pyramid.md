@@ -84,7 +84,7 @@ Climb one level at a time with short, active daily practice: learn to direct the
 ## Read next
 
 - [What is AI fluency?](https://tryiro.com/blog/what-is-ai-fluency)
-- [The 7 AI skills worth learning in 2026](https://tryiro.com/blog/ai-skills-for-2026)
+- [The 7 AI skills to learn in 2027](https://tryiro.com/blog/ai-skills-to-learn-in-2027)
 - [How to write a good AI prompt](https://tryiro.com/blog/how-to-write-a-prompt)
 - [Take the free AI IQ test](https://tryiro.com/quiz)
 

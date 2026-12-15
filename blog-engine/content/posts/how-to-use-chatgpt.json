@@ -2,7 +2,8 @@
   "slug": "how-to-use-chatgpt",
   "order": 35,
   "pillar": "ai-tools",
-  "title": "How to use ChatGPT: a beginner's guide for 2026",
+  "title": "How to use ChatGPT: a beginner's guide for 2027",
+  "metaTitle": "How to Use ChatGPT in 2027: Step-by-Step Beginner's Guide",
   "lede": "To use ChatGPT well, give it context, a role, a clear task, and the format you want. Then refine the first answer. Here's how to start, what to use it for, and the habits that get great results.",
   "keyTakeaways": [
     "ChatGPT is free to start: sign up, type a request in plain language, and refine the answer with follow-ups.",
@@ -10,7 +11,7 @@
     "Best starter uses: drafting, summarizing, explaining, brainstorming, and planning. Verify anything important.",
     "Treat the first reply as a draft and iterate; that habit matters more than any 'magic' prompt."
   ],
-  "description": "How to use ChatGPT in 2026: a step-by-step beginner's guide — how to start, what to use it for, how to write prompts that work, and the mistakes to avoid.",
+  "description": "New to ChatGPT? Sign up free, write your first prompt and get better answers in 10 minutes. Includes 5 starter prompts to copy and the mistakes to skip.",
   "keywords": [
     "how to use ChatGPT",
     "how to use ChatGPT for beginners",
@@ -19,7 +20,7 @@
     "getting started with ChatGPT"
   ],
   "datePublished": "2026-06-10",
-  "dateModified": "2026-08-03",
+  "dateModified": "2026-12-15",
   "readingTime": 7,
   "articleSection": "AI tools",
   "feedCategory": "AI tools",
@@ -41,6 +42,10 @@
     {
       "href": "#prompts",
       "label": "Writing prompts"
+    },
+    {
+      "href": "#starter-prompts",
+      "label": "Starter prompts"
     },
     {
       "href": "#uses",
@@ -70,6 +75,11 @@
       "id": "prompts",
       "heading": "How to write prompts that work",
       "html": "<p>A good prompt usually has four parts:</p><ul><li><strong>Context:</strong> the background and constraints.</li><li><strong>Role:</strong> who ChatGPT should act as (\"a patient tutor\").</li><li><strong>Task:</strong> exactly what to do.</li><li><strong>Format:</strong> length, structure, tone.</li></ul><p>Compare <code>write a post about our feature</code> (vague) with <code>You are a marketer. Write a 100-word LinkedIn post announcing our new feature, confident but not hypey, ending with a question.</code> Same tool, far better result. Full walkthrough: <a href=\"/blog/how-to-write-a-prompt\">how to write a good AI prompt</a>.</p>"
+    },
+    {
+      "id": "starter-prompts",
+      "heading": "5 starter prompts to copy",
+      "html": "<p>Copy one, swap the part in brackets, and send it. Then reply with one follow-up to make it better.</p><ol><li><strong>Explain something:</strong> <code>Explain [topic] to me like I'm new to it. Use one everyday example, then give me 3 questions to check I understood.</code></li><li><strong>Draft an email:</strong> <code>Write a short, friendly email to [person] asking [request]. Keep it under 120 words and end with a clear next step.</code></li><li><strong>Summarize:</strong> <code>Summarize the text below in 5 bullet points, then tell me the one thing I should act on. [paste text]</code></li><li><strong>Plan:</strong> <code>I have [time] to [goal]. Make a day-by-day plan with one small task per day.</code></li><li><strong>Brainstorm:</strong> <code>Give me 10 ideas for [thing]. Then pick the 3 strongest and say why.</code></li></ol><p>Good follow-ups: <em>\"Make it shorter.\"</em> <em>\"Make it sound more like me: [paste a sample].\"</em> <em>\"What did you assume? Ask me 3 questions first.\"</em></p><p>Want to practise this instead of reading about it? Iro AI turns prompting into 5-minute daily exercises with feedback, free to start on iPhone and the web.</p>"
     },
     {
       "id": "uses",
@@ -121,6 +131,14 @@
     {
       "q": "What is the fastest way to get good at ChatGPT?",
       "a": "Short daily practice on real prompts beats reading tips. You can <a href=\"/learn-ai-in-5-minutes-a-day\">build real skill in about 5 minutes a day</a>, and ChatGPT is just one tool, so it is worth working toward broader <a href=\"/become-ai-fluent\">AI fluency</a> across Claude, Gemini, and Perplexity too."
+    },
+    {
+      "q": "Do I need to pay for ChatGPT to learn it?",
+      "a": "No. The free plan is enough to learn the basics: writing prompts, following up and checking answers. Paid plans mainly add more usage and newer features, so upgrade only once you use it daily."
+    },
+    {
+      "q": "How long does it take to learn ChatGPT?",
+      "a": "Most beginners get useful results in the first 10 minutes. Getting reliably good takes a couple of weeks of short daily practice: try one real task a day and refine the answer with follow-ups."
     }
   ],
   "related": [
