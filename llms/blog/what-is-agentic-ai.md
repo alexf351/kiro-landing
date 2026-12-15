@@ -66,7 +66,7 @@ The common thread: a multi-step job you'd rather delegate than micromanage.
 
 ## When should you use an agent?
 
-Use an agent for **fuzzy, multi-step tasks that need judgment and can't be fully scripted.** For repeatable, well-defined tasks, simple rule-based [automation](/blog/ai-agents-vs-automation) is more reliable. And for a quick one-off answer, a plain prompt is faster. Knowing which to reach for is itself a skill, covered in [the AI skills worth learning in 2026](/blog/ai-skills-for-2026).
+Use an agent for **fuzzy, multi-step tasks that need judgment and can't be fully scripted.** For repeatable, well-defined tasks, simple rule-based [automation](/blog/ai-agents-vs-automation) is more reliable. And for a quick one-off answer, a plain prompt is faster. Knowing which to reach for is itself a skill, covered in [the AI skills worth learning in 2027](/blog/ai-skills-to-learn-in-2027).
 
 ## The risks (and how to manage them)
 

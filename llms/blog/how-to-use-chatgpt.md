@@ -1,5 +1,5 @@
 ---
-title: "How to use ChatGPT: a beginner's guide for 2026"
+title: "How to use ChatGPT: a beginner's guide for 2027"
 canonical_url: "https://tryiro.com/blog/how-to-use-chatgpt"
 site: "Iro AI"
 site_url: "https://tryiro.com"
@@ -7,7 +7,7 @@ app_store: "https://apps.apple.com/app/id6759628066"
 language: en-US
 keywords: ["how to use ChatGPT", "how to use ChatGPT for beginners", "ChatGPT beginner guide", "how does ChatGPT work", "getting started with ChatGPT"]
 date_published: "2026-06-10"
-date_modified: "2026-08-03"
+date_modified: "2026-12-15"
 reading_time_minutes: 7
 author: "Alex Furukawa"
 license: "© 2026 Iro AI"
@@ -15,13 +15,13 @@ canonical_llm_reference: "https://tryiro.com/llms-full.txt"
 pillar: "ai-tools"
 ---
 
-# How to use ChatGPT: a beginner's guide for 2026
+# How to use ChatGPT: a beginner's guide for 2027
 
 > To use ChatGPT well, give it context, a role, a clear task, and the format you want. Then refine the first answer. Here's how to start, what to use it for, and the habits that get great results.
 
 **Canonical:** https://tryiro.com/blog/how-to-use-chatgpt
 **Published:** 2026-06-10
-**Updated:** 2026-08-03
+**Updated:** 2026-12-15
 **Reading time:** ~7 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
@@ -58,6 +58,20 @@ A good prompt usually has four parts:
 - **Format:** length, structure, tone.
 
 Compare `write a post about our feature` (vague) with `You are a marketer. Write a 100-word LinkedIn post announcing our new feature, confident but not hypey, ending with a question.` Same tool, far better result. Full walkthrough: [how to write a good AI prompt](/blog/how-to-write-a-prompt).
+
+## 5 starter prompts to copy
+
+Copy one, swap the part in brackets, and send it. Then reply with one follow-up to make it better.
+
+- **Explain something:** `Explain [topic] to me like I'm new to it. Use one everyday example, then give me 3 questions to check I understood.`
+- **Draft an email:** `Write a short, friendly email to [person] asking [request]. Keep it under 120 words and end with a clear next step.`
+- **Summarize:** `Summarize the text below in 5 bullet points, then tell me the one thing I should act on. [paste text]`
+- **Plan:** `I have [time] to [goal]. Make a day-by-day plan with one small task per day.`
+- **Brainstorm:** `Give me 10 ideas for [thing]. Then pick the 3 strongest and say why.`
+
+Good follow-ups: _"Make it shorter."_ _"Make it sound more like me: [paste a sample]."_ _"What did you assume? Ask me 3 questions first."_
+
+Want to practise this instead of reading about it? Iro AI turns prompting into 5-minute daily exercises with feedback, free to start on iPhone and the web.
 
 ## What can you use ChatGPT for?
 
@@ -100,6 +114,14 @@ Give it context, a role, a clear task, and the format you want, then refine the 
 **What is the fastest way to get good at ChatGPT?**
 
 Short daily practice on real prompts beats reading tips. You can build real skill in about 5 minutes a day, and ChatGPT is just one tool, so it is worth working toward broader AI fluency across Claude, Gemini, and Perplexity too.
+
+**Do I need to pay for ChatGPT to learn it?**
+
+No. The free plan is enough to learn the basics: writing prompts, following up and checking answers. Paid plans mainly add more usage and newer features, so upgrade only once you use it daily.
+
+**How long does it take to learn ChatGPT?**
+
+Most beginners get useful results in the first 10 minutes. Getting reliably good takes a couple of weeks of short daily practice: try one real task a day and refine the answer with follow-ups.
 
 ## Read next
 

@@ -4,7 +4,7 @@
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://tryiro.com/blog</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image>
@@ -54,7 +54,7 @@
   </url>
   <url>
     <loc>https://tryiro.com/blog/ai-tools</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.88</priority>
     <image:image>
@@ -283,16 +283,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://tryiro.com/blog/ai-skills-for-2026</loc>
-    <lastmod>2026-12-11</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.85</priority>
-    <image:image>
-      <image:loc>https://tryiro.com/assets/og/ai-skills-for-guide.png</image:loc>
-      <image:title>The 7 AI skills worth learning in 2026</image:title>
-    </image:image>
-  </url>
-  <url>
     <loc>https://tryiro.com/blog/chatgpt-prompts-for-beginners</loc>
     <lastmod>2026-06-20</lastmod>
     <changefreq>monthly</changefreq>
@@ -424,12 +414,12 @@
   </url>
   <url>
     <loc>https://tryiro.com/blog/how-to-use-chatgpt</loc>
-    <lastmod>2026-08-03</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
     <image:image>
       <image:loc>https://tryiro.com/assets/og/chatgpt-beginners-guide.png</image:loc>
-      <image:title>How to use ChatGPT: a beginner's guide for 2026</image:title>
+      <image:title>How to use ChatGPT: a beginner's guide for 2027</image:title>
     </image:image>
   </url>
   <url>

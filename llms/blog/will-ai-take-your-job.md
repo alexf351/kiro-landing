@@ -90,7 +90,7 @@ No. AI is reshaping work by automating tasks within jobs, but most roles also re
 ## Read next
 
 - [Are AI certifications worth it?](https://tryiro.com/blog/are-ai-certifications-worth-it)
-- [The 7 AI skills worth learning in 2026](https://tryiro.com/blog/ai-skills-for-2026)
+- [The 7 AI skills to learn in 2027](https://tryiro.com/blog/ai-skills-to-learn-in-2027)
 - [The AI Fluency Pyramid](https://tryiro.com/blog/the-ai-fluency-pyramid)
 
 ## About the author

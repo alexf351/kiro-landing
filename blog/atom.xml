@@ -5,7 +5,7 @@
   <link rel="self" href="https://tryiro.com/blog/atom.xml" type="application/atom+xml"/>
   <link rel="alternate" href="https://tryiro.com/blog" type="text/html"/>
   <id>https://tryiro.com/blog/atom.xml</id>
-  <updated>2026-12-14T00:00:00Z</updated>
+  <updated>2026-12-15T00:00:00Z</updated>
   <rights>© 2026 Iro AI</rights>
   <author><name>Iro AI</name><uri>https://tryiro.com</uri></author>
   <icon>https://tryiro.com/assets/favicon-64.png</icon>
@@ -211,16 +211,6 @@
     <summary>Learning to use AI is faster than most people expect: with about five minutes of focused practice a day, you can be genuinely useful in two to three weeks. Here's a realistic timeline, and why building AI takes far longer than using it.</summary>
   </entry>
   <entry>
-    <title>The 7 AI skills worth learning in 2026</title>
-    <id>https://tryiro.com/blog/ai-skills-for-2026</id>
-    <link href="https://tryiro.com/blog/ai-skills-for-2026"/>
-    <updated>2026-12-11T00:00:00Z</updated>
-    <published>2026-06-04T00:00:00Z</published>
-    <author><name>Iro AI</name></author>
-    <category term="AI fluency"/>
-    <summary>The most valuable AI skill in 2026 isn't any single tool; it's the ability to direct, judge, and apply AI to real work. Here are the seven skills that matter most, why they're durable, and how to build each one.</summary>
-  </entry>
-  <entry>
     <title>15 ChatGPT prompts for beginners (copy, paste, and learn)</title>
     <id>https://tryiro.com/blog/chatgpt-prompts-for-beginners</id>
     <link href="https://tryiro.com/blog/chatgpt-prompts-for-beginners"/>
@@ -351,10 +341,10 @@
     <summary>AI literacy is understanding what AI is, how it works at a basic level, what it can and can't do, and how to use it responsibly. Here's a clear definition, why it matters, and how to build it.</summary>
   </entry>
   <entry>
-    <title>How to use ChatGPT: a beginner's guide for 2026</title>
+    <title>How to use ChatGPT: a beginner's guide for 2027</title>
     <id>https://tryiro.com/blog/how-to-use-chatgpt</id>
     <link href="https://tryiro.com/blog/how-to-use-chatgpt"/>
-    <updated>2026-08-03T00:00:00Z</updated>
+    <updated>2026-12-15T00:00:00Z</updated>
     <published>2026-06-10T00:00:00Z</published>
     <author><name>Iro AI</name></author>
     <category term="AI tools"/>

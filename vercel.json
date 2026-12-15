@@ -83,6 +83,11 @@
       "permanent": true
     },
     {
+      "source": "/blog/ai-skills-for-2026",
+      "destination": "/blog/ai-skills-to-learn-in-2027",
+      "permanent": true
+    },
+    {
       "source": "/index.html",
       "destination": "/",
       "permanent": true
@@ -1034,10 +1039,6 @@
     {
       "source": "/blog/how-long-to-learn-ai",
       "destination": "/blog/how-long-to-learn-ai.html"
-    },
-    {
-      "source": "/blog/ai-skills-for-2026",
-      "destination": "/blog/ai-skills-for-2026.html"
     },
     {
       "source": "/blog/chatgpt-prompts-for-beginners",

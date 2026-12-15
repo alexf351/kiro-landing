@@ -76,7 +76,7 @@ ai for productivity           https://tryiro.com/llms/ai-productivity.md
 ai video generation course    https://tryiro.com/llms/ai-video-generation-course.md
 how to become ai fluent       https://tryiro.com/llms/become-ai-fluent.md
 best ai learning app          https://tryiro.com/llms/best-ai-learning-app.md
-iro ai changelog              https://tryiro.com/llms/changelog.md
+changelog                     https://tryiro.com/llms/changelog.md
 duolingo for ai               https://tryiro.com/llms/duolingo-for-ai.md
 editorial policy              https://tryiro.com/llms/editorial-policy.md
 iro ai faq                    https://tryiro.com/llms/faq.md
@@ -105,7 +105,7 @@ ai iq test by iro ai          https://tryiro.com/llms/quiz.md
 vibe coding course            https://tryiro.com/llms/vibe-coding-course.md
 
 ## Blog (markdown mirrors)
-# 177 post and pillar mirrors, generated
+# 178 post and pillar mirrors, generated
 ai agents explained           https://tryiro.com/llms/blog/ai-agents-explained.md
 ai agents vs. automation      https://tryiro.com/llms/blog/ai-agents-vs-automation.md
 ai agents and automation      https://tryiro.com/llms/blog/ai-agents.md
@@ -123,7 +123,7 @@ ai for small business         https://tryiro.com/llms/blog/ai-for-small-business
 ai for teachers               https://tryiro.com/llms/blog/ai-for-teachers.md
 ai learning app for professi  https://tryiro.com/llms/blog/ai-learning-app-for-professionals.md
 ai learning apps              https://tryiro.com/llms/blog/ai-learning-apps.md
-ai skills for 2026            https://tryiro.com/llms/blog/ai-skills-for-2026.md
+7 ai skills to learn in 2027  https://tryiro.com/llms/blog/ai-skills-to-learn-in-2027.md
 ai student discounts in 2026  https://tryiro.com/llms/blog/ai-student-discounts.md
 ai subscription traps         https://tryiro.com/llms/blog/ai-subscription-traps.md
 ai models explained           https://tryiro.com/llms/blog/ai-tools.md
@@ -246,11 +246,12 @@ kinnu alternatives            https://tryiro.com/llms/blog/kinnu-alternatives.md
 learnova alternatives         https://tryiro.com/llms/blog/learnova-alternatives.md
 meta muse spark               https://tryiro.com/llms/blog/meta-muse-spark.md
 morso alternatives            https://tryiro.com/llms/blog/morso-alternatives.md
+move chatgpt memory to claud  https://tryiro.com/llms/blog/move-chatgpt-memory-to-claude.md
 nerdsip alternatives          https://tryiro.com/llms/blog/nerdsip-alternatives.md
 new ai models in 2026         https://tryiro.com/llms/blog/new-ai-models-2026.md
 nexera alternatives           https://tryiro.com/llms/blog/nexera-alternatives.md
 nexera review                 https://tryiro.com/llms/blog/nexera-review.md
-nibble alternatives           https://tryiro.com/llms/blog/nibble-alternatives.md
+apps like nibble in 2027      https://tryiro.com/llms/blog/nibble-alternatives.md
 notion ai vs chatgpt          https://tryiro.com/llms/blog/notion-ai-vs-chatgpt.md
 personal ai agents compared   https://tryiro.com/llms/blog/personal-ai-agents-compared.md
 prompt engineering exercises  https://tryiro.com/llms/blog/prompt-engineering-exercises.md
