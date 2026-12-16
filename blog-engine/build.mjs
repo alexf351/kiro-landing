@@ -484,25 +484,52 @@ function renderPost(post) {
       acceptedAnswer: { '@type': 'Answer', text: stripTags(f.a) },
     })),
   };
-  // Optional HowTo schema for step-by-step posts (built from the listed section ids).
-  const howToLd = post.howToStepIds
+  // Optional HowTo schema for step-by-step posts. Two ways to opt in, both built only
+  // from steps that are on the page:
+  //   howToStepIds: ["sec-a", "sec-b"]   each listed section is one step (heading = name)
+  //   howToListSection: "sec-id"         each <li> of the first <ol> in that section is one
+  //                                      step (its <strong> lead = name, the whole item = text)
+  // howToName names the task; howToTotalTime (ISO 8601, e.g. "PT10M") is added only when set,
+  // because reading time is not the time the task takes.
+  const stepText = (h) =>
+    stripTags(String(h).replace(/<\/(p|li|h[1-6]|div|figure|figcaption|ul|ol|blockquote|pre)>/gi, ' ').replace(/<br\s*\/?>/gi, ' '))
+      .replace(/&rsquo;|&lsquo;|&#39;|&#x27;/g, "'")
+      .replace(/&ldquo;|&rdquo;/g, '"')
+      .replace(/&ndash;/g, '\u2013')
+      .replace(/&mdash;/g, '\u2014')
+      .replace(/&nbsp;/g, ' ')
+      .replace(/\s+/g, ' ')
+      .trim();
+  let howToSteps = null;
+  if (post.howToStepIds) {
+    howToSteps = post.howToStepIds.map((sid, i) => {
+      const s = post.sections.find((x) => x.id === sid);
+      if (!s) throw new Error(`${post.slug}: howToStepIds names missing section "${sid}"`);
+      return { '@type': 'HowToStep', position: i + 1, name: stepText(s.heading), text: stepText(s.html), url: `${url}#${sid}` };
+    });
+  } else if (post.howToListSection) {
+    const sid = post.howToListSection;
+    const s = post.sections.find((x) => x.id === sid);
+    const ol = s && /<ol[^>]*>([\s\S]*?)<\/ol>/i.exec(s.html);
+    if (!ol) throw new Error(`${post.slug}: howToListSection "${sid}" has no <ol>`);
+    const items = [...ol[1].matchAll(/<li[^>]*>([\s\S]*?)<\/li>/gi)].map((m) => m[1]);
+    if (items.length < 2) throw new Error(`${post.slug}: howToListSection "${sid}" has fewer than 2 steps`);
+    howToSteps = items.map((li, i) => {
+      const lead = /<strong>([\s\S]*?)<\/strong>/i.exec(li);
+      const text = stepText(li);
+      const name = lead ? stepText(lead[1]).replace(/[.,:;]+$/, '') : text.split(/(?<=[.!?])\s/)[0];
+      return { '@type': 'HowToStep', position: i + 1, name, text, url: `${url}#${sid}` };
+    });
+  }
+  const howToLd = howToSteps
     ? {
         '@context': 'https://schema.org',
         '@type': 'HowTo',
         name: post.howToName || title,
         description: desc,
         image: ogImg,
-        totalTime: `PT${rt}M`,
-        step: post.howToStepIds.map((sid, i) => {
-          const s = post.sections.find((x) => x.id === sid);
-          return {
-            '@type': 'HowToStep',
-            position: i + 1,
-            name: s ? s.heading : sid,
-            text: s ? stripTags(s.html) : '',
-            url: `${url}#${sid}`,
-          };
-        }),
+        ...(post.howToTotalTime ? { totalTime: post.howToTotalTime } : {}),
+        step: howToSteps,
       }
     : null;
 
@@ -705,8 +732,9 @@ ${HEAD_ICONS}
 ${FONTS_CSS}
 ${relatedLinks}
 <script type="application/ld+json">${jsonld(faqLd)}</script>${
-    howToLd ? `\n<script type="application/ld+json">${jsonld(howToLd)}</script>` : '',
-    itemListLd ? `\n<script type="application/ld+json">${jsonld(itemListLd)}</script>` : ''
+    // Concatenate: a comma here would keep only the last block and silently drop HowTo.
+    (howToLd ? `\n<script type="application/ld+json">${jsonld(howToLd)}</script>` : '') +
+    (itemListLd ? `\n<script type="application/ld+json">${jsonld(itemListLd)}</script>` : '')
   }
 ${ANALYTICS}
 </head>
