@@ -45,7 +45,7 @@
   --ink:#F6F3FF;--ink-2:#B9B2E0;--ink-3:#8E88BD;
   --accent:#34E8AE;--accent-ink:#03261B;--accent-edge:#0F9E72;
   --violet:#8F6BFF;--gold:#FFCB52;--danger:#FF7A6B;
-  --g:#8F6BFF; /* game colour: violet for the daily game, the maker's pick for player games */
+  --g:#8F6BFF;--g-ink:#fff; /* game color: violet for the daily game, the maker's pick for player games */
   --ease:cubic-bezier(.2,.8,.2,1);
 }
 html{-webkit-text-size-adjust:100%}
@@ -54,6 +54,7 @@ body{background:var(--bg);color:var(--ink);font-family:'Outfit',system-ui,-apple
   background:radial-gradient(ellipse 70% 40% at 50% -8%,color-mix(in srgb,var(--g) 26%,transparent),transparent 70%),
     radial-gradient(ellipse 60% 50% at 100% 100%,rgba(52,232,174,.05),transparent 60%),var(--bg);background-attachment:fixed}
 a{color:var(--accent)}
+img{max-width:100%;height:auto}
 h1,h2,h3{font-family:'Geist','Outfit',sans-serif;font-weight:800;letter-spacing:-.02em;line-height:1.12}
 button{font:inherit;color:inherit;cursor:pointer}
 input,textarea,select{font:inherit;color:inherit}
@@ -78,7 +79,7 @@ input,textarea,select{font:inherit;color:inherit}
   transition:transform .12s var(--ease),box-shadow .12s var(--ease)}
 .btn:active{transform:translateY(4px);box-shadow:0 1px 0 var(--accent-edge)}
 .btn:disabled{opacity:.45;cursor:not-allowed}
-.btn--g{background:var(--g);color:#fff;box-shadow:0 5px 0 color-mix(in srgb,var(--g) 60%,#000),0 10px 28px color-mix(in srgb,var(--g) 30%,transparent)}
+.btn--g{background:var(--g);color:var(--g-ink);box-shadow:0 5px 0 color-mix(in srgb,var(--g) 60%,#000),0 10px 28px color-mix(in srgb,var(--g) 30%,transparent)}
 .btn--g:active{box-shadow:0 1px 0 color-mix(in srgb,var(--g) 60%,#000)}
 .btn--ghost{background:rgba(255,255,255,.06);color:var(--ink);box-shadow:0 4px 0 rgba(0,0,0,.35);border:1px solid var(--line-strong)}
 .btn--ghost:active{box-shadow:0 1px 0 rgba(0,0,0,.35)}
@@ -92,26 +93,26 @@ input,textarea,select{font:inherit;color:inherit}
 .tiny{font-size:13px;color:var(--ink-3)}
 
 /* ---------- the dive scene (sky, ice, water) ---------- */
-.scene{position:relative;border-radius:28px;overflow:hidden;isolation:isolate;border:1px solid var(--line-strong);
-  background:linear-gradient(180deg,#1b1450 0%,#2a1d6e 24%,#120f3c 24.2%,#0d1a4a 40%,#08123a 65%,#050a24 100%)}
-.scene::before{content:'';position:absolute;inset:0 0 76% 0;z-index:-1;
+.scene{--sky:120px;position:relative;border-radius:28px;overflow:hidden;isolation:isolate;border:1px solid var(--line-strong);
+  background:linear-gradient(180deg,#1b1450 0,#2a1d6e var(--sky),#120f3c calc(var(--sky) + 1px),#0d1a4a calc(var(--sky) + 90px),#08123a 70%,#050a24 100%)}
+.scene::before{content:'';position:absolute;top:0;left:0;right:0;height:var(--sky);z-index:-1;
   background:radial-gradient(ellipse 60% 120% at 20% 0%,color-mix(in srgb,var(--g) 55%,transparent),transparent 70%),
     radial-gradient(ellipse 50% 100% at 85% 10%,rgba(52,232,174,.35),transparent 70%)}
-.ice{position:absolute;left:0;right:0;top:24%;height:22px;transform:translateY(-55%);z-index:2;
+.ice{position:absolute;left:0;right:0;top:var(--sky);height:22px;transform:translateY(-55%);z-index:2;
   background:linear-gradient(180deg,#f3f1ff,#cfc8ff 60%,#a99ff0);clip-path:polygon(0 0,100% 0,100% 55%,93% 75%,86% 52%,77% 88%,68% 60%,58% 82%,49% 55%,40% 92%,31% 58%,22% 80%,12% 52%,5% 78%,0 60%)}
-.bubbles{position:absolute;inset:24% 0 0 0;z-index:1;pointer-events:none}
+.bubbles{position:absolute;top:var(--sky);left:0;right:0;bottom:0;z-index:1;pointer-events:none}
 .bubbles i{position:absolute;bottom:-12px;width:7px;height:7px;border-radius:50%;border:1.5px solid rgba(190,220,255,.45);
   animation:rise linear infinite}
 @keyframes rise{to{transform:translateY(-480px);opacity:0}}
-.stars{position:absolute;inset:0 0 76% 0;z-index:-1;background-image:radial-gradient(1.2px 1.2px at 12% 30%,#fff8,transparent),
+.stars{position:absolute;top:0;left:0;right:0;height:var(--sky);z-index:-1;background-image:radial-gradient(1.2px 1.2px at 12% 30%,#fff8,transparent),
   radial-gradient(1px 1px at 33% 60%,#fff6,transparent),radial-gradient(1.4px 1.4px at 58% 22%,#fffa,transparent),
   radial-gradient(1px 1px at 74% 54%,#fff7,transparent),radial-gradient(1.2px 1.2px at 90% 34%,#fff8,transparent)}
 
 /* hub hero */
 .hero{margin:6px auto 0;max-width:1100px;padding:0 clamp(16px,4vw,40px)}
-.hero .scene{min-height:520px;display:grid;grid-template-columns:1fr;place-items:start center}
-.hero-iro{position:absolute;top:24%;left:50%;width:150px;transform:translate(-50%,-92%);z-index:3;filter:drop-shadow(0 10px 18px rgba(0,0,0,.45))}
-.hero-copy{position:relative;z-index:4;margin-top:calc(24% + 34px);text-align:center;padding:0 20px 34px;max-width:620px}
+.hero .scene{--sky:190px;display:grid;grid-template-columns:1fr;place-items:start center}
+.hero-iro{position:absolute;top:var(--sky);left:50%;width:170px;transform:translate(-50%,-86%);z-index:3;filter:drop-shadow(0 10px 18px rgba(0,0,0,.45))}
+.hero-copy{position:relative;z-index:4;margin-top:calc(var(--sky) + 30px);text-align:center;padding:0 20px 34px;max-width:620px}
 .hero-copy h1{font-size:clamp(32px,6vw,52px);margin:10px 0 12px}
 .hero-copy h1 em{font-style:normal;color:var(--gold)}
 .hero-copy p{color:var(--ink-2);font-size:17px;max-width:470px;margin:0 auto}
@@ -199,12 +200,12 @@ input,textarea,select{font:inherit;color:inherit}
 .byline{margin:12px 2px 0;font-size:12.5px;color:var(--ink-3)}
 
 /* ---------- results ---------- */
-.res .scene{height:340px}
-.res .gauge{position:absolute;right:16px;top:24%;bottom:14px;width:2px;background:rgba(255,255,255,.15);z-index:2}
-.res .gauge span{position:absolute;right:8px;transform:translateY(-50%);font-family:'JetBrains Mono',monospace;font-size:10.5px;color:rgba(220,215,255,.55)}
-.res .diver{position:absolute;left:50%;width:96px;z-index:3;transform:translate(-50%,-80%) rotate(0deg);top:24%;
+.res .scene{--sky:110px;height:360px}
+.res .gauge{position:absolute;right:16px;top:var(--sky);bottom:24px;width:2px;background:rgba(255,255,255,.15);z-index:2}
+.res .gauge span{position:absolute;right:8px;white-space:nowrap;transform:translateY(-50%);font-family:'JetBrains Mono',monospace;font-size:10.5px;color:rgba(220,215,255,.55)}
+.res .diver{position:absolute;left:44%;width:92px;z-index:3;transform:translate(-50%,-84%) rotate(0deg);top:var(--sky);
   transition:top 2.2s cubic-bezier(.3,.7,.2,1),transform 2.2s var(--ease);filter:drop-shadow(0 8px 14px rgba(0,0,0,.5))}
-.res .diver.down{transform:translate(-50%,-50%) rotate(160deg)}
+.res .diver.down{transform:translate(-50%,-50%) rotate(170deg)}
 .res .marker{position:absolute;left:0;right:0;height:0;border-top:1px dashed rgba(255,203,82,.55);z-index:2;opacity:0;transition:opacity .4s 2s}
 .res .marker.on{opacity:1}
 .res-head{text-align:center;margin:22px 0 6px}
@@ -243,7 +244,7 @@ textarea.inp{min-height:120px;resize:vertical;line-height:1.5}
 .emojis input{width:58px;text-align:center;font-size:20px;padding:6px}
 .seg{display:inline-flex;border:1.5px solid var(--line-strong);border-radius:13px;overflow:hidden}
 .seg button{padding:10px 14px;background:none;border:0;font-weight:700;font-size:14px;color:var(--ink-2)}
-.seg button[aria-pressed="true"]{background:var(--g);color:#fff}
+.seg button[aria-pressed="true"]{background:var(--g);color:var(--g-ink)}
 .pcard{margin-top:16px;padding:16px;border-radius:20px;border:1px solid var(--line-strong);background:rgba(255,255,255,.03)}
 .pcard-h{display:flex;align-items:center;justify-content:space-between;margin-bottom:4px}
 .pcard-h .mono{font-size:12px;letter-spacing:.18em;color:var(--ink-3)}
@@ -259,8 +260,10 @@ textarea.inp{min-height:120px;resize:vertical;line-height:1.5}
 .note{font-size:13.5px;color:var(--ink-3);margin-top:8px}
 
 /* shared-game intro */
-.gintro{text-align:center;padding:34px 20px 30px}
-.gintro .emoji{font-size:64px;line-height:1}
+.gscene{--sky:130px}
+.gintro{text-align:center;padding:42px 20px 30px}
+.gintro .emoji{font-size:72px;line-height:1;height:88px;filter:drop-shadow(0 8px 12px rgba(0,0,0,.4))}
+.gintro h1{margin-top:34px!important}
 .gintro h1{font-size:clamp(28px,6vw,42px);margin:12px 0 6px}
 .gintro .meta{color:var(--ink-2);margin-bottom:22px}
 
@@ -270,8 +273,8 @@ textarea.inp{min-height:120px;resize:vertical;line-height:1.5}
 
 @media(max-width:760px){
   .grid2{grid-template-columns:1fr}
-  .hero .scene{min-height:560px}
-  .hero-iro{width:120px}
+  .hero .scene{--sky:170px}
+  .hero-iro{width:150px}
   .logo small{display:none}
 }
 @media(max-width:420px){
@@ -362,7 +365,7 @@ textarea.inp{min-height:120px;resize:vertical;line-height:1.5}
 
 <!-- SHARED GAME INTRO -->
 <main id="vIntro" class="col" hidden>
-  <div class="scene" style="margin-top:6px">
+  <div class="scene gscene" style="margin-top:6px">
     <div class="stars" aria-hidden="true"></div>
     <div class="ice" aria-hidden="true"></div>
     <div class="bubbles" aria-hidden="true" data-bubbles="7"></div>
@@ -370,7 +373,7 @@ textarea.inp{min-height:120px;resize:vertical;line-height:1.5}
       <div class="emoji" id="giEmoji"></div>
       <h1 id="giTitle"></h1>
       <div class="meta" id="giMeta"></div>
-      <div style="display:flex;flex-direction:column;gap:12px;align-items:center;margin-top:120px">
+      <div style="display:flex;flex-direction:column;gap:12px;align-items:center;margin-top:28px">
         <button class="btn btn--g" type="button" id="giPlay">Start</button>
         <div class="countdown" id="giCountdown"></div>
       </div>
@@ -449,7 +452,7 @@ textarea.inp{min-height:120px;resize:vertical;line-height:1.5}
     <div class="fld"><span class="lbl">Seconds per prompt</span><div class="seg" id="mkSecs" role="group" aria-label="Seconds per prompt"></div></div>
   </div>
   <div class="fld"><span class="lbl">Icon</span><div class="emojis" id="mkEmojis"></div></div>
-  <div class="fld"><span class="lbl">Colour</span><div class="swatches" id="mkColors"></div></div>
+  <div class="fld"><span class="lbl">Color</span><div class="swatches" id="mkColors"></div></div>
 
   <div id="mkPrompts"></div>
   <div style="margin-top:14px;display:flex;gap:10px;flex-wrap:wrap">
@@ -786,7 +789,8 @@ function rec(game){const g=store.games[game.key]=store.games[game.key]||{days:{}
 // ---------- views ----------
 const VIEWS=['vHub','vIntro','vPlay','vRes','vMake'];
 function show(v){VIEWS.forEach(x=>{$(x).hidden=x!==v});$('navHub').hidden=v==='vHub';$('navMake').hidden=v==='vMake';window.scrollTo(0,0)}
-function setColor(c){document.documentElement.style.setProperty('--g',c)}
+function setColor(c){const r=parseInt(c.slice(1,3),16),g=parseInt(c.slice(3,5),16),b=parseInt(c.slice(5,7),16);
+  const st=document.documentElement.style;st.setProperty('--g',c);st.setProperty('--g-ink',(0.299*r+0.587*g+0.114*b)>150?'#120E2E':'#fff')}
 function toast(msg){const t=$('toast');t.textContent=msg;t.classList.add('on');clearTimeout(toast.h);toast.h=setTimeout(()=>t.classList.remove('on'),1900)}
 function bubbles(){document.querySelectorAll('[data-bubbles]').forEach(el=>{if(el.childElementCount)return;const n=+el.dataset.bubbles;
   for(let i=0;i<n;i++){const b=document.createElement('i');b.style.left=(6+Math.random()*88)+'%';b.style.animationDuration=(5+Math.random()*7)+'s';
@@ -826,7 +830,8 @@ function renderIntro(game){setColor(game.color);show('vIntro');document.title=ga
 // ---------- play ----------
 let G=null,S=null,timer=null;
 function startGame(game){G=game;const r=rec(game);let day=r.days[game.num];
-  if(!day||game.test||day.done)day={res:[]};
+  if(game.test||!day||day.done&&game.kind==='daily'&&false){day={res:[]}}
+  if(!day||game.test)day={res:[]};
   S={i:day.res.length,res:day.res.slice(),tries:0};if(!game.test){r.days[game.num]=Object.assign(day,{res:S.res});save(store)}
   setColor(game.color);show('vPlay');
   $('pTitle').textContent=game.emoji+' '+game.title+(game.kind==='daily'?' #'+game.num:(game.isDaily?' \u00B7 day '+game.num:''))+(game.test?' (test)':'');
@@ -854,7 +859,7 @@ function record(a,typed){clearInterval(timer);const p=G.prompts[S.i];const t=a?a
   const rare=p.answers.filter(x=>x.tier===4&&x!==a).slice(0,3).map(x=>esc(x.name));
   const common=p.answers.filter(x=>x.tier===0&&x!==a).slice(0,3).map(x=>esc(x.name));
   const last=S.i===G.prompts.length-1;
-  rv.innerHTML='<div class="verdict pop" style="--t:'+T.c+'"><div><div class="vt">'+(a?T.n+'!':(typed==='time'?'Time\u2019s up':'Skipped'))+'</div><div class="va">'+(a?esc(a.name):'No answer this time')+'</div></div><div class="pts">+'+T.p+'</div></div>'+
+  rv.innerHTML='<div class="verdict pop" style="--t:'+T.c+'"><div><div class="vt">'+(a?T.n+(t>=2?'!':''):(typed==='time'?'Time\u2019s up':'Skipped'))+'</div><div class="va">'+(a?esc(a.name):'No answer this time')+'</div></div><div class="pts">+'+T.p+'</div></div>'+
     '<div class="others">'+(rare.length?'<div><span class="k" style="color:'+TIERS[4].c+'">Legendary answers</span><b>'+rare.join(', ')+'</b></div>':'')+
     (common.length?'<div><span class="k" style="color:'+TIERS[0].c+'">Most common</span>'+common.join(', ')+'</div>':'')+'</div>'+
     '<button class="btn btn--g btn--wide" type="button" id="nextBtn">'+(last?'See how deep you dove':'Next prompt')+'</button>';
@@ -875,10 +880,11 @@ function renderResults(game,r){G=game;setColor(game.color);show('vRes');clearInt
   $('resEmo').textContent=r.res.map(x=>x.t<0?MISS.e:TIERS[x.t].e).join(' ');
   $('resRows').innerHTML=game.prompts.map((p,i)=>{const x=r.res[i]||{t:-1};const T=x.t<0?MISS:TIERS[x.t];
     return '<li style="--t:'+T.c+'"><span class="rq">'+esc(p.q)+'</span><span class="ra">'+(x.a?esc(x.a):'\u2014')+'</span><span class="rt">'+T.n+'<br>+'+T.p+'</span></li>'}).join('');
-  const g=$('resGauge');g.innerHTML='';for(let m=0;m<=max;m+=100){const s=document.createElement('span');s.style.top=(m/max*100)+'%';s.textContent=m+' m';g.appendChild(s)}
-  const diver=$('resDiver'),mk=$('resMarker');diver.classList.remove('down');diver.style.top='24%';mk.classList.remove('on');
-  const topPct=24+frac*(100-24-12);mk.style.top=topPct+'%';
-  requestAnimationFrame(()=>requestAnimationFrame(()=>{diver.classList.add('down');diver.style.top=topPct+'%';mk.classList.add('on')}));
+  const g=$('resGauge');g.innerHTML='';for(let m=0;m<=max;m+=(max>500?200:100)){const s=document.createElement('span');s.style.top=(m/max*100)+'%';s.textContent=m+' m';g.appendChild(s)}
+  const diver=$('resDiver'),mk=$('resMarker'),sc=$('resScene');diver.classList.remove('down');diver.style.top='';mk.classList.remove('on');
+  const sky=110,depthPx=sc.clientHeight-sky-24;const y=sky+frac*depthPx;mk.style.top=y+'px';
+  diver.style.transition='none';void diver.offsetWidth;diver.style.transition='';
+  requestAnimationFrame(()=>requestAnimationFrame(()=>{diver.classList.add('down');diver.style.top=Math.max(y,sky+46)+'px';mk.classList.add('on')}));
   const isToday=game.kind==='daily'?game.num===todayNum():game.isDaily;
   if(isToday)tick(()=>{$('resCountdown').innerHTML=(game.kind==='daily'?'Next dive':'New prompts')+' in <b>'+untilMidnight()+'</b>'});else{clearInterval(ticker);$('resCountdown').textContent=''}
   $('ctaLink').href='/download?ct=trivia_'+(game.kind==='daily'?'daily':'custom');
@@ -894,8 +900,8 @@ function copy(text,msg){(navigator.clipboard?navigator.clipboard.writeText(text)
 // ---------- maker ----------
 let draft=null;
 const SAMPLE={t:'90s music trivia',b:'',e:'\uD83C\uDFB5',c:COLORS[4],s:25,q:[
-  ['Name a 90s boy band','Backstreet Boys\nNSYNC/*NSYNC/N Sync\nBoyz II Men\nNew Kids on the Block\nWestlife\nBoyzone\n98 Degrees/98\u00B0\nTake That\nHanson\nO-Town\nLFO\nFive/5ive'],
-  ['Name a Nirvana song','Smells Like Teen Spirit\nCome as You Are\nHeart-Shaped Box/Heart Shaped Box\nLithium\nAll Apologies\nIn Bloom\nRape Me\nDumb\nAbout a Girl\nPolly\nPennyroyal Tea\nAneurysm'],
+  ['Name a 90s boy band','Backstreet Boys\nNSYNC/*NSYNC/N Sync\nBoyz II Men\nNew Kids on the Block\nWestlife\nBoyzone\n98 Degrees/98\u00B0\nTake That\nHanson\nLFO\nFive/5ive'],
+  ['Name a Disney animated movie from the 90s','The Lion King/Lion King\nAladdin\nBeauty and the Beast\nMulan\nTarzan\nPocahontas\nHercules\nThe Hunchback of Notre Dame/Hunchback\nA Goofy Movie/Goofy Movie\nThe Rescuers Down Under/Rescuers Down Under'],
   ['Name one of the Spice Girls (nickname or real name)','Posh Spice/Posh/Victoria Beckham/Victoria Adams\nScary Spice/Scary/Mel B/Melanie Brown\nBaby Spice/Baby/Emma Bunton\nGinger Spice/Ginger/Geri Halliwell/Geri Horner\nSporty Spice/Sporty/Mel C/Melanie Chisholm']]};
 function blankDraft(){return {t:'',b:'',e:EMOJIS[0],c:COLORS[0],s:25,q:[['',''],['',''],['','']]}}
 function fromGame(g){return {t:g.t,b:g.b||'',e:g.e,c:g.c,s:g.s,q:g.q.map(p=>[p[0],p[1]])}}
@@ -904,7 +910,7 @@ function renderMake(){if(!draft){try{draft=JSON.parse(sessionStorage.getItem('ir
   setColor(draft.c);show('vMake');document.title='Free Trivia Maker: Make a Daily Trivia Game | Iro AI';
   $('mkTitle').value=draft.t;$('mkBy').value=draft.b;$('mkShare').hidden=true;$('mkErr').textContent='';
   $('mkSecs').innerHTML=[15,25,40].map(s=>'<button type="button" aria-pressed="'+(draft.s===s)+'" data-s="'+s+'">'+s+'s</button>').join('');
-  $('mkColors').innerHTML=COLORS.map(c=>'<button type="button" style="--s:'+c+'" aria-label="Colour '+c+'" aria-pressed="'+(draft.c===c)+'" data-c="'+c+'"></button>').join('');
+  $('mkColors').innerHTML=COLORS.map(c=>'<button type="button" style="--s:'+c+'" aria-label="Color '+c+'" aria-pressed="'+(draft.c===c)+'" data-c="'+c+'"></button>').join('');
   const custom=!EMOJIS.includes(draft.e);
   $('mkEmojis').innerHTML=EMOJIS.map(e=>'<button type="button" aria-pressed="'+(draft.e===e)+'" data-e="'+e+'">'+e+'</button>').join('')+
     '<input class="inp" id="mkEmojiIn" maxlength="4" aria-label="Or type any emoji" placeholder="+" value="'+(custom?esc(draft.e):'')+'"/>';
