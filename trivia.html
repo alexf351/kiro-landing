@@ -1,0 +1,962 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0, viewport-fit=cover" name="viewport"/>
+<title>Daily AI Trivia: Name the Answer Nobody Else Thinks Of | Iro AI</title>
+<meta content="A free daily AI trivia game from Iro AI. Five prompts, 25 seconds each: any right answer counts, but rarer answers score more. Or make your own daily trivia game and share it." name="description"/>
+<meta content="#0B0920" name="theme-color"/>
+<meta property="og:title" content="Daily AI Trivia: name the answer nobody else thinks of"/>
+<meta property="og:description" content="Five prompts, 25 seconds each. Rare answers score more. A new dive every day, free, from Iro AI. Make your own trivia game too."/>
+<meta property="og:image" content="https://www.tryiro.com/assets/og-card.png"/>
+<meta property="og:url" content="https://tryiro.com/trivia"/>
+<meta property="og:type" content="website"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:title" content="Daily AI Trivia: name the answer nobody else thinks of"/>
+<meta name="twitter:description" content="Five prompts, 25 seconds each. Rare answers score more. A new dive every day, free, from Iro AI."/>
+<meta name="twitter:image" content="https://www.tryiro.com/assets/og-card.png"/>
+<link rel="canonical" href="https://tryiro.com/trivia"/>
+<link rel="alternate" hreflang="en" href="https://tryiro.com/trivia"/>
+<link rel="alternate" hreflang="x-default" href="https://tryiro.com/trivia"/>
+<link rel="icon" type="image/png" href="/assets/favicon-64.png"/>
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png"/>
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large"/>
+<meta name="apple-itunes-app" content="app-id=6759628066"/>
+<link rel="preload" as="style" href="/assets/fonts/fonts.css"/>
+<link href="/assets/fonts/fonts.css" rel="stylesheet" media="print" onload="this.media='all'"/>
+<noscript><link href="/assets/fonts/fonts.css" rel="stylesheet"/></noscript>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"Iro Daily AI Trivia","alternateName":"Iro trivia maker","url":"https://tryiro.com/trivia","applicationCategory":"GameApplication","operatingSystem":"Any (web browser)","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"A free daily AI trivia game: five prompts, 25 seconds each, where rarer correct answers score more. Includes a free maker to create and share your own daily trivia game.","inLanguage":"en","image":"https://www.tryiro.com/assets/og-card.png","provider":{"@type":"Organization","name":"Iro AI","alternateName":"Iro","url":"https://tryiro.com"},"isPartOf":{"@type":"WebSite","name":"Iro AI","url":"https://tryiro.com"}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"How does Iro's daily AI trivia work?","acceptedAnswer":{"@type":"Answer","text":"Every day you get five AI prompts, such as \"Name an AI image generator\", with 25 seconds for each. Any correct answer counts, but rarer answers score more: Common 10 points, Solid 25, Sharp 50, Rare 75 and Legendary 100. Your total is how deep Iro the penguin dives, up to 500 meters."}},
+{"@type":"Question","name":"Is the daily AI trivia game free?","acceptedAnswer":{"@type":"Answer","text":"Yes. It is free, runs in any browser, phone included, and needs no account. A new set of five prompts arrives every day at midnight your time."}},
+{"@type":"Question","name":"Can I make my own trivia game?","acceptedAnswer":{"@type":"Answer","text":"Yes. The free trivia maker lets you write prompts and their accepted answers, most obvious first, and gives you a link to share. Add more than five prompts and it becomes a daily game, serving five new prompts each day."}},
+{"@type":"Question","name":"How is an answer's rarity decided?","acceptedAnswer":{"@type":"Answer","text":"In the daily AI game, rarity is curated by the Iro team from how widely known each answer is, not counted live from players. In a game you make, rarity follows the order you list the answers in: the first ones are Common and the last ones are Legendary."}}
+]}
+</script>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+[hidden]{display:none!important}
+:root{
+  --bg:#0B0920;--bg-2:#100D2C;--card:#16123A;--card-2:#1D1850;
+  --line:rgba(190,180,255,.13);--line-strong:rgba(190,180,255,.24);
+  --ink:#F6F3FF;--ink-2:#B9B2E0;--ink-3:#8E88BD;
+  --accent:#34E8AE;--accent-ink:#03261B;--accent-edge:#0F9E72;
+  --violet:#8F6BFF;--gold:#FFCB52;--danger:#FF7A6B;
+  --g:#8F6BFF; /* game colour: violet for the daily game, the maker's pick for player games */
+  --ease:cubic-bezier(.2,.8,.2,1);
+}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--ink);font-family:'Outfit',system-ui,-apple-system,sans-serif;line-height:1.55;
+  -webkit-font-smoothing:antialiased;min-height:100vh;
+  background:radial-gradient(ellipse 70% 40% at 50% -8%,color-mix(in srgb,var(--g) 26%,transparent),transparent 70%),
+    radial-gradient(ellipse 60% 50% at 100% 100%,rgba(52,232,174,.05),transparent 60%),var(--bg);background-attachment:fixed}
+a{color:var(--accent)}
+h1,h2,h3{font-family:'Geist','Outfit',sans-serif;font-weight:800;letter-spacing:-.02em;line-height:1.12}
+button{font:inherit;color:inherit;cursor:pointer}
+input,textarea,select{font:inherit;color:inherit}
+.mono{font-family:'JetBrains Mono',ui-monospace,monospace}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* nav */
+.nav{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px clamp(16px,4vw,40px);
+  max-width:1100px;margin:0 auto}
+.logo{display:flex;align-items:center;gap:10px;color:var(--ink);text-decoration:none;font-family:'Geist',sans-serif;font-weight:700;font-size:17px}
+.logo img{width:32px;height:32px;border-radius:9px;box-shadow:0 0 0 1px var(--line)}
+.logo small{font-family:'JetBrains Mono',monospace;font-size:10.5px;font-weight:500;letter-spacing:.2em;text-transform:uppercase;color:var(--ink-3);margin-left:2px}
+.nav-r{display:flex;gap:8px;align-items:center}
+.chipbtn{display:inline-flex;align-items:center;gap:7px;padding:8px 13px;border-radius:999px;border:1px solid var(--line-strong);
+  background:rgba(255,255,255,.04);color:var(--ink);font-size:13.5px;font-weight:600;text-decoration:none;white-space:nowrap}
+.chipbtn:hover{background:rgba(255,255,255,.08)}
+
+/* buttons: chunky game buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;border:0;border-radius:16px;padding:15px 24px;
+  font-family:'Geist',sans-serif;font-weight:800;font-size:17px;letter-spacing:-.01em;text-decoration:none;
+  background:var(--accent);color:var(--accent-ink);box-shadow:0 5px 0 var(--accent-edge),0 10px 28px rgba(52,232,174,.22);
+  transition:transform .12s var(--ease),box-shadow .12s var(--ease)}
+.btn:active{transform:translateY(4px);box-shadow:0 1px 0 var(--accent-edge)}
+.btn:disabled{opacity:.45;cursor:not-allowed}
+.btn--g{background:var(--g);color:#fff;box-shadow:0 5px 0 color-mix(in srgb,var(--g) 60%,#000),0 10px 28px color-mix(in srgb,var(--g) 30%,transparent)}
+.btn--g:active{box-shadow:0 1px 0 color-mix(in srgb,var(--g) 60%,#000)}
+.btn--ghost{background:rgba(255,255,255,.06);color:var(--ink);box-shadow:0 4px 0 rgba(0,0,0,.35);border:1px solid var(--line-strong)}
+.btn--ghost:active{box-shadow:0 1px 0 rgba(0,0,0,.35)}
+.btn--sm{padding:10px 16px;font-size:15px;border-radius:13px}
+.btn--wide{width:100%}
+
+.wrap{max-width:1100px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
+.col{max-width:600px;margin:0 auto;padding:0 16px}
+.eyebrow{font-family:'JetBrains Mono',monospace;font-size:11.5px;font-weight:500;letter-spacing:.24em;text-transform:uppercase;color:var(--gold)}
+.muted{color:var(--ink-2)}
+.tiny{font-size:13px;color:var(--ink-3)}
+
+/* ---------- the dive scene (sky, ice, water) ---------- */
+.scene{position:relative;border-radius:28px;overflow:hidden;isolation:isolate;border:1px solid var(--line-strong);
+  background:linear-gradient(180deg,#1b1450 0%,#2a1d6e 24%,#120f3c 24.2%,#0d1a4a 40%,#08123a 65%,#050a24 100%)}
+.scene::before{content:'';position:absolute;inset:0 0 76% 0;z-index:-1;
+  background:radial-gradient(ellipse 60% 120% at 20% 0%,color-mix(in srgb,var(--g) 55%,transparent),transparent 70%),
+    radial-gradient(ellipse 50% 100% at 85% 10%,rgba(52,232,174,.35),transparent 70%)}
+.ice{position:absolute;left:0;right:0;top:24%;height:22px;transform:translateY(-55%);z-index:2;
+  background:linear-gradient(180deg,#f3f1ff,#cfc8ff 60%,#a99ff0);clip-path:polygon(0 0,100% 0,100% 55%,93% 75%,86% 52%,77% 88%,68% 60%,58% 82%,49% 55%,40% 92%,31% 58%,22% 80%,12% 52%,5% 78%,0 60%)}
+.bubbles{position:absolute;inset:24% 0 0 0;z-index:1;pointer-events:none}
+.bubbles i{position:absolute;bottom:-12px;width:7px;height:7px;border-radius:50%;border:1.5px solid rgba(190,220,255,.45);
+  animation:rise linear infinite}
+@keyframes rise{to{transform:translateY(-480px);opacity:0}}
+.stars{position:absolute;inset:0 0 76% 0;z-index:-1;background-image:radial-gradient(1.2px 1.2px at 12% 30%,#fff8,transparent),
+  radial-gradient(1px 1px at 33% 60%,#fff6,transparent),radial-gradient(1.4px 1.4px at 58% 22%,#fffa,transparent),
+  radial-gradient(1px 1px at 74% 54%,#fff7,transparent),radial-gradient(1.2px 1.2px at 90% 34%,#fff8,transparent)}
+
+/* hub hero */
+.hero{margin:6px auto 0;max-width:1100px;padding:0 clamp(16px,4vw,40px)}
+.hero .scene{min-height:520px;display:grid;grid-template-columns:1fr;place-items:start center}
+.hero-iro{position:absolute;top:24%;left:50%;width:150px;transform:translate(-50%,-92%);z-index:3;filter:drop-shadow(0 10px 18px rgba(0,0,0,.45))}
+.hero-copy{position:relative;z-index:4;margin-top:calc(24% + 34px);text-align:center;padding:0 20px 34px;max-width:620px}
+.hero-copy h1{font-size:clamp(32px,6vw,52px);margin:10px 0 12px}
+.hero-copy h1 em{font-style:normal;color:var(--gold)}
+.hero-copy p{color:var(--ink-2);font-size:17px;max-width:470px;margin:0 auto}
+.hero-cta{display:flex;flex-direction:column;align-items:center;gap:14px;margin-top:22px}
+.countdown{font-family:'JetBrains Mono',monospace;font-size:13px;color:var(--ink-3)}
+.countdown b{color:var(--ink);font-weight:600}
+.stats{display:flex;gap:10px;justify-content:center;margin-top:18px;flex-wrap:wrap}
+.stat{background:rgba(11,9,32,.55);border:1px solid var(--line);border-radius:14px;padding:8px 14px;min-width:92px;text-align:center}
+.stat b{display:block;font-family:'JetBrains Mono',monospace;font-size:20px}
+.stat span{font-size:11.5px;color:var(--ink-3);letter-spacing:.04em}
+
+/* tier chips */
+.tiers{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
+.tier{display:inline-flex;align-items:center;gap:7px;padding:6px 11px;border-radius:999px;font-size:13px;font-weight:700;
+  background:color-mix(in srgb,var(--t) 14%,transparent);color:var(--t);border:1px solid color-mix(in srgb,var(--t) 40%,transparent)}
+.tier .mono{font-weight:500;opacity:.85}
+
+/* sections */
+.sec{padding:56px 0 8px}
+.sec h2{font-size:clamp(24px,3.6vw,32px);margin-bottom:12px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.card{background:linear-gradient(180deg,rgba(255,255,255,.045),rgba(255,255,255,.02));border:1px solid var(--line);border-radius:22px;padding:22px}
+.card h3{font-size:20px;margin-bottom:8px}
+.steps{list-style:none;display:grid;gap:12px;margin-top:6px}
+.steps li{display:flex;gap:12px;align-items:flex-start;color:var(--ink-2)}
+.steps li b{flex:none;width:28px;height:28px;border-radius:9px;display:grid;place-items:center;background:var(--card-2);color:var(--gold);font-family:'JetBrains Mono',monospace;font-size:13px}
+.archive{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.archive a{min-width:54px;text-align:center;padding:9px 10px;border-radius:12px;border:1px solid var(--line-strong);text-decoration:none;color:var(--ink);
+  font-family:'JetBrains Mono',monospace;font-size:13px;background:rgba(255,255,255,.03)}
+.archive a.done{border-color:color-mix(in srgb,var(--accent) 45%,transparent);color:var(--accent)}
+.archive a small{display:block;font-size:10.5px;color:var(--ink-3)}
+.mylist{list-style:none;display:grid;gap:8px;margin-top:12px}
+.mylist li{display:flex;align-items:center;gap:10px;padding:10px 12px;border-radius:14px;border:1px solid var(--line);background:rgba(255,255,255,.03)}
+.mylist li .t{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-weight:600}
+.mylist li a,.mylist li button{font-size:13px;font-weight:600;color:var(--accent);background:none;border:0;text-decoration:none}
+.faq details{border-top:1px solid var(--line);padding:14px 0}
+.faq summary{cursor:pointer;font-weight:700;list-style:none;display:flex;justify-content:space-between;gap:12px}
+.faq summary::after{content:'+';color:var(--accent);font-family:'JetBrains Mono',monospace}
+.faq details[open] summary::after{content:'–'}
+.faq p{color:var(--ink-2);margin-top:8px}
+.foot{margin:60px auto 0;padding:24px 16px 40px;display:flex;gap:18px;flex-wrap:wrap;justify-content:center;border-top:1px solid var(--line);max-width:1100px}
+.foot a{color:var(--ink-3);font-size:13.5px;text-decoration:none}
+.foot a:hover{color:var(--ink)}
+
+/* ---------- play ---------- */
+.play{padding-top:4px;padding-bottom:40px}
+.playbar{display:flex;align-items:center;gap:10px;margin:2px 0 14px}
+.playbar .ttl{flex:1;min-width:0;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.dots{display:flex;gap:6px}
+.dots i{width:12px;height:12px;border-radius:4px;background:rgba(255,255,255,.1);border:1px solid var(--line)}
+.dots i.now{background:transparent;border-color:var(--ink-2);box-shadow:0 0 0 3px rgba(255,255,255,.06)}
+.depth{font-family:'JetBrains Mono',monospace;font-size:14px;color:var(--ink-2)}
+.depth b{color:var(--ink)}
+.qcard{position:relative;border-radius:26px;padding:22px 20px 20px;border:1px solid var(--line-strong);overflow:hidden;
+  background:linear-gradient(180deg,color-mix(in srgb,var(--g) 18%,#16123A),#0e0b2c)}
+.qnum{font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.2em;color:var(--ink-3);text-transform:uppercase}
+.qtext{font-family:'Geist',sans-serif;font-weight:800;font-size:clamp(24px,5.4vw,32px);line-height:1.15;margin:10px 0 18px;letter-spacing:-.02em}
+.timer{display:flex;align-items:center;gap:12px;margin-bottom:16px}
+.tbar{flex:1;height:10px;border-radius:999px;background:rgba(255,255,255,.08);overflow:hidden}
+.tbar i{display:block;height:100%;width:100%;transform-origin:left center;background:linear-gradient(90deg,var(--accent),var(--gold));border-radius:inherit}
+.tbar.low i{background:var(--danger)}
+.tnum{font-family:'JetBrains Mono',monospace;font-size:18px;width:30px;text-align:right}
+.tnum.low{color:var(--danger)}
+.ansform{display:flex;gap:10px}
+.ansform input{flex:1;min-width:0;padding:15px 16px;border-radius:15px;border:2px solid var(--line-strong);background:rgba(5,4,20,.55);
+  font-size:18px;outline:none;transition:border-color .15s}
+.ansform input:focus{border-color:var(--g)}
+.ansform .btn{padding:0 20px;font-size:16px}
+.hint{min-height:22px;margin-top:10px;font-size:14px;color:var(--ink-3)}
+.hint.bad{color:var(--danger)}
+.shake{animation:shake .35s}
+@keyframes shake{20%,60%{transform:translateX(-7px)}40%,80%{transform:translateX(7px)}}
+.qacts{display:flex;justify-content:space-between;align-items:center;margin-top:8px}
+.linkbtn{background:none;border:0;color:var(--ink-3);font-size:14px;text-decoration:underline;text-underline-offset:3px}
+.reveal{margin-top:4px}
+.verdict{display:flex;align-items:center;gap:14px;padding:16px;border-radius:18px;background:color-mix(in srgb,var(--t) 14%,#0e0b2c);border:1px solid color-mix(in srgb,var(--t) 45%,transparent)}
+.verdict .pts{font-family:'JetBrains Mono',monospace;font-size:26px;font-weight:600;color:var(--t);margin-left:auto}
+.verdict .vt{font-weight:800;font-family:'Geist',sans-serif;font-size:20px;color:var(--t)}
+.verdict .va{color:var(--ink-2);font-size:14.5px;word-break:break-word}
+.pop{animation:pop .45s var(--ease)}
+@keyframes pop{0%{transform:scale(.85);opacity:0}100%{transform:none;opacity:1}}
+.others{margin:14px 2px 16px;display:grid;gap:8px;font-size:14.5px;color:var(--ink-2)}
+.others b{color:var(--ink);font-weight:700}
+.others .k{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.16em;text-transform:uppercase;display:block;margin-bottom:2px}
+.byline{margin:12px 2px 0;font-size:12.5px;color:var(--ink-3)}
+
+/* ---------- results ---------- */
+.res .scene{height:340px}
+.res .gauge{position:absolute;right:16px;top:24%;bottom:14px;width:2px;background:rgba(255,255,255,.15);z-index:2}
+.res .gauge span{position:absolute;right:8px;transform:translateY(-50%);font-family:'JetBrains Mono',monospace;font-size:10.5px;color:rgba(220,215,255,.55)}
+.res .diver{position:absolute;left:50%;width:96px;z-index:3;transform:translate(-50%,-80%) rotate(0deg);top:24%;
+  transition:top 2.2s cubic-bezier(.3,.7,.2,1),transform 2.2s var(--ease);filter:drop-shadow(0 8px 14px rgba(0,0,0,.5))}
+.res .diver.down{transform:translate(-50%,-50%) rotate(160deg)}
+.res .marker{position:absolute;left:0;right:0;height:0;border-top:1px dashed rgba(255,203,82,.55);z-index:2;opacity:0;transition:opacity .4s 2s}
+.res .marker.on{opacity:1}
+.res-head{text-align:center;margin:22px 0 6px}
+.res-head .big{font-family:'Geist',sans-serif;font-weight:800;font-size:clamp(40px,9vw,56px);letter-spacing:-.03em}
+.res-head .zone{color:var(--gold);font-weight:700}
+.emo{font-size:26px;letter-spacing:4px;text-align:center;margin:6px 0 12px}
+.rows{display:grid;gap:8px;margin:12px 0 18px}
+.rows li{list-style:none;display:grid;grid-template-columns:1fr auto;gap:2px 10px;padding:12px 14px;border-radius:14px;background:rgba(255,255,255,.035);border:1px solid var(--line)}
+.rows .rq{font-size:13px;color:var(--ink-3)}
+.rows .ra{font-weight:700;word-break:break-word}
+.rows .rt{grid-row:1/3;grid-column:2;align-self:center;font-family:'JetBrains Mono',monospace;font-size:13px;color:var(--t);text-align:right}
+.btnrow{display:flex;gap:10px;flex-wrap:wrap}
+.btnrow .btn{flex:1 1 180px}
+.cta{margin-top:22px;display:flex;gap:16px;align-items:center;padding:18px;border-radius:22px;
+  background:linear-gradient(120deg,rgba(143,107,255,.22),rgba(52,232,174,.08));border:1px solid var(--line-strong)}
+.cta img{width:76px;height:76px;flex:none}
+.cta h3{font-size:18px;margin-bottom:4px}
+.cta p{font-size:14.5px;color:var(--ink-2);margin-bottom:10px}
+
+/* ---------- maker ---------- */
+.mk{padding-bottom:60px}
+.mk h1{font-size:clamp(28px,5vw,40px);margin:8px 0 8px}
+.fld{display:grid;gap:6px;margin-top:16px}
+.fld label,.lbl{font-size:13px;font-weight:700;color:var(--ink-2);letter-spacing:.02em}
+.inp{width:100%;padding:13px 14px;border-radius:13px;border:1.5px solid var(--line-strong);background:rgba(5,4,20,.5);font-size:16px;outline:none}
+.inp:focus{border-color:var(--g)}
+textarea.inp{min-height:120px;resize:vertical;line-height:1.5}
+.row{display:flex;gap:12px;flex-wrap:wrap}
+.row>.fld{flex:1 1 160px}
+.swatches{display:flex;gap:8px;flex-wrap:wrap}
+.swatches button{width:36px;height:36px;border-radius:12px;border:2px solid transparent;background:var(--s)}
+.swatches button[aria-pressed="true"]{border-color:#fff;box-shadow:0 0 0 3px rgba(255,255,255,.15)}
+.emojis{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.emojis button{width:40px;height:40px;border-radius:12px;border:1.5px solid var(--line);background:rgba(255,255,255,.04);font-size:20px}
+.emojis button[aria-pressed="true"]{border-color:var(--g);background:color-mix(in srgb,var(--g) 22%,transparent)}
+.emojis input{width:58px;text-align:center;font-size:20px;padding:6px}
+.seg{display:inline-flex;border:1.5px solid var(--line-strong);border-radius:13px;overflow:hidden}
+.seg button{padding:10px 14px;background:none;border:0;font-weight:700;font-size:14px;color:var(--ink-2)}
+.seg button[aria-pressed="true"]{background:var(--g);color:#fff}
+.pcard{margin-top:16px;padding:16px;border-radius:20px;border:1px solid var(--line-strong);background:rgba(255,255,255,.03)}
+.pcard-h{display:flex;align-items:center;justify-content:space-between;margin-bottom:4px}
+.pcard-h .mono{font-size:12px;letter-spacing:.18em;color:var(--ink-3)}
+.pcard-h button{background:none;border:0;color:var(--ink-3);font-size:13px;text-decoration:underline}
+.preview{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.preview .tier{font-size:12px;padding:4px 9px}
+.mkbar{position:sticky;bottom:0;margin-top:20px;padding:14px 0 calc(14px + env(safe-area-inset-bottom));
+  background:linear-gradient(180deg,transparent,var(--bg) 30%);display:flex;gap:10px}
+.mkbar .btn{flex:1}
+.err{color:var(--danger);font-size:14px;margin-top:10px;min-height:20px}
+.sharebox{margin-top:16px;padding:16px;border-radius:20px;border:1px solid color-mix(in srgb,var(--accent) 45%,transparent);background:rgba(52,232,174,.07)}
+.sharebox .inp{font-family:'JetBrains Mono',monospace;font-size:13px}
+.note{font-size:13.5px;color:var(--ink-3);margin-top:8px}
+
+/* shared-game intro */
+.gintro{text-align:center;padding:34px 20px 30px}
+.gintro .emoji{font-size:64px;line-height:1}
+.gintro h1{font-size:clamp(28px,6vw,42px);margin:12px 0 6px}
+.gintro .meta{color:var(--ink-2);margin-bottom:22px}
+
+.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,30px);opacity:0;background:#fff;color:#0B0920;font-weight:700;
+  padding:11px 18px;border-radius:999px;transition:.25s var(--ease);z-index:50;pointer-events:none}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+
+@media(max-width:760px){
+  .grid2{grid-template-columns:1fr}
+  .hero .scene{min-height:560px}
+  .hero-iro{width:120px}
+  .logo small{display:none}
+}
+@media(max-width:420px){
+  .nav .chipbtn span{display:none}
+  .qcard{padding:18px 16px}
+  .ansform .btn{padding:0 16px}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+}
+</style>
+<script src="/consent.js" data-convex-analytics="on"></script>
+</head>
+<body>
+<nav class="nav" aria-label="Main navigation">
+  <a class="logo" href="/" aria-label="Iro AI home"><img alt="" width="32" height="32" src="/assets/kiro-app-icon-128.webp"/><span>Iro AI</span><small>Trivia</small></a>
+  <div class="nav-r">
+    <a class="chipbtn" href="/trivia" id="navHub" hidden>&#x1F427; <span>Daily dive</span></a>
+    <a class="chipbtn" href="/trivia#make" id="navMake">&#x270F;&#xFE0F; <span>Make a game</span></a>
+  </div>
+</nav>
+
+<!-- HUB -->
+<main id="vHub">
+  <section class="hero" aria-labelledby="hub-h">
+    <div class="scene">
+      <div class="stars" aria-hidden="true"></div>
+      <div class="ice" aria-hidden="true"></div>
+      <div class="bubbles" aria-hidden="true" data-bubbles="9"></div>
+      <img class="hero-iro" src="/assets/iro/bronze-wave.webp" width="512" height="512" alt="Iro, the purple penguin, waving from the ice"/>
+      <div class="hero-copy">
+        <div class="eyebrow" id="hubEyebrow">Daily AI Trivia</div>
+        <h1 id="hub-h">Name the answer <em>nobody else</em> thinks of.</h1>
+        <p>Five AI prompts, 25 seconds each. Any right answer counts, but the rarer it is, the deeper Iro dives.</p>
+        <div class="hero-cta">
+          <a class="btn" href="#play" id="hubPlay">Play today&rsquo;s dive</a>
+          <div class="countdown" id="hubCountdown"></div>
+        </div>
+        <div class="stats" id="hubStats" hidden></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <section class="sec" aria-labelledby="score-h" style="text-align:center">
+      <h2 id="score-h">Rare answers dive deeper</h2>
+      <p class="muted" style="max-width:560px;margin:0 auto 18px">Every point is one meter. A perfect day is five Legendary answers and a 500 meter dive.</p>
+      <div class="tiers" id="tierLegend"></div>
+    </section>
+
+    <section class="sec grid2">
+      <div class="card" aria-labelledby="make-h">
+        <div class="eyebrow">Free trivia maker</div>
+        <h3 id="make-h" style="margin-top:8px">Make your own daily trivia</h3>
+        <p class="muted">Pick a theme, write prompts and the answers you&rsquo;ll accept, most obvious first. You get a link to share with friends, a group chat or your class. Add more than five prompts and it becomes a daily game.</p>
+        <div style="margin-top:16px"><a class="btn btn--sm" href="#make">Make a game</a></div>
+        <ul class="mylist" id="myGames" hidden></ul>
+      </div>
+      <div class="card" aria-labelledby="arch-h">
+        <div class="eyebrow">Missed a day?</div>
+        <h3 id="arch-h" style="margin-top:8px">Past dives</h3>
+        <p class="muted">Replay any earlier day. Only today&rsquo;s dive counts toward your streak.</p>
+        <div class="archive" id="archive"></div>
+      </div>
+    </section>
+
+    <section class="sec grid2" aria-labelledby="how-h">
+      <div>
+        <h2 id="how-h">How to play</h2>
+        <ol class="steps">
+          <li><b>1</b><span>Read the prompt, like &ldquo;Name an AI image generator&rdquo;. You have 25 seconds.</span></li>
+          <li><b>2</b><span>Type any answer that fits. Not on our list? Try another before time runs out.</span></li>
+          <li><b>3</b><span>Score by rarity: Common 10, Solid 25, Sharp 50, Rare 75, Legendary 100.</span></li>
+          <li><b>4</b><span>Share your dive. A new set of five arrives at midnight your time.</span></li>
+        </ol>
+      </div>
+      <div class="faq" aria-label="Questions people ask">
+        <h2>Questions</h2>
+        <details><summary>Is it free?</summary><p>Yes. It runs in any browser, phone included, with no account. Your streak is kept on this device.</p></details>
+        <details><summary>How is rarity decided?</summary><p>In the daily AI game, the Iro team grades each answer by how widely known it is. It isn&rsquo;t counted live from players. In a game you make, rarity follows the order you list the answers in.</p></details>
+        <details><summary>My answer was right but didn&rsquo;t count.</summary><p>Each prompt has a curated list, so a correct but unlisted answer can miss. Spelling slips and common alternate names are accepted.</p></details>
+        <details><summary>Where do the games I make live?</summary><p>The whole game is stored inside its link, so nothing is uploaded and there&rsquo;s no account. Keep the link: it is the game.</p></details>
+        <details><summary>Want more than trivia?</summary><p><a href="/">Iro</a> teaches AI skills in 5-minute lessons on iPhone and the web. You can also test yourself with the <a href="/quiz">AI IQ test</a>.</p></details>
+      </div>
+    </section>
+  </div>
+</main>
+
+<!-- SHARED GAME INTRO -->
+<main id="vIntro" class="col" hidden>
+  <div class="scene" style="margin-top:6px">
+    <div class="stars" aria-hidden="true"></div>
+    <div class="ice" aria-hidden="true"></div>
+    <div class="bubbles" aria-hidden="true" data-bubbles="7"></div>
+    <div class="gintro" style="position:relative;z-index:3;margin-top:0">
+      <div class="emoji" id="giEmoji"></div>
+      <h1 id="giTitle"></h1>
+      <div class="meta" id="giMeta"></div>
+      <div style="display:flex;flex-direction:column;gap:12px;align-items:center;margin-top:120px">
+        <button class="btn btn--g" type="button" id="giPlay">Start</button>
+        <div class="countdown" id="giCountdown"></div>
+      </div>
+    </div>
+  </div>
+  <p class="byline" style="text-align:center">A player-made game. Iro didn&rsquo;t write these prompts. <a href="#make">Make your own</a></p>
+</main>
+
+<!-- PLAY -->
+<main id="vPlay" class="col play" hidden>
+  <div class="playbar">
+    <div class="ttl" id="pTitle"></div>
+    <div class="dots" id="pDots" aria-hidden="true"></div>
+    <div class="depth" aria-live="off"><b id="pDepth">0</b> m</div>
+  </div>
+  <div class="qcard" id="qcard">
+    <div class="qnum" id="qNum"></div>
+    <div class="qtext" id="qText" role="heading" aria-level="1"></div>
+    <div id="qAsk">
+      <div class="timer" id="timerRow"><div class="tbar" id="tbar"><i id="tfill"></i></div><div class="tnum mono" id="tnum" aria-live="off"></div></div>
+      <form class="ansform" id="ansForm" autocomplete="off">
+        <label class="sr" for="ansIn">Your answer</label>
+        <input id="ansIn" type="text" maxlength="80" placeholder="Type an answer" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="go"/>
+        <button class="btn btn--g" type="submit">Go</button>
+      </form>
+      <div class="hint" id="hint" aria-live="polite"></div>
+      <div class="qacts"><button class="linkbtn" type="button" id="skipBtn">Skip</button><span class="tiny" id="tries"></span></div>
+    </div>
+    <div class="reveal" id="qReveal" hidden aria-live="polite"></div>
+  </div>
+  <p class="byline" id="pByline"></p>
+</main>
+
+<!-- RESULTS -->
+<main id="vRes" class="col res" hidden>
+  <div class="scene" id="resScene">
+    <div class="stars" aria-hidden="true"></div>
+    <div class="ice" aria-hidden="true"></div>
+    <div class="bubbles" aria-hidden="true" data-bubbles="9"></div>
+    <div class="gauge" id="resGauge" aria-hidden="true"></div>
+    <div class="marker" id="resMarker" aria-hidden="true"></div>
+    <img class="diver" id="resDiver" src="/assets/iro/bronze-cheer.webp" width="640" height="640" alt=""/>
+  </div>
+  <div class="res-head">
+    <div class="eyebrow" id="resEyebrow"></div>
+    <div class="big" id="resBig" aria-live="polite"></div>
+    <div class="zone" id="resZone"></div>
+  </div>
+  <div class="emo" id="resEmo" aria-hidden="true"></div>
+  <ul class="rows" id="resRows"></ul>
+  <div class="btnrow">
+    <button class="btn" type="button" id="shareBtn">Share my dive</button>
+    <a class="btn btn--ghost" href="#make" id="resMake">Make your own</a>
+  </div>
+  <p class="countdown" id="resCountdown" style="text-align:center;margin-top:16px"></p>
+  <div class="cta" id="resCta">
+    <img src="/assets/iro/gold-proud.webp" width="400" height="400" alt="" loading="lazy"/>
+    <div>
+      <h3>Get this sharp at AI every day</h3>
+      <p>Iro teaches ChatGPT, Claude and prompting in 5-minute lessons. Free to start on iPhone and the web.</p>
+      <a class="btn btn--sm" id="ctaLink" href="/download?ct=trivia">Try Iro</a>
+    </div>
+  </div>
+  <p class="byline" id="resRemix" hidden style="text-align:center"></p>
+</main>
+
+<!-- MAKER -->
+<main id="vMake" class="col mk" hidden>
+  <div class="eyebrow" style="margin-top:8px">Free trivia maker</div>
+  <h1>Make a daily trivia game</h1>
+  <p class="muted">Each prompt asks for one answer, and players score more for rarer ones. List the answers you&rsquo;ll accept, most obvious first: the top of the list is Common, the bottom is Legendary.</p>
+
+  <div class="fld"><label for="mkTitle">Game name</label><input class="inp" id="mkTitle" maxlength="60" placeholder="e.g. 90s music trivia"/></div>
+  <div class="row">
+    <div class="fld"><label for="mkBy">Made by (optional)</label><input class="inp" id="mkBy" maxlength="40" placeholder="Your name or handle"/></div>
+    <div class="fld"><span class="lbl">Seconds per prompt</span><div class="seg" id="mkSecs" role="group" aria-label="Seconds per prompt"></div></div>
+  </div>
+  <div class="fld"><span class="lbl">Icon</span><div class="emojis" id="mkEmojis"></div></div>
+  <div class="fld"><span class="lbl">Colour</span><div class="swatches" id="mkColors"></div></div>
+
+  <div id="mkPrompts"></div>
+  <div style="margin-top:14px;display:flex;gap:10px;flex-wrap:wrap">
+    <button class="btn btn--ghost btn--sm" type="button" id="mkAdd">+ Add a prompt</button>
+    <button class="btn btn--ghost btn--sm" type="button" id="mkSample">Fill in an example</button>
+  </div>
+  <p class="note" id="mkDailyNote"></p>
+  <div class="err" id="mkErr" role="alert"></div>
+  <div class="sharebox" id="mkShare" hidden>
+    <div class="lbl" style="margin-bottom:8px">Your game is ready. This link is the game:</div>
+    <input class="inp" id="mkLink" readonly aria-label="Share link"/>
+    <div class="btnrow" style="margin-top:12px">
+      <button class="btn btn--sm" type="button" id="mkCopy">Copy link</button>
+      <a class="btn btn--ghost btn--sm" id="mkOpen" href="#">Play it</a>
+    </div>
+    <p class="note">Nothing is uploaded. If you edit the game later, you&rsquo;ll get a new link.</p>
+  </div>
+  <div class="mkbar">
+    <button class="btn btn--ghost" type="button" id="mkTest">Test play</button>
+    <button class="btn" type="button" id="mkMakeBtn">Get share link</button>
+  </div>
+</main>
+
+<div class="toast" id="toast" role="status"></div>
+<footer class="foot"><a href="/">Iro AI</a><a href="/quiz">AI IQ test</a><a href="/blog">Blog</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="#cookie-settings">Cookie settings</a></footer>
+
+<script>
+// Iro Daily AI Trivia: curated prompt pool.
+// Each prompt: q = the prompt, a = five tiers from most common to rarest
+// (Common, Solid, Sharp, Rare, Legendary). Answers in a tier are separated by
+// "|"; spellings the checker should also accept follow the answer after "/".
+// Rarity is our own curated call, not live player counts.
+const DAILY_POOL=[
+{q:"Name a company that has released its own large language model",a:[
+"OpenAI|Google/Google DeepMind/DeepMind|Meta/Facebook|Anthropic",
+"Microsoft|xAI/x.ai|Mistral AI/Mistral|Amazon/AWS|DeepSeek",
+"Alibaba/Qwen|Cohere|Baidu|Apple|Nvidia",
+"AI21 Labs/AI21|Moonshot AI/Moonshot/Kimi|Zhipu/Zhipu AI/Z.ai|01.AI|IBM|Databricks|Tencent|ByteDance|Samsung|Reka",
+"Technology Innovation Institute/TII|Allen Institute for AI/AI2/Ai2|EleutherAI/Eleuther|Stability AI|Aleph Alpha|MiniMax|Sakana AI/Sakana"]},
+{q:"Name an AI chatbot or AI assistant",a:[
+"ChatGPT|Gemini|Claude",
+"Copilot/Microsoft Copilot|Grok|Siri|Alexa",
+"Perplexity|Meta AI|DeepSeek|Le Chat|Character.AI/Character AI|Pi",
+"Bard|Bing Chat|Replika|Poe|HuggingChat|Ernie Bot/Ernie|Kimi|Qwen Chat/Qwen",
+"ELIZA|PARRY|Tay|Cleverbot|SmarterChild|Xiaoice/XiaoIce"]},
+{q:"Name an AI image generator",a:[
+"Midjourney|DALL-E/DALL E/DALLE/Dall-E 3",
+"Stable Diffusion|Adobe Firefly/Firefly|Ideogram",
+"Leonardo AI/Leonardo|Flux|Imagen|Nano Banana|Canva Magic Media/Magic Media",
+"Craiyon|NightCafe|Playground AI/Playground|Recraft|DreamStudio|Krea",
+"DeepDream/Deep Dream|Artbreeder|Disco Diffusion|VQGAN+CLIP/VQGAN|Aurora"]},
+{q:"Name an AI video generator",a:[
+"Sora|Veo|Runway",
+"Pika|Kling|Luma Dream Machine/Dream Machine/Luma",
+"Synthesia|HeyGen|Hailuo",
+"Haiper|Vidu|Hunyuan Video/HunyuanVideo|Wan|LTX Video/LTX|Seedance",
+"Make-A-Video/Make A Video|Phenaki|Lumiere|Emu Video|Movie Gen|Imagen Video"]},
+{q:"Name an AI coding tool or AI app builder",a:[
+"GitHub Copilot/Copilot|Cursor|Claude Code",
+"Windsurf/Codeium|Codex|Replit|Lovable|Bolt/bolt.new",
+"v0|Cline|Tabnine|Amazon Q Developer/Amazon Q/CodeWhisperer|Gemini Code Assist|Devin|Aider",
+"Cody/Sourcegraph Cody|Continue|Zed|Roo Code|Jules|Augment Code/Augment|OpenHands",
+"Kite|AlphaCode|IntelliCode|Copilot Workspace"]},
+{p:1,q:"Name someone who has been CEO of a major AI lab",a:[
+"Sam Altman|Dario Amodei|Demis Hassabis|Elon Musk",
+"Mustafa Suleyman|Arthur Mensch",
+"Aidan Gomez|Liang Wenfeng|Mira Murati|Ilya Sutskever",
+"Emad Mostaque",
+"Emmett Shear"]},
+{p:1,q:"Name a famous AI researcher, past or present",a:[
+"Geoffrey Hinton/Geoff Hinton|Yann LeCun|Yoshua Bengio|Andrew Ng",
+"Fei-Fei Li|Andrej Karpathy|Ilya Sutskever|Demis Hassabis",
+"Alan Turing|John McCarthy|Marvin Minsky|Ian Goodfellow|Jurgen Schmidhuber/Schmidhuber",
+"Judea Pearl|Stuart Russell|Peter Norvig|Daphne Koller|Richard Sutton|Timnit Gebru",
+"Frank Rosenblatt|Claude Shannon|Herbert Simon|Allen Newell|Joseph Weizenbaum|Arthur Samuel|Seymour Papert"]},
+{p:1,q:"Name a Turing Award winner honored for AI or machine learning work",a:[
+"Geoffrey Hinton/Geoff Hinton|Yann LeCun|Yoshua Bengio",
+"Richard Sutton",
+"Andrew Barto|Judea Pearl",
+"Marvin Minsky|John McCarthy|Leslie Valiant",
+"Herbert Simon|Allen Newell|Edward Feigenbaum|Raj Reddy"]},
+{q:"Name a prompting technique",a:[
+"Few-shot prompting/few shot/few-shot|Chain of thought/chain-of-thought/CoT|Role prompting/role play/persona prompting",
+"Zero-shot prompting/zero shot/zero-shot|System prompt/system prompting|Prompt chaining",
+"Self-consistency|ReAct|Tree of thoughts|Step-back prompting/step back|Meta prompting",
+"Least-to-most prompting/least to most|Generated knowledge prompting/generated knowledge|Retrieval-augmented generation/RAG|Prompt decomposition/decomposition",
+"Emotion prompting|Chain of density|Skeleton of thought|Plan-and-solve/plan and solve|Contrastive chain of thought"]},
+{q:"Name a game where an AI has matched or beaten top human players",a:[
+"Chess|Go",
+"Jeopardy|Poker|StarCraft/StarCraft II",
+"Dota 2/Dota|Checkers/draughts|Backgammon",
+"Shogi|Othello/Reversi|Stratego",
+"Gran Turismo|Bridge|Quake III/Quake|Scrabble"]},
+{q:"Name an AI system made by Google DeepMind",a:[
+"AlphaGo|Gemini",
+"AlphaFold|AlphaZero|Veo|Imagen",
+"AlphaStar|Gemma|AlphaCode|WaveNet|MuZero|Genie",
+"AlphaProof|AlphaGeometry|AlphaDev|GraphCast|Lyria|Chinchilla|Gato|AlphaEvolve",
+"Gopher|Sparrow|Flamingo|AlphaTensor|GNoME|Perceiver|DQN"]},
+{q:"Name an OpenAI product or model",a:[
+"ChatGPT|GPT-4/GPT4|DALL-E/DALL E/DALLE|Sora",
+"Whisper|Codex|GPT-4o/GPT4o|o1|o3|GPT-5/GPT5",
+"Operator|Deep Research|CLIP|GPT-3/GPT3|ChatGPT Atlas/Atlas|Canvas",
+"Jukebox|GPT-2/GPT2|MuseNet|GPT-1/GPT1|InstructGPT|gpt-oss",
+"OpenAI Five|OpenAI Gym/Gym|Universe|Dactyl|Point-E|Shap-E|Triton"]},
+{q:"Name a movie or TV show with an AI character",a:[
+"Her|The Terminator/Terminator|Ex Machina|2001: A Space Odyssey/2001|The Matrix/Matrix",
+"I, Robot/I Robot|WALL-E/Wall E|Westworld|Black Mirror|Blade Runner|A.I. Artificial Intelligence/AI Artificial Intelligence/A.I.",
+"M3GAN/Megan|Transcendence|Chappie|The Creator|Iron Man|Avengers: Age of Ultron/Age of Ultron|Bicentennial Man|Person of Interest",
+"Moon|Interstellar|Alien|WarGames/War Games|Short Circuit|Upgrade|Humans|Mrs. Davis/Mrs Davis|Atlas|Companion",
+"Colossus: The Forbin Project/Colossus|Demon Seed|Electric Dreams|Metropolis|Archive|Automata|Robot & Frank/Robot and Frank|Morgan|Tau"]},
+{q:"Name a fictional AI (the character itself)",a:[
+"HAL 9000/HAL|Skynet|JARVIS|The Terminator/Terminator/T-800",
+"Ultron|Samantha|Ava|WALL-E/Wall E|Agent Smith",
+"GLaDOS|KITT|Data|Cortana|R2-D2/R2D2|C-3PO/C3PO",
+"TARS|GERTY|MOTHER|Dolores|Vision|EDI|SHODAN|M3GAN/Megan",
+"Colossus|Proteus IV/Proteus|WOPR/Joshua|Marvin the Paranoid Android/Marvin|AM|Wintermute|Robby the Robot/Robby"]},
+{q:"Name a type of neural network architecture",a:[
+"Transformer|Convolutional neural network/CNN/ConvNet|Recurrent neural network/RNN",
+"LSTM/Long short-term memory|GAN/Generative adversarial network|Autoencoder|Diffusion model/diffusion",
+"Mixture of experts/MoE|Perceptron/Multilayer perceptron/MLP|VAE/Variational autoencoder|U-Net/UNet|ResNet|Graph neural network/GNN",
+"GRU|State space model/SSM/Mamba|Capsule network/CapsNet|Boltzmann machine/RBM|Hopfield network|Vision transformer/ViT",
+"Kolmogorov-Arnold network/KAN|Echo state network|Neural Turing machine|Spiking neural network/SNN|Liquid neural network|Hyena"]},
+{q:"Name a company that has designed or made AI chips",a:[
+"Nvidia|AMD|Google|Intel",
+"Apple|TSMC|Qualcomm|Amazon/AWS|Cerebras|Groq",
+"Microsoft|Meta|Huawei|Broadcom|SambaNova|Graphcore|Tesla",
+"Tenstorrent|Etched|d-Matrix|Cambricon|Arm|Samsung|Lightmatter|Hailo",
+"Mythic|Rain AI|Esperanto|MatX|Rebellions|FuriosaAI/Furiosa|Untether AI/Untether"]},
+{q:"Name an AI meeting notes or note-taking tool",a:[
+"Otter/Otter.ai|Fireflies/Fireflies.ai|Zoom AI Companion/Zoom",
+"Granola|Fathom|Copilot/Microsoft Teams/Teams|Notion AI/Notion",
+"NotebookLM|Read AI|tl;dv/tldv|Gemini in Google Meet/Google Meet/Gemini",
+"Krisp|Avoma|Fellow|Supernormal",
+"Mem|Reflect|Tactiq|Bluedot"]},
+{q:"Name an AI tool for making presentations",a:[
+"Gamma|Canva|Copilot/PowerPoint",
+"Beautiful.ai/Beautiful AI|Tome|Google Slides/Gemini",
+"Pitch|Plus AI|SlidesAI/Slides AI|Prezi",
+"Decktopus|Presentations.AI/Presentations AI|Napkin AI/Napkin",
+"SlidesGo|Simplified|Sendsteps|MagicSlides"]},
+{q:"Name an AI voice or AI music tool",a:[
+"ElevenLabs/Eleven Labs|Suno",
+"Udio|Descript|Speechify|Murf/Murf AI",
+"PlayHT/Play.ht|Resemble AI/Resemble|Lyria|MusicLM|Stable Audio",
+"WellSaid Labs/WellSaid|AIVA|Boomy|Riffusion|Mubert|Soundraw|LOVO",
+"Jukebox|Magenta|Amper Music/Amper|MuseNet"]},
+{q:"Name an AI company founded in Europe",a:[
+"Mistral AI/Mistral|DeepMind",
+"Stability AI|Synthesia|DeepL|Black Forest Labs",
+"Aleph Alpha|Helsing|Wayve|Lovable",
+"Photoroom|Kyutai|H Company|Owkin|Silo AI|PolyAI|Nscale",
+"Prophesee|Graphcore|Sana Labs|Tractable|Builder.ai"]},
+{q:"Name an open-weight AI model family",a:[
+"Llama|Mistral/Mixtral|DeepSeek",
+"Gemma|Qwen|Phi|gpt-oss",
+"Falcon|Kimi K2/Kimi|GLM|OLMo|Command R|Nemotron",
+"BLOOM|Grok-1|StableLM/Stable LM|Granite|Jamba|Yi|SmolLM",
+"Pythia|GPT-J|GPT-NeoX|MPT|Dolly|Vicuna|Alpaca"]},
+{q:"Name a famous AI benchmark or test",a:[
+"Turing test|ImageNet|MMLU",
+"Humanity's Last Exam/Humanitys Last Exam/HLE|ARC-AGI/ARC|SWE-bench/SWE bench|Chatbot Arena/LMArena/LM Arena",
+"GPQA|HumanEval|GSM8K|MATH|FrontierMath",
+"HellaSwag|BIG-bench/BIG bench|GLUE|SuperGLUE|SQuAD|TruthfulQA",
+"Winograd schema/Winograd|MNIST|CIFAR-10/CIFAR|Lovelace test|WinoGrande"]},
+{q:"Name a programming language used for AI or machine learning",a:[
+"Python",
+"R|JavaScript/JS|C++",
+"Julia|Java|CUDA|MATLAB",
+"Mojo|Rust|Scala|Lua|Swift|Go",
+"Lisp|Prolog|Haskell|Fortran"]},
+{q:"Name a machine learning framework or library",a:[
+"PyTorch|TensorFlow",
+"scikit-learn/sklearn|Keras|Hugging Face Transformers/Transformers/Hugging Face",
+"JAX|LangChain|XGBoost|NumPy|pandas",
+"LightGBM|LlamaIndex|vLLM|MLX|fastai|spaCy|ONNX",
+"Caffe|Theano|MXNet|Torch|Chainer|CNTK"]},
+{q:"Name a humanoid robot or the company that makes it",a:[
+"Optimus/Tesla|Atlas/Boston Dynamics",
+"Figure/Figure AI|Sophia/Hanson Robotics|Unitree",
+"ASIMO/Honda|Ameca/Engineered Arts|Digit/Agility Robotics|NEO/1X",
+"Apollo/Apptronik|Pepper/SoftBank|Walker/UBTech|Valkyrie",
+"iCub|Nadine|GR-1/Fourier|Kepler|Petman"]},
+{q:"Name a company that has built self-driving cars, past or present",a:[
+"Waymo|Tesla",
+"Zoox|Cruise|Uber",
+"Aurora|Baidu/Apollo Go|Pony.ai/Pony|Mobileye",
+"WeRide|Wayve|Motional|Nuro|Argo AI/Argo",
+"Waabi|May Mobility|Kodiak|TuSimple|Comma.ai/comma"]},
+{q:"Name a type of machine learning",a:[
+"Supervised learning/supervised|Unsupervised learning/unsupervised|Reinforcement learning/reinforcement/RL",
+"Deep learning|Semi-supervised learning/semi-supervised|Self-supervised learning/self-supervised|Transfer learning",
+"Federated learning|Online learning|Active learning|Few-shot learning/few-shot|Meta-learning/meta learning",
+"Contrastive learning|Multi-task learning/multitask|Curriculum learning|Imitation learning|Ensemble learning",
+"Inverse reinforcement learning|Hebbian learning|Neuroevolution|Zero-shot learning|Continual learning/lifelong learning"]},
+{q:"Name an AI search engine or AI answer engine",a:[
+"Perplexity|Google AI Overviews/AI Overviews/AI Mode|ChatGPT Search/SearchGPT",
+"Copilot/Bing|You.com",
+"Phind|Brave Search/Brave|Kagi|Arc Search",
+"Exa/Metaphor|Consensus|Elicit|Genspark|Felo",
+"Andi|Komo|Neeva"]},
+{q:"Name a way AI can go wrong (a known failure mode or risk)",a:[
+"Hallucination/hallucinations|Bias|Deepfakes/deepfake",
+"Jailbreak/jailbreaking|Prompt injection|Misinformation|Privacy leaks/privacy",
+"Misalignment|Overfitting|Sycophancy|Data poisoning|Model collapse",
+"Reward hacking|Catastrophic forgetting|Mode collapse|Adversarial examples|Specification gaming",
+"Goal misgeneralization|Sandbagging|Deceptive alignment|Wireheading|Instrumental convergence"]},
+{q:"Name an AI writing assistant",a:[
+"Grammarly|ChatGPT",
+"Jasper|QuillBot|Notion AI",
+"Copy.ai/Copy AI|Wordtune|Writesonic|Sudowrite",
+"Rytr|Lex|ProWritingAid|NovelAI|Writer",
+"Hemingway Editor/Hemingway|HyperWrite|LanguageTool|Moonbeam"]},
+{q:"Name a city known as a major AI hub",a:[
+"San Francisco/SF|London|Beijing",
+"Paris|New York/NYC|Seattle|Toronto|Shenzhen",
+"Montreal|Hangzhou|Tel Aviv|Bangalore/Bengaluru|Boston|Singapore",
+"Zurich|Pittsburgh|Abu Dhabi|Shanghai|Tokyo|Austin",
+"Edmonton|Tübingen/Tubingen|Seoul|Berlin|Cambridge"]},
+{q:"Name a famous chess or Go computer program",a:[
+"Stockfish|Deep Blue|AlphaGo",
+"AlphaZero|Leela Chess Zero/Leela/Lc0|Komodo",
+"Houdini|KataGo|Leela Zero|Fritz|Rybka",
+"Shredder|Crazy Stone|Fine Art|Deep Thought|Hydra|Zen",
+"Belle|HiTech|Chess 4.0/Chess 4|Crafty|Junior|Mac Hack"]},
+{q:"Name a company founded by people who left OpenAI",a:[
+"Anthropic",
+"Safe Superintelligence/SSI|Thinking Machines Lab/Thinking Machines|xAI",
+"Perplexity|Eureka Labs",
+"Adept|Covariant",
+"Periodic Labs"]},
+{q:"Name a setting or spec you'd see for an LLM",a:[
+"Temperature|Context window|Tokens/token limit",
+"Max tokens|Parameters/parameter count|System prompt",
+"Top-p/top p/nucleus sampling|Top-k/top k|Knowledge cutoff/training cutoff|Reasoning effort",
+"Frequency penalty|Presence penalty|Stop sequence/stop sequences|Seed",
+"Logprobs/log probabilities|Repetition penalty|Min-p|Logit bias"]},
+{p:1,q:"Name a winner of the 2024 Nobel Prize in Physics or Chemistry",a:[
+"Geoffrey Hinton/Geoff Hinton",
+"Demis Hassabis",
+"John Hopfield",
+"John Jumper",
+"David Baker"]}
+];
+
+(function(){
+'use strict';
+// ---------- constants ----------
+const TIERS=[
+  {n:'Common',p:10,c:'#D8D3F5',e:'\u2B1C'},
+  {n:'Solid',p:25,c:'#34E8AE',e:'\uD83D\uDFE9'},
+  {n:'Sharp',p:50,c:'#6FB4FF',e:'\uD83D\uDFE6'},
+  {n:'Rare',p:75,c:'#FFCB52',e:'\uD83D\uDFE8'},
+  {n:'Legendary',p:100,c:'#FF7BF0',e:'\uD83D\uDFEA'}];
+const MISS={n:'Miss',p:0,c:'#7C76A8',e:'\u2B1B'};
+const PER_DAY=5, DAILY_SECS=25, EPOCH='2026-12-16', MAX_PROMPTS=60, MAX_ANSWERS=40;
+const COLORS=['#8F6BFF','#34E8AE','#FFCB52','#FF7A6B','#6FB4FF','#FF7BF0'];
+const EMOJIS=['\uD83E\uDDE0','\uD83C\uDFAC','\uD83C\uDFB5','\u26BD','\uD83C\uDF0D','\uD83D\uDCDA','\uD83C\uDF55','\uD83D\uDC3E','\uD83C\uDFAE','\uD83D\uDE80'];
+const SITE='https://tryiro.com/trivia';
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const track=(ev,props)=>{try{if(window.posthog)posthog.capture(ev,props||{})}catch(e){}};
+
+// ---------- storage ----------
+const SKEY='iroTrivia:v1';
+function load(){try{return JSON.parse(localStorage.getItem(SKEY))||{}}catch(e){return {}}}
+function save(s){try{localStorage.setItem(SKEY,JSON.stringify(s))}catch(e){}}
+let store=load(); store.games=store.games||{}; store.mine=store.mine||[];
+
+// ---------- dates ----------
+function ymd(d){return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')}
+function utcOf(s){const p=s.split('-').map(Number);return Date.UTC(p[0],p[1]-1,p[2])}
+function dayIndex(start){return Math.max(0,Math.round((utcOf(ymd(new Date()))-utcOf(start))/864e5))}
+function untilMidnight(){const n=new Date(),m=new Date(n);m.setHours(24,0,0,0);const s=Math.max(0,Math.floor((m-n)/1000));
+  return [Math.floor(s/3600),Math.floor(s%3600/60),s%60].map(x=>String(x).padStart(2,'0')).join(':')}
+
+// ---------- answer matching ----------
+function norm(s){return String(s).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/&/g,' and ')
+  .replace(/['\u2019`]/g,'').replace(/[^a-z0-9+#]+/g,' ').trim().replace(/^(the|a|an) /,'')}
+function key(s){return norm(s).replace(/ /g,'')}
+function lev(a,b){if(a===b)return 0;const m=a.length,n=b.length;if(Math.abs(m-n)>2)return 9;let prev=Array.from({length:n+1},(_,i)=>i);
+  for(let i=1;i<=m;i++){const cur=[i];for(let j=1;j<=n;j++)cur[j]=Math.min(prev[j]+1,cur[j-1]+1,prev[j-1]+(a[i-1]===b[j-1]?0:1));prev=cur}return prev[n]}
+function compileAnswer(raw,tier,people){const parts=raw.split('/').map(x=>x.trim()).filter(Boolean);if(!parts.length)return null;
+  const keys=new Set(parts.map(key).filter(Boolean));
+  if(people){parts.forEach(p=>{const w=norm(p).split(' ');if(w.length>1&&w[w.length-1].length>2)keys.add(w[w.length-1])})}
+  return {name:parts[0],keys:[...keys],tier}}
+function compileDaily(p){const answers=[];p.a.forEach((line,t)=>line.split('|').forEach(r=>{const a=compileAnswer(r,t,p.p);if(a)answers.push(a)}));return {q:p.q,answers}}
+function tierFor(i,n){if(n<=1)return 2;if(n<=5)return Math.round(i*4/(n-1));return Math.min(4,Math.floor(i*5/n))}
+function compileCustom(q,text){const lines=String(text).split('\n').map(x=>x.trim()).filter(Boolean).slice(0,MAX_ANSWERS);
+  return {q,answers:lines.map((l,i)=>compileAnswer(l,tierFor(i,lines.length),false)).filter(Boolean)}}
+function match(prompt,input){const k=key(input);if(!k)return null;const k2=k.length>3&&k.endsWith('s')?k.slice(0,-1):null;
+  for(const a of prompt.answers){if(a.keys.includes(k)||(k2&&a.keys.includes(k2)))return a}
+  if(k.length<5)return null;const tol=k.length>=9?2:1;let best=null,bd=9;
+  for(const a of prompt.answers)for(const ak of a.keys){if(ak.length<5)continue;const d=lev(k,ak);if(d<=tol&&d<bd){bd=d;best=a}}
+  return best}
+
+// ---------- seeded order ----------
+function rng(seed){return function(){seed|=0;seed=seed+0x6D2B79F5|0;let t=Math.imul(seed^seed>>>15,1|seed);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
+function hashStr(s){let h=2166136261;for(let i=0;i<s.length;i++){h^=s.charCodeAt(i);h=Math.imul(h,16777619)}return h>>>0}
+function dayPicks(n,idx,seed,keepFirst){const days=Math.max(1,Math.floor(n/PER_DAY));const cycle=Math.floor(idx/days),k=idx%days;
+  let order=[...Array(n).keys()];if(!(keepFirst&&cycle===0)){const r=rng(seed+cycle*7919);for(let i=n-1;i>0;i--){const j=Math.floor(r()*(i+1));[order[i],order[j]]=[order[j],order[i]]}}
+  return order.slice(k*PER_DAY,k*PER_DAY+PER_DAY)}
+
+// ---------- link encoding ----------
+function b64u(bytes){let s='';for(let i=0;i<bytes.length;i++)s+=String.fromCharCode(bytes[i]);return btoa(s).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'')}
+function unb64u(str){const s=atob(str.replace(/-/g,'+').replace(/_/g,'/'));const b=new Uint8Array(s.length);for(let i=0;i<s.length;i++)b[i]=s.charCodeAt(i);return b}
+async function encodeGame(obj){const bytes=new TextEncoder().encode(JSON.stringify(obj));
+  if('CompressionStream' in window){try{const st=new Blob([bytes]).stream().pipeThrough(new CompressionStream('deflate-raw'));
+    return 'z'+b64u(new Uint8Array(await new Response(st).arrayBuffer()))}catch(e){}}
+  return 'j'+b64u(bytes)}
+async function decodeGame(code){let bytes;const kind=code[0],body=code.slice(1);
+  if(kind==='z'){if(!('DecompressionStream' in window))throw new Error('old-browser');
+    const st=new Blob([unb64u(body)]).stream().pipeThrough(new DecompressionStream('deflate-raw'));bytes=new Uint8Array(await new Response(st).arrayBuffer())}
+  else if(kind==='j')bytes=unb64u(body);else throw new Error('bad');
+  return validGame(JSON.parse(new TextDecoder().decode(bytes)))}
+function str(x,max){return typeof x==='string'?x.slice(0,max):''}
+function validGame(g){if(!g||g.v!==1||!Array.isArray(g.q))throw new Error('bad');
+  const out={v:1,t:str(g.t,60)||'Trivia',b:str(g.b,40),e:str(g.e,16)||'\uD83E\uDDE0',c:COLORS.includes(g.c)?g.c:COLORS[0],
+    s:[15,25,40].includes(g.s)?g.s:25,d:/^\d{4}-\d{2}-\d{2}$/.test(g.d)?g.d:ymd(new Date()),
+    q:g.q.slice(0,MAX_PROMPTS).filter(p=>Array.isArray(p)&&typeof p[0]==='string'&&typeof p[1]==='string').map(p=>[p[0].slice(0,140),p[1].slice(0,4000)])};
+  if(!out.q.length)throw new Error('bad');return out}
+
+// ---------- games ----------
+const DAILY=DAILY_POOL.map(compileDaily);
+function dailyGame(num){const idx=num-1;return {key:'daily',kind:'daily',title:'Iro Daily AI Trivia',emoji:'\uD83D\uDC27',color:COLORS[0],secs:DAILY_SECS,num,
+  prompts:dayPicks(DAILY.length,idx,20261216,false).map(i=>DAILY[i])}}
+function customGame(g,code,opts){const all=g.q.map(p=>compileCustom(p[0],p[1])).filter(p=>p.q&&p.answers.length);
+  const isDaily=all.length>PER_DAY;const num=isDaily?dayIndex(g.d)+1:1;
+  const prompts=isDaily?dayPicks(all.length,num-1,hashStr(code||g.t),true).map(i=>all[i]):all.slice(0,PER_DAY);
+  return {key:opts&&opts.test?'test':'g:'+hashStr(code).toString(36),kind:'custom',test:!!(opts&&opts.test),title:g.t,by:g.b,emoji:g.e,color:g.c,secs:g.s,num,isDaily,prompts,code,raw:g}}
+function todayNum(){return dayIndex(EPOCH)+1}
+function rec(game){const g=store.games[game.key]=store.games[game.key]||{days:{},streak:0,last:0,best:0};return g}
+
+// ---------- views ----------
+const VIEWS=['vHub','vIntro','vPlay','vRes','vMake'];
+function show(v){VIEWS.forEach(x=>{$(x).hidden=x!==v});$('navHub').hidden=v==='vHub';$('navMake').hidden=v==='vMake';window.scrollTo(0,0)}
+function setColor(c){document.documentElement.style.setProperty('--g',c)}
+function toast(msg){const t=$('toast');t.textContent=msg;t.classList.add('on');clearTimeout(toast.h);toast.h=setTimeout(()=>t.classList.remove('on'),1900)}
+function bubbles(){document.querySelectorAll('[data-bubbles]').forEach(el=>{if(el.childElementCount)return;const n=+el.dataset.bubbles;
+  for(let i=0;i<n;i++){const b=document.createElement('i');b.style.left=(6+Math.random()*88)+'%';b.style.animationDuration=(5+Math.random()*7)+'s';
+    b.style.animationDelay=(-Math.random()*8)+'s';const s=4+Math.random()*7;b.style.width=b.style.height=s+'px';el.appendChild(b)}})}
+let ticker=null;function tick(fn){clearInterval(ticker);fn();ticker=setInterval(fn,1000)}
+
+// ---------- hub ----------
+function renderHub(){setColor(COLORS[0]);show('vHub');document.title='Daily AI Trivia: Name the Answer Nobody Else Thinks Of | Iro AI';
+  const num=todayNum(),g=rec({key:'daily'}),today=g.days[num];
+  $('hubEyebrow').textContent='Daily AI Trivia \u00B7 #'+num;
+  const play=$('hubPlay');
+  if(today&&today.done){play.textContent='See today\u2019s dive: '+today.score+' m';play.href='#day='+num}
+  else if(today&&today.res&&today.res.length){play.textContent='Finish today\u2019s dive';play.href='#play'}
+  else{play.textContent='Play today\u2019s dive';play.href='#play'}
+  tick(()=>{$('hubCountdown').innerHTML='Next dive in <b>'+untilMidnight()+'</b>'});
+  const st=$('hubStats');const played=Object.values(g.days).filter(d=>d.done).length;
+  if(played){st.hidden=false;const streak=(g.last===num||g.last===num-1)?g.streak:0;
+    st.innerHTML='<div class="stat"><b>'+streak+'</b><span>Day streak</span></div><div class="stat"><b>'+g.best+' m</b><span>Deepest</span></div><div class="stat"><b>'+played+'</b><span>Played</span></div>'}
+  const ar=$('archive');ar.innerHTML='';for(let n=num;n>=Math.max(1,num-13);n--){const d=g.days[n];const a=document.createElement('a');a.href='#day='+n;
+    if(d&&d.done)a.className='done';a.innerHTML='#'+n+'<small>'+(d&&d.done?d.score+' m':(n===num?'today':'play'))+'</small>';ar.appendChild(a)}
+  const my=$('myGames');if(store.mine.length){my.hidden=false;my.innerHTML=store.mine.slice(0,8).map((m,i)=>
+    '<li><span>'+esc(m.e)+'</span><span class="t">'+esc(m.t)+'</span><a href="'+esc(m.url)+'">Play</a><button type="button" data-copy="'+i+'">Copy link</button><button type="button" data-edit="'+i+'">Edit</button></li>').join('')}
+  else my.hidden=true}
+$('myGames').addEventListener('click',e=>{const c=e.target.closest('[data-copy]'),ed=e.target.closest('[data-edit]');
+  if(c)copy(store.mine[+c.dataset.copy].url);
+  if(ed){const m=store.mine[+ed.dataset.edit];const code=m.url.split('#g=')[1];decodeGame(code).then(g=>{draft=fromGame(g);location.hash='make'}).catch(()=>toast('Couldn\u2019t open that game'))}});
+
+// ---------- shared game intro ----------
+function renderIntro(game){setColor(game.color);show('vIntro');document.title=game.title+' | Trivia on Iro';
+  $('giEmoji').textContent=game.emoji;$('giTitle').textContent=game.title;
+  $('giMeta').textContent=(game.isDaily?'Day '+game.num+' \u00B7 ':'')+game.prompts.length+' prompts \u00B7 '+game.secs+' seconds each'+(game.by?' \u00B7 by '+game.by:'');
+  const r=rec(game).days[game.num];const b=$('giPlay');
+  if(r&&r.done){b.textContent='See your dive: '+r.score+' m';b.onclick=()=>renderResults(game,r)}
+  else{b.textContent=r&&r.res&&r.res.length?'Keep going':'Start';b.onclick=()=>startGame(game)}
+  if(game.isDaily)tick(()=>{$('giCountdown').innerHTML='New prompts in <b>'+untilMidnight()+'</b>'});else{clearInterval(ticker);$('giCountdown').textContent=''}}
+
+// ---------- play ----------
+let G=null,S=null,timer=null;
+function startGame(game){G=game;const r=rec(game);let day=r.days[game.num];
+  if(!day||game.test||day.done)day={res:[]};
+  S={i:day.res.length,res:day.res.slice(),tries:0};if(!game.test){r.days[game.num]=Object.assign(day,{res:S.res});save(store)}
+  setColor(game.color);show('vPlay');
+  $('pTitle').textContent=game.emoji+' '+game.title+(game.kind==='daily'?' #'+game.num:(game.isDaily?' \u00B7 day '+game.num:''))+(game.test?' (test)':'');
+  $('pByline').textContent=game.kind==='custom'?'A player-made game. Iro didn\u2019t write these prompts.':'';
+  track('trivia_started',{game:game.kind,day:game.num,test:!!game.test});
+  if(S.i>=game.prompts.length)return finish();nextPrompt()}
+function dots(){$('pDots').innerHTML=G.prompts.map((_,i)=>{const r=S.res[i];if(r)return '<i style="background:'+(r.t<0?MISS.c:TIERS[r.t].c)+';border-color:transparent"></i>';return i===S.i?'<i class="now"></i>':'<i></i>'}).join('');
+  $('pDepth').textContent=S.res.reduce((s,r)=>s+(r.t<0?0:TIERS[r.t].p),0)}
+function nextPrompt(){const p=G.prompts[S.i];S.tries=0;dots();$('qNum').textContent='Prompt '+(S.i+1)+' of '+G.prompts.length;$('qText').textContent=p.q;
+  $('qAsk').hidden=false;$('qReveal').hidden=true;$('hint').textContent='';$('hint').className='hint';$('tries').textContent='';const inp=$('ansIn');inp.value='';
+  setTimeout(()=>inp.focus({preventScroll:true}),30);startTimer(G.secs)}
+function startTimer(secs){clearInterval(timer);const end=Date.now()+secs*1000;const fill=$('tfill'),bar=$('tbar'),num=$('tnum');
+  fill.style.transition='none';fill.style.transform='scaleX(1)';bar.classList.remove('low');num.classList.remove('low');
+  requestAnimationFrame(()=>requestAnimationFrame(()=>{fill.style.transition='transform '+secs+'s linear';fill.style.transform='scaleX(0)'}));
+  const step=()=>{const left=Math.max(0,Math.ceil((end-Date.now())/1000));num.textContent=left;if(left<=5){bar.classList.add('low');num.classList.add('low')}
+    if(left<=0){clearInterval(timer);record(null,'time')}};step();timer=setInterval(step,200)}
+$('ansForm').addEventListener('submit',e=>{e.preventDefault();if(!S||$('qAsk').hidden)return;const v=$('ansIn').value.trim();if(!v)return;
+  const a=match(G.prompts[S.i],v);if(a)return record(a,v);S.tries++;const h=$('hint');h.textContent='\u201C'+v+'\u201D isn\u2019t on our list. Try another.';h.className='hint bad';
+  const q=$('qcard');q.classList.remove('shake');void q.offsetWidth;q.classList.add('shake');$('ansIn').select();$('tries').textContent=S.tries+(S.tries===1?' miss':' misses')});
+$('skipBtn').addEventListener('click',()=>{if(S&&!$('qAsk').hidden)record(null,'skip')});
+function record(a,typed){clearInterval(timer);const p=G.prompts[S.i];const t=a?a.tier:-1;const r={t,a:a?a.name:'',why:a?'':typed};S.res.push(r);
+  if(!G.test){const d=rec(G).days[G.num];d.res=S.res;save(store)}
+  track('trivia_answer',{game:G.kind,day:G.num,prompt:S.i+1,tier:a?TIERS[t].n:'miss'});
+  const T=a?TIERS[t]:MISS;const rv=$('qReveal');$('qAsk').hidden=true;rv.hidden=false;
+  const rare=p.answers.filter(x=>x.tier===4&&x!==a).slice(0,3).map(x=>esc(x.name));
+  const common=p.answers.filter(x=>x.tier===0&&x!==a).slice(0,3).map(x=>esc(x.name));
+  const last=S.i===G.prompts.length-1;
+  rv.innerHTML='<div class="verdict pop" style="--t:'+T.c+'"><div><div class="vt">'+(a?T.n+'!':(typed==='time'?'Time\u2019s up':'Skipped'))+'</div><div class="va">'+(a?esc(a.name):'No answer this time')+'</div></div><div class="pts">+'+T.p+'</div></div>'+
+    '<div class="others">'+(rare.length?'<div><span class="k" style="color:'+TIERS[4].c+'">Legendary answers</span><b>'+rare.join(', ')+'</b></div>':'')+
+    (common.length?'<div><span class="k" style="color:'+TIERS[0].c+'">Most common</span>'+common.join(', ')+'</div>':'')+'</div>'+
+    '<button class="btn btn--g btn--wide" type="button" id="nextBtn">'+(last?'See how deep you dove':'Next prompt')+'</button>';
+  dots();const nb=$('nextBtn');nb.focus({preventScroll:true});nb.onclick=()=>{S.i++;if(S.i>=G.prompts.length)finish();else nextPrompt()}}
+function zone(m){return m>=450?'The abyss':m>=350?'Midnight zone':m>=250?'Twilight zone':m>=150?'The reef':m>=50?'The shallows':'A splash'}
+function finish(){const score=S.res.reduce((s,r)=>s+(r.t<0?0:TIERS[r.t].p),0);const result={done:true,score,res:S.res};
+  if(!G.test){const g=rec(G);g.days[G.num]=result;const live=G.kind==='daily'?G.num===todayNum():(G.isDaily?G.num===dayIndex(G.raw.d)+1:true);
+    if(live&&g.last!==G.num){g.streak=(g.last===G.num-1)?g.streak+1:1;g.last=G.num}g.best=Math.max(g.best||0,score);save(store)}
+  track('trivia_completed',{game:G.kind,day:G.num,score,test:!!G.test});renderResults(G,result)}
+
+// ---------- results ----------
+function shareText(game,r){const head=game.kind==='daily'?'\uD83D\uDC27 Iro Daily AI Trivia #'+game.num:game.emoji+' '+game.title+(game.isDaily?' \u00B7 day '+game.num:'');
+  return head+'\nDove '+r.score+' m ('+zone(r.score)+')\n'+r.res.map(x=>x.t<0?MISS.e:TIERS[x.t].e).join('')}
+function renderResults(game,r){G=game;setColor(game.color);show('vRes');clearInterval(timer);
+  const max=game.prompts.length*100;const frac=max?r.score/max:0;
+  $('resEyebrow').textContent=game.kind==='daily'?'Iro Daily AI Trivia #'+game.num:game.title+(game.isDaily?' \u00B7 day '+game.num:'')+(game.test?' (test)':'');
+  $('resBig').textContent='Iro dove '+r.score+' m';$('resZone').textContent=zone(r.score);
+  $('resEmo').textContent=r.res.map(x=>x.t<0?MISS.e:TIERS[x.t].e).join(' ');
+  $('resRows').innerHTML=game.prompts.map((p,i)=>{const x=r.res[i]||{t:-1};const T=x.t<0?MISS:TIERS[x.t];
+    return '<li style="--t:'+T.c+'"><span class="rq">'+esc(p.q)+'</span><span class="ra">'+(x.a?esc(x.a):'\u2014')+'</span><span class="rt">'+T.n+'<br>+'+T.p+'</span></li>'}).join('');
+  const g=$('resGauge');g.innerHTML='';for(let m=0;m<=max;m+=100){const s=document.createElement('span');s.style.top=(m/max*100)+'%';s.textContent=m+' m';g.appendChild(s)}
+  const diver=$('resDiver'),mk=$('resMarker');diver.classList.remove('down');diver.style.top='24%';mk.classList.remove('on');
+  const topPct=24+frac*(100-24-12);mk.style.top=topPct+'%';
+  requestAnimationFrame(()=>requestAnimationFrame(()=>{diver.classList.add('down');diver.style.top=topPct+'%';mk.classList.add('on')}));
+  const isToday=game.kind==='daily'?game.num===todayNum():game.isDaily;
+  if(isToday)tick(()=>{$('resCountdown').innerHTML=(game.kind==='daily'?'Next dive':'New prompts')+' in <b>'+untilMidnight()+'</b>'});else{clearInterval(ticker);$('resCountdown').textContent=''}
+  $('ctaLink').href='/download?ct=trivia_'+(game.kind==='daily'?'daily':'custom');
+  const rm=$('resRemix');if(game.kind==='custom'){rm.hidden=false;rm.innerHTML='A player-made game. <a href="#" id="remixLink">Remix it into your own</a>';
+    $('remixLink').onclick=e=>{e.preventDefault();draft=fromGame(game.raw);draft.t=(game.raw.t+' (remix)').slice(0,60);draft.b='';location.hash='make'}}else rm.hidden=true;
+  $('shareBtn').onclick=()=>{const url=game.kind==='daily'?SITE:SITE+'#g='+game.code;const text=shareText(game,r);
+    track('trivia_shared',{game:game.kind,day:game.num,score:r.score});
+    if(navigator.share&&matchMedia('(pointer:coarse)').matches){navigator.share({text:text+'\n',url}).catch(()=>{})}else copy(text+'\n'+url,'Result copied')}}
+
+function copy(text,msg){(navigator.clipboard?navigator.clipboard.writeText(text):Promise.reject()).then(()=>toast(msg||'Link copied'),()=>{
+  const ta=document.createElement('textarea');ta.value=text;document.body.appendChild(ta);ta.select();try{document.execCommand('copy');toast(msg||'Link copied')}catch(e){toast('Copy failed')}ta.remove()})}
+
+// ---------- maker ----------
+let draft=null;
+const SAMPLE={t:'90s music trivia',b:'',e:'\uD83C\uDFB5',c:COLORS[4],s:25,q:[
+  ['Name a 90s boy band','Backstreet Boys\nNSYNC/*NSYNC/N Sync\nBoyz II Men\nNew Kids on the Block\nWestlife\nBoyzone\n98 Degrees/98\u00B0\nTake That\nHanson\nO-Town\nLFO\nFive/5ive'],
+  ['Name a Nirvana song','Smells Like Teen Spirit\nCome as You Are\nHeart-Shaped Box/Heart Shaped Box\nLithium\nAll Apologies\nIn Bloom\nRape Me\nDumb\nAbout a Girl\nPolly\nPennyroyal Tea\nAneurysm'],
+  ['Name one of the Spice Girls (nickname or real name)','Posh Spice/Posh/Victoria Beckham/Victoria Adams\nScary Spice/Scary/Mel B/Melanie Brown\nBaby Spice/Baby/Emma Bunton\nGinger Spice/Ginger/Geri Halliwell/Geri Horner\nSporty Spice/Sporty/Mel C/Melanie Chisholm']]};
+function blankDraft(){return {t:'',b:'',e:EMOJIS[0],c:COLORS[0],s:25,q:[['',''],['',''],['','']]}}
+function fromGame(g){return {t:g.t,b:g.b||'',e:g.e,c:g.c,s:g.s,q:g.q.map(p=>[p[0],p[1]])}}
+function saveDraft(){try{sessionStorage.setItem('iroTriviaDraft',JSON.stringify(draft))}catch(e){}}
+function renderMake(){if(!draft){try{draft=JSON.parse(sessionStorage.getItem('iroTriviaDraft'))}catch(e){}if(!draft)draft=blankDraft()}
+  setColor(draft.c);show('vMake');document.title='Free Trivia Maker: Make a Daily Trivia Game | Iro AI';
+  $('mkTitle').value=draft.t;$('mkBy').value=draft.b;$('mkShare').hidden=true;$('mkErr').textContent='';
+  $('mkSecs').innerHTML=[15,25,40].map(s=>'<button type="button" aria-pressed="'+(draft.s===s)+'" data-s="'+s+'">'+s+'s</button>').join('');
+  $('mkColors').innerHTML=COLORS.map(c=>'<button type="button" style="--s:'+c+'" aria-label="Colour '+c+'" aria-pressed="'+(draft.c===c)+'" data-c="'+c+'"></button>').join('');
+  const custom=!EMOJIS.includes(draft.e);
+  $('mkEmojis').innerHTML=EMOJIS.map(e=>'<button type="button" aria-pressed="'+(draft.e===e)+'" data-e="'+e+'">'+e+'</button>').join('')+
+    '<input class="inp" id="mkEmojiIn" maxlength="4" aria-label="Or type any emoji" placeholder="+" value="'+(custom?esc(draft.e):'')+'"/>';
+  renderPrompts()}
+function renderPrompts(){const box=$('mkPrompts');box.innerHTML=draft.q.map((p,i)=>
+  '<div class="pcard" data-i="'+i+'"><div class="pcard-h"><span class="mono">PROMPT '+(i+1)+'</span>'+(draft.q.length>1?'<button type="button" data-del="'+i+'">Remove</button>':'')+'</div>'+
+  '<div class="fld" style="margin-top:6px"><label for="q'+i+'">Prompt</label><input class="inp" id="q'+i+'" data-k="q" maxlength="140" placeholder="e.g. Name a Pixar movie" value="'+esc(p[0])+'"/></div>'+
+  '<div class="fld"><label for="a'+i+'">Accepted answers, one per line, most obvious first</label><textarea class="inp" id="a'+i+'" data-k="a" placeholder="Toy Story&#10;Finding Nemo&#10;Up&#10;Ratatouille / Ratatouile&#10;Luca">'+esc(p[1])+'</textarea>'+
+  '<span class="tiny">Add other spellings after a slash, like <span class="mono">NSYNC / N Sync</span>.</span></div><div class="preview" id="pv'+i+'"></div></div>').join('');
+  draft.q.forEach((_,i)=>preview(i));dailyNote()}
+function preview(i){const c=compileCustom(draft.q[i][0],draft.q[i][1]);$('pv'+i).innerHTML=c.answers.map(a=>{const T=TIERS[a.tier];return '<span class="tier" style="--t:'+T.c+'">'+esc(a.name)+' <span class="mono">'+T.p+'</span></span>'}).join('')}
+function dailyNote(){const n=draft.q.filter(p=>p[0].trim()&&p[1].trim()).length;
+  $('mkDailyNote').textContent=n>PER_DAY?'With '+n+' prompts this is a daily game: players get 5 new prompts each day, about '+Math.floor(n/PER_DAY)+' days before they repeat in a new order.':
+    'Players get up to 5 prompts. Add more than 5 to make it a daily game with new prompts every day.'}
+$('vMake').addEventListener('input',e=>{const t=e.target;if(!draft)return;
+  if(t.id==='mkTitle')draft.t=t.value;else if(t.id==='mkBy')draft.b=t.value;
+  else if(t.id==='mkEmojiIn'){if(t.value.trim()){draft.e=t.value.trim();document.querySelectorAll('#mkEmojis button').forEach(b=>b.setAttribute('aria-pressed','false'))}}
+  else if(t.dataset.k){const i=+t.closest('.pcard').dataset.i;draft.q[i][t.dataset.k==='q'?0:1]=t.value;if(t.dataset.k==='a')preview(i);dailyNote()}
+  $('mkShare').hidden=true;saveDraft()});
+$('vMake').addEventListener('click',e=>{const b=e.target.closest('button');if(!b||!draft)return;
+  if(b.dataset.s){draft.s=+b.dataset.s;$('mkSecs').querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b))}
+  else if(b.dataset.c){draft.c=b.dataset.c;setColor(draft.c);$('mkColors').querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b))}
+  else if(b.dataset.e){draft.e=b.dataset.e;$('mkEmojiIn').value='';$('mkEmojis').querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b))}
+  else if(b.dataset.del){draft.q.splice(+b.dataset.del,1);renderPrompts()}
+  else if(b.id==='mkAdd'){if(draft.q.length>=MAX_PROMPTS)return toast('That\u2019s the maximum');draft.q.push(['','']);renderPrompts();const i=draft.q.length-1;$('q'+i).focus()}
+  else if(b.id==='mkSample'){draft=JSON.parse(JSON.stringify(SAMPLE));renderMake()}
+  else if(b.id==='mkTest')go(true);else if(b.id==='mkMakeBtn')go(false);else if(b.id==='mkCopy')copy($('mkLink').value);
+  else return;$('mkShare').hidden=b.id==='mkCopy'?false:$('mkShare').hidden;saveDraft()});
+function packDraft(){const q=draft.q.map(p=>[p[0].trim(),p[1].split('\n').map(x=>x.trim()).filter(Boolean).join('\n')]).filter(p=>p[0]&&p[1]);
+  return {v:1,t:draft.t.trim(),b:draft.b.trim(),e:draft.e,c:draft.c,s:draft.s,d:ymd(new Date()),q}}
+async function go(test){const g=packDraft();const err=$('mkErr');
+  if(!g.t)return err.textContent='Give your game a name.';if(!g.q.length)return err.textContent='Add at least one prompt with at least one answer.';
+  err.textContent='';const code=await encodeGame(g);const game=customGame(validGame(g),code,{test});
+  if(test){startGame(game);return}
+  const url=SITE+'#g='+code;$('mkLink').value=url;$('mkOpen').href='#g='+code;$('mkShare').hidden=false;
+  store.mine=[{t:g.t,e:g.e,url}].concat(store.mine.filter(m=>m.t!==g.t)).slice(0,20);save(store);
+  track('trivia_game_created',{prompts:g.q.length,daily:g.q.length>PER_DAY,link_length:url.length});
+  $('mkShare').scrollIntoView({behavior:'smooth',block:'center'})}
+
+// ---------- routing ----------
+async function route(){clearInterval(timer);const h=location.hash.slice(1);
+  if(h==='make')return renderMake();
+  if(h==='play'){const n=todayNum();const r=rec({key:'daily'}).days[n];const game=dailyGame(n);return r&&r.done?renderResults(game,r):startGame(game)}
+  let m=h.match(/^day=(\d+)$/);if(m){const n=Math.min(+m[1],todayNum());if(n<1)return renderHub();const game=dailyGame(n);const r=rec(game).days[n];return r&&r.done?renderResults(game,r):startGame(game)}
+  if(h.startsWith('g=')){const code=h.slice(2);try{const g=await decodeGame(code);return renderIntro(customGame(g,code))}
+    catch(e){renderHub();toast(e.message==='old-browser'?'Open this game in an up-to-date browser':'That game link looks broken');return}}
+  renderHub()}
+window.addEventListener('hashchange',route);
+document.addEventListener('click',e=>{const a=e.target.closest('a[href="/trivia"]');if(a&&location.pathname.replace(/\.html$/,'')==='/trivia'){e.preventDefault();history.pushState('', '', location.pathname);route()}});
+$('tierLegend').innerHTML=TIERS.map(t=>'<span class="tier" style="--t:'+t.c+'">'+t.e+' '+t.n+' <span class="mono">'+t.p+'</span></span>').join('')+'<span class="tier" style="--t:'+MISS.c+'">'+MISS.e+' Miss <span class="mono">0</span></span>';
+bubbles();route();
+})();
+</script>
+</body>
+</html>

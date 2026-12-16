@@ -809,6 +809,10 @@
       "destination": "/quiz.html"
     },
     {
+      "source": "/trivia",
+      "destination": "/trivia.html"
+    },
+    {
       "source": "/privacy",
       "destination": "/privacy.html"
     },
