@@ -4,7 +4,7 @@ canonical_url: "https://tryiro.com/blog/ai-fluency"
 site: "Iro AI"
 site_url: "https://tryiro.com"
 language: en-US
-last_updated: "2026-12-11"
+last_updated: "2026-12-16"
 keywords: ["learn AI", "AI for beginners", "AI concepts explained", "how to learn AI", "AI skills", "AI literacy", "AI fluency", "learn AI without coding"]
 author: "Iro AI"
 license: "© 2026 Iro AI"
@@ -16,7 +16,7 @@ type: "content-pillar"
 > Everything a beginner needs to understand AI and use it well: the core ideas in plain English, the skills worth building, and a realistic plan to get there.
 
 **Canonical:** https://tryiro.com/blog/ai-fluency
-**Last updated:** 2026-12-11
+**Last updated:** 2026-12-16
 
 Learning AI sounds like a technical project. For most people it isn't. You don't need to build models. You need to understand roughly how tools like ChatGPT, Claude and Gemini work, what they're good and bad at, and how to direct and check them.
 
@@ -54,19 +54,19 @@ For anything else, the [AI glossary](/glossary) has plain-language definitions, 
 
 ## The skills that matter more than the theory
 
-Concepts help you understand AI. Skills change what you get out of it. The seven that matter most, from [the AI skills worth learning in 2026](/blog/ai-skills-to-learn-in-2027), are all communication and judgment, not code:
+Concepts help you understand AI. Skills change what you get out of it. The seven that matter most, from [the AI skills worth learning in 2027](/blog/ai-skills-to-learn-in-2027), are about directing and checking AI, not coding it:
 
-- **Prompting**: turning a vague need into clear instructions.
-- **Tool choice**: knowing which assistant fits which job.
-- **Output judgment**: telling a good answer from a confident wrong one.
-- **Verification**: checking facts, numbers and sources before relying on them.
-- **Workflow design**: folding AI into how you already work.
-- **Working with AI agents**: knowing when to hand over a multi-step task, and where agents fail.
-- **Continuous learning**: picking up whatever comes next, quickly.
+- **AI literacy**: knowing what AI can and can&rsquo;t do, and what never to paste into it.
+- **Briefing AI well**: giving it the goal, context, audience and format, like a brief to a colleague.
+- **Checking AI output**: spotting the claim, number or missing caveat that needs a second look.
+- **Delegating to AI agents**: scoping a multi-step task, setting limits and reviewing the result.
+- **Building AI into your workflow**: turning a weekly task into a prompt or template you reuse.
+- **Choosing the right tool**: knowing which assistant fits which job.
+- **Learning as the tools change**: a few minutes a day with new features, not one course every few years.
 
 [The AI Fluency Pyramid](/blog/the-ai-fluency-pyramid) shows how these stack, in five levels: Access, Operation, Direction, Judgment and Leverage. Most people stall at Operation, typing a question and taking whatever comes back, and decide AI is overhyped. The biggest jump is from Operation to Direction, which is mostly one habit: stop asking, start directing.
 
-Prompting is the highest-leverage of the seven, so it has its own hub: [prompt engineering patterns, examples and practice](/blog/prompt-engineering). For a step-by-step route to fluency, see [how to become AI fluent](/become-ai-fluent).
+Briefing AI well is the highest-leverage of the seven, so prompting has its own hub: [prompt engineering patterns, examples and practice](/blog/prompt-engineering). For a step-by-step route to fluency, see [how to become AI fluent](/become-ai-fluent).
 
 ## How long it takes to learn AI
 

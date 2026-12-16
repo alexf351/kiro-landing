@@ -13,6 +13,8 @@
     "Even the top system on the BIRD text-to-SQL leaderboard scores 82.95% execution accuracy on its test set, against 92.96% listed for human data engineers and database students (October 2026). Review is part of the job."
   ],
   "description": "AI-written SQL usually runs, and that's the trap. The 7 mistakes ChatGPT makes in SQL, a prompt that prevents many, and a 6-step check before you trust it.",
+  "howToName": "How to check SQL written by ChatGPT",
+  "howToListSection": "check",
   "keywords": [
     "how to check SQL from ChatGPT",
     "is ChatGPT SQL accurate",
