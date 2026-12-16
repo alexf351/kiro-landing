@@ -31,7 +31,8 @@
     "Nexera AI learning app review"
   ],
   "datePublished": "2026-11-21",
-  "dateModified": "2026-11-21",
+  "dateModified": "2026-12-16",
+  "updatedNote": "Corrected December 16, 2026: an earlier version linked a third-party website to Nexera. Nexera's operator told us that site is not affiliated with Nexera, so we removed it.",
   "readingTime": 7,
   "articleSection": "AI fluency",
   "feedCategory": "AI fluency",
@@ -87,7 +88,7 @@
     {
       "id": "who",
       "heading": "Who makes Nexera?",
-      "html": "<p>Nexera's Terms of Use name its operator as <strong>EMBERTECH LIMITED</strong>, a company registered in Cyprus under number <strong>HE 458701</strong>, with an office in Nicosia. The App Store lists the seller as EmberTech Ltd, and the Google Play listing gives the same Nicosia address. Support runs through <strong>support@nexera-app.com</strong>.</p><p>The terms name a few more companies you may see on a receipt or statement:</p><ul><li><strong>Authorised resellers:</strong> Syncrotech Solutions, Inc. (Wyoming, USA) and AdvancePro Solutions FZ-LLC (Dubai, UAE).</li><li><strong>Merchants of record:</strong> DMORE Merchant of Record Ltd (Ireland) and Paddle. The terms say their role is limited to invoicing, collecting payments and taxes, and that EmberTech runs the service itself.</li></ul><p>One more name: the web app at app.nexera.cc carries a copyright line for <strong>Fortunai Limited</strong>, and its privacy policy names Fortunai as the data controller. Nexera does not explain the link between the two companies on the pages we read. If an unfamiliar name appears on your card, check your Nexera confirmation email before assuming it is something else.</p><p>The app itself is young. The iPhone version, listed as <em>Nexera: AI Tools Learning App</em>, first went live on the App Store in April 2026, so there is only a few months of track record to judge it by. And it is unrelated to other businesses called Nexera, which is worth knowing if you search the name.</p>"
+      "html": "<p>Nexera's Terms of Use name its operator as <strong>EMBERTECH LIMITED</strong>, a company registered in Cyprus under number <strong>HE 458701</strong>, with an office in Nicosia. The App Store lists the seller as EmberTech Ltd, and the Google Play listing gives the same Nicosia address. Support runs through <strong>support@nexera-app.com</strong>.</p><p>The terms name a few more companies you may see on a receipt or statement:</p><ul><li><strong>Authorised resellers:</strong> Syncrotech Solutions, Inc. (Wyoming, USA) and AdvancePro Solutions FZ-LLC (Dubai, UAE).</li><li><strong>Merchants of record:</strong> DMORE Merchant of Record Ltd (Ireland) and Paddle. The terms say their role is limited to invoicing, collecting payments and taxes, and that EmberTech runs the service itself.</li></ul><p>The app itself is young. The iPhone version, listed as <em>Nexera: AI Tools Learning App</em>, first went live on the App Store in April 2026, so there is only a few months of track record to judge it by. And it is unrelated to other businesses called Nexera, which is worth knowing if you search the name.</p>"
     },
     {
       "id": "what",
@@ -122,7 +123,7 @@
     {
       "id": "sources",
       "heading": "Sources",
-      "html": "<ul><li>Nexera's US App Store listing (seller, ratings, in-app purchase prices, version history), checked 21 November 2026.</li><li>Nexera's Google Play listing (developer, address, ratings, downloads), checked 21 November 2026.</li><li>Nexera's Terms of Use, linked from nexera-app.com/terms (operator, resellers, merchants of record, trials, renewals, 28-day refund, disclaimers).</li><li>Nexera's website FAQ, \"Is Nexera legit\" and Cancel and Refund pages, and the app.nexera.cc support and privacy pages.</li><li>Nexera's Trustpilot page (score, star split, review themes), checked 21 November 2026.</li></ul>"
+      "html": "<ul><li>Nexera's US App Store listing (seller, ratings, in-app purchase prices, version history), checked 21 November 2026.</li><li>Nexera's Google Play listing (developer, address, ratings, downloads), checked 21 November 2026.</li><li>Nexera's Terms of Use, linked from nexera-app.com/terms (operator, resellers, merchants of record, trials, renewals, 28-day refund, disclaimers).</li><li>Nexera's website FAQ, \"Is Nexera legit\" and Cancel and Refund pages on nexera-app.com.</li><li>Nexera's Trustpilot page (score, star split, review themes), checked 21 November 2026.</li></ul>"
     }
   ],
   "faq": [
@@ -148,7 +149,7 @@
     },
     {
       "q": "Who owns Nexera?",
-      "a": "Nexera's terms name EmberTech Limited, a Cyprus company with an office in Nicosia, as the operator. Its web app at app.nexera.cc also carries the name Fortunai Limited, which Nexera does not explain on the pages we read."
+      "a": "Nexera's terms name EmberTech Limited, a Cyprus company with an office in Nicosia, as the operator. Its official website is nexera-app.com."
     },
     {
       "q": "What do Nexera reviews say?",

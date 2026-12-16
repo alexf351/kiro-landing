@@ -7,7 +7,7 @@ app_store: "https://apps.apple.com/app/id6759628066"
 language: en-US
 keywords: ["Nexera review", "Nexera reviews", "is Nexera legit", "Nexera scam", "Nexera app", "Nexera AI app", "Nexera price", "Nexera Trustpilot", "Nexera EmberTech", "nexera-app.com legit", "Nexera learn AI tools", "what is Nexera", "Nexera complaints", "Nexera AI learning app review"]
 date_published: "2026-11-21"
-date_modified: "2026-11-21"
+date_modified: "2026-12-16"
 reading_time_minutes: 7
 author: "Alex Furukawa"
 license: "© 2026 Iro AI"
@@ -21,6 +21,7 @@ pillar: "ai-learning-apps"
 
 **Canonical:** https://tryiro.com/blog/nexera-review
 **Published:** 2026-11-21
+**Updated:** 2026-12-16
 **Reading time:** ~7 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
@@ -48,8 +49,6 @@ The terms name a few more companies you may see on a receipt or statement:
 
 - **Authorised resellers:** Syncrotech Solutions, Inc. (Wyoming, USA) and AdvancePro Solutions FZ-LLC (Dubai, UAE).
 - **Merchants of record:** DMORE Merchant of Record Ltd (Ireland) and Paddle. The terms say their role is limited to invoicing, collecting payments and taxes, and that EmberTech runs the service itself.
-
-One more name: the web app at app.nexera.cc carries a copyright line for **Fortunai Limited**, and its privacy policy names Fortunai as the data controller. Nexera does not explain the link between the two companies on the pages we read. If an unfamiliar name appears on your card, check your Nexera confirmation email before assuming it is something else.
 
 The app itself is young. The iPhone version, listed as _Nexera: AI Tools Learning App_, first went live on the App Store in April 2026, so there is only a few months of track record to judge it by. And it is unrelated to other businesses called Nexera, which is worth knowing if you search the name.
 
@@ -122,7 +121,7 @@ For scale: **34 learning paths, 522 lessons and 3,000+ exercises across 23 exerc
 - Nexera's US App Store listing (seller, ratings, in-app purchase prices, version history), checked 21 November 2026.
 - Nexera's Google Play listing (developer, address, ratings, downloads), checked 21 November 2026.
 - Nexera's Terms of Use, linked from nexera-app.com/terms (operator, resellers, merchants of record, trials, renewals, 28-day refund, disclaimers).
-- Nexera's website FAQ, "Is Nexera legit" and Cancel and Refund pages, and the app.nexera.cc support and privacy pages.
+- Nexera's website FAQ, "Is Nexera legit" and Cancel and Refund pages on nexera-app.com.
 - Nexera's Trustpilot page (score, star split, review themes), checked 21 November 2026.
 
 ## FAQ
@@ -149,7 +148,7 @@ For website purchases, yes: Nexera's terms give a full refund if you email suppo
 
 **Who owns Nexera?**
 
-Nexera's terms name EmberTech Limited, a Cyprus company with an office in Nicosia, as the operator. Its web app at app.nexera.cc also carries the name Fortunai Limited, which Nexera does not explain on the pages we read.
+Nexera's terms name EmberTech Limited, a Cyprus company with an office in Nicosia, as the operator. Its official website is nexera-app.com.
 
 **What do Nexera reviews say?**
 
