@@ -880,7 +880,7 @@ function renderResults(game,r){G=game;setColor(game.color);show('vRes');clearInt
   $('resEmo').textContent=r.res.map(x=>x.t<0?MISS.e:TIERS[x.t].e).join(' ');
   $('resRows').innerHTML=game.prompts.map((p,i)=>{const x=r.res[i]||{t:-1};const T=x.t<0?MISS:TIERS[x.t];
     return '<li style="--t:'+T.c+'"><span class="rq">'+esc(p.q)+'</span><span class="ra">'+(x.a?esc(x.a):'\u2014')+'</span><span class="rt">'+T.n+'<br>+'+T.p+'</span></li>'}).join('');
-  const g=$('resGauge');g.innerHTML='';for(let m=0;m<=max;m+=(max>500?200:100)){const s=document.createElement('span');s.style.top=(m/max*100)+'%';s.textContent=m+' m';g.appendChild(s)}
+  const g=$('resGauge');g.innerHTML='';for(let m=(max>500?200:100);m<=max;m+=(max>500?200:100)){const s=document.createElement('span');s.style.top=(m/max*100)+'%';s.textContent=m+' m';g.appendChild(s)}
   const diver=$('resDiver'),mk=$('resMarker'),sc=$('resScene');diver.classList.remove('down');diver.style.top='';mk.classList.remove('on');
   const sky=110,depthPx=sc.clientHeight-sky-24;const y=sky+frac*depthPx;mk.style.top=y+'px';
   diver.style.transition='none';void diver.offsetWidth;diver.style.transition='';
