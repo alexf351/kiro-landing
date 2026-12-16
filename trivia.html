@@ -30,7 +30,7 @@
 </script>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
-{"@type":"Question","name":"How does Iro's daily AI trivia work?","acceptedAnswer":{"@type":"Answer","text":"Every day you get five AI prompts, such as \"Name an AI image generator\", with 25 seconds for each. Any correct answer counts, but rarer answers score more: Common 10 points, Solid 25, Sharp 50, Rare 75 and Legendary 100. Your total is how deep Iro the penguin dives, up to 500 meters."}},
+{"@type":"Question","name":"How does Iro's daily AI trivia work?","acceptedAnswer":{"@type":"Answer","text":"Every day you get five prompts about AI, tech and everyday life, such as \"Name an AI tool or app\", with 25 seconds for each. Hundreds of answers count for every prompt, and close spellings get a \"did you mean\" check, but rarer answers score more: Common 10 points, Solid 25, Sharp 50, Rare 75 and Legendary 100. Your total is how deep Iro the penguin dives, up to 500 meters."}},
 {"@type":"Question","name":"Is the daily AI trivia game free?","acceptedAnswer":{"@type":"Answer","text":"Yes. It is free, runs in any browser, phone included, and needs no account. A new set of five prompts arrives every day at midnight your time."}},
 {"@type":"Question","name":"Can I make my own trivia game?","acceptedAnswer":{"@type":"Answer","text":"Yes. The free trivia maker lets you write prompts and their accepted answers, most obvious first, and gives you a link to share. Add more than five prompts and it becomes a daily game, serving five new prompts each day."}},
 {"@type":"Question","name":"How is an answer's rarity decided?","acceptedAnswer":{"@type":"Answer","text":"In the daily AI game, rarity is curated by the Iro team from how widely known each answer is, not counted live from players. In a game you make, rarity follows the order you list the answers in: the first ones are Common and the last ones are Legendary."}}
@@ -183,6 +183,10 @@ input,textarea,select{font:inherit;color:inherit}
 .ansform .btn{padding:0 20px;font-size:16px}
 .hint{min-height:22px;margin-top:10px;font-size:14px;color:var(--ink-3)}
 .hint.bad{color:var(--danger)}
+.hint.near{color:var(--ink-2)}
+.sugg{font:inherit;font-weight:700;color:var(--gold);background:rgba(255,203,82,.12);border:1px solid rgba(255,203,82,.45);border-radius:8px;padding:1px 8px;cursor:pointer}
+.sugg:hover{background:rgba(255,203,82,.22)}
+.cnt{margin-top:6px;color:var(--ink-3)}
 .shake{animation:shake .35s}
 @keyframes shake{20%,60%{transform:translateX(-7px)}40%,80%{transform:translateX(7px)}}
 .qacts{display:flex;justify-content:space-between;align-items:center;margin-top:8px}
@@ -308,7 +312,7 @@ textarea.inp{min-height:120px;resize:vertical;line-height:1.5}
       <div class="hero-copy">
         <div class="eyebrow" id="hubEyebrow">Daily AI Trivia</div>
         <h1 id="hub-h">Name the answer <em>nobody else</em> thinks of.</h1>
-        <p>Five AI prompts, 25 seconds each. Any right answer counts, but the rarer it is, the deeper Iro dives.</p>
+        <p>Five prompts about AI, tech and everyday life, 25 seconds each. Hundreds of answers count for every one, and the rarer yours is, the deeper Iro dives.</p>
         <div class="hero-cta">
           <a class="btn" href="#play" id="hubPlay">Play today&rsquo;s dive</a>
           <div class="countdown" id="hubCountdown"></div>
@@ -480,223 +484,8 @@ textarea.inp{min-height:120px;resize:vertical;line-height:1.5}
 <footer class="foot"><a href="/">Iro AI</a><a href="/quiz">AI IQ test</a><a href="/blog">Blog</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="#cookie-settings">Cookie settings</a></footer>
 
 <script>
-// Iro Daily AI Trivia: curated prompt pool.
-// Each prompt: q = the prompt, a = five tiers from most common to rarest
-// (Common, Solid, Sharp, Rare, Legendary). Answers in a tier are separated by
-// "|"; spellings the checker should also accept follow the answer after "/".
-// Rarity is our own curated call, not live player counts.
-const DAILY_POOL=[
-{q:"Name a company that has released its own large language model",a:[
-"OpenAI|Google/Google DeepMind/DeepMind|Meta/Facebook|Anthropic",
-"Microsoft|xAI/x.ai|Mistral AI/Mistral|Amazon/AWS|DeepSeek",
-"Alibaba/Qwen|Cohere|Baidu|Apple|Nvidia",
-"AI21 Labs/AI21|Moonshot AI/Moonshot/Kimi|Zhipu/Zhipu AI/Z.ai|01.AI|IBM|Databricks|Tencent|ByteDance|Samsung|Reka",
-"Technology Innovation Institute/TII|Allen Institute for AI/AI2/Ai2|EleutherAI/Eleuther|Stability AI|Aleph Alpha|MiniMax|Sakana AI/Sakana"]},
-{q:"Name an AI chatbot or AI assistant",a:[
-"ChatGPT|Gemini|Claude",
-"Copilot/Microsoft Copilot|Grok|Siri|Alexa",
-"Perplexity|Meta AI|DeepSeek|Le Chat|Character.AI/Character AI|Pi",
-"Bard|Bing Chat|Replika|Poe|HuggingChat|Ernie Bot/Ernie|Kimi|Qwen Chat/Qwen",
-"ELIZA|PARRY|Tay|Cleverbot|SmarterChild|Xiaoice/XiaoIce"]},
-{q:"Name an AI image generator",a:[
-"Midjourney|DALL-E/DALL E/DALLE/Dall-E 3",
-"Stable Diffusion|Adobe Firefly/Firefly|Ideogram",
-"Leonardo AI/Leonardo|Flux|Imagen|Nano Banana|Canva Magic Media/Magic Media",
-"Craiyon|NightCafe|Playground AI/Playground|Recraft|DreamStudio|Krea",
-"DeepDream/Deep Dream|Artbreeder|Disco Diffusion|VQGAN+CLIP/VQGAN|Aurora"]},
-{q:"Name an AI video generator",a:[
-"Sora|Veo|Runway",
-"Pika|Kling|Luma Dream Machine/Dream Machine/Luma",
-"Synthesia|HeyGen|Hailuo",
-"Haiper|Vidu|Hunyuan Video/HunyuanVideo|Wan|LTX Video/LTX|Seedance",
-"Make-A-Video/Make A Video|Phenaki|Lumiere|Emu Video|Movie Gen|Imagen Video"]},
-{q:"Name an AI coding tool or AI app builder",a:[
-"GitHub Copilot/Copilot|Cursor|Claude Code",
-"Windsurf/Codeium|Codex|Replit|Lovable|Bolt/bolt.new",
-"v0|Cline|Tabnine|Amazon Q Developer/Amazon Q/CodeWhisperer|Gemini Code Assist|Devin|Aider",
-"Cody/Sourcegraph Cody|Continue|Zed|Roo Code|Jules|Augment Code/Augment|OpenHands",
-"Kite|AlphaCode|IntelliCode|Copilot Workspace"]},
-{p:1,q:"Name someone who has been CEO of a major AI lab",a:[
-"Sam Altman|Dario Amodei|Demis Hassabis|Elon Musk",
-"Mustafa Suleyman|Arthur Mensch",
-"Aidan Gomez|Liang Wenfeng|Mira Murati|Ilya Sutskever",
-"Emad Mostaque",
-"Emmett Shear"]},
-{p:1,q:"Name a famous AI researcher, past or present",a:[
-"Geoffrey Hinton/Geoff Hinton|Yann LeCun|Yoshua Bengio|Andrew Ng",
-"Fei-Fei Li|Andrej Karpathy|Ilya Sutskever|Demis Hassabis",
-"Alan Turing|John McCarthy|Marvin Minsky|Ian Goodfellow|Jurgen Schmidhuber/Schmidhuber",
-"Judea Pearl|Stuart Russell|Peter Norvig|Daphne Koller|Richard Sutton|Timnit Gebru",
-"Frank Rosenblatt|Claude Shannon|Herbert Simon|Allen Newell|Joseph Weizenbaum|Arthur Samuel|Seymour Papert"]},
-{p:1,q:"Name a Turing Award winner honored for AI or machine learning work",a:[
-"Geoffrey Hinton/Geoff Hinton|Yann LeCun|Yoshua Bengio",
-"Richard Sutton",
-"Andrew Barto|Judea Pearl",
-"Marvin Minsky|John McCarthy|Leslie Valiant",
-"Herbert Simon|Allen Newell|Edward Feigenbaum|Raj Reddy"]},
-{q:"Name a prompting technique",a:[
-"Few-shot prompting/few shot/few-shot|Chain of thought/chain-of-thought/CoT|Role prompting/role play/persona prompting",
-"Zero-shot prompting/zero shot/zero-shot|System prompt/system prompting|Prompt chaining",
-"Self-consistency|ReAct|Tree of thoughts|Step-back prompting/step back|Meta prompting",
-"Least-to-most prompting/least to most|Generated knowledge prompting/generated knowledge|Retrieval-augmented generation/RAG|Prompt decomposition/decomposition",
-"Emotion prompting|Chain of density|Skeleton of thought|Plan-and-solve/plan and solve|Contrastive chain of thought"]},
-{q:"Name a game where an AI has matched or beaten top human players",a:[
-"Chess|Go",
-"Jeopardy|Poker|StarCraft/StarCraft II",
-"Dota 2/Dota|Checkers/draughts|Backgammon",
-"Shogi|Othello/Reversi|Stratego",
-"Gran Turismo|Bridge|Quake III/Quake|Scrabble"]},
-{q:"Name an AI system made by Google DeepMind",a:[
-"AlphaGo|Gemini",
-"AlphaFold|AlphaZero|Veo|Imagen",
-"AlphaStar|Gemma|AlphaCode|WaveNet|MuZero|Genie",
-"AlphaProof|AlphaGeometry|AlphaDev|GraphCast|Lyria|Chinchilla|Gato|AlphaEvolve",
-"Gopher|Sparrow|Flamingo|AlphaTensor|GNoME|Perceiver|DQN"]},
-{q:"Name an OpenAI product or model",a:[
-"ChatGPT|GPT-4/GPT4|DALL-E/DALL E/DALLE|Sora",
-"Whisper|Codex|GPT-4o/GPT4o|o1|o3|GPT-5/GPT5",
-"Operator|Deep Research|CLIP|GPT-3/GPT3|ChatGPT Atlas/Atlas|Canvas",
-"Jukebox|GPT-2/GPT2|MuseNet|GPT-1/GPT1|InstructGPT|gpt-oss",
-"OpenAI Five|OpenAI Gym/Gym|Universe|Dactyl|Point-E|Shap-E|Triton"]},
-{q:"Name a movie or TV show with an AI character",a:[
-"Her|The Terminator/Terminator|Ex Machina|2001: A Space Odyssey/2001|The Matrix/Matrix",
-"I, Robot/I Robot|WALL-E/Wall E|Westworld|Black Mirror|Blade Runner|A.I. Artificial Intelligence/AI Artificial Intelligence/A.I.",
-"M3GAN/Megan|Transcendence|Chappie|The Creator|Iron Man|Avengers: Age of Ultron/Age of Ultron|Bicentennial Man|Person of Interest",
-"Moon|Interstellar|Alien|WarGames/War Games|Short Circuit|Upgrade|Humans|Mrs. Davis/Mrs Davis|Atlas|Companion",
-"Colossus: The Forbin Project/Colossus|Demon Seed|Electric Dreams|Metropolis|Archive|Automata|Robot & Frank/Robot and Frank|Morgan|Tau"]},
-{q:"Name a fictional AI (the character itself)",a:[
-"HAL 9000/HAL|Skynet|JARVIS|The Terminator/Terminator/T-800",
-"Ultron|Samantha|Ava|WALL-E/Wall E|Agent Smith",
-"GLaDOS|KITT|Data|Cortana|R2-D2/R2D2|C-3PO/C3PO",
-"TARS|GERTY|MOTHER|Dolores|Vision|EDI|SHODAN|M3GAN/Megan",
-"Colossus|Proteus IV/Proteus|WOPR/Joshua|Marvin the Paranoid Android/Marvin|AM|Wintermute|Robby the Robot/Robby"]},
-{q:"Name a type of neural network architecture",a:[
-"Transformer|Convolutional neural network/CNN/ConvNet|Recurrent neural network/RNN",
-"LSTM/Long short-term memory|GAN/Generative adversarial network|Autoencoder|Diffusion model/diffusion",
-"Mixture of experts/MoE|Perceptron/Multilayer perceptron/MLP|VAE/Variational autoencoder|U-Net/UNet|ResNet|Graph neural network/GNN",
-"GRU|State space model/SSM/Mamba|Capsule network/CapsNet|Boltzmann machine/RBM|Hopfield network|Vision transformer/ViT",
-"Kolmogorov-Arnold network/KAN|Echo state network|Neural Turing machine|Spiking neural network/SNN|Liquid neural network|Hyena"]},
-{q:"Name a company that has designed or made AI chips",a:[
-"Nvidia|AMD|Google|Intel",
-"Apple|TSMC|Qualcomm|Amazon/AWS|Cerebras|Groq",
-"Microsoft|Meta|Huawei|Broadcom|SambaNova|Graphcore|Tesla",
-"Tenstorrent|Etched|d-Matrix|Cambricon|Arm|Samsung|Lightmatter|Hailo",
-"Mythic|Rain AI|Esperanto|MatX|Rebellions|FuriosaAI/Furiosa|Untether AI/Untether"]},
-{q:"Name an AI meeting notes or note-taking tool",a:[
-"Otter/Otter.ai|Fireflies/Fireflies.ai|Zoom AI Companion/Zoom",
-"Granola|Fathom|Copilot/Microsoft Teams/Teams|Notion AI/Notion",
-"NotebookLM|Read AI|tl;dv/tldv|Gemini in Google Meet/Google Meet/Gemini",
-"Krisp|Avoma|Fellow|Supernormal",
-"Mem|Reflect|Tactiq|Bluedot"]},
-{q:"Name an AI tool for making presentations",a:[
-"Gamma|Canva|Copilot/PowerPoint",
-"Beautiful.ai/Beautiful AI|Tome|Google Slides/Gemini",
-"Pitch|Plus AI|SlidesAI/Slides AI|Prezi",
-"Decktopus|Presentations.AI/Presentations AI|Napkin AI/Napkin",
-"SlidesGo|Simplified|Sendsteps|MagicSlides"]},
-{q:"Name an AI voice or AI music tool",a:[
-"ElevenLabs/Eleven Labs|Suno",
-"Udio|Descript|Speechify|Murf/Murf AI",
-"PlayHT/Play.ht|Resemble AI/Resemble|Lyria|MusicLM|Stable Audio",
-"WellSaid Labs/WellSaid|AIVA|Boomy|Riffusion|Mubert|Soundraw|LOVO",
-"Jukebox|Magenta|Amper Music/Amper|MuseNet"]},
-{q:"Name an AI company founded in Europe",a:[
-"Mistral AI/Mistral|DeepMind",
-"Stability AI|Synthesia|DeepL|Black Forest Labs",
-"Aleph Alpha|Helsing|Wayve|Lovable",
-"Photoroom|Kyutai|H Company|Owkin|Silo AI|PolyAI|Nscale",
-"Prophesee|Graphcore|Sana Labs|Tractable|Builder.ai"]},
-{q:"Name an open-weight AI model family",a:[
-"Llama|Mistral/Mixtral|DeepSeek",
-"Gemma|Qwen|Phi|gpt-oss",
-"Falcon|Kimi K2/Kimi|GLM|OLMo|Command R|Nemotron",
-"BLOOM|Grok-1|StableLM/Stable LM|Granite|Jamba|Yi|SmolLM",
-"Pythia|GPT-J|GPT-NeoX|MPT|Dolly|Vicuna|Alpaca"]},
-{q:"Name a famous AI benchmark or test",a:[
-"Turing test|ImageNet|MMLU",
-"Humanity's Last Exam/Humanitys Last Exam/HLE|ARC-AGI/ARC|SWE-bench/SWE bench|Chatbot Arena/LMArena/LM Arena",
-"GPQA|HumanEval|GSM8K|MATH|FrontierMath",
-"HellaSwag|BIG-bench/BIG bench|GLUE|SuperGLUE|SQuAD|TruthfulQA",
-"Winograd schema/Winograd|MNIST|CIFAR-10/CIFAR|Lovelace test|WinoGrande"]},
-{q:"Name a programming language used for AI or machine learning",a:[
-"Python",
-"R|JavaScript/JS|C++",
-"Julia|Java|CUDA|MATLAB",
-"Mojo|Rust|Scala|Lua|Swift|Go",
-"Lisp|Prolog|Haskell|Fortran"]},
-{q:"Name a machine learning framework or library",a:[
-"PyTorch|TensorFlow",
-"scikit-learn/sklearn|Keras|Hugging Face Transformers/Transformers/Hugging Face",
-"JAX|LangChain|XGBoost|NumPy|pandas",
-"LightGBM|LlamaIndex|vLLM|MLX|fastai|spaCy|ONNX",
-"Caffe|Theano|MXNet|Torch|Chainer|CNTK"]},
-{q:"Name a humanoid robot or the company that makes it",a:[
-"Optimus/Tesla|Atlas/Boston Dynamics",
-"Figure/Figure AI|Sophia/Hanson Robotics|Unitree",
-"ASIMO/Honda|Ameca/Engineered Arts|Digit/Agility Robotics|NEO/1X",
-"Apollo/Apptronik|Pepper/SoftBank|Walker/UBTech|Valkyrie",
-"iCub|Nadine|GR-1/Fourier|Kepler|Petman"]},
-{q:"Name a company that has built self-driving cars, past or present",a:[
-"Waymo|Tesla",
-"Zoox|Cruise|Uber",
-"Aurora|Baidu/Apollo Go|Pony.ai/Pony|Mobileye",
-"WeRide|Wayve|Motional|Nuro|Argo AI/Argo",
-"Waabi|May Mobility|Kodiak|TuSimple|Comma.ai/comma"]},
-{q:"Name a type of machine learning",a:[
-"Supervised learning/supervised|Unsupervised learning/unsupervised|Reinforcement learning/reinforcement/RL",
-"Deep learning|Semi-supervised learning/semi-supervised|Self-supervised learning/self-supervised|Transfer learning",
-"Federated learning|Online learning|Active learning|Few-shot learning/few-shot|Meta-learning/meta learning",
-"Contrastive learning|Multi-task learning/multitask|Curriculum learning|Imitation learning|Ensemble learning",
-"Inverse reinforcement learning|Hebbian learning|Neuroevolution|Zero-shot learning|Continual learning/lifelong learning"]},
-{q:"Name an AI search engine or AI answer engine",a:[
-"Perplexity|Google AI Overviews/AI Overviews/AI Mode|ChatGPT Search/SearchGPT",
-"Copilot/Bing|You.com",
-"Phind|Brave Search/Brave|Kagi|Arc Search",
-"Exa/Metaphor|Consensus|Elicit|Genspark|Felo",
-"Andi|Komo|Neeva"]},
-{q:"Name a way AI can go wrong (a known failure mode or risk)",a:[
-"Hallucination/hallucinations|Bias|Deepfakes/deepfake",
-"Jailbreak/jailbreaking|Prompt injection|Misinformation|Privacy leaks/privacy",
-"Misalignment|Overfitting|Sycophancy|Data poisoning|Model collapse",
-"Reward hacking|Catastrophic forgetting|Mode collapse|Adversarial examples|Specification gaming",
-"Goal misgeneralization|Sandbagging|Deceptive alignment|Wireheading|Instrumental convergence"]},
-{q:"Name an AI writing assistant",a:[
-"Grammarly|ChatGPT",
-"Jasper|QuillBot|Notion AI",
-"Copy.ai/Copy AI|Wordtune|Writesonic|Sudowrite",
-"Rytr|Lex|ProWritingAid|NovelAI|Writer",
-"Hemingway Editor/Hemingway|HyperWrite|LanguageTool|Moonbeam"]},
-{q:"Name a city known as a major AI hub",a:[
-"San Francisco/SF|London|Beijing",
-"Paris|New York/NYC|Seattle|Toronto|Shenzhen",
-"Montreal|Hangzhou|Tel Aviv|Bangalore/Bengaluru|Boston|Singapore",
-"Zurich|Pittsburgh|Abu Dhabi|Shanghai|Tokyo|Austin",
-"Edmonton|Tübingen/Tubingen|Seoul|Berlin|Cambridge"]},
-{q:"Name a famous chess or Go computer program",a:[
-"Stockfish|Deep Blue|AlphaGo",
-"AlphaZero|Leela Chess Zero/Leela/Lc0|Komodo",
-"Houdini|KataGo|Leela Zero|Fritz|Rybka",
-"Shredder|Crazy Stone|Fine Art|Deep Thought|Hydra|Zen",
-"Belle|HiTech|Chess 4.0/Chess 4|Crafty|Junior|Mac Hack"]},
-{q:"Name a company founded by people who left OpenAI",a:[
-"Anthropic",
-"Safe Superintelligence/SSI|Thinking Machines Lab/Thinking Machines|xAI",
-"Perplexity|Eureka Labs",
-"Adept|Covariant",
-"Periodic Labs"]},
-{q:"Name a setting or spec you'd see for an LLM",a:[
-"Temperature|Context window|Tokens/token limit",
-"Max tokens|Parameters/parameter count|System prompt",
-"Top-p/top p/nucleus sampling|Top-k/top k|Knowledge cutoff/training cutoff|Reasoning effort",
-"Frequency penalty|Presence penalty|Stop sequence/stop sequences|Seed",
-"Logprobs/log probabilities|Repetition penalty|Min-p|Logit bias"]},
-{p:1,q:"Name a winner of the 2024 Nobel Prize in Physics or Chemistry",a:[
-"Geoffrey Hinton/Geoff Hinton",
-"Demis Hassabis",
-"John Hopfield",
-"John Jumper",
-"David Baker"]}
-];
+// Iro Daily AI Trivia: five prompts a day. Accepted answers (hundreds per prompt) load from /assets/trivia/<id>.json.
+const DAILY_DAYS=[[["ai-tool", "Name an AI tool or app"], ["animal", "Name an animal"], ["tech-company", "Name a tech company"], ["food", "Name a food or dish"], ["robot", "Name a famous robot or AI from a movie, TV show, book or game"]], [["social-app", "Name a social media app or website"], ["country", "Name a country"], ["chatgpt-write", "Name something you could ask ChatGPT to write for you"], ["video-game", "Name a video game"], ["color", "Name a color"]], [["phone-app", "Name an app on your phone"], ["job", "Name a job or profession"], ["ai-word", "Name a word you'd hear in an AI class"], ["fruit-veg", "Name a fruit or vegetable"], ["scifi", "Name a sci-fi movie or TV show"]], [["tech-founder", "Name a famous tech founder or CEO"], ["instrument", "Name a musical instrument"], ["streaming", "Name a streaming service or video app"], ["board-game", "Name a board game or card game"], ["city", "Name a city"]], [["computer-part", "Name a part of a computer, or something you plug into one"], ["superhero", "Name a superhero or supervillain"], ["school-subject", "Name a school subject"], ["car-brand", "Name a car brand"], ["emoji", "Name an emoji"]], [["space", "Name something in space"], ["website", "Name a website"], ["scientist", "Name a famous scientist or inventor"], ["sport", "Name a sport"], ["plug-in", "Name something in your house that plugs into the wall"]], [["phone-brand", "Name a phone brand or phone model"], ["music-genre", "Name a music genre"], ["keyboard-key", "Name a key on a keyboard"], ["language", "Name a language people speak"], ["dog-breed", "Name a dog breed"]], [["gadget", "Name a gadget or electronic device"], ["programming-language", "Name a programming language"], ["file-type", "Name a file type or file extension"], ["battery", "Name something that runs on batteries"], ["console", "Name a video game console or handheld"]]];
 
 (function(){
 'use strict';
@@ -708,7 +497,7 @@ const TIERS=[
   {n:'Rare',p:75,c:'#FFCB52',e:'\uD83D\uDFE8'},
   {n:'Legendary',p:100,c:'#FF7BF0',e:'\uD83D\uDFEA'}];
 const MISS={n:'Miss',p:0,c:'#7C76A8',e:'\u2B1B'};
-const PER_DAY=5, DAILY_SECS=25, EPOCH='2026-12-16', MAX_PROMPTS=60, MAX_ANSWERS=40;
+const PER_DAY=5, DAILY_SECS=25, EPOCH='2026-12-16', MAX_PROMPTS=60, MAX_ANSWERS=300;
 const COLORS=['#8F6BFF','#34E8AE','#FFCB52','#FF7A6B','#6FB4FF','#FF7BF0'];
 const EMOJIS=['\uD83E\uDDE0','\uD83C\uDFAC','\uD83C\uDFB5','\u26BD','\uD83C\uDF0D','\uD83D\uDCDA','\uD83C\uDF55','\uD83D\uDC3E','\uD83C\uDFAE','\uD83D\uDE80'];
 const SITE='https://tryiro.com/trivia';
@@ -730,24 +519,62 @@ function untilMidnight(){const n=new Date(),m=new Date(n);m.setHours(24,0,0,0);c
   return [Math.floor(s/3600),Math.floor(s%3600/60),s%60].map(x=>String(x).padStart(2,'0')).join(':')}
 
 // ---------- answer matching ----------
-function norm(s){return String(s).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/&/g,' and ')
-  .replace(/['\u2019`]/g,'').replace(/[^a-z0-9+#]+/g,' ').trim().replace(/^(the|a|an) /,'')}
+function norm(s){return String(s).normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase().replace(/&/g,' and ')
+  .replace(/['’`]/g,'').replace(/[^a-z0-9+#]+/g,' ').trim().replace(/^(the|a|an|teh|thee|th) /,'')}
 function key(s){return norm(s).replace(/ /g,'')}
-function lev(a,b){if(a===b)return 0;const m=a.length,n=b.length;if(Math.abs(m-n)>2)return 9;let prev=Array.from({length:n+1},(_,i)=>i);
-  for(let i=1;i<=m;i++){const cur=[i];for(let j=1;j<=n;j++)cur[j]=Math.min(prev[j]+1,cur[j-1]+1,prev[j-1]+(a[i-1]===b[j-1]?0:1));prev=cur}return prev[n]}
-function compileAnswer(raw,tier,people){const parts=raw.split('/').map(x=>x.trim()).filter(Boolean);if(!parts.length)return null;
-  const keys=new Set(parts.map(key).filter(Boolean));
-  if(people){parts.forEach(p=>{const w=norm(p).split(' ');if(w.length>1&&w[w.length-1].length>2)keys.add(w[w.length-1])})}
-  return {name:parts[0],keys:[...keys],tier}}
-function compileDaily(p){const answers=[];p.a.forEach((line,t)=>line.split('|').forEach(r=>{const a=compileAnswer(r,t,p.p);if(a)answers.push(a)}));return {q:p.q,answers}}
-function tierFor(i,n){if(n<=1)return 2;if(n<=5)return Math.round(i*4/(n-1));return Math.min(4,Math.floor(i*5/n))}
-function compileCustom(q,text){const lines=String(text).split('\n').map(x=>x.trim()).filter(Boolean).slice(0,MAX_ANSWERS);
-  return {q,answers:lines.map((l,i)=>compileAnswer(l,tierFor(i,lines.length),false)).filter(Boolean)}}
-function match(prompt,input){const k=key(input);if(!k)return null;const k2=k.length>3&&k.endsWith('s')?k.slice(0,-1):null;
-  for(const a of prompt.answers){if(a.keys.includes(k)||(k2&&a.keys.includes(k2)))return a}
-  if(k.length<5)return null;const tol=k.length>=9?2:1;let best=null,bd=9;
-  for(const a of prompt.answers)for(const ak of a.keys){if(ak.length<5)continue;const d=lev(k,ak);if(d<=tol&&d<bd){bd=d;best=a}}
+function sing(k){return k.length>4&&/(ches|shes|sses|xes|zes)$/.test(k)?k.slice(0,-2):k.length>4&&/ies$/.test(k)?k.slice(0,-3)+'y':k.length>3&&/[^s]s$/.test(k)?k.slice(0,-1):k}
+// typo distance: insert, delete and swapping two letters cost 1; a wrong letter costs 1 when it is a
+// neighbouring key, a vowel for a vowel or a sound-alike (b/p, c/k...), and 2 otherwise
+const ROWS=['qwertyuiop','asdfghjkl','zxcvbnm'],NB={};
+ROWS.forEach((r,y)=>[...r].forEach((ch,x)=>{NB[ch]=new Set();ROWS.forEach((r2,y2)=>[...r2].forEach((c2,x2)=>{if(Math.abs(y-y2)<=1&&Math.abs(x-x2+(y-y2)*0.5)<=1.01&&c2!==ch)NB[ch].add(c2)}))}));
+const SOUND=['bp','dt','gk','gj','ck','cs','sz','fv','mn','iy','xz','qk','wv'].map(p=>p[0]<p[1]?p:p[1]+p[0]);
+const VOW='aeiou';
+function sub(x,y){if(x===y)return 0;if(VOW.includes(x)&&VOW.includes(y))return 1;if(NB[x]&&NB[x].has(y))return 1;
+  const p=x<y?x+y:y+x;return SOUND.includes(p)?1:2}
+function dist(a,b,cap){if(a===b)return 0;const m=a.length,n=b.length;if(Math.abs(m-n)>cap)return cap+1;
+  let p2=null,p=Array.from({length:n+1},(_,i)=>i);
+  for(let i=1;i<=m;i++){const c=[i];let lo=i;for(let j=1;j<=n;j++){let v=Math.min(p[j]+1,c[j-1]+1,p[j-1]+sub(a[i-1],b[j-1]));
+      if(p2&&i>1&&j>1&&a[i-1]===b[j-2]&&a[i-2]===b[j-1])v=Math.min(v,p2[j-2]+1);c[j]=v;if(v<lo)lo=v}
+    if(lo>cap)return cap+1;p2=p;p=c}return p[n]}
+// loose form for typo checks: sound-alike spellings fold together
+function loose(k){return k.replace(/ph/g,'f').replace(/ck/g,'k').replace(/([a-z])\1+/g,'$1')}
+const FILL=new Set(['my','your','a','an','the','some','of','for','to','me','app','apps','one','brand','company','inc','emoji','key','button','language','lang','game','movie','film','show','series','tv','song','music','dot','com','website','site','please','maybe','um','uh','like','i','think','its','it','is']);
+function compileAnswer(raw,tier){const parts=raw.split('/').map(x=>x.trim()).filter(Boolean);if(!parts.length)return null;
+  return {name:parts[0],keys:[...new Set(parts.map(key).filter(Boolean))],tier}}
+function index(prompt){if(prompt.ix)return prompt.ix;const exact=new Map(),soft=new Map(),fz=[];
+  for(const a of prompt.answers)for(const k of a.keys){if(!exact.has(k))exact.set(k,a)}
+  for(const a of prompt.answers)for(const k of a.keys){const s=sing(k);if(!exact.has(s)&&!soft.has(s))soft.set(s,a);fz.push([k,loose(k),a])}
+  return prompt.ix={exact,soft,fz}}
+function lookup(ix,k){if(!k)return null;const s=sing(k);return ix.exact.get(k)||ix.exact.get(s)||ix.soft.get(k)||ix.soft.get(s)||null}
+// tolerance by answer length: short words must be spelled right
+function tol(len){return len<=3?0:len<=5?1:len<=11?2:3}
+function fuzzy(ix,k){const lk=loose(k);if(k.length<3)return null;let best=null,bd=9,bt=9;
+  for(const [fk,fl,a] of ix.fz){const t=tol(Math.min(fk.length,k.length));if(!t)continue;
+    let d=9;if(Math.abs(fk.length-k.length)<=t)d=dist(k,fk,t);if(d>t&&Math.abs(fl.length-lk.length)<=t)d=Math.min(d,dist(lk,fl,t));if(d>t)continue;
+    // typos rarely hit the first letter; bigger misses must share the start
+    if(fk[0]!==k[0]&&!(d===1&&k.length>=6&&sub(fk[0],k[0])===1))continue;if(d>=2&&fk.slice(0,2)!==k.slice(0,2)&&fl.slice(0,2)!==lk.slice(0,2))continue;
+    // short guesses only get pointed at answers people actually know
+    if(k.length<=6&&a.tier>2)continue;
+    if(d<bd||(d===bd&&a.tier<bt)){best=a;bd=d;bt=a.tier}}
   return best}
+// returns {a, near:false} when accepted, {a, near:true} for a "did you mean", or null
+function match(prompt,input){const ix=index(prompt);const raw=norm(input);if(!raw)return null;
+  // web addresses: "chatgpt.com" -> "chatgpt"
+  let alt=String(input).toLowerCase().trim().replace(/^https?:\/\//,'').replace(/^www\./,'').replace(/\.(com|org|net|ai|io|app|co|gg|tv|me)(\/.*)?$/,'');
+  const words=raw.split(' ');const kept=words.filter(w=>!FILL.has(w));
+  const cands=[key(input),key(alt),kept.length&&kept.length<words.length?kept.join(''):''];
+  for(const k of cands){const a=lookup(ix,k);if(a)return {a,near:false}}
+  {const a=fuzzy(ix,cands[0]);if(a)return {a,near:true}}
+  // one extra word ("baby panda", "lifesaver candy"): suggest the rest
+  if(words.length>=2&&words.length<=5){let best=null;for(let i=0;i<words.length;i++){const k=words.filter((_,j)=>j!==i).join('');const a=k.length>=3&&lookup(ix,k);
+    if(a&&(!best||a.tier<best.tier))best=a}if(best)return {a:best,near:true}}
+  for(const k of cands){if(!k)continue;const a=fuzzy(ix,k);if(a)return {a,near:true}}
+  return null}
+function compileDaily(p){const answers=[];p.a.forEach((line,t)=>line.split('|').forEach(r=>{const a=compileAnswer(r,t);if(a)answers.push(a)}));return answers}
+// a maker's list: the first few are Common, the long tail is Legendary
+function tierFor(i,n){if(n<=1)return 2;if(n<=5)return Math.round(i*4/(n-1));const f=i/n;return f<0.08?0:f<0.25?1:f<0.5?2:f<0.8?3:4}
+function compileCustom(q,text){const lines=String(text).split('\n').map(x=>x.trim()).filter(Boolean).slice(0,MAX_ANSWERS);
+  return {q,answers:lines.map((l,i)=>compileAnswer(l,tierFor(i,lines.length))).filter(Boolean)}}
 
 // ---------- seeded order ----------
 function rng(seed){return function(){seed|=0;seed=seed+0x6D2B79F5|0;let t=Math.imul(seed^seed>>>15,1|seed);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
@@ -772,13 +599,21 @@ function str(x,max){return typeof x==='string'?x.slice(0,max):''}
 function validGame(g){if(!g||g.v!==1||!Array.isArray(g.q))throw new Error('bad');
   const out={v:1,t:str(g.t,60)||'Trivia',b:str(g.b,40),e:str(g.e,16)||'\uD83E\uDDE0',c:COLORS.includes(g.c)?g.c:COLORS[0],
     s:[15,25,40].includes(g.s)?g.s:25,d:/^\d{4}-\d{2}-\d{2}$/.test(g.d)?g.d:ymd(new Date()),
-    q:g.q.slice(0,MAX_PROMPTS).filter(p=>Array.isArray(p)&&typeof p[0]==='string'&&typeof p[1]==='string').map(p=>[p[0].slice(0,140),p[1].slice(0,4000)])};
+    q:g.q.slice(0,MAX_PROMPTS).filter(p=>Array.isArray(p)&&typeof p[0]==='string'&&typeof p[1]==='string').map(p=>[p[0].slice(0,140),p[1].slice(0,12000)])};
   if(!out.q.length)throw new Error('bad');return out}
 
 // ---------- games ----------
-const DAILY=DAILY_POOL.map(compileDaily);
-function dailyGame(num){const idx=num-1;return {key:'daily',kind:'daily',title:'Iro Daily AI Trivia',emoji:'\uD83D\uDC27',color:COLORS[0],secs:DAILY_SECS,num,
-  prompts:dayPicks(DAILY.length,idx,20261216,false).map(i=>DAILY[i])}}
+const DAILY_CACHE={};
+// the first run through the 40 prompts follows the hand-made days; after that they reshuffle
+function dayPrompts(idx){const n=DAILY_DAYS.length,cycle=Math.floor(idx/n),k=idx%n;if(cycle===0)return DAILY_DAYS[k];
+  const all=DAILY_DAYS.flat(),r=rng(20261216+cycle*7919);for(let i=all.length-1;i>0;i--){const j=Math.floor(r()*(i+1));[all[i],all[j]]=[all[j],all[i]]}
+  return all.slice(k*PER_DAY,k*PER_DAY+PER_DAY)}
+function dailyGame(num){return {key:'daily',kind:'daily',title:'Iro Daily AI Trivia',emoji:'\uD83D\uDC27',color:COLORS[0],secs:DAILY_SECS,num,
+  prompts:dayPrompts(num-1).map(([id,q])=>({id,q,answers:DAILY_CACHE[id]||null}))}}
+async function loadAnswers(game){await Promise.all(game.prompts.map(async p=>{if(p.answers)return;
+  if(!DAILY_CACHE[p.id]){const r=await fetch('/assets/trivia/'+p.id+'.json');if(!r.ok)throw new Error('load');DAILY_CACHE[p.id]=compileDaily(await r.json())}
+  p.answers=DAILY_CACHE[p.id]}))}
+function playDaily(game){$('hubPlay').textContent='Loading\u2026';return loadAnswers(game).then(()=>startGame(game)).catch(()=>{renderHub();toast('Couldn\u2019t load the prompts. Check your connection and try again.')})}
 function customGame(g,code,opts){const all=g.q.map(p=>compileCustom(p[0],p[1])).filter(p=>p.q&&p.answers.length);
   const isDaily=all.length>PER_DAY;const num=isDaily?dayIndex(g.d)+1:1;
   const prompts=isDaily?dayPicks(all.length,num-1,hashStr(code||g.t),true).map(i=>all[i]):all.slice(0,PER_DAY);
@@ -840,17 +675,23 @@ function startGame(game){G=game;const r=rec(game);let day=r.days[game.num];
   if(S.i>=game.prompts.length)return finish();nextPrompt()}
 function dots(){$('pDots').innerHTML=G.prompts.map((_,i)=>{const r=S.res[i];if(r)return '<i style="background:'+(r.t<0?MISS.c:TIERS[r.t].c)+';border-color:transparent"></i>';return i===S.i?'<i class="now"></i>':'<i></i>'}).join('');
   $('pDepth').textContent=S.res.reduce((s,r)=>s+(r.t<0?0:TIERS[r.t].p),0)}
-function nextPrompt(){const p=G.prompts[S.i];S.tries=0;dots();$('qNum').textContent='Prompt '+(S.i+1)+' of '+G.prompts.length;$('qText').textContent=p.q;
+function nextPrompt(){const p=G.prompts[S.i];S.tries=0;S.pend=null;S.wrong=[];dots();$('qNum').textContent='Prompt '+(S.i+1)+' of '+G.prompts.length;$('qText').textContent=p.q;
   $('qAsk').hidden=false;$('qReveal').hidden=true;$('hint').textContent='';$('hint').className='hint';$('tries').textContent='';const inp=$('ansIn');inp.value='';
   setTimeout(()=>inp.focus({preventScroll:true}),30);startTimer(G.secs)}
 function startTimer(secs){clearInterval(timer);const end=Date.now()+secs*1000;const fill=$('tfill'),bar=$('tbar'),num=$('tnum');
   fill.style.transition='none';fill.style.transform='scaleX(1)';bar.classList.remove('low');num.classList.remove('low');
   requestAnimationFrame(()=>requestAnimationFrame(()=>{fill.style.transition='transform '+secs+'s linear';fill.style.transform='scaleX(0)'}));
   const step=()=>{const left=Math.max(0,Math.ceil((end-Date.now())/1000));num.textContent=left;if(left<=5){bar.classList.add('low');num.classList.add('low')}
-    if(left<=0){clearInterval(timer);record(null,'time')}};step();timer=setInterval(step,200)}
-$('ansForm').addEventListener('submit',e=>{e.preventDefault();if(!S||$('qAsk').hidden)return;const v=$('ansIn').value.trim();if(!v)return;
-  const a=match(G.prompts[S.i],v);if(a)return record(a,v);S.tries++;const h=$('hint');h.textContent='\u201C'+v+'\u201D isn\u2019t on our list. Try another.';h.className='hint bad';
-  const q=$('qcard');q.classList.remove('shake');void q.offsetWidth;q.classList.add('shake');$('ansIn').select();$('tries').textContent=S.tries+(S.tries===1?' miss':' misses')});
+    if(left<=0){clearInterval(timer);record(S.pend||null,'time')}};step();timer=setInterval(step,200)}
+$('ansForm').addEventListener('submit',e=>{e.preventDefault();if(!S||$('qAsk').hidden)return;const inp=$('ansIn'),v=inp.value.trim();if(!v)return;
+  const m=match(G.prompts[S.i],v),h=$('hint');
+  if(m&&!m.near)return record(m.a,v);
+  if(m){// close to a real answer: offer it, like a friend reading over your shoulder
+    S.pend=m.a;inp.value=m.a.name;h.innerHTML='Did you mean <button type="button" class="sugg" id="suggBtn">'+esc(m.a.name)+'</button>? Press Go again to lock it in, or edit it.';
+    h.className='hint near';$('suggBtn').onclick=()=>record(m.a,v);inp.focus({preventScroll:true});inp.setSelectionRange(inp.value.length,inp.value.length);return}
+  S.pend=null;S.tries++;h.textContent='\u201C'+v+'\u201D isn\u2019t on our list. Try another.';h.className='hint bad';
+  const q=$('qcard');q.classList.remove('shake');void q.offsetWidth;q.classList.add('shake');inp.select();$('tries').textContent=S.tries+(S.tries===1?' miss':' misses')});
+$('ansIn').addEventListener('input',()=>{if(!S||!S.pend)return;if(key($('ansIn').value)===key(S.pend.name))return;S.pend=null;const h=$('hint');if(h.classList.contains('near')){h.textContent='';h.className='hint'}});
 $('skipBtn').addEventListener('click',()=>{if(S&&!$('qAsk').hidden)record(null,'skip')});
 function record(a,typed){clearInterval(timer);const p=G.prompts[S.i];const t=a?a.tier:-1;const r={t,a:a?a.name:'',why:a?'':typed};S.res.push(r);
   if(!G.test){const d=rec(G).days[G.num];d.res=S.res;save(store)}
@@ -858,10 +699,11 @@ function record(a,typed){clearInterval(timer);const p=G.prompts[S.i];const t=a?a
   const T=a?TIERS[t]:MISS;const rv=$('qReveal');$('qAsk').hidden=true;rv.hidden=false;
   const rare=p.answers.filter(x=>x.tier===4&&x!==a).slice(0,3).map(x=>esc(x.name));
   const common=p.answers.filter(x=>x.tier===0&&x!==a).slice(0,3).map(x=>esc(x.name));
-  const last=S.i===G.prompts.length-1;
+  const last=S.i===G.prompts.length-1,cnt=p.answers.length;
+  const count='<div class="tiny cnt">'+(a?'One of '+cnt.toLocaleString('en-US')+' answers we accept':'We accept '+cnt.toLocaleString('en-US')+' answers for this one')+'</div>';
   rv.innerHTML='<div class="verdict pop" style="--t:'+T.c+'"><div><div class="vt">'+(a?T.n+(t>=2?'!':''):(typed==='time'?'Time\u2019s up':'Skipped'))+'</div><div class="va">'+(a?esc(a.name):'No answer this time')+'</div></div><div class="pts">+'+T.p+'</div></div>'+
     '<div class="others">'+(rare.length?'<div><span class="k" style="color:'+TIERS[4].c+'">Legendary answers</span><b>'+rare.join(', ')+'</b></div>':'')+
-    (common.length?'<div><span class="k" style="color:'+TIERS[0].c+'">Most common</span>'+common.join(', ')+'</div>':'')+'</div>'+
+    (common.length?'<div><span class="k" style="color:'+TIERS[0].c+'">Most common</span>'+common.join(', ')+'</div>':'')+count+'</div>'+
     '<button class="btn btn--g btn--wide" type="button" id="nextBtn">'+(last?'See how deep you dove':'Next prompt')+'</button>';
   dots();const nb=$('nextBtn');nb.focus({preventScroll:true});nb.onclick=()=>{S.i++;if(S.i>=G.prompts.length)finish();else nextPrompt()}}
 function zone(m){return m>=450?'The abyss':m>=350?'Midnight zone':m>=250?'Twilight zone':m>=150?'The reef':m>=50?'The shallows':'A splash'}
@@ -921,7 +763,7 @@ function renderPrompts(){const box=$('mkPrompts');box.innerHTML=draft.q.map((p,i
   '<div class="fld"><label for="a'+i+'">Accepted answers, one per line, most obvious first</label><textarea class="inp" id="a'+i+'" data-k="a" placeholder="Toy Story&#10;Finding Nemo&#10;Up&#10;Ratatouille / Ratatouile&#10;Luca">'+esc(p[1])+'</textarea>'+
   '<span class="tiny">Add other spellings after a slash, like <span class="mono">NSYNC / N Sync</span>.</span></div><div class="preview" id="pv'+i+'"></div></div>').join('');
   draft.q.forEach((_,i)=>preview(i));dailyNote()}
-function preview(i){const c=compileCustom(draft.q[i][0],draft.q[i][1]);$('pv'+i).innerHTML=c.answers.map(a=>{const T=TIERS[a.tier];return '<span class="tier" style="--t:'+T.c+'">'+esc(a.name)+' <span class="mono">'+T.p+'</span></span>'}).join('')}
+function preview(i){const c=compileCustom(draft.q[i][0],draft.q[i][1]);const more=c.answers.length-40;$('pv'+i).innerHTML=c.answers.slice(0,40).map(a=>{const T=TIERS[a.tier];return '<span class="tier" style="--t:'+T.c+'">'+esc(a.name)+' <span class="mono">'+T.p+'</span></span>'}).join('')+(more>0?'<span class="tiny">+'+more+' more</span>':'')}
 function dailyNote(){const n=draft.q.filter(p=>p[0].trim()&&p[1].trim()).length;
   $('mkDailyNote').textContent=n>PER_DAY?'With '+n+' prompts this is a daily game: players get 5 new prompts each day, about '+Math.floor(n/PER_DAY)+' days before they repeat in a new order.':
     'Players get up to 5 prompts. Add more than 5 to make it a daily game with new prompts every day.'}
@@ -953,8 +795,8 @@ async function go(test){const g=packDraft();const err=$('mkErr');
 // ---------- routing ----------
 async function route(){clearInterval(timer);const h=location.hash.slice(1);
   if(h==='make')return renderMake();
-  if(h==='play'){const n=todayNum();const r=rec({key:'daily'}).days[n];const game=dailyGame(n);return r&&r.done?renderResults(game,r):startGame(game)}
-  let m=h.match(/^day=(\d+)$/);if(m){const n=Math.min(+m[1],todayNum());if(n<1)return renderHub();const game=dailyGame(n);const r=rec(game).days[n];return r&&r.done?renderResults(game,r):startGame(game)}
+  if(h==='play'){const n=todayNum();const r=rec({key:'daily'}).days[n];const game=dailyGame(n);return r&&r.done?renderResults(game,r):playDaily(game)}
+  let m=h.match(/^day=(\d+)$/);if(m){const n=Math.min(+m[1],todayNum());if(n<1)return renderHub();const game=dailyGame(n);const r=rec(game).days[n];return r&&r.done?renderResults(game,r):playDaily(game)}
   if(h.startsWith('g=')){const code=h.slice(2);try{const g=await decodeGame(code);return renderIntro(customGame(g,code))}
     catch(e){renderHub();toast(e.message==='old-browser'?'Open this game in an up-to-date browser':'That game link looks broken');return}}
   renderHub()}
