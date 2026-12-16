@@ -3,6 +3,11 @@
   "outputDirectory": ".",
   "redirects": [
     {
+      "source": "/trivia",
+      "destination": "/krillion-maker",
+      "permanent": true
+    },
+    {
       "source": "/download",
       "has": [
         {
@@ -809,8 +814,8 @@
       "destination": "/quiz.html"
     },
     {
-      "source": "/trivia",
-      "destination": "/trivia.html"
+      "source": "/krillion-maker",
+      "destination": "/krillion-maker.html"
     },
     {
       "source": "/privacy",
