@@ -849,7 +849,7 @@ async function aiFill(){const inp=$('aiQ'),btn=$('aiGo'),msg=$('aiMsg');let q=in
   try{const r=await fetch('/api/fill?q='+encodeURIComponent(q));const d=await r.json().catch(()=>({}));
     if(r.ok&&d.answers){draft.q.push([q,d.answers]);const n=d.answers.split('\n').length;inp.value='';$('mkOwn').open=true;renderPrompts();saveDraft();$('mkShare').hidden=true;$('mkErr').textContent='';
       msg.textContent='Added \u201c'+q+'\u201d with '+n+' answers. You can edit them under Write your own prompt.';track('trivia_ai_fill',{ok:true,answers:n})}
-    else{msg.textContent=r.status===503?'AI fill isn\u2019t switched on yet. Pick prompts above for now.':r.status===429?'That\u2019s a lot in a row. Try again in a few minutes.':
+    else{msg.textContent=r.status===503?'AI fill isn\u2019t switched on yet. Pick prompts below for now.':r.status===429?'That\u2019s a lot in a row. Try again in a few minutes.':
       r.status===422?'I couldn\u2019t write answers for that one. Try wording it like \u201cName a\u2026\u201d.':'Couldn\u2019t reach the AI. Try again.';track('trivia_ai_fill',{ok:false,status:r.status})}}
   catch(e){msg.textContent='Couldn\u2019t reach the AI. Check your connection and try again.'}
   finally{btn.disabled=false;btn.textContent='\u2728 Fill answers'}}
