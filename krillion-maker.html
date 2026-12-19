@@ -275,6 +275,11 @@ textarea.inp{min-height:120px;resize:vertical;line-height:1.5}
 .chips button .mono{font-size:12px;font-weight:500;color:var(--ink-3)}
 .chips button[aria-pressed="true"]{border-color:var(--g);background:color-mix(in srgb,var(--g) 24%,transparent)}
 .chips button[aria-pressed="true"]::before{content:"\2713";font-weight:800;color:var(--g)}
+.aifill{margin-top:22px;padding:16px;border-radius:20px;border:1px solid color-mix(in srgb,var(--violet,#8F6BFF) 45%,transparent);background:rgba(143,107,255,.08)}
+.aifill label{font-size:13px;font-weight:700;color:var(--ink-2);letter-spacing:.02em}
+.airow{display:flex;gap:10px;margin-top:8px;align-items:stretch}
+.airow .inp{flex:1;min-width:0}
+.airow .btn{flex:none;white-space:nowrap}
 .more{margin-top:18px;border:1px solid var(--line-strong);border-radius:18px;padding:0 16px;background:rgba(255,255,255,.02)}
 .more>summary{cursor:pointer;padding:14px 0;font-weight:700;color:var(--ink-2);list-style:none}
 .more>summary::-webkit-details-marker{display:none}
@@ -467,13 +472,22 @@ textarea.inp{min-height:120px;resize:vertical;line-height:1.5}
 <main id="vMake" class="col mk" hidden>
   <div class="eyebrow" style="margin-top:8px">Free Krillion maker</div>
   <h1>Make your own Krillion-style game</h1>
-  <p class="muted">Tap the prompts you want. Every one already has hundreds of answers, from Common to Legendary, so there&rsquo;s nothing to type.</p>
+  <p class="muted">Tap the prompts you want, or type any prompt and AI fills in the answers. Either way you never type an answer list.</p>
 
   <div class="libtop">
     <button class="btn btn--sm" type="button" id="mkSurprise">&#127922; Surprise me</button>
     <span class="libcount" id="mkCount" aria-live="polite"></span>
   </div>
   <div id="mkLib"></div>
+
+  <div class="aifill">
+    <label for="aiQ">Or type any prompt</label>
+    <div class="airow">
+      <input class="inp" id="aiQ" maxlength="120" placeholder="e.g. Name a Taylor Swift song" enterkeyhint="go"/>
+      <button class="btn btn--sm" type="button" id="aiGo">&#10024; Fill answers</button>
+    </div>
+    <p class="note" id="aiMsg" aria-live="polite">AI writes hundreds of answers for it in a few seconds. Your prompt is sent to an AI service to do that.</p>
+  </div>
 
   <div class="fld"><label for="mkTitle">Game name (optional)</label><input class="inp" id="mkTitle" maxlength="60" placeholder="e.g. Friday night trivia"/></div>
 
@@ -822,11 +836,24 @@ $('vMake').addEventListener('click',e=>{const b=e.target.closest('button');if(!b
   else if(b.dataset.lib){const id=b.dataset.lib,k=draft.lib.indexOf(id);if(k>=0)draft.lib.splice(k,1);else{if(draft.lib.length+draft.q.length>=MAX_PROMPTS)return toast('That\u2019s the maximum');draft.lib.push(id)}libCount();$('mkErr').textContent=''}
   else if(b.id==='mkSurprise'){const ids=Object.keys(LIBQ).filter(id=>!draft.lib.includes(id));const r=rng(Date.now()>>>0);for(let i=ids.length-1;i>0;i--){const j=Math.floor(r()*(i+1));[ids[i],ids[j]]=[ids[j],ids[i]]}
     draft.lib=draft.lib.length>=PER_DAY?ids.slice(0,PER_DAY):draft.lib.concat(ids.slice(0,PER_DAY-draft.lib.length));libCount();$('mkErr').textContent=''}
+  else if(b.id==='aiGo'){aiFill();return}
   else if(b.dataset.del){draft.q.splice(+b.dataset.del,1);renderPrompts()}
   else if(b.id==='mkAdd'){if(draft.q.length>=MAX_PROMPTS)return toast('That\u2019s the maximum');draft.q.push(['','']);renderPrompts();const i=draft.q.length-1;$('q'+i).focus()}
   else if(b.id==='mkSample'){const keep=draft.lib;draft=JSON.parse(JSON.stringify(SAMPLE));draft.lib=keep;renderMake()}
   else if(b.id==='mkTest')go(true);else if(b.id==='mkMakeBtn')go(false);else if(b.id==='mkCopy')copy($('mkLink').value);
   else return;$('mkShare').hidden=b.id==='mkCopy'?false:$('mkShare').hidden;saveDraft()});
+async function aiFill(){const inp=$('aiQ'),btn=$('aiGo'),msg=$('aiMsg');let q=inp.value.replace(/\s+/g,' ').trim().replace(/[?.!]+$/,'');
+  if(q.length<4){msg.textContent='Type a prompt first, like \u201cName a Taylor Swift song\u201d.';return}
+  if(draft.lib.length+draft.q.length>=MAX_PROMPTS)return toast('That\u2019s the maximum');
+  q=q[0].toUpperCase()+q.slice(1);btn.disabled=true;btn.textContent='Filling\u2026';msg.textContent='Writing answers for \u201c'+q+'\u201d\u2026';
+  try{const r=await fetch('/api/fill?q='+encodeURIComponent(q));const d=await r.json().catch(()=>({}));
+    if(r.ok&&d.answers){draft.q.push([q,d.answers]);const n=d.answers.split('\n').length;inp.value='';$('mkOwn').open=true;renderPrompts();saveDraft();$('mkShare').hidden=true;$('mkErr').textContent='';
+      msg.textContent='Added \u201c'+q+'\u201d with '+n+' answers. You can edit them under Write your own prompt.';track('trivia_ai_fill',{ok:true,answers:n})}
+    else{msg.textContent=r.status===503?'AI fill isn\u2019t switched on yet. Pick prompts above for now.':r.status===429?'That\u2019s a lot in a row. Try again in a few minutes.':
+      r.status===422?'I couldn\u2019t write answers for that one. Try wording it like \u201cName a\u2026\u201d.':'Couldn\u2019t reach the AI. Try again.';track('trivia_ai_fill',{ok:false,status:r.status})}}
+  catch(e){msg.textContent='Couldn\u2019t reach the AI. Check your connection and try again.'}
+  finally{btn.disabled=false;btn.textContent='\u2728 Fill answers'}}
+$('aiQ').addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();aiFill()}});
 function packDraft(){const q=draft.lib.map(id=>['','@'+id]).concat(draft.q.map(p=>[p[0].trim(),p[1].split('\n').map(x=>x.trim()).filter(Boolean).join('\n')]).filter(p=>p[0]&&p[1]));
   const by=draft.b.trim();
   return {v:1,t:draft.t.trim()||(by?'Trivia by '+by:'Trivia mix'),b:draft.b.trim(),e:draft.e,c:draft.c,s:draft.s,d:ymd(new Date()),q}}
