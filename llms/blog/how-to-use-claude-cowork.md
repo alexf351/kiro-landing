@@ -52,6 +52,8 @@ If &ldquo;agent&rdquo; is still a fuzzy word for you, start with our plain guide
 
 All three run on the same Claude models. The difference is how much of the work Claude carries on its own. New to Claude altogether? Our [beginner's guide to Claude](/blog/how-to-use-claude) covers the basics first.
 
+![Use Chat for answers or ideas, Cowork for a finished file from several inputs, and Claude Code to build software.](https://tryiro.com/assets/figures/claude-chat-cowork-code.png)
+
 ## Who can use Cowork?
 
 Cowork is for paid Claude plans only (Pro, Max, Ultra, Team and Enterprise). It isn't on the free plan. According to Anthropic's help pages:
@@ -90,6 +92,8 @@ Anthropic's own advice is that the gap between a weak and a great result is almo
 > **Goal:** What I want at the end (a 1-page summary, a spreadsheet, a slide outline).**For:** Who will read it and what they'll do with it.**Inputs:** The folder, files or apps to use, and anything to ignore.**Good looks like:** Length, tone, format, one example if you have it.**Check with me:** Before you start, repeat my ask back to me and ask any questions you have.
 
 That last line comes straight from Anthropic's best-practice guide, and it's the single biggest upgrade for beginners. It's the same skill as [writing a good prompt](/blog/how-to-write-a-prompt): say the goal, the audience and the format before you ask.
+
+![Claude Cowork brief: state the goal, audience, inputs, and what good looks like, then ask Claude to restate the brief and ask questions.](https://tryiro.com/assets/figures/claude-cowork-brief-template.png)
 
 ## 3 good first tasks to try
 

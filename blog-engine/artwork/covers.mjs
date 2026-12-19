@@ -39,6 +39,7 @@ export const covers = {
   'claude-pro-worth-20-dollars': ['night', ['Is Claude', 'Pro worth', '$20?'], 'lens', 'Claude'],
   'prompt-engineering-courses-2027': ['ice', ['Best prompt', 'engineering', 'courses 2027'], 'trio', 'Google', 'Anthropic', 'Vanderbilt University'],
   'chatgpt-memory-to-claude': ['mint', ['Move ChatGPT', 'memory to', 'Claude'], 'pair', 'ChatGPT', 'Claude'],
+  'how-to-use-claude-cowork': ['peach', ['How to use', 'Claude Cowork'], 'chat', 'Claude'],
   'seven-ai-skills-2027': ['violet', ['7 AI skills', 'for 2027'], 'pencil'],
   'gemini-notebook-study-guide': ['ice', ['Study with', 'Gemini', 'Notebook'], 'chat', 'Gemini Notebook'],
   'finestro-cancel-refund-it': ['night', ['Disdire', 'Finestro', 'e chiedere il rimborso'], 'cut', 'Finestro'],

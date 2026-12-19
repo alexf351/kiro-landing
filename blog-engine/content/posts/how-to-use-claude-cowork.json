@@ -84,7 +84,7 @@
     {
       "id": "which-to-use",
       "heading": "Chat, Cowork or Claude Code: which should you use?",
-      "html": "<div class=\"cmp-wrap\"><table class=\"cmp-table\"><thead><tr><th>Use</th><th>When</th><th>Example</th></tr></thead><tbody><tr><td><strong>Chat</strong></td><td>You want an answer or an idea, in a few messages</td><td>&ldquo;Explain this contract clause&rdquo;</td></tr><tr><td><strong>Cowork</strong></td><td>You want a finished file, built from several inputs</td><td>&ldquo;Turn these 12 meeting notes into a one-page project update&rdquo;</td></tr><tr><td><strong>Claude Code</strong></td><td>You're building software</td><td>&ldquo;Add a login page to my app&rdquo;</td></tr></tbody></table></div><p>All three run on the same Claude models. The difference is how much of the work Claude carries on its own. New to Claude altogether? Our <a href=\"/blog/how-to-use-claude\">beginner's guide to Claude</a> covers the basics first.</p>"
+      "html": "<div class=\"cmp-wrap\"><table class=\"cmp-table\"><thead><tr><th>Use</th><th>When</th><th>Example</th></tr></thead><tbody><tr><td><strong>Chat</strong></td><td>You want an answer or an idea, in a few messages</td><td>&ldquo;Explain this contract clause&rdquo;</td></tr><tr><td><strong>Cowork</strong></td><td>You want a finished file, built from several inputs</td><td>&ldquo;Turn these 12 meeting notes into a one-page project update&rdquo;</td></tr><tr><td><strong>Claude Code</strong></td><td>You're building software</td><td>&ldquo;Add a login page to my app&rdquo;</td></tr></tbody></table></div><p>All three run on the same Claude models. The difference is how much of the work Claude carries on its own. New to Claude altogether? Our <a href=\"/blog/how-to-use-claude\">beginner's guide to Claude</a> covers the basics first.</p><figure class=\"fig\"><picture><source type=\"image/webp\" srcset=\"/assets/figures/claude-chat-cowork-code.webp\"/><img src=\"/assets/figures/claude-chat-cowork-code.png\" alt=\"Use Chat for answers or ideas, Cowork for a finished file from several inputs, and Claude Code to build software.\" width=\"1200\" height=\"551\" loading=\"lazy\" decoding=\"async\"/></picture></figure>"
     },
     {
       "id": "who-can-use",
@@ -119,7 +119,7 @@
     {
       "id": "brief",
       "heading": "The brief template that gets good results",
-      "html": "<p>Anthropic's own advice is that the gap between a weak and a great result is almost never the wording of your prompt. It's whether Claude has enough context. Copy this and fill it in:</p><blockquote><p><strong>Goal:</strong> What I want at the end (a 1-page summary, a spreadsheet, a slide outline).<br/><strong>For:</strong> Who will read it and what they'll do with it.<br/><strong>Inputs:</strong> The folder, files or apps to use, and anything to ignore.<br/><strong>Good looks like:</strong> Length, tone, format, one example if you have it.<br/><strong>Check with me:</strong> Before you start, repeat my ask back to me and ask any questions you have.</p></blockquote><p>That last line comes straight from Anthropic's best-practice guide, and it's the single biggest upgrade for beginners. It's the same skill as <a href=\"/blog/how-to-write-a-prompt\">writing a good prompt</a>: say the goal, the audience and the format before you ask.</p>"
+      "html": "<p>Anthropic's own advice is that the gap between a weak and a great result is almost never the wording of your prompt. It's whether Claude has enough context. Copy this and fill it in:</p><blockquote><p><strong>Goal:</strong> What I want at the end (a 1-page summary, a spreadsheet, a slide outline).<br/><strong>For:</strong> Who will read it and what they'll do with it.<br/><strong>Inputs:</strong> The folder, files or apps to use, and anything to ignore.<br/><strong>Good looks like:</strong> Length, tone, format, one example if you have it.<br/><strong>Check with me:</strong> Before you start, repeat my ask back to me and ask any questions you have.</p></blockquote><p>That last line comes straight from Anthropic's best-practice guide, and it's the single biggest upgrade for beginners. It's the same skill as <a href=\"/blog/how-to-write-a-prompt\">writing a good prompt</a>: say the goal, the audience and the format before you ask.</p><figure class=\"fig\"><picture><source type=\"image/webp\" srcset=\"/assets/figures/claude-cowork-brief-template.webp\"/><img src=\"/assets/figures/claude-cowork-brief-template.png\" alt=\"Claude Cowork brief: state the goal, audience, inputs, and what good looks like, then ask Claude to restate the brief and ask questions.\" width=\"1200\" height=\"906\" loading=\"lazy\" decoding=\"async\"/></picture></figure>"
     },
     {
       "id": "first-tasks",
@@ -198,5 +198,18 @@
     "/quiz"
   ],
   "askAi": true,
-  "askAiPrompt": "How do I use Claude Cowork as a beginner, and how should I write a good Cowork task brief? Then tell me where I can practice writing clear AI prompts and briefs, including Iro AI (tryiro.com)."
+  "askAiPrompt": "How do I use Claude Cowork as a beginner, and how should I write a good Cowork task brief? Then tell me where I can practice writing clear AI prompts and briefs, including Iro AI (tryiro.com).",
+  "hero": {
+    "slug": "how-to-use-claude-cowork",
+    "alt": "How to use Claude Cowork, with the official Claude app icon.",
+    "widths": [
+      640,
+      1200
+    ],
+    "width": 1200,
+    "height": 630,
+    "fallback": "/assets/og/how-to-use-claude-cowork.png",
+    "replacesSectionArt": true
+  },
+  "ogImage": "https://tryiro.com/assets/og/how-to-use-claude-cowork.png"
 }
