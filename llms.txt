@@ -182,6 +182,7 @@ Human-readable version of this section: https://tryiro.com/editorial-policy
 ## Try it free
 
 - [AI IQ test](https://tryiro.com/quiz): Free, no-signup, 10-question quiz (~2 minutes). Ranks Bronze through Diamond and recommends a learning path.
+- [Krillion maker](https://tryiro.com/krillion-maker): Free Krillion-style trivia maker. Write prompts and accepted answers, share the link; rarer answers score more. Includes a daily AI trivia game (5 prompts, 25 seconds each). Not affiliated with Krillion.
 - [Download Iro AI](https://apps.apple.com/app/id6759628066): iOS App Store. Free to start; 7-day trial on the Pro Annual plan.
 - [Open the web app](https://app.tryiro.com): start in the browser, no install; progress syncs to the iOS app.
 
