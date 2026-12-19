@@ -474,20 +474,20 @@ textarea.inp{min-height:120px;resize:vertical;line-height:1.5}
   <h1>Make your own Krillion-style game</h1>
   <p class="muted">Tap the prompts you want, or type any prompt and AI fills in the answers. Either way you never type an answer list.</p>
 
-  <div class="libtop">
-    <button class="btn btn--sm" type="button" id="mkSurprise">&#127922; Surprise me</button>
-    <span class="libcount" id="mkCount" aria-live="polite"></span>
-  </div>
-  <div id="mkLib"></div>
-
   <div class="aifill">
-    <label for="aiQ">Or type any prompt</label>
+    <label for="aiQ">Type any prompt</label>
     <div class="airow">
       <input class="inp" id="aiQ" maxlength="120" placeholder="e.g. Name a Taylor Swift song" enterkeyhint="go"/>
       <button class="btn btn--sm" type="button" id="aiGo">&#10024; Fill answers</button>
     </div>
     <p class="note" id="aiMsg" aria-live="polite">AI writes hundreds of answers for it in a few seconds. Your prompt is sent to an AI service to do that.</p>
   </div>
+
+  <div class="libtop">
+    <button class="btn btn--sm" type="button" id="mkSurprise">&#127922; Surprise me</button>
+    <span class="libcount" id="mkCount" aria-live="polite"></span>
+  </div>
+  <div id="mkLib"></div>
 
   <div class="fld"><label for="mkTitle">Game name (optional)</label><input class="inp" id="mkTitle" maxlength="60" placeholder="e.g. Friday night trivia"/></div>
 
