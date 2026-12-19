@@ -402,7 +402,7 @@ textarea.inp{min-height:120px;resize:vertical;line-height:1.5}
       </div>
     </div>
   </div>
-  <p class="byline" style="text-align:center">A player-made game. Iro didn&rsquo;t write these prompts. <a href="#make">Make your own</a></p>
+  <p class="byline" style="text-align:center"><span id="giByline">A player-made game.</span> <a href="#make">Make your own</a></p>
 </main>
 
 <!-- PLAY -->
@@ -689,7 +689,9 @@ $('myGames').addEventListener('click',e=>{const c=e.target.closest('[data-copy]'
   if(ed){const m=store.mine[+ed.dataset.edit];const code=m.url.split('#g=')[1];decodeGame(code).then(g=>{draft=fromGame(g);location.hash='make'}).catch(()=>toast('Couldn\u2019t open that game'))}});
 
 // ---------- shared game intro ----------
+function playerLine(game){return game.prompts.every(p=>p.id)?'A player-made game.':'A player-made game. Some prompts weren\u2019t written by Iro.'}
 function renderIntro(game){setColor(game.color);show('vIntro');document.title=game.title+' | Trivia on Iro';
+  $('giByline').textContent=playerLine(game);
   $('giEmoji').textContent=game.emoji;$('giTitle').textContent=game.title;
   $('giMeta').textContent=(game.isDaily?'Day '+game.num+' \u00B7 ':'')+game.prompts.length+' prompts \u00B7 '+game.secs+' seconds each'+(game.by?' \u00B7 by '+game.by:'');
   const r=rec(game).days[game.num];const b=$('giPlay');
@@ -706,7 +708,7 @@ function startGame(game){G=game;const r=rec(game);let day=r.days[game.num];
   S={i:day.res.length,res:day.res.slice(),tries:0};if(!game.test){r.days[game.num]=Object.assign(day,{res:S.res});save(store)}
   setColor(game.color);show('vPlay');
   $('pTitle').textContent=game.emoji+' '+game.title+(game.kind==='daily'?' #'+game.num:(game.isDaily?' \u00B7 day '+game.num:''))+(game.test?' (test)':'');
-  $('pByline').textContent=game.kind==='custom'?'A player-made game. Iro didn\u2019t write these prompts.':'';
+  $('pByline').textContent=game.kind==='custom'?playerLine(game):'';
   track('trivia_started',{game:game.kind,day:game.num,test:!!game.test});
   if(S.i>=game.prompts.length)return finish();nextPrompt()}
 function dots(){$('pDots').innerHTML=G.prompts.map((_,i)=>{const r=S.res[i];if(r)return '<i style="background:'+(r.t<0?MISS.c:TIERS[r.t].c)+';border-color:transparent"></i>';return i===S.i?'<i class="now"></i>':'<i></i>'}).join('');
@@ -806,7 +808,7 @@ function renderPrompts(){const box=$('mkPrompts');box.innerHTML=draft.q.map((p,i
   draft.q.forEach((_,i)=>preview(i));dailyNote()}
 function preview(i){const c=compileCustom(draft.q[i][0],draft.q[i][1]);const more=c.answers.length-40;$('pv'+i).innerHTML=c.answers.slice(0,40).map(a=>{const T=TIERS[a.tier];return '<span class="tier" style="--t:'+T.c+'">'+esc(a.name)+' <span class="mono">'+T.p+'</span></span>'}).join('')+(more>0?'<span class="tiny">+'+more+' more</span>':'')}
 function dailyNote(){const n=draft.lib.length+draft.q.filter(p=>p[0].trim()&&p[1].trim()).length;
-  $('mkDailyNote').textContent=n>PER_DAY?'With '+n+' prompts this is a daily game: players get 5 new prompts each day, about '+Math.floor(n/PER_DAY)+' days before they repeat in a new order.':
+  $('mkDailyNote').textContent=n>PER_DAY?'With '+n+' prompts this is a daily game: players get 5 new prompts each day, about '+Math.floor(n/PER_DAY)+(Math.floor(n/PER_DAY)===1?' day':' days')+' before they repeat in a new order.':
     (n?'Players get all '+Math.min(n,PER_DAY)+' prompts. ':'')+'Pick more than 5 to make it a daily game with new prompts every day.'}
 $('vMake').addEventListener('input',e=>{const t=e.target;if(!draft)return;
   if(t.id==='mkTitle')draft.t=t.value;else if(t.id==='mkBy')draft.b=t.value;
