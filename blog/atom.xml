@@ -5,7 +5,7 @@
   <link rel="self" href="https://tryiro.com/blog/atom.xml" type="application/atom+xml"/>
   <link rel="alternate" href="https://tryiro.com/blog" type="text/html"/>
   <id>https://tryiro.com/blog/atom.xml</id>
-  <updated>2026-12-16T00:00:00Z</updated>
+  <updated>2026-12-19T00:00:00Z</updated>
   <rights>© 2026 Iro AI</rights>
   <author><name>Iro AI</name><uri>https://tryiro.com</uri></author>
   <icon>https://tryiro.com/assets/favicon-64.png</icon>
@@ -1709,5 +1709,15 @@
     <author><name>Iro AI</name></author>
     <category term="AI tools"/>
     <summary>Claude can import what ChatGPT knows about you, on every plan including Free. Here's how to export it, clean it, paste it in and test what Claude kept.</summary>
+  </entry>
+  <entry>
+    <title>How to use Claude Cowork (step by step, with a brief you can copy)</title>
+    <id>https://tryiro.com/blog/how-to-use-claude-cowork</id>
+    <link href="https://tryiro.com/blog/how-to-use-claude-cowork"/>
+    <updated>2026-12-19T00:00:00Z</updated>
+    <published>2026-12-19T00:00:00Z</published>
+    <author><name>Iro AI</name></author>
+    <category term="AI agents"/>
+    <summary>Claude Cowork does multi-step work for you, from a folder of notes to a finished report. Here's who can use it, how to start your first task, and the brief that gets good results.</summary>
   </entry>
 </feed>

@@ -9,7 +9,7 @@
     <description>Short, practical writing on AI fluency, prompting, AI tools, and the active-practice method that beats endless video courses.</description>
     <language>en-US</language>
     <atom:link href="https://tryiro.com/blog/rss.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sun, 13 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 00:00:00 GMT</lastBuildDate>
     <generator>tryiro.com</generator>
     <copyright>© 2026 Iro AI</copyright>
     <image>
@@ -1546,6 +1546,15 @@
       <dc:creator>Iro AI</dc:creator>
       <category>AI tools</category>
       <description>Move what ChatGPT knows about you into Claude in about 5 minutes. Step-by-step, with a cleanup prompt, a 3-question test, and what Claude won't keep.</description>
+    </item>
+    <item>
+      <title>How to use Claude Cowork (step by step, with a brief you can copy)</title>
+      <link>https://tryiro.com/blog/how-to-use-claude-cowork</link>
+      <guid isPermaLink="true">https://tryiro.com/blog/how-to-use-claude-cowork</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <dc:creator>Iro AI</dc:creator>
+      <category>AI agents</category>
+      <description>Claude Cowork does multi-step tasks for you, from folders of files to finished docs. Here's who can use it, how to start your first task, and the brief that works.</description>
     </item>
   </channel>
 </rss>

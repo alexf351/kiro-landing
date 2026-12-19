@@ -1831,6 +1831,10 @@
     {
       "source": "/blog/move-chatgpt-memory-to-claude",
       "destination": "/blog/move-chatgpt-memory-to-claude.html"
+    },
+    {
+      "source": "/blog/how-to-use-claude-cowork",
+      "destination": "/blog/how-to-use-claude-cowork.html"
     }
   ]
 }
