@@ -809,7 +809,7 @@ function renderPrompts(){const box=$('mkPrompts');box.innerHTML=draft.q.map((p,i
 function preview(i){const c=compileCustom(draft.q[i][0],draft.q[i][1]);const more=c.answers.length-40;$('pv'+i).innerHTML=c.answers.slice(0,40).map(a=>{const T=TIERS[a.tier];return '<span class="tier" style="--t:'+T.c+'">'+esc(a.name)+' <span class="mono">'+T.p+'</span></span>'}).join('')+(more>0?'<span class="tiny">+'+more+' more</span>':'')}
 function dailyNote(){const n=draft.lib.length+draft.q.filter(p=>p[0].trim()&&p[1].trim()).length;
   $('mkDailyNote').textContent=n>PER_DAY?'With '+n+' prompts this is a daily game: players get 5 new prompts each day, about '+Math.floor(n/PER_DAY)+(Math.floor(n/PER_DAY)===1?' day':' days')+' before they repeat in a new order.':
-    (n?'Players get all '+Math.min(n,PER_DAY)+' prompts. ':'')+'Pick more than 5 to make it a daily game with new prompts every day.'}
+    (n===1?'Players get 1 prompt. ':n?'Players get all '+n+' prompts. ':'')+'Pick more than 5 to make it a daily game with new prompts every day.'}
 $('vMake').addEventListener('input',e=>{const t=e.target;if(!draft)return;
   if(t.id==='mkTitle')draft.t=t.value;else if(t.id==='mkBy')draft.b=t.value;
   else if(t.id==='mkEmojiIn'){if(t.value.trim()){draft.e=t.value.trim();document.querySelectorAll('#mkEmojis button').forEach(b=>b.setAttribute('aria-pressed','false'))}}
