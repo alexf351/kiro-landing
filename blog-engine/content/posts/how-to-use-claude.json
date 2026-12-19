@@ -116,6 +116,10 @@
     {
       "q": "How do I get good at Claude quickly?",
       "a": "Use it daily on real work and practice writing clear, constrained prompts. A few minutes a day compounds fast. Here is how to <a href=\"/learn-ai-in-5-minutes-a-day\">learn AI in 5 minutes a day</a> and build overall <a href=\"/become-ai-fluent\">AI fluency</a>, not just one tool."
+    },
+    {
+      "q": "Can Claude remember how I like things done?",
+      "a": "Yes. A Claude skill saves a set of instructions that Claude uses by itself whenever a task matches, in any chat. See our <a href=\"/blog/how-to-make-a-claude-skill\">step-by-step guide to making a Claude skill</a>."
     }
   ],
   "related": [
@@ -129,7 +133,8 @@
     "/quiz",
     "/learn-ai-in-5-minutes-a-day",
     "/become-ai-fluent",
-    "/blog/why-is-claude-lazy"
+    "/blog/why-is-claude-lazy",
+    "/blog/how-to-make-a-claude-skill"
   ],
   "hero": {
     "slug": "how-to-use-claude-guide",
