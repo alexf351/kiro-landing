@@ -85,6 +85,10 @@ Claude is often preferred for writing and code; ChatGPT is the more versatile al
 
 Use it daily on real work and practice writing clear, constrained prompts. A few minutes a day compounds fast. Here is how to learn AI in 5 minutes a day and build overall AI fluency, not just one tool.
 
+**Can Claude remember how I like things done?**
+
+Yes. A Claude skill saves a set of instructions that Claude uses by itself whenever a task matches, in any chat. See our step-by-step guide to making a Claude skill.
+
 ## Read next
 
 - [Is Claude Pro worth it?](https://tryiro.com/blog/is-claude-pro-worth-it)
