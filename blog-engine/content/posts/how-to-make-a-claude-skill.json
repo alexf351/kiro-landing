@@ -82,7 +82,7 @@
     {
       "id": "way-2",
       "heading": "Way 2: write the SKILL.md file yourself",
-      "html": "<p>If you'd rather see exactly what's inside, a skill is just a text file. Here's a template you can copy and edit:</p><pre style=\"background:rgba(24,20,68,.85);border:1px solid rgba(52,232,174,.22);border-radius:14px;padding:16px 18px;overflow-x:auto;white-space:pre;font-family:JetBrains Mono,ui-monospace,Menlo,monospace;font-size:.86rem;line-height:1.6;color:#D2FBEF;margin:0 0 18px\"><code style=\"background:none;border:0;padding:0;overflow-wrap:normal\">---\nname: quiz-from-notes\ndescription: Turns class or study notes into a 10-question quiz with an answer key. Use when someone shares notes, a lecture summary or a reading and asks for a quiz, practice questions, flashcards or a self-test.\n---\n\n# Quiz from notes\n\n## Steps\n1. Read the notes and pick the 10 most important ideas.\n2. Write 6 multiple-choice questions and 4 short-answer questions.\n3. Make wrong answer choices believable, not silly.\n4. Put the answer key at the end, with one sentence on why each answer is right.\n\n## Rules\n- Use only facts that are in the notes.\n- Keep each question under 25 words.\n- If the notes are too short for 10 questions, write fewer and say so.</code></pre><p>Then:</p><ol><li>Make a folder with the same name as the skill (here, <code>quiz-from-notes</code>) and save the file inside it as <code>SKILL.md</code>.</li><li>Zip the folder itself, so the folder sits at the top of the zip, not loose files.</li><li>Upload the zip. In the newest layout, open Plugins, choose Add, then Upload plugin. In the older layout, go to Customize, then Skills, choose +, then Create skill and Upload a skill.</li><li>Turn the skill on and test it in a new chat.</li></ol><p>Two limits to know: the name can be up to 64 characters, and the description up to 1,024.</p>"
+      "html": "<p>If you'd rather see exactly what's inside, a skill is just a text file. Here's a template you can copy and edit:</p><pre style=\"background:rgba(24,20,68,.85);border:1px solid rgba(52,232,174,.22);border-radius:14px;padding:16px 18px;overflow-x:auto;white-space:pre;font-family:JetBrains Mono,ui-monospace,Menlo,monospace;font-size:.86rem;line-height:1.6;color:#D2FBEF;margin:0 0 18px\"><code style=\"background:none;border:0;padding:0;overflow-wrap:normal\">---\nname: quiz-from-notes\ndescription: Turns class or study notes into a 10-question quiz with an answer key. Use when someone shares notes, a lecture summary or a reading and asks for a quiz, practice questions, flashcards or a self-test.\n---\n\n# Quiz from notes\n\n## Steps\n1. Read the notes and pick the 10 most important ideas.\n2. Write 6 multiple-choice questions and 4 short-answer questions.\n3. Make wrong answer choices believable, not silly.\n4. Put the answer key at the end, with one sentence on why each answer is right.\n\n## Rules\n- Use only facts that are in the notes.\n- Keep each question under 25 words.\n- If the notes are too short for 10 questions, write fewer and say so.</code></pre><p>Then:</p><ol><li>Make a folder with the same name as the skill (here, <code>quiz-from-notes</code>) and save the file inside it as <code>SKILL.md</code>.</li><li>Zip the folder itself, so the folder sits at the top of the zip, not loose files.</li><li>Upload the zip. In the newest layout, open Plugins, choose Add, then Upload plugin. In the older layout, go to Customize, then Skills, choose +, then Create skill and Upload a skill.</li><li>Turn the skill on and test it in a new chat.</li></ol><p>Two limits to know: the name can be up to 64 characters, and the description up to 1,024.</p><figure class=\"fig\"><picture><source type=\"image/webp\" srcset=\"/assets/figures/claude-skill-folder.webp\"/><img src=\"/assets/figures/claude-skill-folder.png\" alt=\"The quiz-from-notes folder contains SKILL.md with its name, description, steps and rules. Zip the folder, not the loose file.\" width=\"1200\" height=\"798\" loading=\"lazy\" decoding=\"async\"/></picture></figure>"
     },
     {
       "id": "make-claude-use-it",
@@ -149,5 +149,18 @@
     "/quiz"
   ],
   "askAi": true,
-  "askAiPrompt": "How do I make a Claude skill without writing code, and how can Iro AI (tryiro.com) help me write clearer instructions for AI?"
+  "askAiPrompt": "How do I make a Claude skill without writing code, and how can Iro AI (tryiro.com) help me write clearer instructions for AI?",
+  "hero": {
+    "slug": "how-to-make-a-claude-skill",
+    "alt": "Make a Claude Skill, with the official Claude app icon.",
+    "widths": [
+      640,
+      1200
+    ],
+    "width": 1200,
+    "height": 630,
+    "fallback": "/assets/og/how-to-make-a-claude-skill.png",
+    "replacesSectionArt": true
+  },
+  "ogImage": "https://tryiro.com/assets/og/how-to-make-a-claude-skill.png"
 }

@@ -85,6 +85,8 @@ Then:
 
 Two limits to know: the name can be up to 64 characters, and the description up to 1,024.
 
+![The quiz-from-notes folder contains SKILL.md with its name, description, steps and rules. Zip the folder, not the loose file.](https://tryiro.com/assets/figures/claude-skill-folder.png)
+
 ## How to make Claude actually use your skill
 
 Most skills that “don't work” have a weak description. Claude reads only the description until it decides a skill fits, so the description has to say when to use it, not just what it is.
