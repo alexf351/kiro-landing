@@ -7,7 +7,7 @@ app_store: "https://apps.apple.com/app/id6759628066"
 language: en-US
 keywords: ["is ChatGPT Plus worth it", "ChatGPT Plus price", "ChatGPT Go vs Plus", "ChatGPT free vs paid", "ChatGPT pricing 2026", "is ChatGPT Pro worth it", "ChatGPT subscription"]
 date_published: "2026-08-03"
-date_modified: "2026-09-12"
+date_modified: "2026-12-20"
 reading_time_minutes: 8
 author: "Alex Furukawa"
 license: "© 2026 Iro AI"
@@ -21,7 +21,7 @@ pillar: "ai-comparisons"
 
 **Canonical:** https://tryiro.com/blog/is-chatgpt-plus-worth-it
 **Published:** 2026-08-03
-**Updated:** 2026-09-12
+**Updated:** 2026-12-20
 **Reading time:** ~8 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
@@ -47,7 +47,7 @@ Do not upgrade because answers feel shallow, generic or slightly wrong. That is 
 | --- | --- | --- | --- |
 | **Free** | $0 | Capped messages on the better model, then it drops you to a smaller one until the window resets | Being tested in the US |
 | **Go** | About $8 a month | Roughly 10x the free limits on messages, uploads and image generation, plus a longer memory window. Same base model as free | Yes, in the US test |
-| **Plus** | About $20 a month | The reasoning model, deep research, video generation, coding tools, memory and custom GPTs | No |
+| **Plus** | About $20 a month | The reasoning model, deep research, video generation, coding tools and memory | No |
 | **Pro** | About $100 or $200 a month | Roughly 5x Plus usage at the lower price, about 20x plus a much larger context window at the higher one | No |
 
 
@@ -68,7 +68,7 @@ Strip away the feature grid and every paid tier is selling one or both of these.
 
 **Thinking time.** The higher tiers unlock a model that works through a problem in steps instead of answering immediately. On a question with one right answer and several stages to get there, the difference is obvious. On 'write me a LinkedIn post', there is barely any difference at all.
 
-Everything else follows from those two. Deep research is thinking time pointed at the web. Custom GPTs are a saved prompt with files attached, which is convenient rather than a different capability. Video generation is a separate product bundled in.
+Everything else follows from those two. Deep research is thinking time pointed at the web. Custom GPTs were a saved prompt with files attached, convenient rather than a different capability, and they were retired on December 11, 2026 (here's [what replaced custom GPTs](/blog/what-replaced-custom-gpts)). Video generation is a separate product bundled in.
 
 So the honest test is not 'do I want better AI'. Everyone wants that. It is: **do I hit limits, and do I ask questions that need multiple steps of reasoning?** Two yeses and Plus pays for itself in a week. Two noes and you are paying $240 a year for a faster version of something you were not using well anyway.
 
@@ -122,7 +122,7 @@ It is worth $20 a month if you use ChatGPT most working days and either hit usag
 
 **What is the difference between ChatGPT Go and Plus?**
 
-Go costs about $8 and gives you roughly 10x the free tier's limits on messages, uploads and images, but it runs the same base model as free, so the answers are not better. Plus costs about $20 and unlocks the reasoning model, deep research, video generation, coding tools and custom GPTs, and it removes ads. Go buys volume, Plus buys capability.
+Go costs about $8 and gives you roughly 10x the free tier's limits on messages, uploads and images, but it runs the same base model as free, so the answers are not better. Plus costs about $20 and unlocks the reasoning model, deep research, video generation and coding tools, and it removes ads. Go buys volume, Plus buys capability.
 
 **Does ChatGPT Go have ads?**
 

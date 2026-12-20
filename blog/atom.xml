@@ -5,7 +5,7 @@
   <link rel="self" href="https://tryiro.com/blog/atom.xml" type="application/atom+xml"/>
   <link rel="alternate" href="https://tryiro.com/blog" type="text/html"/>
   <id>https://tryiro.com/blog/atom.xml</id>
-  <updated>2026-12-19T00:00:00Z</updated>
+  <updated>2026-12-20T00:00:00Z</updated>
   <rights>© 2026 Iro AI</rights>
   <author><name>Iro AI</name><uri>https://tryiro.com</uri></author>
   <icon>https://tryiro.com/assets/favicon-64.png</icon>
@@ -344,7 +344,7 @@
     <title>How to use ChatGPT: a beginner's guide for 2027</title>
     <id>https://tryiro.com/blog/how-to-use-chatgpt</id>
     <link href="https://tryiro.com/blog/how-to-use-chatgpt"/>
-    <updated>2026-12-15T00:00:00Z</updated>
+    <updated>2026-12-20T00:00:00Z</updated>
     <published>2026-06-10T00:00:00Z</published>
     <author><name>Iro AI</name></author>
     <category term="AI tools"/>
@@ -784,7 +784,7 @@
     <title>Is ChatGPT Plus worth it in 2026?</title>
     <id>https://tryiro.com/blog/is-chatgpt-plus-worth-it</id>
     <link href="https://tryiro.com/blog/is-chatgpt-plus-worth-it"/>
-    <updated>2026-09-12T00:00:00Z</updated>
+    <updated>2026-12-20T00:00:00Z</updated>
     <published>2026-08-03T00:00:00Z</published>
     <author><name>Iro AI</name></author>
     <category term="AI fluency"/>
@@ -1719,5 +1719,15 @@
     <author><name>Iro AI</name></author>
     <category term="AI tools"/>
     <summary>A Claude skill is a saved set of instructions Claude uses by itself when a task matches. Here's how to make your first one, with or without writing a file.</summary>
+  </entry>
+  <entry>
+    <title>What replaced custom GPTs in ChatGPT?</title>
+    <id>https://tryiro.com/blog/what-replaced-custom-gpts</id>
+    <link href="https://tryiro.com/blog/what-replaced-custom-gpts"/>
+    <updated>2026-12-20T00:00:00Z</updated>
+    <published>2026-12-20T00:00:00Z</published>
+    <author><name>Iro AI</name></author>
+    <category term="AI tools"/>
+    <summary>OpenAI retired custom GPTs on December 11, 2026. Projects took over for personal workflows and plugins for reusable ones. Here's how to rebuild yours.</summary>
   </entry>
 </feed>
