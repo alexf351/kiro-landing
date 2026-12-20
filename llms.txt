@@ -280,7 +280,7 @@ Human-readable version of this section: https://tryiro.com/editorial-policy
 
 ## Every blog post, by topic
 
-171 posts in 7 topic hubs, newest first within each hub. Generated from the published pages on every deploy (scripts/seo-indexes.mjs).
+172 posts in 7 topic hubs, newest first within each hub. Generated from the published pages on every deploy (scripts/seo-indexes.mjs).
 
 ### [Learn AI from scratch](https://tryiro.com/blog/ai-fluency)
 - [The 7 AI skills to learn in 2027](https://tryiro.com/blog/ai-skills-to-learn-in-2027): The WEF's Future of Jobs Report 2027 ranks AI literacy the #1 skill employers want. The 7 AI skills to learn in 2027, no coding needed, and how to practice each.
@@ -457,6 +457,7 @@ Human-readable version of this section: https://tryiro.com/editorial-policy
 - [How to use AI for studying (without cheating yourself)](https://tryiro.com/blog/how-to-use-ai-for-studying): How to use AI for studying the right way: the 5 best ways to study with ChatGPT or Claude, what to avoid so you actually learn, and copy-paste study prompts.
 
 ### [AI agents and automation](https://tryiro.com/blog/ai-agents)
+- [How to use Claude Cowork (step by step, with a brief you can copy)](https://tryiro.com/blog/how-to-use-claude-cowork): Claude Cowork does multi-step tasks for you, from folders of files to finished docs. Here's who can use it, how to start your first task, and the brief that works.
 - [Personal AI agents compared: Instinct, Muse, Grok Bot, Claude Duet and ChatGPT dots](https://tryiro.com/blog/personal-ai-agents-compared): Instinct vs Meta Muse vs Grok Bot vs Claude Duet vs ChatGPT dots: who can get each personal AI agent, what it costs, how it asks before acting, and which fits.
 - [Claude Duet: what Anthropic's background agent does, and what to check first](https://tryiro.com/blog/claude-duet): Claude Duet explained: what Anthropic's background agent does, who can join the waitlist, how its approvals work, and what to check before connecting apps.
 - [GPT-6 Pro parallel agents: what they are, who gets them, and when they help](https://tryiro.com/blog/gpt-6-pro-parallel-agents): GPT-6 Pro's parallel agents explained: what OpenAI shipped on 16 October 2026, which ChatGPT plans get it, and when splitting a task helps or backfires.

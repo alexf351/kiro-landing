@@ -1556,5 +1556,14 @@
       <category>AI tools</category>
       <description>Make your first Claude skill in about 15 minutes, no code needed. How skills differ from Projects and custom GPTs, a template, and how to get Claude to use it.</description>
     </item>
+    <item>
+      <title>How to use Claude Cowork (step by step, with a brief you can copy)</title>
+      <link>https://tryiro.com/blog/how-to-use-claude-cowork</link>
+      <guid isPermaLink="true">https://tryiro.com/blog/how-to-use-claude-cowork</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <dc:creator>Iro AI</dc:creator>
+      <category>AI agents</category>
+      <description>Claude Cowork does multi-step tasks for you, from folders of files to finished docs. Here's who can use it, how to start your first task, and the brief that works.</description>
+    </item>
   </channel>
 </rss>

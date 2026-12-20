@@ -103,6 +103,14 @@
       "title": "7 AI skills to learn in 2027",
       "sub": "Ranked by the WEF's Future of Jobs Report 2027",
       "logos": []
+    },
+    "how-to-use-claude-cowork": {
+      "eyebrow": "Step-by-step",
+      "title": "How to use Claude Cowork",
+      "sub": "With a brief you can copy",
+      "logos": [
+        "claude"
+      ]
     }
   },
   "brands": {

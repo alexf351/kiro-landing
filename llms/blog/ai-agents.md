@@ -4,7 +4,7 @@ canonical_url: "https://tryiro.com/blog/ai-agents"
 site: "Iro AI"
 site_url: "https://tryiro.com"
 language: en-US
-last_updated: "2026-11-20"
+last_updated: "2026-12-19"
 keywords: ["AI agents", "personal AI agents", "agentic AI", "AI agents vs automation", "what is MCP", "AI automation for beginners", "AI agent safety"]
 author: "Iro AI"
 license: "© 2026 Iro AI"
@@ -16,7 +16,7 @@ type: "content-pillar"
 > What an AI agent is, what this year's personal agents actually do, and what to check before one gets access to your mail, calendar or accounts.
 
 **Canonical:** https://tryiro.com/blog/ai-agents
-**Last updated:** 2026-11-20
+**Last updated:** 2026-12-19
 
 An AI agent is a model that decides its own next step and uses tools until a goal is met. In 2026 that stopped being a lab idea: agents now read your inbox, sign in to your tools and work in the background while you're away.
 
@@ -123,6 +123,7 @@ If you're bringing agents into your job, our [AI at work and school hub](/blog/a
 - [Claude Duet: what Anthropic's background agent does, and what to check first](https://tryiro.com/blog/claude-duet) — Claude Duet explained: what Anthropic's background agent does, who can join the waitlist, how its approvals work, and what to check before connecting apps.
 - [GPT-6 Pro parallel agents: what they are, who gets them, and when they help](https://tryiro.com/blog/gpt-6-pro-parallel-agents) — GPT-6 Pro's parallel agents explained: what OpenAI shipped on 16 October 2026, which ChatGPT plans get it, and when splitting a task helps or backfires.
 - [Personal AI agents compared: Instinct, Muse, Grok Bot, Claude Duet and ChatGPT dots](https://tryiro.com/blog/personal-ai-agents-compared) — Instinct vs Meta Muse vs Grok Bot vs Claude Duet vs ChatGPT dots: who can get each personal AI agent, what it costs, how it asks before acting, and which fits.
+- [How to use Claude Cowork (step by step, with a brief you can copy)](https://tryiro.com/blog/how-to-use-claude-cowork) — Claude Cowork does multi-step tasks for you, from folders of files to finished docs. Here's who can use it, how to start your first task, and the brief that works.
 
 ## FAQ
 
