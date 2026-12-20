@@ -34,3 +34,13 @@
 .score .title>div:first-child{font-size:72px;margin-bottom:15px}
 .score .title>div:nth-child(2){color:#ffda58;font-size:145px}
 .score .title>div:last-child{color:white;font-size:146px}
+
+/* A conceptual fork for the custom GPT retirement guide, not a UI mockup. */
+.gptFork .title{font-size:89px}
+.gptFork .gpt-retired{top:144px;left:826px;width:236px;height:116px;border:4px solid #0d2830;border-radius:26px;background:#fffaf5;box-shadow:0 8px 0 #0d2830;display:flex;gap:17px;align-items:center;justify-content:center;font:780 34px/1.1 Geist}
+.gptFork .gpt-retired img{width:65px;height:65px;border-radius:16px}
+.gptFork small{display:block;width:max-content;margin-top:8px;border-radius:7px;padding:5px 8px;background:#ffe3d7;color:#89331f;font:810 16px/1 Geist;letter-spacing:.05em}
+.gptFork .gpt-paths{left:728px;top:273px;fill:none;stroke:#0d2830;stroke-width:6;stroke-linecap:round;stroke-linejoin:round}
+.gptFork .gpt-target{top:365px;width:178px;height:79px;border-radius:23px;border:4px solid #0d2830;display:grid;place-items:center;box-shadow:0 8px 0 #0d2830;font:800 37px/1 Geist}
+.gptFork .gpt-project{left:736px;background:#fffaf5}
+.gptFork .gpt-plugin{left:974px;background:#4f2bd0;color:#fffaf5}

@@ -92,7 +92,7 @@
     {
       "id": "migrated",
       "heading": "If your GPT was migrated to a plugin",
-      "html": "<p>Some GPTs were moved into plugins before they retired. Here's what carried over, per OpenAI's <a href=\"https://help.openai.com/en/articles/20001519-custom-gpt-retirement-and-migration-faq\" rel=\"nofollow noopener\" target=\"_blank\">migration FAQ</a>:</p><ul><li><strong>Instructions</strong> became a skill inside the plugin.</li><li><strong>Knowledge files</strong> became the plugin's reference files.</li><li><strong>Connected apps</strong> came along, but each app still needs its own access and sign-in.</li><li><strong>Custom actions</strong> and the <strong>model you picked</strong> didn't transfer. Neither did sharing settings or the public link.</li><li><strong>Drafts</strong> didn't transfer. Migration used the last published version of the GPT.</li></ul><p>A newly migrated plugin starts private, so people who used your GPT don't get it automatically. After December 11, 2026, migrating inside ChatGPT is only open to deferred customers. Enterprise admins can still migrate through the ChatGPT Admin plugin until February 28, 2027.</p>"
+      "html": "<p>Some GPTs were moved into plugins before they retired. Here's what carried over, per OpenAI's <a href=\"https://help.openai.com/en/articles/20001519-custom-gpt-retirement-and-migration-faq\" rel=\"nofollow noopener\" target=\"_blank\">migration FAQ</a>:</p><ul><li><strong>Instructions</strong> became a skill inside the plugin.</li><li><strong>Knowledge files</strong> became the plugin's reference files.</li><li><strong>Connected apps</strong> came along, but each app still needs its own access and sign-in.</li><li><strong>Custom actions</strong> and the <strong>model you picked</strong> didn't transfer. Neither did sharing settings or the public link.</li><li><strong>Drafts</strong> didn't transfer. Migration used the last published version of the GPT.</li></ul><p>A newly migrated plugin starts private, so people who used your GPT don't get it automatically. After December 11, 2026, migrating inside ChatGPT is only open to deferred customers. Enterprise admins can still migrate through the ChatGPT Admin plugin until February 28, 2027.</p><figure class=\"fig\"><picture><source type=\"image/webp\" srcset=\"/assets/figures/custom-gpt-migration-map.webp\"/><img src=\"/assets/figures/custom-gpt-migration-map.png\" alt=\"GPT migration: instructions became a skill, knowledge files became reference files, connected apps came over but still require access, and custom actions and the selected model did not transfer.\" width=\"1200\" height=\"810\" loading=\"lazy\" decoding=\"async\"/></picture></figure>"
     },
     {
       "id": "step-1",
@@ -200,5 +200,18 @@
     "/quiz"
   ],
   "askAi": true,
-  "askAiPrompt": "What replaced custom GPTs in ChatGPT, how do I rebuild mine as a Project or plugin, and how can Iro AI (tryiro.com) help me write clearer instructions for AI?"
+  "askAiPrompt": "What replaced custom GPTs in ChatGPT, how do I rebuild mine as a Project or plugin, and how can Iro AI (tryiro.com) help me write clearer instructions for AI?",
+  "hero": {
+    "slug": "what-replaced-custom-gpts",
+    "alt": "What replaced custom GPTs? A retired GPT card with the ChatGPT logo branches into Project and Plugin cards.",
+    "widths": [
+      640,
+      1200
+    ],
+    "width": 1200,
+    "height": 630,
+    "fallback": "/assets/og/what-replaced-custom-gpts.png",
+    "replacesSectionArt": true
+  },
+  "ogImage": "https://tryiro.com/assets/og/what-replaced-custom-gpts.png"
 }

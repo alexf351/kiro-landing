@@ -3,6 +3,7 @@ import { illustrations } from './illustrations.mjs';
 // The lines, palette, layout and marks are art-directed separately for each article.
 // Coordinates are centers on a 1200 × 630 canvas. Text and logos are never generated.
 export const covers = {
+  'what-replaced-custom-gpts': ['mint', ['What replaced', 'custom GPTs?'], 'gptFork', 'ChatGPT'],
   'skilario-legit-review': ['night', ['Is Skilario', 'legit?'], 'lens', 'Skilario'],
   'befreed-alternatives-2027': ['cream', ['BeFreed', 'alternatives', '2027'], 'switch', 'BeFreed', 'Blinkist', 'Headway'],
   'microlearning-apps-2027': ['violet', ['Best', 'microlearning', 'apps 2027'], 'trio', 'Duolingo', 'Brilliant', 'Blinkist'],
@@ -305,9 +306,15 @@ const motifs = {
 };
 
 export function coverHtml([theme, lines, layout, ...marks], icon) {
-  const tiles = (illustrations[layout] ? [] : layouts[layout]).map(([x, y, size, tilt], i) =>
+  const tiles = (illustrations[layout] || layout === 'gptFork' ? [] : layouts[layout]).map(([x, y, size, tilt], i) =>
     `<img class="tile" src="${icon(marks[i])}" style="left:${x}px;top:${y}px;width:${size}px;transform:translate(-50%,-50%) rotate(${tilt}deg)">`).join('');
-  const art = layout === 'lesson'
+  const art = layout === 'gptFork'
+    ? `<div class="gpt-retired"><img src="${icon(marks[0])}" alt=""><div>Old GPT<small>RETIRED</small></div></div>
+       <svg class="gpt-paths" width="440" height="100" viewBox="0 0 440 100" aria-hidden="true">
+         <path d="M220 0v25q0 14-14 14h-91q-14 0-14 14v24m119-52q0 14 14 14h91q14 0 14 14v24m-249-9 11 11 11-11m216 0 11 11 11-11"/>
+       </svg>
+       <div class="gpt-target gpt-project">Project</div><div class="gpt-target gpt-plugin">Plugin</div>`
+    : layout === 'lesson'
     ? `<img class="device" src="${icon(marks[0])}"><img class="coach" src="${icon('iro/bronze-wave.webp')}">`
     : layout === 'portrait' || layout === 'score'
       ? `<img class="mascot" src="${icon('iro/' + marks[0] + '.webp')}">`

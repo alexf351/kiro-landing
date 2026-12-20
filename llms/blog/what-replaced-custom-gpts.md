@@ -91,6 +91,8 @@ Some GPTs were moved into plugins before they retired. Here's what carried over,
 
 A newly migrated plugin starts private, so people who used your GPT don't get it automatically. After December 11, 2026, migrating inside ChatGPT is only open to deferred customers. Enterprise admins can still migrate through the ChatGPT Admin plugin until February 28, 2027.
 
+![GPT migration: instructions became a skill, knowledge files became reference files, connected apps came over but still require access, and custom actions and the selected model did not transfer.](https://tryiro.com/assets/figures/custom-gpt-migration-map.png)
+
 ## Step 1: Get your instructions back
 
 There's no download for a retired GPT's setup. Look in these places:
