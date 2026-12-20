@@ -1991,6 +1991,19 @@
       ]
     },
     {
+      "id": "https://tryiro.com/blog/how-to-make-a-claude-skill",
+      "url": "https://tryiro.com/blog/how-to-make-a-claude-skill",
+      "title": "How to make a Claude skill (no code needed)",
+      "summary": "A Claude skill is a saved set of instructions Claude uses by itself when a task matches. Here's how to make your first one, with or without writing a file.",
+      "date_published": "2026-12-19T00:00:00Z",
+      "tags": [
+        "AI tools",
+        "Claude",
+        "Claude skills",
+        "Prompting"
+      ]
+    },
+    {
       "id": "https://tryiro.com/blog/how-to-use-claude-cowork",
       "url": "https://tryiro.com/blog/how-to-use-claude-cowork",
       "title": "How to use Claude Cowork (step by step, with a brief you can copy)",
