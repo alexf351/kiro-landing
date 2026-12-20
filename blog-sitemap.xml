@@ -74,7 +74,7 @@
   </url>
   <url>
     <loc>https://tryiro.com/blog/ai-agents</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.88</priority>
     <image:image>
@@ -1805,6 +1805,16 @@
     <image:image>
       <image:loc>https://tryiro.com/assets/og/how-to-make-a-claude-skill.png</image:loc>
       <image:title>How to make a Claude skill (no code needed)</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tryiro.com/blog/how-to-use-claude-cowork</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://tryiro.com/assets/og/how-to-use-claude-cowork.png</image:loc>
+      <image:title>How to use Claude Cowork (step by step, with a brief you can copy)</image:title>
     </image:image>
   </url>
   <url>

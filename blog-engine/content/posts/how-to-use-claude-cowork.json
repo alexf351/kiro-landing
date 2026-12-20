@@ -1,0 +1,215 @@
+{
+  "slug": "how-to-use-claude-cowork",
+  "order": 183,
+  "pillar": "ai-agents",
+  "title": "How to use Claude Cowork (step by step, with a brief you can copy)",
+  "metaTitle": "How to Use Claude Cowork: A Beginner's Step-by-Step Guide",
+  "lede": "Claude Cowork does multi-step work for you, from a folder of notes to a finished report. Here's who can use it, how to start your first task, and the brief that gets good results.",
+  "keyTakeaways": [
+    "Claude Cowork is the mode in Claude that works through a multi-step task for you, like turning a folder of notes into a report, instead of just answering.",
+    "It needs a paid Claude plan (Pro, Max, Ultra, Team or Enterprise). It isn't on the free plan.",
+    "Pick Cowork in the message box, give it the files or apps it needs, describe the finished result, check its plan, then check its work.",
+    "The brief matters more than clever wording: say the goal, who it's for, the inputs and what good looks like, and ask Claude to repeat your ask back first.",
+    "Use Manual mode for anything high-stakes, like sending email or changing shared files."
+  ],
+  "description": "Claude Cowork does multi-step tasks for you, from folders of files to finished docs. Here's who can use it, how to start your first task, and the brief that works.",
+  "keywords": [
+    "how to use claude cowork",
+    "what is claude cowork",
+    "claude cowork tutorial",
+    "claude cowork vs claude code",
+    "is claude cowork free",
+    "claude cowork beginners guide"
+  ],
+  "datePublished": "2026-12-19",
+  "dateModified": "2026-12-19",
+  "updatedNote": "Last updated: December 2026. Plans, modes and settings checked against Anthropic's own Cowork help pages on December 18, 2026. Anthropic changes plans and menus often, so check Settings for what your account has.",
+  "readingTime": 6,
+  "articleSection": "AI agents",
+  "feedCategory": "AI agents",
+  "feedTags": [
+    "AI agents",
+    "Claude",
+    "AI tools"
+  ],
+  "inlineCtaAfter": 3,
+  "howToName": "How to use Claude Cowork",
+  "howToStepIds": [
+    "step-1",
+    "step-2",
+    "step-3",
+    "step-4",
+    "step-5"
+  ],
+  "toc": [
+    {
+      "href": "#what-is-cowork",
+      "label": "What is Claude Cowork?"
+    },
+    {
+      "href": "#which-to-use",
+      "label": "Chat, Cowork or Claude Code"
+    },
+    {
+      "href": "#who-can-use",
+      "label": "Who can use it"
+    },
+    {
+      "href": "#step-1",
+      "label": "5 steps to your first task"
+    },
+    {
+      "href": "#brief",
+      "label": "The brief template"
+    },
+    {
+      "href": "#first-tasks",
+      "label": "3 good first tasks"
+    },
+    {
+      "href": "#control",
+      "label": "Approvals and safety"
+    },
+    {
+      "href": "#skill",
+      "label": "Cowork is a skill"
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-is-cowork",
+      "heading": "What is Claude Cowork?",
+      "html": "<p><strong>Claude Cowork is the mode in Claude that does multi-step work for you, like turning a folder of notes into a report, instead of just answering. It needs a paid Claude plan. Pick Cowork in the message box, describe the finished thing you want, give it the files or apps it needs, check its plan, and let it run.</strong></p><p>Cowork is Anthropic's agent mode for everyday knowledge work. Anthropic describes it as bringing Claude Code's agentic abilities to work beyond coding. In plain words: in a normal chat, Claude answers you. In Cowork, you hand Claude a task, and it works through the steps itself, reading files, pulling from connected apps, and producing a finished document, spreadsheet or deck.</p><p>If &ldquo;agent&rdquo; is still a fuzzy word for you, start with our plain guide to <a href=\"/blog/what-is-agentic-ai\">agentic AI</a>, then come back.</p>"
+    },
+    {
+      "id": "which-to-use",
+      "heading": "Chat, Cowork or Claude Code: which should you use?",
+      "html": "<div class=\"cmp-wrap\"><table class=\"cmp-table\"><thead><tr><th>Use</th><th>When</th><th>Example</th></tr></thead><tbody><tr><td><strong>Chat</strong></td><td>You want an answer or an idea, in a few messages</td><td>&ldquo;Explain this contract clause&rdquo;</td></tr><tr><td><strong>Cowork</strong></td><td>You want a finished file, built from several inputs</td><td>&ldquo;Turn these 12 meeting notes into a one-page project update&rdquo;</td></tr><tr><td><strong>Claude Code</strong></td><td>You're building software</td><td>&ldquo;Add a login page to my app&rdquo;</td></tr></tbody></table></div><p>All three run on the same Claude models. The difference is how much of the work Claude carries on its own. New to Claude altogether? Our <a href=\"/blog/how-to-use-claude\">beginner's guide to Claude</a> covers the basics first.</p><figure class=\"fig\"><picture><source type=\"image/webp\" srcset=\"/assets/figures/claude-chat-cowork-code.webp\"/><img src=\"/assets/figures/claude-chat-cowork-code.png\" alt=\"Use Chat for answers or ideas, Cowork for a finished file from several inputs, and Claude Code to build software.\" width=\"1200\" height=\"551\" loading=\"lazy\" decoding=\"async\"/></picture></figure>"
+    },
+    {
+      "id": "who-can-use",
+      "heading": "Who can use Cowork?",
+      "html": "<p>Cowork is for paid Claude plans only (Pro, Max, Ultra, Team and Enterprise). It isn't on the free plan. According to Anthropic's help pages:</p><ul><li><strong>Desktop app</strong> (Mac, Windows and Linux): all paid plans.</li><li><strong>Web and mobile:</strong> Pro, Max, Ultra and Team (in beta on Team). On Enterprise, an owner has to turn it on.</li></ul><p>To let Claude work with files on your own computer, the desktop app has to be open. If you close it, a task keeps running but can't reach your local files.</p><p>Not sure a paid plan is worth it? Our honest take on <a href=\"/blog/is-claude-pro-worth-it\">whether Claude Pro is worth it</a> covers that.</p>"
+    },
+    {
+      "id": "step-1",
+      "heading": "Step 1: Open Claude and choose Cowork",
+      "html": "<p>Open Claude on the web, desktop or phone, and pick <strong>Cowork</strong> in the message box. If your message box has no Chat and Cowork options, you're on Anthropic's newer layout, where any conversation can take on a Cowork task, so you can skip this step.</p>"
+    },
+    {
+      "id": "step-2",
+      "heading": "Step 2: Give it what it needs",
+      "html": "<p>Point it at a folder on your computer (desktop app), attach files, or connect the apps the task uses, like Gmail, Slack or Notion. Claude can only see the folders and apps you connect. (Connected apps often work through <a href=\"/blog/what-is-mcp\">MCP</a>, the standard that wires AI into other tools.)</p>"
+    },
+    {
+      "id": "step-3",
+      "heading": "Step 3: Describe the finished result, not the steps",
+      "html": "<p>Say what you want at the end, who it's for, and what good looks like. You don't need to plan the steps for Claude. Use the brief template below.</p>"
+    },
+    {
+      "id": "step-4",
+      "heading": "Step 4: Read its plan before it runs",
+      "html": "<p>Cowork shows its approach first. This is your cheapest moment to fix a misunderstanding: one sentence now saves a redo later.</p>"
+    },
+    {
+      "id": "step-5",
+      "heading": "Step 5: Check the output like a new colleague's work",
+      "html": "<p>Open the file, spot-check two or three facts against the source, and ask for changes in plain words. Treat the first few tasks as a trial run until you trust how it handles your kind of work.</p>"
+    },
+    {
+      "id": "brief",
+      "heading": "The brief template that gets good results",
+      "html": "<p>Anthropic's own advice is that the gap between a weak and a great result is almost never the wording of your prompt. It's whether Claude has enough context. Copy this and fill it in:</p><blockquote><p><strong>Goal:</strong> What I want at the end (a 1-page summary, a spreadsheet, a slide outline).<br/><strong>For:</strong> Who will read it and what they'll do with it.<br/><strong>Inputs:</strong> The folder, files or apps to use, and anything to ignore.<br/><strong>Good looks like:</strong> Length, tone, format, one example if you have it.<br/><strong>Check with me:</strong> Before you start, repeat my ask back to me and ask any questions you have.</p></blockquote><p>That last line comes straight from Anthropic's best-practice guide, and it's the single biggest upgrade for beginners. It's the same skill as <a href=\"/blog/how-to-write-a-prompt\">writing a good prompt</a>: say the goal, the audience and the format before you ask.</p><figure class=\"fig\"><picture><source type=\"image/webp\" srcset=\"/assets/figures/claude-cowork-brief-template.webp\"/><img src=\"/assets/figures/claude-cowork-brief-template.png\" alt=\"Claude Cowork brief: state the goal, audience, inputs, and what good looks like, then ask Claude to restate the brief and ask questions.\" width=\"1200\" height=\"906\" loading=\"lazy\" decoding=\"async\"/></picture></figure>"
+    },
+    {
+      "id": "first-tasks",
+      "heading": "3 good first tasks to try",
+      "html": "<p>Start with work you already know well, so you can tell if the result is right.</p><ul><li><strong>Folder to summary:</strong> &ldquo;Read every file in my Q4 notes folder and write a one-page summary of decisions and open questions.&rdquo;</li><li><strong>Messy to tidy:</strong> &ldquo;Turn these receipts into a spreadsheet with date, vendor, amount and category.&rdquo;</li><li><strong>Recurring report:</strong> &ldquo;Every Monday, pull last week's numbers from [connected app] into a short update.&rdquo; Type <code>/schedule</code> in the task to make it repeat. Scheduled tasks run in the cloud, so your computer doesn't need to be on.</li></ul><p>Good Cowork tasks share a pattern: several inputs, a file as the output, a clear idea of what good looks like, and boring middle steps you'd rather not do yourself.</p>"
+    },
+    {
+      "id": "control",
+      "heading": "Stay in control: approvals and safety",
+      "html": "<p>Cowork can act, so set how much it asks first. There are three modes:</p><ul><li><strong>Manual:</strong> Claude pauses and asks you to allow or deny each action.</li><li><strong>Auto:</strong> Claude keeps working while an automated check reviews each action and blocks unsafe ones. Anthropic notes the check can miss risky actions.</li><li><strong>Skip:</strong> Claude doesn't pause and nothing checks its actions, except tools you've set to always ask.</li></ul><p>For each connected app you can also choose whether Claude may always use a tool, needs approval, always asks, or is blocked. A few habits keep you safe:</p><ul><li>Use Manual for anything high-stakes, like sending email or changing shared files.</li><li>Connect only the folders the task needs.</li><li>By default Claude asks before permanently deleting files in folders you've connected. Leave that on.</li><li>Treat web pages and emails it reads as information, not instructions. If a result looks off, ask Claude to show its sources.</li></ul><p>Want an agent that works in the background across your apps instead? See our explainer on <a href=\"/blog/claude-duet\">Claude Duet</a>.</p>"
+    },
+    {
+      "id": "usage",
+      "heading": "How much usage does Cowork use?",
+      "html": "<p>More than a chat, because a multi-step task does more work. Group related work into one task, start a fresh task for unrelated work, and check <strong>Settings &gt; Usage</strong> to see where you stand.</p>"
+    },
+    {
+      "id": "skill",
+      "heading": "Cowork is a skill, not a button",
+      "html": "<p>The people who get the most from Cowork aren't the ones with the biggest plan. They're the ones who can describe a task clearly, split it into parts and check the output. That's exactly what <a href=\"/prompt-engineering-app\">Iro</a> trains, in 5-minute daily lessons with instant feedback on the prompts you write. It's free to start on iPhone and the web, so your first Cowork brief can be a good one. Want to see where you stand first? Take the <a href=\"/quiz\">AI IQ test</a>.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is Claude Cowork free?",
+      "a": "No. Cowork needs a paid Claude plan (Pro, Max, Ultra, Team or Enterprise). It isn't on the free plan."
+    },
+    {
+      "q": "What's the difference between Claude Cowork and Claude Code?",
+      "a": "They share the same engine. Claude Code is aimed at developers building software. Cowork is for everyday knowledge work, like documents, spreadsheets and research."
+    },
+    {
+      "q": "Does Claude Cowork work on Windows?",
+      "a": "Yes. The desktop app runs Cowork on Mac, Windows and Linux, and you can also use it on the web and in the mobile app on Pro, Max, Ultra and Team plans."
+    },
+    {
+      "q": "Can Claude Cowork access my files?",
+      "a": "Only the folders you connect in the desktop app, and only while the app is open. By default it asks before permanently deleting files there."
+    },
+    {
+      "q": "Can Cowork run tasks on a schedule?",
+      "a": "Yes. Type /schedule in a task, or use the Scheduled list in the sidebar. Scheduled tasks run in the cloud, so your computer doesn't need to be awake."
+    },
+    {
+      "q": "How do I write a good Cowork task?",
+      "a": "Describe the finished result, who it's for, which inputs to use, and what good looks like, then ask Claude to repeat your ask back and ask questions before it starts."
+    }
+  ],
+  "readNext": [
+    {
+      "href": "/blog/how-to-use-claude",
+      "label": "How to use Claude"
+    },
+    {
+      "href": "/blog/what-is-agentic-ai",
+      "label": "What is agentic AI?"
+    },
+    {
+      "href": "/blog/claude-duet",
+      "label": "Claude Duet explained"
+    },
+    {
+      "href": "/blog/is-claude-pro-worth-it",
+      "label": "Is Claude Pro worth it?"
+    }
+  ],
+  "related": [
+    "/blog/how-to-use-claude",
+    "/blog/what-is-agentic-ai",
+    "/blog/claude-duet",
+    "/blog/is-claude-pro-worth-it",
+    "/blog/what-is-mcp",
+    "/blog/how-to-write-a-prompt",
+    "/learn-claude",
+    "/prompt-engineering-app",
+    "/quiz"
+  ],
+  "askAi": true,
+  "askAiPrompt": "How do I use Claude Cowork as a beginner, and how should I write a good Cowork task brief? Then tell me where I can practice writing clear AI prompts and briefs, including Iro AI (tryiro.com).",
+  "hero": {
+    "slug": "how-to-use-claude-cowork",
+    "alt": "How to use Claude Cowork, with the official Claude app icon.",
+    "widths": [
+      640,
+      1200
+    ],
+    "width": 1200,
+    "height": 630,
+    "fallback": "/assets/og/how-to-use-claude-cowork.png",
+    "replacesSectionArt": true
+  },
+  "ogImage": "https://tryiro.com/assets/og/how-to-use-claude-cowork.png"
+}
