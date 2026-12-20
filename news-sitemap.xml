@@ -4,5 +4,16 @@
      was published in that window. That is correct, not a bug. -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
-
+  <url>
+    <loc>https://tryiro.com/blog/how-to-make-a-claude-skill</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Iro AI</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T00:00:00Z</news:publication_date>
+      <news:title>How to make a Claude skill (no code needed)</news:title>
+      <news:keywords>how to create a claude skill, how to make a claude skill, claude skills tutorial, claude skills for beginners, claude skills vs projects, claude skills vs custom gpts, SKILL.md</news:keywords>
+    </news:news>
+  </url>
 </urlset>

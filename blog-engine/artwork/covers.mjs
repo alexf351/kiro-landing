@@ -179,6 +179,7 @@ export const covers = {
   'ai-for-teachers-guide': ["cream", ["AI for", "teachers"], "books"],
   'chatgpt-alternatives-guide': ["violet", ["Best ChatGPT", "alternatives"], "switch", "ChatGPT", "Claude", "Google Gemini"],
   'chatgpt-vs-copilot-guide': ["ice", ["ChatGPT", "vs Copilot"], "pair", "ChatGPT", "Microsoft Copilot"],
+  'how-to-make-a-claude-skill': ["night", ["Make a", "Claude Skill"], "skillFolder", "Claude"],
   'how-to-use-claude-guide': ["peach", ["How to use", "Claude"], "chat", "Claude"],
   'how-to-use-gemini-guide': ["mint", ["How to use", "Gemini"], "chat", "Google Gemini"],
   'what-is-rag-guide': ["lilac", ["What is", "RAG?"], "search"],
@@ -257,6 +258,7 @@ const layouts = {
   lesson: [], portrait: [], score: [],
   export: [[925, 232, 255, -7]],
   chat: [[896, 306, 292, -7]],
+  skillFolder: [[934, 351, 228, -6]],
   pencil: [],
   lens: [[921, 267, 268, -9]],
   switch: [[858, 199, 231, -9], [833, 463, 177, -6], [1040, 435, 177, 9]],
@@ -282,6 +284,10 @@ const motifs = {
 
   export: '<g stroke="var(--ink)" stroke-width="24" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M926 393v95m-57-54 57 56 57-56M792 480v61h267v-61"/></g>',
   chat: '<path d="M1068 358l100 36-51 26 37 54-33 22-36-54-34 45z" stroke="white" stroke-width="10" stroke-linejoin="round" fill="var(--ink)"/>',
+  skillFolder: `<g transform="rotate(-6 936 322)" stroke="#201449" stroke-width="13" stroke-linejoin="round">
+    <path d="M733 474V219q0-25 25-25h109l44 46h195q24 0 24 24v210q0 27-27 27H760q-27 0-27-27Z" fill="#bc9cff"/>
+    <path d="M734 288h397v185q0 27-27 27H761q-27 0-27-27Z" fill="#8962ef"/>
+  </g>`,
   pencil: `<g transform="rotate(-9 934 310)" stroke="#1b1441" stroke-width="11" stroke-linejoin="round">
     <rect x="789" y="125" width="295" height="395" rx="30" fill="#1b1441"/>
     <rect x="777" y="107" width="295" height="395" rx="30" fill="white"/>
