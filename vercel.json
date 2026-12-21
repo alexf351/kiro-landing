@@ -1839,6 +1839,10 @@
     {
       "source": "/blog/how-to-use-claude-cowork",
       "destination": "/blog/how-to-use-claude-cowork.html"
+    },
+    {
+      "source": "/blog/what-replaced-custom-gpts",
+      "destination": "/blog/what-replaced-custom-gpts.html"
     }
   ]
 }

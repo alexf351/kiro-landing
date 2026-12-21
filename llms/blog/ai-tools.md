@@ -4,7 +4,7 @@ canonical_url: "https://tryiro.com/blog/ai-tools"
 site: "Iro AI"
 site_url: "https://tryiro.com"
 language: en-US
-last_updated: "2026-12-19"
+last_updated: "2026-12-20"
 keywords: ["AI tools", "new AI models 2026", "AI models explained", "AI model releases", "how to use ChatGPT", "how to use Claude", "how to use Gemini", "open-weight AI models"]
 author: "Iro AI"
 license: "© 2026 Iro AI"
@@ -16,7 +16,7 @@ type: "content-pillar"
 > New AI models ship every few weeks. Here's what each release actually changed, who can use it and what it costs, plus beginner guides to ChatGPT, Claude, Gemini, Copilot, Perplexity, Grok and DeepSeek.
 
 **Canonical:** https://tryiro.com/blog/ai-tools
-**Last updated:** 2026-12-19
+**Last updated:** 2026-12-20
 
 This hub covers two things. First, the model launches that fill your feed, explained without the hype: what changed, who actually has access, what it costs and whether you'll notice. Second, plain beginner guides to each major assistant, so you can get real work out of the one you already use.
 
@@ -132,6 +132,7 @@ That's the case for treating AI as a skill you practise rather than a product yo
 - [How to use Gemini Notebook (formerly NotebookLM) to study: a step-by-step guide](https://tryiro.com/blog/how-to-use-gemini-notebook-to-study) — NotebookLM is now Gemini Notebook. Here's how to turn it into a study tutor: add your sources, build a course, quiz yourself and avoid common mistakes.
 - [How to move your ChatGPT memory to Claude (and check it worked)](https://tryiro.com/blog/move-chatgpt-memory-to-claude) — Move what ChatGPT knows about you into Claude in about 5 minutes. Step-by-step, with a cleanup prompt, a 3-question test, and what Claude won't keep.
 - [How to make a Claude skill (no code needed)](https://tryiro.com/blog/how-to-make-a-claude-skill) — Make your first Claude skill in about 15 minutes, no code needed. How skills differ from Projects and custom GPTs, a template, and how to get Claude to use it.
+- [What replaced custom GPTs in ChatGPT?](https://tryiro.com/blog/what-replaced-custom-gpts) — OpenAI retired custom GPTs on Dec 11, 2026. What replaced them (Projects and plugins), what happened to old GPTs, and how to rebuild yours step by step.
 
 ## FAQ
 

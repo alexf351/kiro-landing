@@ -2014,6 +2014,19 @@
         "Claude",
         "AI tools"
       ]
+    },
+    {
+      "id": "https://tryiro.com/blog/what-replaced-custom-gpts",
+      "url": "https://tryiro.com/blog/what-replaced-custom-gpts",
+      "title": "What replaced custom GPTs in ChatGPT?",
+      "summary": "OpenAI retired custom GPTs on December 11, 2026. Projects took over for personal workflows and plugins for reusable ones. Here's how to rebuild yours.",
+      "date_published": "2026-12-20T00:00:00Z",
+      "tags": [
+        "AI tools",
+        "ChatGPT",
+        "Custom GPTs",
+        "Prompting"
+      ]
     }
   ]
 }

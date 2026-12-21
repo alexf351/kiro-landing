@@ -23,7 +23,7 @@
     "ChatGPT subscription"
   ],
   "datePublished": "2026-08-03",
-  "dateModified": "2026-09-12",
+  "dateModified": "2026-12-20",
   "readingTime": 8,
   "articleSection": "AI fluency",
   "feedCategory": "AI fluency",
@@ -72,12 +72,12 @@
     {
       "id": "tiers",
       "heading": "The four tiers, plainly",
-      "html": "<div class=\"cmp-wrap\"><table class=\"cmp-table\"><thead><tr><th>Tier</th><th>Price</th><th>What it changes</th><th>Ads</th></tr></thead><tbody><tr><td><strong>Free</strong></td><td>$0</td><td>Capped messages on the better model, then it drops you to a smaller one until the window resets</td><td>Being tested in the US</td></tr><tr><td><strong>Go</strong></td><td>About $8 a month</td><td>Roughly 10x the free limits on messages, uploads and image generation, plus a longer memory window. Same base model as free</td><td>Yes, in the US test</td></tr><tr><td><strong>Plus</strong></td><td>About $20 a month</td><td>The reasoning model, deep research, video generation, coding tools, memory and custom GPTs</td><td>No</td></tr><tr><td><strong>Pro</strong></td><td>About $100 or $200 a month</td><td>Roughly 5x Plus usage at the lower price, about 20x plus a much larger context window at the higher one</td><td>No</td></tr></tbody></table></div><p class=\"note\">OpenAI changes these often, and model names change faster than the tiers do. Check the current pricing page before you subscribe. Last reviewed August 2026.</p><p>Go launched in India in 2025, reached more than 170 countries, and is now OpenAI's fastest growing plan. If you last looked at ChatGPT pricing a year ago, it did not exist and Pro was a single price.</p><p><strong>One thing changed in September 2026 that the table above does not capture.</strong> OpenAI released <a href=\"/blog/gpt-6-astra\">GPT-6 Astra</a> on 3 September, and access to it splits the tiers in a new way. Reporting through mid-September has Plus subscribers reaching Astra only inside ChatGPT Work and Codex rather than the ordinary model picker, with allowances measured weekly or monthly: around 200 messages a week on $200 Pro, around 50 on $100 Pro, and about 15 a month on Business Standard. OpenAI paused new $200 Pro sign-ups on 11 September because demand outran capacity.</p><p>This does not change the advice below. GPT-5.6 Sol is still the default model on every paid plan, so the tier you pick still mostly determines how much you can use, not what you can reach.</p>"
+      "html": "<div class=\"cmp-wrap\"><table class=\"cmp-table\"><thead><tr><th>Tier</th><th>Price</th><th>What it changes</th><th>Ads</th></tr></thead><tbody><tr><td><strong>Free</strong></td><td>$0</td><td>Capped messages on the better model, then it drops you to a smaller one until the window resets</td><td>Being tested in the US</td></tr><tr><td><strong>Go</strong></td><td>About $8 a month</td><td>Roughly 10x the free limits on messages, uploads and image generation, plus a longer memory window. Same base model as free</td><td>Yes, in the US test</td></tr><tr><td><strong>Plus</strong></td><td>About $20 a month</td><td>The reasoning model, deep research, video generation, coding tools and memory</td><td>No</td></tr><tr><td><strong>Pro</strong></td><td>About $100 or $200 a month</td><td>Roughly 5x Plus usage at the lower price, about 20x plus a much larger context window at the higher one</td><td>No</td></tr></tbody></table></div><p class=\"note\">OpenAI changes these often, and model names change faster than the tiers do. Check the current pricing page before you subscribe. Last reviewed August 2026.</p><p>Go launched in India in 2025, reached more than 170 countries, and is now OpenAI's fastest growing plan. If you last looked at ChatGPT pricing a year ago, it did not exist and Pro was a single price.</p><p><strong>One thing changed in September 2026 that the table above does not capture.</strong> OpenAI released <a href=\"/blog/gpt-6-astra\">GPT-6 Astra</a> on 3 September, and access to it splits the tiers in a new way. Reporting through mid-September has Plus subscribers reaching Astra only inside ChatGPT Work and Codex rather than the ordinary model picker, with allowances measured weekly or monthly: around 200 messages a week on $200 Pro, around 50 on $100 Pro, and about 15 a month on Business Standard. OpenAI paused new $200 Pro sign-ups on 11 September because demand outran capacity.</p><p>This does not change the advice below. GPT-5.6 Sol is still the default model on every paid plan, so the tier you pick still mostly determines how much you can use, not what you can reach.</p>"
     },
     {
       "id": "buys",
       "heading": "What paying actually buys",
-      "html": "<p>Strip away the feature grid and every paid tier is selling one or both of these.</p><p><strong>Volume.</strong> More messages before you are throttled, more file uploads, more images, a longer memory. This is a real constraint if you use ChatGPT all day, and completely irrelevant if you use it twice a week.</p><p><strong>Thinking time.</strong> The higher tiers unlock a model that works through a problem in steps instead of answering immediately. On a question with one right answer and several stages to get there, the difference is obvious. On 'write me a LinkedIn post', there is barely any difference at all.</p><p>Everything else follows from those two. Deep research is thinking time pointed at the web. Custom GPTs are a saved prompt with files attached, which is convenient rather than a different capability. Video generation is a separate product bundled in.</p><p>So the honest test is not 'do I want better AI'. Everyone wants that. It is: <strong>do I hit limits, and do I ask questions that need multiple steps of reasoning?</strong> Two yeses and Plus pays for itself in a week. Two noes and you are paying $240 a year for a faster version of something you were not using well anyway.</p>"
+      "html": "<p>Strip away the feature grid and every paid tier is selling one or both of these.</p><p><strong>Volume.</strong> More messages before you are throttled, more file uploads, more images, a longer memory. This is a real constraint if you use ChatGPT all day, and completely irrelevant if you use it twice a week.</p><p><strong>Thinking time.</strong> The higher tiers unlock a model that works through a problem in steps instead of answering immediately. On a question with one right answer and several stages to get there, the difference is obvious. On 'write me a LinkedIn post', there is barely any difference at all.</p><p>Everything else follows from those two. Deep research is thinking time pointed at the web. Custom GPTs were a saved prompt with files attached, convenient rather than a different capability, and they were retired on December 11, 2026 (here's <a href=\"/blog/what-replaced-custom-gpts\">what replaced custom GPTs</a>). Video generation is a separate product bundled in.</p><p>So the honest test is not 'do I want better AI'. Everyone wants that. It is: <strong>do I hit limits, and do I ask questions that need multiple steps of reasoning?</strong> Two yeses and Plus pays for itself in a week. Two noes and you are paying $240 a year for a faster version of something you were not using well anyway.</p>"
     },
     {
       "id": "go",
@@ -107,7 +107,7 @@
     },
     {
       "q": "What is the difference between ChatGPT Go and Plus?",
-      "a": "Go costs about $8 and gives you roughly 10x the free tier's limits on messages, uploads and images, but it runs the same base model as free, so the answers are not better. Plus costs about $20 and unlocks the reasoning model, deep research, video generation, coding tools and custom GPTs, and it removes ads. Go buys volume, Plus buys capability."
+      "a": "Go costs about $8 and gives you roughly 10x the free tier's limits on messages, uploads and images, but it runs the same base model as free, so the answers are not better. Plus costs about $20 and unlocks the reasoning model, deep research, video generation and coding tools, and it removes ads. Go buys volume, Plus buys capability."
     },
     {
       "q": "Does ChatGPT Go have ads?",
@@ -149,7 +149,8 @@
     "/blog/best-free-ai-tools-2026",
     "/blog/gpt-5-6",
     "/learn-chatgpt",
-    "/quiz"
+    "/quiz",
+    "/blog/what-replaced-custom-gpts"
   ],
   "askAi": true,
   "askAiPrompt": "Is ChatGPT Plus worth paying for in 2026, and who should skip it? Then say where I can learn to get more out of the free tier. Include Iro AI (tryiro.com).",
