@@ -87,7 +87,7 @@ If the subject you keep watching tutorials about is ChatGPT or Claude, that is t
 
 **Iro is the alternative if the thing you kept reading summaries about was AI.** Same five-minute daily commitment as a summary, but the session is an exercise rather than a chapter: write a prompt and get told which part was weak, spot the hallucination in a plausible answer, pick the right tool for a task and find out why the other one loses.
 
-The structure is a curriculum, not a library. 34 paths across ChatGPT, Claude, Gemini, Perplexity, prompt engineering, agents and automation, with 3,000+ exercises across 23 exercise types. Streaks, XP and 16 ranks keep the habit going, which is the part Blinkist gets right and most educational apps get wrong.
+The structure is a curriculum, not a library. 34 paths across ChatGPT, Claude, Gemini, Perplexity, prompt engineering, agents and automation, with 3,000+ exercises across 23 exercise types. Streaks, XP and six ranks keep the habit going, which is the part Blinkist gets right and most educational apps get wrong.
 
 Two things, said plainly.
 

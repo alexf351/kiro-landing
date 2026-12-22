@@ -73,7 +73,7 @@ Blinkist and Headway figures are from their US App Store listings and Blinkist's
 
 **Iro is the alternative if the summaries you kept opening were about AI.** The daily commitment is the same five minutes. What changes is what happens inside it: you write a prompt and get told which part was weak, you spot the fabricated citation in an otherwise plausible answer, you pick between two tools and learn why one loses.
 
-It is a curriculum rather than a library: 34 paths across ChatGPT, Claude, Gemini, Perplexity, prompt engineering, agents and automation, 3,000+ exercises across 23 exercise types, with streaks and 16 ranks doing the same habit work that keeps people opening a summary app.
+It is a curriculum rather than a library: 34 paths across ChatGPT, Claude, Gemini, Perplexity, prompt engineering, agents and automation, 3,000+ exercises across 23 exercise types, with streaks and six ranks doing the same habit work that keeps people opening a summary app.
 
 - **Editorially produced range.** Thousands of professionally summarised titles against a curated AI library. Iro is not limited to AI &mdash; Custom Paths (a Pro feature) generate a path on any topic you name, from a typed subject, a link, a screenshot or a PDF &mdash; but a generated path is not the same as a book condensed by an editor.
 - **Hands-free.** Audio works while you drive or cook, and graded practice needs your hands. Iro closes part of this: lesson podcasts play any lesson as a two-to-three-minute episode with two hosts, so you can take the lesson on a commute and do the practice later. They are Pro, live on iOS and the web, and Headway's catalogue of narrated summaries is still bigger. If listening is the only slot you will ever have, that is a genuine argument for staying.

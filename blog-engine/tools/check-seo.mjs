@@ -66,6 +66,9 @@ const BANNED = [
   // was true on its date, and rewriting it would be the actual error.
   [/\b29 (?:learning |guided |curated |built-in |curated learning )?paths?\b/, 'the retired 29-paths count (now 34)', /changelog/],
   [/\b477 lessons\b/, 'the retired 477-lessons count (now 522)', /changelog/],
+  // Iro has SIX ranks (owner, 2026-12-21). Bronze to Diamond each have three
+  // steps (III, II, I) and Iridescent has one, which is where the old 16 came from.
+  [/\b16 (?:competitive )?ranks?\b/, 'the retired 16-ranks count (Iro has six ranks)', /changelog/],
   [/\b24 (?:interactive |distinct |different )?exercise types?\b/, 'the retired 24-exercise-types count (now 23)', /changelog/],
   // Only flag Android availability claimed for IRO. Competitors' Google Play
   // presence is a legitimate, frequently-made comparison point.

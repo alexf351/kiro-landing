@@ -21,8 +21,8 @@ on tier limits. Where this block and anything else disagree, this block wins.
 Read "Product-truth open items" at the bottom too.*
 
 - **Product:** Iro AI — "the Duolingo for AI." Gamified microlearning: ~5-minute
-  lessons, active practice with instant feedback, streaks, XP, **16 ranks across
-  six tiers (Bronze III → Diamond I → Iridescent)**, daily challenges, timed
+  lessons, active practice with instant feedback, streaks, XP, **six ranks
+  (Bronze, Silver, Gold, Platinum, Diamond, Iridescent)**, daily challenges, timed
   duels, weekly AI news.
 - **Duels are NOT live play.** Opponents are **simulated characters drawn from
   a curated pool**, matched to your skill — stylized personas, not other users

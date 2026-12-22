@@ -80,7 +80,7 @@ Per tell three: everything below is either published by the company or observabl
 
 **One slot, and we will not argue for more than that.** If you want to get good at using AI tools, Iro is a curriculum rather than a library: 34 paths across ChatGPT, Claude, Gemini, Perplexity, prompt engineering, agents and automation, with 522 lessons and 3,000+ exercises across 23 exercise types.
 
-The sessions are doing-shaped. The Prompt Lab has you write a prompt and then scores it on clarity, specificity, constraints and context, telling you which part was weak. Others have you catch a fabricated citation in a plausible answer, or pick between two tools and find out why one loses. Duels match you against a skill-matched opponent. Streaks, XP and 16 ranks handle the habit; the Battery paces new lessons at one a day and recharges overnight.
+The sessions are doing-shaped. The Prompt Lab has you write a prompt and then scores it on clarity, specificity, constraints and context, telling you which part was weak. Others have you catch a fabricated citation in a plausible answer, or pick between two tools and find out why one loses. Duels match you against a skill-matched opponent. Streaks, XP and six ranks handle the habit; the Battery paces new lessons at one a day and recharges overnight.
 
 - **Breadth.** If you want to learn a bit about many things, a general microlearning app is a better product than ours and no amount of writing on our own blog changes that.
 - **Android.** Iro is iOS plus a web app where the first lesson is free with no signup. Android is in development with a waitlist on the home page. If you want a native Android app today, that settles it against us.

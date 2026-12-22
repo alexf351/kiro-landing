@@ -120,7 +120,7 @@ A large free written guide to prompting techniques, with paid courses on top. Be
 
 ## 7. Iro (for daily practice)
 
-Iro is not a course. It is where you practice what a course teaches. Each lesson takes about five minutes: you write a real prompt, get instant feedback on it, and move on. Streaks, XP and 16 ranks keep you coming back. It is free to start and runs on [iPhone](/learn-ai-on-iphone) and [the web](https://app.tryiro.com).
+Iro is not a course. It is where you practice what a course teaches. Each lesson takes about five minutes: you write a real prompt, get instant feedback on it, and move on. Streaks, XP and six ranks keep you coming back. It is free to start and runs on [iPhone](/learn-ai-on-iphone) and [the web](https://app.tryiro.com).
 
 **Good:** turns a course you watched into a skill you use, in five minutes a day. **Watch out:** it will not give you a university certificate. Pair it with one of the courses above if you need one.
 

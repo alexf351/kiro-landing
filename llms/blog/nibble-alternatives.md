@@ -94,7 +94,7 @@ Nibble figures are from its US App Store listing, checked December 12, 2026. Its
 
 And the sessions are doing-shaped. The Prompt Lab has you write an actual prompt and then tells you which part was weak, scoring clarity, specificity, constraints and context. Other exercises have you catch a fabricated citation in an answer that reads perfectly well, or pick between two tools and learn why the other one loses. Duels run the same material against a skill-matched opponent, which is a different kind of pressure and a good test of whether you actually know it.
 
-Streaks, XP and 16 ranks do the same habit work as any app in this category. The Battery paces new lessons at one a day and recharges overnight, so a missed day costs a day rather than a number.
+Streaks, XP and six ranks do the same habit work as any app in this category. The Battery paces new lessons at one a day and recharges overnight, so a missed day costs a day rather than a number.
 
 - **You want a curated catalogue written by people.** Iro is not limited to AI &mdash; Custom Paths (a Pro feature) generate a path on any topic you name, from a typed subject, a link, a screenshot or a PDF &mdash; but generated breadth is not the same as a general app's editorially written library, and grazing for pleasure is a legitimate reason to prefer one.
 - **You are on Android.** Iro is iOS plus a web app where the first lesson is free with no signup; Android is in development with a waitlist on the home page.

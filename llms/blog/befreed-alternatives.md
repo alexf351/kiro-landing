@@ -80,7 +80,7 @@ Blinkist and Headway figures are from their US App Store listings and Blinkist's
 
 **Iro is the alternative if the goal you typed into BeFreed was about AI.** Iro Pro is $9.99 a month or $49.99 a year, and every path is open free. Same five minutes a day; different thing happening inside them. You write a prompt and get told which part was weak, catch a fabricated citation inside an answer that reads perfectly well, or pick between two tools and learn why one loses.
 
-It is a curriculum rather than a library: 34 paths across ChatGPT, Claude, Gemini, Perplexity, prompt engineering, agents and automation, 3,000+ exercises across 23 exercise types, with streaks and 16 ranks doing the habit work.
+It is a curriculum rather than a library: 34 paths across ChatGPT, Claude, Gemini, Perplexity, prompt engineering, agents and automation, 3,000+ exercises across 23 exercise types, with streaks and six ranks doing the habit work.
 
 - **Breadth of source material.** BeFreed drew on a large body of books, talks and research across every subject. Iro's curated library is about AI. Custom Paths generate a path on any topic from a subject, link, screenshot or PDF, and Community Paths add ones other learners built — but both are Pro, and generated is not the same as a catalogue assembled from real sources.
 - **Android.** BeFreed shipped a native Android app and we do not yet. Our web app runs in any mobile browser, but that is not the same thing, and if it matters to you, Blinkist and Headway both have Android apps.
