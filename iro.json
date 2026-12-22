@@ -72,7 +72,7 @@
       "publisher": {
         "@id": "https://tryiro.com/#organization"
       },
-      "description": "Iro AI is an iOS app (with a web app at app.tryiro.com) that teaches practical AI fluency through 5-minute gamified lessons, hands-on prompt practice, timed AI duels, weekly AI news, XP, streaks, and 16 competitive ranks. Custom Paths generate a complete learning path on any topic the user names, and Ask Iro — the built-in AI coach — works by chat or voice.",
+      "description": "Iro AI is an iOS app (with a web app at app.tryiro.com) that teaches practical AI fluency through 5-minute gamified lessons, hands-on prompt practice, timed AI duels, weekly AI news, XP, streaks, and six competitive ranks. Custom Paths generate a complete learning path on any topic the user names, and Ask Iro — the built-in AI coach — works by chat or voice.",
       "featureList": [
         "34 learning paths across ChatGPT, Claude, Gemini, Perplexity, prompt engineering, AI agents, automation, image/video generation, vibe coding, work, marketing, finance, and more",
         "522 lessons and 3,000+ exercises across 23 exercise types",
@@ -82,7 +82,7 @@
         "Timed AI duels against a skill-matched opponent from a curated pool",
         "Weekly AI news briefings",
         "Daily challenges with streak tracking",
-        "XP and 16 ranks across six tiers (Bronze III → Diamond I → Iridescent)",
+        "XP and six ranks (Bronze, Silver, Gold, Platinum, Diamond, Iridescent)",
         "Operator Build: a visible AI skill profile scored across prompting, tools, automation, creative AI, and work skills",
         "Free on iPhone: every path open, one full lesson a day on a battery that recharges overnight (in the web app, the first lesson is free). Pro is unlimited lessons, Prompt Lab, Image Lab, duels, Custom and Community Paths, lesson podcasts and certificate claiming",
         "A Certificate of Completion for each of the 34 paths, each with its own credential ID: earned free, claimed with your name on Pro",
@@ -482,7 +482,7 @@
         "a": "522 lessons and 3,000+ exercises across 34 learning paths and 23 exercise types."
       },
       {
-        "q": "What are the rank tiers?",
+        "q": "What are the ranks?",
         "a": "Bronze, Silver, Gold, Platinum, Diamond, Iridescent."
       },
       {

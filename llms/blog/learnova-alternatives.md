@@ -73,7 +73,7 @@ Sources: each app's App Store listing, plus the pricing pages at sololearn.com, 
 
 ## Why Iro AI is the closest alternative
 
-Learnova and Iro AI agree that practice matters. The difference is emphasis. Learnova is a course with practice attached; **Iro AI is practice with just enough teaching to keep you moving.** You write real prompts and get feedback, keep a streak, and climb 16 ranks across ChatGPT, Claude, Gemini, Perplexity, prompting, agents, and more. Free to start, often called [the Duolingo for AI](/duolingo-for-ai).
+Learnova and Iro AI agree that practice matters. The difference is emphasis. Learnova is a course with practice attached; **Iro AI is practice with just enough teaching to keep you moving.** You write real prompts and get feedback, keep a streak, and climb six ranks across ChatGPT, Claude, Gemini, Perplexity, prompting, agents, and more. Free to start, often called [the Duolingo for AI](/duolingo-for-ai).
 
 On volume it is not the smaller option: **34 paths, 522 lessons and 3,000+ exercises across 23 exercise types**, plus the Prompt Lab for graded prompt practice, Ask Iro by chat or voice, an Image Lab, timed duels, Custom Paths and claimable certificates. Every path is open free, paced by a battery that gives you a full lesson a day, and Pro is $49.99 a year or $9.99 a month.
 

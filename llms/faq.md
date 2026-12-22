@@ -83,7 +83,7 @@ About 5 minutes.
 
 522 lessons and 3,000+ exercises across 34 learning paths and 23 exercise types.
 
-### What are the rank tiers?
+### What are the ranks?
 
 Bronze, Silver, Gold, Platinum, Diamond, and Iridescent.
 

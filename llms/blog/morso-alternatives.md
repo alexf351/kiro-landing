@@ -108,7 +108,7 @@ Not worse, different. Generated content is unbeatable for breadth: you can get a
 
 **Is Iro AI a microlearning app?**
 
-Yes, in format: five-minute daily sessions, streaks, XP and 16 ranks. Its curated library is narrower than most, covering using AI tools well across 34 paths and 3,000+ exercises, while Custom Paths (a Pro feature) generate a path on any topic you name, from a typed subject, a link, a screenshot or a PDF. That narrowness is the point. It also runs in any browser at app.tryiro.com, where the first lesson is free with no signup, so you can judge the format in about two minutes.
+Yes, in format: five-minute daily sessions, streaks, XP and six ranks. Its curated library is narrower than most, covering using AI tools well across 34 paths and 3,000+ exercises, while Custom Paths (a Pro feature) generate a path on any topic you name, from a typed subject, a link, a screenshot or a PDF. That narrowness is the point. It also runs in any browser at app.tryiro.com, where the first lesson is free with no signup, so you can judge the format in about two minutes.
 
 ## Read next
 

@@ -177,7 +177,7 @@ creations that never became listings. AppAdvice bounced.
 1. **Read the five live listings once, against the hard facts.** This is the
    only remaining unknown: we still do not know what the agent *said* about Iro
    on each form, and the whole point of the NEVER SAY list is that claims stay
-   right on pages we do not control. Check for 34 paths, 522 lessons, 16 ranks,
+   right on pages we do not control. Check for 34 paths, 522 lessons, six ranks,
    Battery (not hearts), duels never described as live, iOS + web with Android
    in development, no "Kiro", no model or vendor names. **Aitoolnet first** —
    it is the one measured citation source, so a wrong figure there propagates
@@ -319,15 +319,15 @@ directories are now right and nothing needs requesting from them on that point.*
 | Site | Wrong | Fix route |
 | --- | --- | --- |
 | **AIToolNet** | 7-day trial shown on monthly; duels not labelled simulated. **Wrong in 7 languages** (zh, zh-TW, ko, ja, ru, fr, es). | No CMS. Emailed support@aitoolnet.com |
-| **EdTech Impact** | iOS-only, pricing "not provided by vendor", missing web app / Battery / 34-522-3,000+ / 16 ranks. **Lists "1-100 customers" — a number we never supplied.** | **my.edtechimpact.com** → Profile → Information → Save and Publish |
+| **EdTech Impact** | iOS-only, pricing "not provided by vendor", missing web app / Battery / 34-522-3,000+ / six ranks. **Lists "1-100 customers" — a number we never supplied.** | **my.edtechimpact.com** → Profile → Information → Save and Publish |
 | Firsto | 2,700+ exercises, live duels, trial on monthly | Dashboard, else contact@firsto.co |
-| PeerPush | Live duels, 2,700+, **six ranks**, $4.17 only, wrong handle (@nbakix) | Login @afur351, else support@peerpush.com |
-| Startup Fame | Live duels, 2,700+, six ranks | Dashboard, else hello@startupfa.me |
+| PeerPush | Live duels, 2,700+, $4.17 only, wrong handle (@nbakix) | Login @afur351, else support@peerpush.com |
+| Startup Fame | Live duels, 2,700+ | Dashboard, else hello@startupfa.me |
 | Easy With AI | No Pro price | Emailed admin@easywithai.com |
 | LaunchFree | Trial not annual-only; **logo file is `kiro-app-icon-512.png`** | Emailed hello@launchfree.io |
 
 **The pattern in the errors is one thing repeated: these are all snapshots of
-the old product.** "2,700+ exercises", "six ranks", live duels, uncapped Custom
+the old product.** "2,700+ exercises", live duels, uncapped Custom
 Paths — that is the pre-August product. Directories scrape once at submission
 and never refresh. Every listing is a photograph of the day it was submitted,
 so **the copy has to be right at submission time; there is no cheap fix
@@ -650,7 +650,7 @@ Traced 2026-08-19. **Iridescent is correct; "Titan" is a leftover in one widget.
 | --- | --- |
 | `index.html` Operator Build widget (~line 2232) | **Titan** — and it loads `assets/iridescent-kiro.webp` as that tier's mascot |
 | `faq.html` FAQ schema | Iridescent |
-| `blog/apps-like-duolingo-for-ai.html` | "16 ranks from Bronze to Iridescent" |
+| `blog/apps-like-duolingo-for-ai.html` | "six ranks from Bronze to Iridescent" |
 | `glossary.html`, `llms-full.txt`, `iro.json`, `llms/*.md` | Iridescent |
 | mascot art in `assets/` | `iridescent-kiro.webp` |
 
