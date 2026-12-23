@@ -217,7 +217,8 @@
   // Banner button order: App Store leads on iPhone, the web app everywhere else.
   // A computer cannot install the iPhone app either, so there every other
   // download button opens the web app, and the banner's App Store button stays
-  // as the second choice.
+  // as the second choice. /learn-ai-on-iphone is about the iPhone app, so its
+  // buttons keep pointing at it.
   whenReady(function () {
     var iphone = /iPhone|iPod/i.test(navigator.userAgent) ||
       (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
@@ -226,8 +227,9 @@
       var web = row.querySelector('a[href*="app.tryiro.com"]');
       if (web) row.insertBefore(web, row.firstChild);
     });
-    if (/Android|iPad/i.test(navigator.userAgent) || opt('cta') === 'off') return;
-    document.querySelectorAll('a.btn[href*="id6759628066"]').forEach(function (a) {
+    if (/Android|iPad/i.test(navigator.userAgent) || opt('cta') === 'off' ||
+      location.pathname.indexOf('/learn-ai-on-iphone') === 0) return;
+    document.querySelectorAll('a.btn[href*="id6759628066"],.card .links a[href*="id6759628066"]').forEach(function (a) {
       var banner = a.closest('.iro-banner');
       if (!banner) return toWebApp(a);
       a.classList.add('secondary');
