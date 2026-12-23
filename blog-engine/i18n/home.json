@@ -443,8 +443,8 @@
    },
    "startWeb": {
     "en": "Start in browser",
-    "es": "Empieza en la web",
-    "fr": "Commencer sur le web",
+    "es": "Empieza online",
+    "fr": "Essayer en ligne",
     "de": "Im Browser starten",
     "pt-br": "Comece na web",
     "it": "Inizia nel browser",
@@ -468,7 +468,7 @@
     "de": "Hol bessere Antworten aus ChatGPT, Claude und Gemini heraus. Kurze Lektionen, fünf Minuten am Tag, und du übst, statt Videos zu schauen.",
     "pt-br": "Receba respostas melhores do ChatGPT, do Claude e do Gemini. Lições curtas, cinco minutos por dia, e você pratica em vez de assistir a vídeos.",
     "it": "Ottieni risposte migliori da ChatGPT, Claude e Gemini. Lezioni brevi, cinque minuti al giorno, e fai pratica invece di guardare video.",
-    "zh-hans": "让 ChatGPT、Claude 和 Gemini 给你更好的回答。课程短小，每天五分钟，动手练习，而不是看视频。"
+    "zh-hans": "让 ChatGPT、Claude 和 Gemini 给你更好的回答。课程简短，每天五分钟，动手练习，而不是看视频。"
    },
    "android": {
     "en": "<b>On Android?</b> The app is iOS-only for now, but Iro runs in any Android browser at <a href=\"https://app.tryiro.com\" data-cta=\"hero-android\">app.tryiro.com</a>.",
@@ -477,7 +477,7 @@
     "de": "<b>Android?</b> Die App gibt es vorerst nur für iOS, aber Iro läuft in jedem Android-Browser unter <a href=\"https://app.tryiro.com\" data-cta=\"hero-android\">app.tryiro.com</a>.",
     "pt-br": "<b>Usa Android?</b> Por enquanto o app é só para iOS, mas o Iro funciona em qualquer navegador Android em <a href=\"https://app.tryiro.com\" data-cta=\"hero-android\">app.tryiro.com</a>.",
     "it": "<b>Hai Android?</b> Per ora l’app è solo per iOS, ma Iro funziona in qualsiasi browser Android su <a href=\"https://app.tryiro.com\" data-cta=\"hero-android\">app.tryiro.com</a>.",
-    "zh-hans": "<b>用安卓手机？</b>App 目前仅支持 iOS，但你可以在任何安卓浏览器中访问 <a href=\"https://app.tryiro.com\" data-cta=\"hero-android\">app.tryiro.com</a>。"
+    "zh-hans": "<b>用安卓手机？</b>App 目前仅支持 iOS，但你可以在任何安卓浏览器中访问 <a href=\"https://app.tryiro.com\" data-cta=\"hero-android\">app.tryiro.com</a> 使用 Iro。"
    },
    "email": {
     "en": "Your email",
@@ -535,7 +535,7 @@
    },
    "quiz": {
     "en": "Take the AI <span class=\"quiz-rank\">rank </span>quiz",
-    "es": "Haz el test <span class=\"quiz-rank\">de rango </span>IA",
+    "es": "Haz el test de <span class=\"quiz-rank\">rango </span>IA",
     "fr": "Faites le quiz <span class=\"quiz-rank\">de rang </span>IA",
     "de": "Mach das KI-<span class=\"quiz-rank\">Rang-</span>Quiz",
     "pt-br": "Faça o teste <span class=\"quiz-rank\">de rank </span>de IA",
@@ -544,7 +544,7 @@
    },
    "rating": {
     "en": "<b>4.7</b> <span class=\"rating-prefix\">on the </span>US App Store",
-    "es": "<b>4,7</b> <span class=\"rating-prefix\">en la </span>App Store de EE. UU.",
+    "es": "<b>4,7</b> <span class=\"rating-prefix\">en el </span>App Store de EE. UU.",
     "fr": "<b>4,7</b> <span class=\"rating-prefix\">sur l’</span>App Store américain",
     "de": "<b>4,7</b> <span class=\"rating-prefix\">im </span>US-App-Store",
     "pt-br": "<b>4,7</b> <span class=\"rating-prefix\">na </span>App Store dos EUA",
@@ -617,7 +617,7 @@
    "startBrowser": {
     "en": "Start in your browser",
     "es": "Empieza en tu navegador",
-    "fr": "Démarrer dans le navigateur",
+    "fr": "Commencer dans le navigateur",
     "de": "Im Browser starten",
     "pt-br": "Comece no seu navegador",
     "it": "Inizia nel tuo browser",
@@ -626,7 +626,7 @@
    "getIphone": {
     "en": "Get it on iPhone",
     "es": "Consíguelo en iPhone",
-    "fr": "L’obtenir sur iPhone",
+    "fr": "Télécharger sur iPhone",
     "de": "Fürs iPhone holen",
     "pt-br": "Baixe no iPhone",
     "it": "Scaricalo su iPhone",
@@ -635,7 +635,7 @@
    "qrLabel": {
     "en": "Get it on iPhone: show QR code",
     "es": "Consíguelo en iPhone: mostrar código QR",
-    "fr": "L’obtenir sur iPhone : afficher le code QR",
+    "fr": "Télécharger sur iPhone : afficher le code QR",
     "de": "Fürs iPhone holen: QR-Code anzeigen",
     "pt-br": "Baixe no iPhone: mostrar código QR",
     "it": "Scaricalo su iPhone: mostra il codice QR",
@@ -1659,7 +1659,7 @@
    "startBrowser": {
     "en": "Start in your browser",
     "es": "Empieza en tu navegador",
-    "fr": "Démarrer dans le navigateur",
+    "fr": "Commencer dans le navigateur",
     "de": "Im Browser starten",
     "pt-br": "Comece no seu navegador",
     "it": "Inizia nel tuo browser",
@@ -1942,7 +1942,7 @@
    "startBrowser": {
     "en": "Start in your browser",
     "es": "Empieza en tu navegador",
-    "fr": "Démarrer dans le navigateur",
+    "fr": "Commencer dans le navigateur",
     "de": "Im Browser starten",
     "pt-br": "Comece no seu navegador",
     "it": "Inizia nel tuo browser",
@@ -1951,7 +1951,7 @@
    "getIphone": {
     "en": "Get it on iPhone",
     "es": "Consíguelo en iPhone",
-    "fr": "L’obtenir sur iPhone",
+    "fr": "Télécharger sur iPhone",
     "de": "Fürs iPhone holen",
     "pt-br": "Baixe no iPhone",
     "it": "Scaricalo su iPhone",
