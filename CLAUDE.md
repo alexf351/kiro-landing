@@ -122,7 +122,7 @@ app's screenshot-panel labels like `de-01-learn.png`, or `<locale>-<name>`) with
 `bash blog-engine/capture-app-screens.sh <Kiro-App checkout>` does the whole run headless
 (the app's own capture tool, all 8 scenes x 7 languages, then import + generator).
 
-**Social proof and "free" claims:** the star rating shown is the US App Store's (4.8); the ratings count (100+) is
+**Social proof and "free" claims:** the star rating shown is the US App Store's (4.7); the ratings count (100+) is
 worldwide; learners are 2,000+. Keep the US rating and the worldwide count as separate statements. **Internal flag:
 "2,000+ learners" is the approved wording (owner call, 2026-12-08), but the number behind it is App Store
 downloads, not verified unique learners.** Keep the wording as it is, never dress it up as active or verified users,

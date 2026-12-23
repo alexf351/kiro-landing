@@ -4,7 +4,7 @@ canonical_url: "https://tryiro.com/blog/ai-learning-apps"
 site: "Iro AI"
 site_url: "https://tryiro.com"
 language: en-US
-last_updated: "2026-12-16"
+last_updated: "2026-12-23"
 keywords: ["AI learning apps", "best app to learn AI", "AI learning app reviews", "Coursiv alternatives", "how to cancel Coursiv", "Duolingo for AI", "AI app subscription refund", "how to choose an AI learning app"]
 author: "Iro AI"
 license: "© 2026 Iro AI"
@@ -16,7 +16,7 @@ type: "content-pillar"
 > Honest reviews and head-to-heads for apps like Coursiv, Brilliant and Duolingo, plus how to cancel, get a refund, and pick an app that actually teaches you AI.
 
 **Canonical:** https://tryiro.com/blog/ai-learning-apps
-**Last updated:** 2026-12-16
+**Last updated:** 2026-12-23
 
 This hub collects everything we've written about AI learning apps: honest reviews, alternatives pages, head-to-head comparisons, and step-by-step guides to cancelling and getting refunds from apps like Coursiv, Finestro and Skilario.
 
@@ -58,7 +58,7 @@ A wave of AI learning apps sell the same way. Once you can see the pattern, you 
 - A much larger recurring charge once that period ends.
 - Refund conditions set at sign-up that are easy to skim past and hard to meet later.
 
-None of this is illegal, and these are real apps with real content. The terms are where they differ. Coursiv's published money-back guarantee depends on how much you used the app: on its 4-week and 12-week plans you need to have completed 4 guides or 80% of modules, with screenshots, within 30 days. Skilario's terms rule out refunds for a change of mind, an unused subscription or dissatisfaction. Jobescape's guarantee asks you to follow its plan 28 days in a row in your first month, and prove it. Read as filters, they mean the people most likely to want a refund are least likely to qualify.
+None of this is illegal, and these are real apps with real content. The terms are where they differ. Coursiv's [refund policy](https://legal.coursiv.io/refund-policy), last updated October 18, 2026, covers a purchase only within 14 days, and only if you have not used the product beyond onboarding. Skilario's terms rule out refunds for a change of mind, an unused subscription or dissatisfaction. Jobescape's guarantee asks you to follow its plan 28 days in a row in your first month, and prove it. Read as filters, they leave a gap in the middle: someone who tries a few lessons, dislikes the app and stops would not qualify under any of the three as written.
 
 Before you enter a card anywhere, find four things: the **renewal price** (not the intro price), the **renewal date**, **where cancelling happens** (your phone settings or a support inbox), and **what the refund policy requires of you**. The full walkthrough is in [how to spot an AI app subscription trap](/blog/ai-subscription-traps).
 
@@ -201,7 +201,7 @@ It depends on your goal. To get better at using tools like ChatGPT and Claude, p
 
 ### Is Coursiv legit?
 
-Yes. Coursiv is a real company shipping a real app, and plenty of people finish its challenge and are happy with it. The common complaint is about subscription mechanics: a quiz-led web funnel, an intro price that renews at a higher recurring charge, and a money-back guarantee that only applies if you used the app enough.
+Yes. Coursiv is a real company shipping a real app, and plenty of people finish its challenge and are happy with it. The common complaint is about subscription mechanics: a quiz-led web funnel, an intro price that renews at a higher recurring charge, and a refund policy that only covers a purchase you have not used, within 14 days.
 
 ### How do I cancel an AI learning app subscription?
 

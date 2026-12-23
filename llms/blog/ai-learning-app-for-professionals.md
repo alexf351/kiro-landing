@@ -48,7 +48,7 @@ We judged each app on what matters for someone learning on the job: whether you 
 | --- | --- | --- | --- | --- | --- |
 | Iro AI _(ours)_ | Using ChatGPT, Claude and Gemini on real tasks, with role paths for business, marketing, finance and managers | 5-minute practice: write prompts, judge output, get feedback | All 34 paths open; 1 new lesson a day | $49.99/yr or $9.99/mo; 7-day free trial | iOS, web |
 | Synapse | AI literacy and prompting, with "AI for your job" courses and labs in tools like Claude and ChatGPT | Short lessons, practice questions and labs | 14-day free trial; 3 lessons free on the web | $2.99/week | iPhone, iPad |
-| [Coursiv](/iro-ai-vs-coursiv) | Guided courses on AI tools for work, in a challenge format | Daily guided lessons | None stated; paid access | App Store items $9.99 to $79.99; plans of 1, 4 or 12 weeks | iPhone, Android, web |
+| [Coursiv](/blog/iro-ai-vs-coursiv) | Guided courses on AI tools for work, in a challenge format | Daily guided lessons | None stated; paid access | App Store items $9.99 to $79.99; plans of 1, 4 or 12 weeks | iPhone, Android, web |
 | [Learnova](/blog/iro-ai-vs-learnova) | Step-by-step courses on AI tools | Bite-sized lessons with quizzes | Not verified by us | App Store items $9.99 to $59.99; billing periods not stated | iPhone |
 | DataCamp | Analysts and anyone who needs Python, SQL or applied ML | In-browser coding exercises | First chapter of every course | Premium $28/mo, billed yearly | iOS, Android, web |
 | Coursera / DeepLearning.AI | A recognised certificate, or deeper structured study | Video, quizzes and projects | Audit free; 7-day trial on monthly Plus | Coursera Plus $59/mo or $399/yr ($239 offer to Nov 30, 2026) | Web, iOS, Android |

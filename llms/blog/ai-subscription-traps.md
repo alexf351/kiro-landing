@@ -7,7 +7,7 @@ app_store: "https://apps.apple.com/app/id6759628066"
 language: en-US
 keywords: ["AI app subscription trap", "AI learning app scam", "is this AI app a scam", "AI subscription cancel", "quiz funnel subscription", "AI app refund policy"]
 date_published: "2026-08-06"
-date_modified: "2026-08-18"
+date_modified: "2026-12-23"
 reading_time_minutes: 7
 author: "Alex Furukawa"
 license: "© 2026 Iro AI"
@@ -21,14 +21,14 @@ pillar: "ai-learning-apps"
 
 **Canonical:** https://tryiro.com/blog/ai-subscription-traps
 **Published:** 2026-08-06
-**Updated:** 2026-08-18
+**Updated:** 2026-12-23
 **Reading time:** ~7 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
 ## TL;DR
 
 - The pattern is a quiz that produces a personalised plan, an intro price of a few dollars, then a recurring charge five to fifty times higher.
-- Read the refund policy as a filter rather than a promise. One popular app requires you to have completed 80% of its modules before its money-back guarantee applies.
+- Read the refund policy as a filter rather than a promise. One app's guarantee applies only if you followed its plan 28 days in a row; another refunds only a purchase you never used.
 - Check where the cancel button lives. An App Store subscription cancels in two taps and cannot be refused; a web subscription cancels through whoever answers the support inbox.
 - The quiz usually has no effect on your price, and in funnels that vary the price, it can work against you.
 - Four checks take about a minute: renewal price, renewal date, where cancelling happens, and what the refund policy requires of you.
@@ -62,11 +62,11 @@ A fair test: if the plan you are shown at the end would be identical for someone
 
 Nearly all of these apps advertise a money-back guarantee. The guarantees are real. The conditions are where the work happens.
 
-The clearest published example: one widely advertised AI learning app requires, on its longer plans, that you **used the app for at least seven to ten days and completed four guides or 80% of modules**, and that you supply screenshots of your progress within 30 days. Its policy states that dissatisfaction alone, without meeting those usage criteria, is not covered.
+Two published examples, both checked December 23, 2026. Jobescape's [Subscription Terms](https://jobescape.me/subscription-terms) offer a full refund only if you **followed the plan for at least 28 days in a row within your first 31 days** and can prove it. Not liking the product is excluded. Coursiv's [refund policy](https://legal.coursiv.io/refund-policy) sets the opposite test: you must ask within 14 days, and only qualify with **no activity beyond the initial onboarding**.
 
-Read that as a filter and the effect is clear. Someone who subscribes, dislikes it on day two and stops opening the app has disqualified themselves by not using it enough. **The people most likely to want a refund are the least likely to qualify for one.**
+Read those as filters and the effect is clear. Someone who subscribes, tries a lesson, dislikes it on day two and stops has used the first app too little and the second too much. **The people most likely to want a refund are the least likely to qualify for one.**
 
-Another app's terms rule out refunds for a change of mind and for a subscription that has not been used. Both of those are the exact circumstances in which people ask for refunds.
+A third app's terms rule out refunds for a change of mind and for a subscription that has not been used. Both of those are the exact circumstances in which people ask for refunds.
 
 None of this is hidden or illegal. It is published, and almost nobody reads it at sign-up, which is the point. So read it at sign-up. Look for the word _if_.
 

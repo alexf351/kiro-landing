@@ -7,7 +7,7 @@ app_store: "https://apps.apple.com/app/id6759628066"
 language: en-US
 keywords: ["ChatGPT vs Perplexity", "Perplexity vs ChatGPT", "ChatGPT or Perplexity", "is Perplexity better than ChatGPT", "Perplexity AI vs ChatGPT"]
 date_published: "2026-06-09"
-date_modified: "2026-06-20"
+date_modified: "2026-12-23"
 reading_time_minutes: 6
 author: "Alex Furukawa"
 license: "© 2026 Iro AI"
@@ -21,7 +21,7 @@ pillar: "ai-comparisons"
 
 **Canonical:** https://tryiro.com/blog/chatgpt-vs-perplexity
 **Published:** 2026-06-09
-**Updated:** 2026-06-20
+**Updated:** 2026-12-23
 **Reading time:** ~6 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
@@ -45,7 +45,7 @@ pillar: "ai-comparisons"
 | Citations | Limited | Yes, inline sources by default |
 | Live web | Yes (with search) | Yes, core feature |
 | Free tier | Generous | Capable |
-| Extras | Voice, image gen, custom GPTs | Focused, source-first answers |
+| Extras | Voice, image gen, plugins | Focused, source-first answers |
 
 
 
@@ -57,7 +57,7 @@ ChatGPT is the better tool when you're _making_ something:
 
 - **Creating**: drafts, outlines, ideas, code.
 - **Open-ended reasoning**: thinking through a problem with you.
-- **Breadth**: voice, image generation, and custom GPTs in one place.
+- **Breadth**: voice, image generation, and [Projects and plugins](/blog/what-replaced-custom-gpts) in one place.
 
 It's the safest default if you want one assistant for everything. Learn it at [learn ChatGPT](/learn-chatgpt).
 

@@ -8,10 +8,10 @@
 // the visitor has accepted, because PostHog is never loaded before that.
 
 export const BANNER_SUB =
-  'Free to start · iPhone and any browser · ★ 4.8 on the US App Store · 100+ ratings worldwide · 2,000+ learners';
+  'Free to start · iPhone and any browser · ★ 4.7 on the US App Store · 100+ ratings worldwide · 2,000+ learners';
 
 // Set 2026-12-08 at Alex's request for Iro 4.0: the star rating is the US App Store's
-// (4.75 from 52 ratings on the day, shown as 4.8), the count is ratings across all
+// (4.8 then; changed to 4.7 on 2026-12-23, when the US listing read 4.7), the count is ratings across all
 // storefronts (100+), plus 2,000+ learners. Keep the two apart: never write the US
 // rating next to the worldwide count as if one produced the other.
 // "2,000+ learners" is the approved wording, but the number behind it is App Store
