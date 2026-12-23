@@ -152,7 +152,7 @@ main .tldr,main .hero .tldr,.key-takeaways,.answer .box,.verdict,.cite,.ctaband 
 .howto li{background:none;border-color:transparent}
 .legal-nav~main>section{-webkit-backdrop-filter:none;backdrop-filter:none}
 .legal-nav~main>section::before{content:none}
-/* the classroom kit prints black on white: no card colour on paper */
+/* on paper, plain cards stay see-through, as before */
 @media print{:root{--surface:transparent}}
 
 @media(prefers-reduced-motion:reduce){*{animation-duration:.001ms!important;transition-duration:.05s!important}}

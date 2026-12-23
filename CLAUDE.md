@@ -160,7 +160,8 @@ Bold, playful, smart, sleek, ambitious, futuristic. High energy and game-like wi
 
 ### Design Principles
 1. **Game, not classroom** — lean into competitive gamification
-2. **Premium darkness** — depth through layered flat surfaces; glow belongs to the art, never to a card
+2. **Premium darkness** — depth through layered flat surfaces; glow belongs to the art and the rewards, not to a card
+   (the homepage's gold Pro plan is the one exception)
 3. **Motion with purpose** — animations reinforce feedback loops
 4. **Bold simplicity** — large type, clear hierarchy, one focal point per screen
 5. **Accessible energy** — WCAG AA contrast, keyboard nav, reduced-motion support

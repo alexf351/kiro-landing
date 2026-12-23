@@ -53,7 +53,7 @@ function aiPrompt(item) {
     `A 1200x630 social/blog hero cover for ${subject}.`,
     `Dark, premium, futuristic tech aesthetic: deep navy background (#0A0E1A),`,
     `glowing electric-cyan (#00E5FF) accents and a subtle gold (#FFD700) ambient glow,`,
-    `glassmorphic surfaces, soft radial light, faint grid, high contrast, lots of negative space.`,
+    `flat solid surfaces, soft radial light, faint grid, high contrast, lots of negative space.`,
     `Game-like and energetic but clean and editorial — "Duolingo gamification meets Valorant UI".`,
     `Abstract/conceptual illustration only, no real text baked in, no logos, no watermark, no human faces.`,
     `Centered focal point, leave room for an overlaid headline. Flat vector + soft gradients.`,
