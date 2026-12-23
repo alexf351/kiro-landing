@@ -14,7 +14,7 @@ canonical_llm_reference: "https://tryiro.com/llms-full.txt"
 
 # AI IQ Test by Iro AI
 
-> Free, no-signup AI IQ test. 10 questions. About 4 minutes. Ranks Bronze to Diamond and recommends a learning path.
+> Free, no-signup AI IQ test. 10 questions. About 4 minutes. Ranks Bronze to Diamond and names the topic to work on first.
 
 **Canonical page:** https://tryiro.com/quiz
 **Last updated:** 2026-12-23
