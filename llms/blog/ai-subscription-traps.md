@@ -44,7 +44,7 @@ Put the sign-up flows of several AI learning apps side by side and the same stru
 
 Two of these apps ship under names built on the same phrase, _AI Tools Mastery_, from unrelated developers.
 
-So this page is about the mechanics rather than the brands. Learn the shape and you can evaluate the next one on your own.
+This page is about the mechanics rather than the brands. Learn the shape and you can evaluate the next one on your own.
 
 ![Before starting a trial. Find the introductory price. Check what you will pay at renewal. Look up the next billing date. Find where to cancel.](https://tryiro.com/assets/figures/ai-trial-renewal-check.png)
 
@@ -64,7 +64,7 @@ Nearly all of these apps advertise a money-back guarantee. The guarantees are re
 
 Two published examples, both checked December 23, 2026. Jobescape's [Subscription Terms](https://jobescape.me/subscription-terms) offer a full refund only if you **followed the plan for at least 28 days in a row within your first 31 days** and can prove it. Not liking the product is excluded. Coursiv's [refund policy](https://legal.coursiv.io/refund-policy) sets the opposite test: you must ask within 14 days, and only qualify with **no activity beyond the initial onboarding**. Buyers in the EEA and Switzerland also have a legal right to withdraw within 14 days, minus the part already used.
 
-Read those as filters and the effect is clear. Someone who subscribes, tries a lesson, dislikes it on day two and stops has used the first app too little and the second too much. **The people most likely to want a refund are the least likely to qualify for one.**
+Read those as filters and the effect is clear. Outside the EEA and Switzerland, someone who subscribes, tries a lesson, dislikes it on day two and stops has used the first app too little and the second too much. **The people most likely to want a refund are the least likely to qualify for one.**
 
 A third app's terms rule out refunds for a change of mind and for a subscription that has not been used. Both of those are the exact circumstances in which people ask for refunds.
 
