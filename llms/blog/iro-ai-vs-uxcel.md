@@ -74,7 +74,7 @@ Both start free, but the free tiers differ. Uxcel's Starter plan opens the first
 
 **Uxcel Pro** is listed on the US App Store at **$24.99 and $38.99 a month** and **$71.99 to $284.99 a year**, without naming which you get. Its website also sells Lifetime Pro and runs rotating discounts, and shows a 14-day money-back guarantee.
 
-**Iro AI Pro** is one price: **$9.99 a month or $49.99 a year**, with a 7-day free trial on the annual plan. Apple bills it, so you can cancel any time in Settings, then your name, then Subscriptions.
+**Iro AI Pro** is one price: **$9.99 a month or $49.99 a year**, with a 7-day free trial on the annual plan. Apple bills it in the iPhone app, so you can cancel any time in Settings, then your name, then Subscriptions.
 
 ## Should you choose Iro AI or Uxcel?
 

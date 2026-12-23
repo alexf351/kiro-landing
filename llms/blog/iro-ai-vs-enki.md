@@ -72,7 +72,7 @@ If your goal is AI skills for everyday work, Iro covers far more of that than En
 
 **Enki** shows different prices in different places. Its pricing page lists Enki Mobile at **$4 a month billed annually** and Enki Desktop at **$10 a month billed annually**; its FAQ gives Desktop as $120 a year or $25 a month. On the US App Store, subscriptions run from **$7.99 to $11.99 a month** and **$38.99 to $59.99 a year**. It offers a 7-day free trial.
 
-**Iro AI** is free to start, with every path open and a full lesson every day. Pro is one price: **$9.99 a month or $49.99 a year**, with a 7-day free trial on the annual plan. Apple bills it, so you can cancel any time in Settings, then your name, then Subscriptions.
+**Iro AI** is free to start, with every path open and a full lesson every day. Pro is one price: **$9.99 a month or $49.99 a year**, with a 7-day free trial on the annual plan. Apple bills it in the iPhone app, so you can cancel any time in Settings, then your name, then Subscriptions.
 
 ## Should you choose Iro AI or Enki?
 

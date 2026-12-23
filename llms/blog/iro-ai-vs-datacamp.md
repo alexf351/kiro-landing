@@ -68,7 +68,7 @@ Iro AI is our app. It fits the person who will never write Python but wants Chat
 
 It is **34 learning paths, 522 lessons and 3,000+ exercises across 23 exercise types**, in five-minute lessons, with streaks, ranks and timed duels against a skill-matched opponent. Iro makes no job or income promises; it is rated 4.7 on the US App Store, with 100+ ratings worldwide.
 
-It is also simpler to pay for: one price, $9.99 a month or $49.99 a year, billed by Apple and cancellable any time in Settings. At list prices, Iro's yearly plan costs about a seventh of DataCamp Premium's.
+It is also simpler to pay for: one price, $9.99 a month or $49.99 a year, billed by Apple in the iPhone app and cancellable any time in Settings. At list prices, Iro's yearly plan costs about a seventh of DataCamp Premium's.
 
 ## How much do Iro AI and DataCamp cost?
 

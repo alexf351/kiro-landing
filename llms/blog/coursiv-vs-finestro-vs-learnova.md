@@ -83,7 +83,7 @@ If you are considering Learnova, open the subscription details before you subscr
 | **Coursiv** | $6.93 to $39.99 intro, then $39.99 every 4 weeks or $79.99 every 12 weeks | Full refund within 14 days only if unused (since 18 October 2026), usually first payment only | Guided lessons, packaged as a challenge |
 | **Finestro** | Web, reported by customers: about $10 for a week, then about $49.99 a month. App Store: $8.99 a month or $59.99 a year | Case by case since a 29 October 2026 rewrite; charges after a proper cancellation are refunded | Guided lessons and readable modules |
 | **Learnova** | $9.99 to $59.99 in the App Store; no web prices found | Store rules for app purchases; none on direct purchases after download, and EU buyers are asked to give up their right to cancel | Course-style lessons, quizzes, a playground |
-| **Iro AI** (ours) | Free to start; $49.99 a year or $9.99 a month | Billed by Apple, so Apple's refund process applies | Active practice, drills, ranks, an AI coach |
+| **Iro AI** (ours) | Free to start; $49.99 a year or $9.99 a month | Billed by Apple in the iPhone app, so Apple's refund process applies | Active practice, drills, ranks, an AI coach |
 
 
 

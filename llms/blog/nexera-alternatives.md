@@ -27,14 +27,14 @@ pillar: "ai-learning-apps"
 
 ## TL;DR
 
-- Iro AI is the closest like-for-like alternative: short daily AI lessons built on practice with feedback, one price billed by Apple, and a free tier.
+- Iro AI is the closest like-for-like alternative: short daily AI lessons built on practice with feedback, one price billed by Apple in the iPhone app, and a free tier.
 - Khan Academy and Elements of AI are free. Coursera, Google AI Essentials, Sololearn and Brilliant suit certificates, coding and foundations.
 - Coursiv, Skilario and Jobescape teach similar topics but sell the same way as Nexera's website, with trials and intro offers, so they do not fix a billing concern.
 - Whatever you pick, find the renewal price and refund terms before you enter a card.
 
 ## The best Nexera alternatives
 
-**The best Nexera alternative depends on why you are leaving.** If you want to keep short daily AI lessons but actually _practice_ with feedback, at one clear price that Apple bills and you can cancel in Settings, **Iro AI** is the closest fit. If you want it free, **Khan Academy** or **Elements of AI**. For a recognised certificate, **Coursera** or **Google AI Essentials**; for coding, **Sololearn**; for math and computer-science foundations, **Brilliant**.
+**The best Nexera alternative depends on why you are leaving.** If you want to keep short daily AI lessons but actually _practice_ with feedback, at one clear price that Apple bills in the iPhone app and you can cancel in Settings, **Iro AI** is the closest fit. If you want it free, **Khan Academy** or **Elements of AI**. For a recognised certificate, **Coursera** or **Google AI Essentials**; for coding, **Sololearn**; for math and computer-science foundations, **Brilliant**.
 
 We make Iro AI, so read this as an interested party. Facts about Nexera come from its App Store listing, its Terms of Use and its Trustpilot page, checked 21 November 2026. Last reviewed November 2026.
 
@@ -70,7 +70,7 @@ Iro AI is our app, so read this as an interested party. If what drew you to Nexe
 
 On the three reasons above:
 
-- **Billing.** Pro is billed by Apple, so you can cancel anytime in two taps in Settings and refunds go through Apple. No trial that converts into a bigger plan you did not notice.
+- **Billing.** Pro is billed by Apple in the iPhone app, so you can cancel anytime in two taps in Settings and refunds go through Apple. No trial that converts into a bigger plan you did not notice.
 - **Price.** Free to start, with a battery that gives you a full lesson every day. Pro is one price: **$9.99 a month or $49.99 a year**, with a 7-day free trial on the annual plan. The monthly price matches Nexera's App Store plan; the annual plan is $10 to $20 a year less than Nexera's yearly plans.
 - **Method.** 34 paths, 522 lessons and 3,000+ exercises across 23 exercise types, plus Ask Iro by chat and voice, an Image Lab, timed duels and certificates. It runs on iPhone and the web, and is rated 4.7 on the US App Store, with 100+ ratings worldwide.
 
@@ -116,7 +116,7 @@ Nexera facts come from its US App Store listing, its Terms of Use (linked from n
 
 **What is the best Nexera alternative?**
 
-It depends why you are leaving. Iro AI is the closest like-for-like alternative: short daily AI lessons built on practice with feedback, free to start, one price billed by Apple. Khan Academy and Elements of AI are free, Coursera and Google AI Essentials give certificates, Sololearn suits coding and Brilliant suits foundations.
+It depends why you are leaving. Iro AI is the closest like-for-like alternative: short daily AI lessons built on practice with feedback, free to start, one price billed by Apple in the iPhone app. Khan Academy and Elements of AI are free, Coursera and Google AI Essentials give certificates, Sololearn suits coding and Brilliant suits foundations.
 
 **Is there a free alternative to Nexera?**
 
@@ -124,7 +124,7 @@ Yes. Khan Academy and Elements of AI are free, and Iro AI is free to start with 
 
 **Is Iro AI cheaper than Nexera?**
 
-Monthly, they match on the App Store at $9.99. Iro's annual plan is $49.99, against Nexera's $69.99 or $59.99 yearly plans, and Iro has a free tier with a full lesson every day. Iro is billed by Apple, so you can cancel anytime in Settings.
+Monthly, they match on the App Store at $9.99. Iro's annual plan is $49.99, against Nexera's $69.99 or $59.99 yearly plans, and Iro has a free tier with a full lesson every day. Iro is billed by Apple in the iPhone app, so you can cancel anytime in Settings.
 
 **Are Coursiv or Skilario good alternatives to Nexera?**
 

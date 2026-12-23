@@ -69,7 +69,7 @@ Iro AI is our app, so read this as an interested party. If what drew you to Skil
 On the three reasons above:
 
 - **Price.** Free to start, with a battery that gives you a full lesson every day. Pro is **$9.99 a month or $49.99 a year**, with a 7-day free trial on the annual plan: about half Skilario's App Store monthly price, and $30 a year less.
-- **Billing.** Pro is billed by Apple, so cancelling is two taps in Settings and refunds go through Apple. No intro rate that converts to a higher one.
+- **Billing.** Pro is billed by Apple in the iPhone app, so cancelling is two taps in Settings and refunds go through Apple. No intro rate that converts to a higher one.
 - **Method.** **34 paths, 522 lessons and 3,000+ exercises across 23 exercise types**, plus Ask Iro by chat and voice, an Image Lab, timed duels, Custom Paths built from a topic, link, screenshot or PDF, and certificates earned free and claimed with Pro.
 
 ## A note on Coursiv

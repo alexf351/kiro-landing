@@ -28,7 +28,7 @@ pillar: "ai-learning-apps"
 
 - Cosmo covers 200+ skills across GenAI, business, coding and data. Iro AI covers one: using ChatGPT, Claude, Gemini and other AI tools well.
 - Both start free with a daily limit: Cosmo's energy, Iro's battery.
-- Cosmo+ launched at $24.99 a month or $149.99 a year. Iro AI Pro is $9.99 a month or $49.99 a year, billed by Apple and cancellable any time in Settings.
+- Cosmo+ launched at $24.99 a month or $149.99 a year. Iro AI Pro is $9.99 a month or $49.99 a year, billed by Apple in the iPhone app and cancellable any time in Settings.
 - Pick Iro AI to get good at AI tools. Pick Cosmo for a broad habit that includes coding and business skills.
 
 ## How do Iro AI and Cosmo compare at a glance?
@@ -75,7 +75,7 @@ Both start free, and both put a daily limit on the free tier: Cosmo's energy, Ir
 
 **Cosmo+** was priced at **$24.99 a month or $149.99 a year** at launch, and both still appear on the US App Store. The listing also shows **$12.99** and **$78.00** options, all called Unlimited Access, with no period named, so check what the paywall shows you.
 
-**Iro AI Pro** is one price: **$9.99 a month or $49.99 a year**, with a 7-day free trial on the annual plan. Apple bills it, so you can cancel any time in Settings, then your name, then Subscriptions. At list prices, Iro's yearly plan is about a third of Cosmo+'s.
+**Iro AI Pro** is one price: **$9.99 a month or $49.99 a year**, with a 7-day free trial on the annual plan. Apple bills it in the iPhone app, so you can cancel any time in Settings, then your name, then Subscriptions. At list prices, Iro's yearly plan is about a third of Cosmo+'s.
 
 ## Should you choose Iro AI or Cosmo?
 
