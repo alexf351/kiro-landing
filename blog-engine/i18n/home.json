@@ -370,13 +370,13 @@
     "zh-hans": "语言"
    },
    "langButton": {
-    "en": "Language: English",
-    "es": "Idioma: español",
-    "fr": "Langue : français",
-    "de": "Sprache: Deutsch",
-    "pt-br": "Idioma: português (Brasil)",
-    "it": "Lingua: italiano",
-    "zh-hans": "语言：简体中文"
+    "en": "EN – Language: English",
+    "es": "ES – Idioma: español",
+    "fr": "FR – Langue : français",
+    "de": "DE – Sprache: Deutsch",
+    "pt-br": "PT – Idioma: português (Brasil)",
+    "it": "IT – Lingua: italiano",
+    "zh-hans": "中文 – 语言：简体中文"
    },
    "langCode": {
     "en": "EN",
@@ -440,6 +440,15 @@
     "pt-br": "Preços",
     "it": "Prezzi",
     "zh-hans": "价格"
+   },
+   "startWeb": {
+    "en": "Start in browser",
+    "es": "Empieza en la web",
+    "fr": "Commencer sur le web",
+    "de": "Im Browser starten",
+    "pt-br": "Comece na web",
+    "it": "Inizia nel browser",
+    "zh-hans": "在浏览器中开始"
    }
   },
   "hero": {
@@ -453,22 +462,22 @@
     "zh-hans": "学 AI，<br/><span class=\"accent\">像玩游戏一样。</span>"
    },
    "sub": {
-    "en": "Master ChatGPT, Claude and the world's best AI tools through interactive 5-minute lessons. Build real skills, earn rewards and level up.",
-    "es": "Domina ChatGPT, Claude y las mejores herramientas de IA del mundo con lecciones interactivas de 5 minutos. Desarrolla habilidades reales, gana recompensas y sube de nivel.",
-    "fr": "Maîtrisez ChatGPT, Claude et les meilleurs outils d’IA au monde grâce à des leçons interactives de 5 minutes. Développez de vraies compétences, gagnez des récompenses et montez de niveau.",
-    "de": "Meistere ChatGPT, Claude und die besten KI-Tools der Welt in interaktiven 5-Minuten-Lektionen. Bau echte Skills auf, sammle Belohnungen und steig im Level auf.",
-    "pt-br": "Domine o ChatGPT, o Claude e as melhores ferramentas de IA do mundo com lições interativas de 5 minutos. Desenvolva habilidades reais, ganhe recompensas e suba de nível.",
-    "it": "Padroneggia ChatGPT, Claude e i migliori strumenti di IA al mondo con lezioni interattive da 5 minuti. Sviluppa competenze reali, guadagna ricompense e sali di livello.",
-    "zh-hans": "通过 5 分钟的互动课程，掌握 ChatGPT、Claude 等全球顶尖的 AI 工具。练就真本领，赢取奖励，一路升级。"
+    "en": "Get better answers from ChatGPT, Claude and Gemini. Short lessons, five minutes a day, and you practice instead of watching videos.",
+    "es": "Consigue mejores respuestas de ChatGPT, Claude y Gemini. Lecciones cortas, cinco minutos al día, y practicas en lugar de ver videos.",
+    "fr": "Obtenez de meilleures réponses de ChatGPT, Claude et Gemini. Des leçons courtes, cinq minutes par jour, et vous pratiquez au lieu de regarder des vidéos.",
+    "de": "Hol bessere Antworten aus ChatGPT, Claude und Gemini heraus. Kurze Lektionen, fünf Minuten am Tag, und du übst, statt Videos zu schauen.",
+    "pt-br": "Receba respostas melhores do ChatGPT, do Claude e do Gemini. Lições curtas, cinco minutos por dia, e você pratica em vez de assistir a vídeos.",
+    "it": "Ottieni risposte migliori da ChatGPT, Claude e Gemini. Lezioni brevi, cinque minuti al giorno, e fai pratica invece di guardare video.",
+    "zh-hans": "让 ChatGPT、Claude 和 Gemini 给你更好的回答。课程短小，每天五分钟，动手练习，而不是看视频。"
    },
    "android": {
-    "en": "<b>On Android?</b> The app is iOS-only for now, but Iro runs in any Android browser at <a href=\"https://app.tryiro.com\" data-cta=\"hero-android\">app.tryiro.com</a> &mdash; start today, free. Get notified when the app drops:",
-    "es": "<b>¿Tienes Android?</b> Por ahora la app es solo para iOS, pero Iro funciona en cualquier navegador de Android en <a href=\"https://app.tryiro.com\" data-cta=\"hero-android\">app.tryiro.com</a>: empieza hoy, gratis. Te avisamos cuando salga la app:",
-    "fr": "<b>Sur Android ?</b> L’app n’existe pour l’instant que sur iOS, mais Iro fonctionne dans n’importe quel navigateur Android sur <a href=\"https://app.tryiro.com\" data-cta=\"hero-android\">app.tryiro.com</a> : commencez dès aujourd’hui, gratuitement. Soyez prévenu à la sortie de l’app :",
-    "de": "<b>Android?</b> Die App gibt es vorerst nur für iOS, aber Iro läuft in jedem Android-Browser unter <a href=\"https://app.tryiro.com\" data-cta=\"hero-android\">app.tryiro.com</a> – starte heute, kostenlos. Lass dich benachrichtigen, sobald die App erscheint:",
-    "pt-br": "<b>Usa Android?</b> Por enquanto o app é só para iOS, mas o Iro funciona em qualquer navegador Android em <a href=\"https://app.tryiro.com\" data-cta=\"hero-android\">app.tryiro.com</a>: comece hoje, de graça. A gente avisa quando o app chegar:",
-    "it": "<b>Hai Android?</b> Per ora l’app è solo per iOS, ma Iro funziona in qualsiasi browser Android su <a href=\"https://app.tryiro.com\" data-cta=\"hero-android\">app.tryiro.com</a>: inizia oggi, gratis. Ti avvisiamo quando esce l’app:",
-    "zh-hans": "<b>用安卓手机？</b>App 目前仅支持 iOS，但你可以在任何安卓浏览器中访问 <a href=\"https://app.tryiro.com\" data-cta=\"hero-android\">app.tryiro.com</a> 使用 Iro，今天就能免费开始。App 上线时通知我："
+    "en": "<b>On Android?</b> The app is iOS-only for now, but Iro runs in any Android browser at <a href=\"https://app.tryiro.com\" data-cta=\"hero-android\">app.tryiro.com</a>.",
+    "es": "<b>¿Tienes Android?</b> Por ahora la app es solo para iOS, pero Iro funciona en cualquier navegador de Android en <a href=\"https://app.tryiro.com\" data-cta=\"hero-android\">app.tryiro.com</a>.",
+    "fr": "<b>Sur Android ?</b> L’app n’existe pour l’instant que sur iOS, mais Iro fonctionne dans n’importe quel navigateur Android sur <a href=\"https://app.tryiro.com\" data-cta=\"hero-android\">app.tryiro.com</a>.",
+    "de": "<b>Android?</b> Die App gibt es vorerst nur für iOS, aber Iro läuft in jedem Android-Browser unter <a href=\"https://app.tryiro.com\" data-cta=\"hero-android\">app.tryiro.com</a>.",
+    "pt-br": "<b>Usa Android?</b> Por enquanto o app é só para iOS, mas o Iro funciona em qualquer navegador Android em <a href=\"https://app.tryiro.com\" data-cta=\"hero-android\">app.tryiro.com</a>.",
+    "it": "<b>Hai Android?</b> Per ora l’app è solo per iOS, ma Iro funziona in qualsiasi browser Android su <a href=\"https://app.tryiro.com\" data-cta=\"hero-android\">app.tryiro.com</a>.",
+    "zh-hans": "<b>用安卓手机？</b>App 目前仅支持 iOS，但你可以在任何安卓浏览器中访问 <a href=\"https://app.tryiro.com\" data-cta=\"hero-android\">app.tryiro.com</a>。"
    },
    "email": {
     "en": "Your email",
@@ -525,31 +534,22 @@
     "zh-hans": "立即下载"
    },
    "quiz": {
-    "en": "Take the AI rank quiz",
-    "es": "Haz el test de rango IA",
-    "fr": "Faites le quiz de rang IA",
-    "de": "Mach das KI-Rang-Quiz",
-    "pt-br": "Faça o teste de rank de IA",
-    "it": "Fai il test del grado IA",
+    "en": "Take the AI <span class=\"quiz-rank\">rank </span>quiz",
+    "es": "Haz el test <span class=\"quiz-rank\">de rango </span>IA",
+    "fr": "Faites le quiz <span class=\"quiz-rank\">de rang </span>IA",
+    "de": "Mach das KI-<span class=\"quiz-rank\">Rang-</span>Quiz",
+    "pt-br": "Faça o teste <span class=\"quiz-rank\">de rank </span>de IA",
+    "it": "Fai il test <span class=\"quiz-rank\">del grado </span>IA",
     "zh-hans": "测测你的 AI 段位"
    },
    "rating": {
-    "en": "<b>4.8</b> on the US App Store",
-    "es": "<b>4,8</b> en la App Store de EE. UU.",
-    "fr": "<b>4,8</b> sur l’App Store américain",
-    "de": "<b>4,8</b> im US-App-Store",
-    "pt-br": "<b>4,8</b> na App Store dos EUA",
-    "it": "<b>4,8</b> sull’App Store USA",
-    "zh-hans": "美国 App Store 评分 <b>4.8</b>"
-   },
-   "ratings": {
-    "en": "<b>100+</b> ratings worldwide",
-    "es": "<b>+100</b> valoraciones en todo el mundo",
-    "fr": "<b>100+</b> notes dans le monde",
-    "de": "<b>100+</b> Bewertungen weltweit",
-    "pt-br": "<b>+100</b> avaliações no mundo todo",
-    "it": "<b>Oltre 100</b> valutazioni nel mondo",
-    "zh-hans": "全球 <b>100+</b> 个评分"
+    "en": "<b>4.7</b> <span class=\"rating-prefix\">on the </span>US App Store",
+    "es": "<b>4,7</b> <span class=\"rating-prefix\">en la </span>App Store de EE. UU.",
+    "fr": "<b>4,7</b> <span class=\"rating-prefix\">sur l’</span>App Store américain",
+    "de": "<b>4,7</b> <span class=\"rating-prefix\">im </span>US-App-Store",
+    "pt-br": "<b>4,7</b> <span class=\"rating-prefix\">na </span>App Store dos EUA",
+    "it": "<b>4,7</b> <span class=\"rating-prefix\">sull’</span>App Store USA",
+    "zh-hans": "美国 App Store <b>4.7</b> 分"
    },
    "learners": {
     "en": "<b>2,000+</b> learners",
@@ -559,15 +559,6 @@
     "pt-br": "<b>+2.000</b> alunos",
     "it": "<b>Oltre 2.000</b> studenti",
     "zh-hans": "<b>2,000+</b> 位学习者"
-   },
-   "webLink": {
-    "en": "Try Iro in your browser. Your streak and progress sync to the app →",
-    "es": "Prueba Iro en tu navegador. Tu racha y tu progreso se sincronizan con la app →",
-    "fr": "Essayez Iro dans votre navigateur. Votre série et votre progression se synchronisent avec l’app →",
-    "de": "Teste Iro im Browser. Streak und Fortschritt synchronisieren sich mit der App →",
-    "pt-br": "Experimente o Iro no navegador. Sua ofensiva e seu progresso sincronizam com o app →",
-    "it": "Prova Iro nel browser. La tua serie e i tuoi progressi si sincronizzano con l’app →",
-    "zh-hans": "在浏览器中试用 Iro。你的连胜和进度会同步到 App →"
    },
    "freeStart": {
     "en": "Free to start",
@@ -596,60 +587,6 @@
     "it": "Codice QR: inquadralo con la fotocamera dell’iPhone per scaricare Iro dall’App Store",
     "zh-hans": "二维码：用 iPhone 相机扫描，在 App Store 获取 Iro"
    },
-   "qrText": {
-    "en": "Scan to get Iro on your iPhone",
-    "es": "Escanea para tener Iro en tu iPhone",
-    "fr": "Scannez pour avoir Iro sur votre iPhone",
-    "de": "Scannen und Iro aufs iPhone holen",
-    "pt-br": "Escaneie para ter o Iro no seu iPhone",
-    "it": "Inquadra per avere Iro sul tuo iPhone",
-    "zh-hans": "扫码在 iPhone 上获取 Iro"
-   },
-   "badgeNew": {
-    "en": "New",
-    "es": "Nuevo",
-    "fr": "Nouveau",
-    "de": "Neu",
-    "pt-br": "Novo",
-    "it": "Novità",
-    "zh-hans": "新"
-   },
-   "badge": {
-    "en": "Iro 4.0 is here, with a whole world to train in",
-    "es": "Ya está aquí Iro 4.0, con todo un mundo para entrenar",
-    "fr": "Iro 4.0 est là, avec tout un monde pour s’entraîner",
-    "de": "Iro 4.0 ist da – mit einer ganzen Welt zum Trainieren",
-    "pt-br": "O Iro 4.0 chegou, com um mundo inteiro para treinar",
-    "it": "Iro 4.0 è arrivato, con un intero mondo in cui allenarti",
-    "zh-hans": "Iro 4.0 来了，一整个世界等你来练"
-   },
-   "loop1": {
-    "en": "<b>5-minute lessons</b>Real tasks, not party tricks",
-    "es": "<b>Lecciones de 5 minutos</b>Tareas reales, sin trucos de feria",
-    "fr": "<b>Leçons de 5 minutes</b>De vraies tâches, pas des gadgets",
-    "de": "<b>5-Minuten-Lektionen</b>Echte Aufgaben statt Partytricks",
-    "pt-br": "<b>Lições de 5 minutos</b>Tarefas reais, não truques de salão",
-    "it": "<b>Lezioni da 5 minuti</b>Compiti reali, non giochi di prestigio",
-    "zh-hans": "<b>5 分钟一节课</b>做真实任务，拒绝花架子"
-   },
-   "loop2": {
-    "en": "<b>Streaks, XP and ranks</b>Progress you can see",
-    "es": "<b>Rachas, XP y rangos</b>Un progreso que se ve",
-    "fr": "<b>Séries, XP et rangs</b>Des progrès visibles",
-    "de": "<b>Streaks, XP und Ränge</b>Fortschritt, den du siehst",
-    "pt-br": "<b>Ofensivas, XP e ranks</b>Progresso que você vê",
-    "it": "<b>Serie, XP e gradi</b>Progressi che si vedono",
-    "zh-hans": "<b>连胜、XP 和段位</b>进步看得见"
-   },
-   "loop3": {
-    "en": "<b>Coached by Iro</b>Knows what to train next",
-    "es": "<b>Con Iro de coach</b>Sabe qué te toca entrenar",
-    "fr": "<b>Coaché par Iro</b>Il sait quoi travailler ensuite",
-    "de": "<b>Von Iro gecoacht</b>Weiß, was du als Nächstes übst",
-    "pt-br": "<b>Iro é seu coach</b>Sabe o que treinar a seguir",
-    "it": "<b>Iro è il tuo coach</b>Sa cosa allenare dopo",
-    "zh-hans": "<b>Iro 当你的教练</b>知道你下一步该练什么"
-   },
    "iroAlt": {
     "en": "Iro, the purple penguin who coaches you, waving hello",
     "es": "Iro, el pingüino morado que te entrena, saludando",
@@ -659,33 +596,6 @@
     "it": "Iro, il pinguino viola che ti allena, mentre saluta",
     "zh-hans": "Iro，陪你训练的紫色企鹅，正在挥手打招呼"
    },
-   "hudStreak": {
-    "en": "day streak",
-    "es": "días de racha",
-    "fr": "jours de série",
-    "de": "Tage Streak",
-    "pt-br": "dias de ofensiva",
-    "it": "giorni di serie",
-    "zh-hans": "天连胜"
-   },
-   "hudRankUp": {
-    "en": "Rank up",
-    "es": "Subes de rango",
-    "fr": "Nouveau rang",
-    "de": "Aufstieg",
-    "pt-br": "Subiu de rank",
-    "it": "Nuovo grado",
-    "zh-hans": "升段"
-   },
-   "hudGold": {
-    "en": "Gold",
-    "es": "Oro",
-    "fr": "Or",
-    "de": "Gold",
-    "pt-br": "Ouro",
-    "it": "Oro",
-    "zh-hans": "黄金"
-   },
    "timeBadge": {
     "en": "5 min a day",
     "es": "5 min al día",
@@ -694,6 +604,87 @@
     "pt-br": "5 min por dia",
     "it": "5 min al giorno",
     "zh-hans": "每天 5 分钟"
+   },
+   "startWeb": {
+    "en": "Start on web",
+    "es": "Empieza en la web",
+    "fr": "Commencer sur le web",
+    "de": "Im Web starten",
+    "pt-br": "Comece na web",
+    "it": "Inizia sul web",
+    "zh-hans": "在网页上开始"
+   },
+   "startBrowser": {
+    "en": "Start in your browser",
+    "es": "Empieza en tu navegador",
+    "fr": "Démarrer dans le navigateur",
+    "de": "Im Browser starten",
+    "pt-br": "Comece no seu navegador",
+    "it": "Inizia nel tuo browser",
+    "zh-hans": "在浏览器中开始"
+   },
+   "getIphone": {
+    "en": "Get it on iPhone",
+    "es": "Consíguelo en iPhone",
+    "fr": "L’obtenir sur iPhone",
+    "de": "Fürs iPhone holen",
+    "pt-br": "Baixe no iPhone",
+    "it": "Scaricalo su iPhone",
+    "zh-hans": "在 iPhone 上获取"
+   },
+   "qrLabel": {
+    "en": "Get it on iPhone: show QR code",
+    "es": "Consíguelo en iPhone: mostrar código QR",
+    "fr": "L’obtenir sur iPhone : afficher le code QR",
+    "de": "Fürs iPhone holen: QR-Code anzeigen",
+    "pt-br": "Baixe no iPhone: mostrar código QR",
+    "it": "Scaricalo su iPhone: mostra il codice QR",
+    "zh-hans": "在 iPhone 上获取：显示二维码"
+   },
+   "qrTitle": {
+    "en": "Scan with your iPhone",
+    "es": "Escanea con tu iPhone",
+    "fr": "Scannez avec votre iPhone",
+    "de": "Mit dem iPhone scannen",
+    "pt-br": "Escaneie com seu iPhone",
+    "it": "Inquadra con il tuo iPhone",
+    "zh-hans": "用 iPhone 扫描"
+   },
+   "waitlist": {
+    "en": "Join the Android waitlist",
+    "es": "Únete a la lista de espera de Android",
+    "fr": "Rejoindre la liste d’attente Android",
+    "de": "Auf die Android-Warteliste",
+    "pt-br": "Entre na lista de espera do Android",
+    "it": "Iscriviti alla lista d’attesa per Android",
+    "zh-hans": "加入安卓版候补名单"
+   },
+   "qrHead": {
+    "en": "Get Iro on your iPhone",
+    "es": "Consigue Iro en tu iPhone",
+    "fr": "Obtenez Iro sur votre iPhone",
+    "de": "Hol dir Iro aufs iPhone",
+    "pt-br": "Baixe o Iro no seu iPhone",
+    "it": "Scarica Iro sul tuo iPhone",
+    "zh-hans": "在 iPhone 上获取 Iro"
+   },
+   "qrBody": {
+    "en": "Scan with your iPhone camera to open the App Store.",
+    "es": "Escanea con la cámara del iPhone para abrir el App Store.",
+    "fr": "Scannez avec l’appareil photo de votre iPhone pour ouvrir l’App Store.",
+    "de": "Mit der iPhone-Kamera scannen, um den App Store zu öffnen.",
+    "pt-br": "Escaneie com a câmera do iPhone para abrir a App Store.",
+    "it": "Inquadra con la fotocamera dell’iPhone per aprire l’App Store.",
+    "zh-hans": "用 iPhone 相机扫描，打开 App Store。"
+   },
+   "close": {
+    "en": "Close",
+    "es": "Cerrar",
+    "fr": "Fermer",
+    "de": "Schließen",
+    "pt-br": "Fechar",
+    "it": "Chiudi",
+    "zh-hans": "关闭"
    }
   },
   "proof": {
@@ -777,6 +768,15 @@
     "pt-br": "“As lições são fáceis de acompanhar e dá para aprender muito com elas. Se você tem curiosidade sobre IA, vale muito a pena conferir!”",
     "it": "“Le lezioni sono facili da seguire e si impara molto. Se l’IA ti incuriosisce, vale davvero la pena provarla!”",
     "zh-hans": "“课程很容易跟上，能学到很多东西。如果你对 AI 感到好奇，绝对值得一试！”"
+   },
+   "scroll": {
+    "en": "Scroll App Store reviews",
+    "es": "Desplázate por las reseñas del App Store",
+    "fr": "Faire défiler les avis de l’App Store",
+    "de": "Durch die App-Store-Bewertungen scrollen",
+    "pt-br": "Role pelas avaliações da App Store",
+    "it": "Scorri le recensioni dell’App Store",
+    "zh-hans": "滑动查看 App Store 评价"
    }
   },
   "how": {
@@ -1655,6 +1655,15 @@
     "pt-br": "Certificados com seu nome para compartilhar",
     "it": "Certificati da condividere con il tuo nome",
     "zh-hans": "印有你名字的可分享证书"
+   },
+   "startBrowser": {
+    "en": "Start in your browser",
+    "es": "Empieza en tu navegador",
+    "fr": "Démarrer dans le navigateur",
+    "de": "Im Browser starten",
+    "pt-br": "Comece no seu navegador",
+    "it": "Inizia nel tuo browser",
+    "zh-hans": "在浏览器中开始"
    }
   },
   "faq": {
@@ -1929,6 +1938,24 @@
     "pt-br": "Você está na lista. Vamos mandar um e-mail quando o Android chegar.",
     "it": "Sei in lista. Ti scriveremo quando arriva Android.",
     "zh-hans": "已加入名单。安卓版上线时我们会发邮件通知你。"
+   },
+   "startBrowser": {
+    "en": "Start in your browser",
+    "es": "Empieza en tu navegador",
+    "fr": "Démarrer dans le navigateur",
+    "de": "Im Browser starten",
+    "pt-br": "Comece no seu navegador",
+    "it": "Inizia nel tuo browser",
+    "zh-hans": "在浏览器中开始"
+   },
+   "getIphone": {
+    "en": "Get it on iPhone",
+    "es": "Consíguelo en iPhone",
+    "fr": "L’obtenir sur iPhone",
+    "de": "Fürs iPhone holen",
+    "pt-br": "Baixe no iPhone",
+    "it": "Scaricalo su iPhone",
+    "zh-hans": "在 iPhone 上获取"
    }
   },
   "askAi": {
@@ -1987,6 +2014,15 @@
     "pt-br": "Iro AI, produto nº 1 do dia no PeerPush",
     "it": "Iro AI, prodotto n. 1 del giorno su PeerPush",
     "zh-hans": "Iro AI，PeerPush 每日产品榜第一名"
+   },
+   "label": {
+    "en": "Product directories",
+    "es": "Directorios de productos",
+    "fr": "Annuaires de produits",
+    "de": "Produktverzeichnisse",
+    "pt-br": "Diretórios de produtos",
+    "it": "Directory di prodotti",
+    "zh-hans": "产品目录网站"
    }
   },
   "footer": {
