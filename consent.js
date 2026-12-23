@@ -215,6 +215,9 @@
   });
 
   // Banner button order: App Store leads on iPhone, the web app everywhere else.
+  // A computer cannot install the iPhone app either, so there every other
+  // download button opens the web app, and the banner's App Store button stays
+  // as the second choice.
   whenReady(function () {
     var iphone = /iPhone|iPod/i.test(navigator.userAgent) ||
       (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
@@ -222,6 +225,13 @@
     document.querySelectorAll('.iro-banner .cta-row').forEach(function (row) {
       var web = row.querySelector('a[href*="app.tryiro.com"]');
       if (web) row.insertBefore(web, row.firstChild);
+    });
+    if (/Android|iPad/i.test(navigator.userAgent) || opt('cta') === 'off') return;
+    document.querySelectorAll('a.btn[href*="id6759628066"]').forEach(function (a) {
+      var banner = a.closest('.iro-banner');
+      if (!banner) return toWebApp(a);
+      a.classList.add('secondary');
+      banner.querySelector('a.btn[href*="app.tryiro.com"]').classList.remove('secondary');
     });
   });
 
