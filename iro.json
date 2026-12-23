@@ -463,11 +463,11 @@
       },
       {
         "q": "What does Iro AI cost?",
-        "a": "Pro Annual is $49.99 a year (about $4.17 a month) and includes a 7-day free trial. Pro Monthly is $9.99 a month with no trial. Both are billed via the Apple App Store. The annual plan saves 58% versus paying monthly ($49.99 vs $119.88 a year). Cancel anytime."
+        "a": "Pro Annual is $49.99 a year (about $4.17 a month) and includes a 7-day free trial. Pro Monthly is $9.99 a month with no trial. The annual plan saves 58% versus paying monthly ($49.99 vs $119.88 a year). On iPhone, Apple bills you. On the web, our payment provider does. You can cancel either one anytime."
       },
       {
         "q": "Can I cancel anytime?",
-        "a": "Yes. Subscriptions are managed through Apple subscription settings on iOS."
+        "a": "Yes. If you subscribed on iPhone, cancel in your Apple subscription settings. If you subscribed on the web, use the manage link in your confirmation email, or write to support@tryiro.com."
       },
       {
         "q": "What devices does Iro AI run on?",
