@@ -113,14 +113,14 @@
           "name": "Pro Annual",
           "price": "49.99",
           "priceCurrency": "USD",
-          "description": "$49.99 a year (about $4.17 a month). Includes 7-day free trial. Saves 58% versus paying monthly ($49.99 vs $119.88 a year). Billed via Apple App Store."
+          "description": "$49.99 a year (about $4.17 a month). Includes 7-day free trial. Saves 58% versus paying monthly ($49.99 vs $119.88 a year). Billed by Apple in the iPhone app and by our payment provider on the web."
         },
         {
           "@type": "Offer",
           "name": "Pro Monthly",
           "price": "9.99",
           "priceCurrency": "USD",
-          "description": "$9.99 a month. No trial. Cancel anytime. Billed via Apple App Store."
+          "description": "$9.99 a month. No trial. Cancel anytime. Billed by Apple in the iPhone app and by our payment provider on the web."
         }
       ],
       "availableLanguage": ["en","es","fr","de","pt-BR","it","zh-Hans"]
@@ -463,11 +463,11 @@
       },
       {
         "q": "What does Iro AI cost?",
-        "a": "Pro Annual is $49.99 a year (about $4.17 a month) and includes a 7-day free trial. Pro Monthly is $9.99 a month with no trial. The annual plan saves 58% versus paying monthly ($49.99 vs $119.88 a year). On iPhone, Apple bills you. On the web, our payment provider does. You can cancel either one anytime."
+        "a": "Pro Annual is $49.99 a year (about $4.17 a month) and includes a 7-day free trial. Pro Monthly is $9.99 a month with no trial. The annual plan saves 58% versus paying monthly ($49.99 vs $119.88 a year). In the iPhone app, Apple bills you. On the web, our payment provider does. You can cancel either one anytime."
       },
       {
         "q": "Can I cancel anytime?",
-        "a": "Yes. If you subscribed on iPhone, cancel in your Apple subscription settings. If you subscribed on the web, use the manage link in your confirmation email, or write to support@tryiro.com."
+        "a": "Yes. If you subscribed in the iPhone app, cancel in your Apple subscription settings. If you subscribed on the web, use the manage link in your confirmation email, or write to support@tryiro.com."
       },
       {
         "q": "What devices does Iro AI run on?",
