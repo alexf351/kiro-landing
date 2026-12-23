@@ -229,7 +229,8 @@
   // web app instead, with the same utm values. The click then reports itself as
   // cta "web_app" under the placement it always had. Only buttons change: a text
   // link that says "App Store" still goes there. The homepages and /get
-  // (data-cta="off") handle Android themselves, and the quiz does too.
+  // (data-cta="off") handle Android themselves. The quiz draws its own buttons,
+  // so it is not covered here.
   function toWebApp(a) {
     // Next to a web app button there is nothing to swap: that one leads instead.
     var web = a.parentNode.querySelector('a.btn[href*="app.tryiro.com"]');
@@ -239,14 +240,16 @@
       a.style.display = 'none';
       return;
     }
-    // The label comes from the page's own bottom banner, so a translated post
-    // keeps its language.
-    var own = document.querySelector('.iro-banner a[href*="app.tryiro.com"]');
     a.href = 'https://app.tryiro.com/' + a.search;
+    // A label like "Practice prompting in Iro AI" is right for both places. One
+    // that names the download is not: its new words come from the page's own
+    // bottom banner, so a translated post keeps its language.
+    if (!/download|app store|get iro|laden|descarga|descárga|scarica/i.test(a.textContent)) return;
+    var own = document.querySelector('.iro-banner a[href*="app.tryiro.com"]');
     a.textContent = own ? own.textContent : 'Start free in your browser';
   }
   if (/Android/i.test(navigator.userAgent) && opt('cta') !== 'off') whenReady(function () {
-    document.querySelectorAll('a.btn[href*="id6759628066"]').forEach(toWebApp);
+    document.querySelectorAll('a.btn[href*="id6759628066"],.card .links a[href*="id6759628066"]').forEach(toWebApp);
   });
 
   // Set by middleware.ts only for visitors outside the consent-required list.
