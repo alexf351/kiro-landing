@@ -75,7 +75,8 @@ except `/consent.js`, `/iro.css` and the mascot player `/assets/iro/motion/iro-m
 - On phones the question, the sticky progress line and Next must all stay on screen, also with the cookie banner open.
   The CSS block `THE RUN ON PHONES` and the scroll to top in `showQuestion()` belong together; do not ship one alone
 - Focus moves to each question, to Next after an answer, and to the result heading. `#quizSay` (`role="status"`) speaks
-  the feedback. The 1-4 and Enter keys work only while focus is on the question
+  the feedback. The 1-4 keys work wherever the focus is; Enter moves on only while focus
+  is on the question or on nothing
 - Supports `?score=X` URL parameter for friend challenge mode
 
 ### Analytics
