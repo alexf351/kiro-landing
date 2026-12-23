@@ -52,7 +52,7 @@ ChatGPT · Claude · Gemini · Perplexity · prompt engineering · AI foundation
 | Pro Annual | $49.99 a year | about $4.17 a month | 7-day free trial |
 | Pro Monthly | $9.99 a month | $9.99 a month | — |
 
-Billed via the Apple App Store. Cancel anytime.
+Billed by Apple in the iPhone app and by our payment provider on the web. Cancel anytime.
 
 ## Who Iro is for
 
