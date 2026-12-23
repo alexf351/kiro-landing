@@ -55,10 +55,10 @@ A wave of AI learning apps sell the same way. Once you can see the pattern, you 
 
 - A quiz about your job and goals that ends in a "personalised plan". In most of these funnels, your answers don't change the price.
 - A cheap first period, shown as the headline number.
-- A much larger recurring charge once that period ends.
+- A larger recurring charge once that period ends.
 - Refund conditions set at sign-up that are easy to skim past and hard to meet later.
 
-None of this is illegal, and these are real apps with real content. The terms are where they differ. Coursiv's [refund policy](https://legal.coursiv.io/refund-policy), last updated October 18, 2026, covers a purchase only within 14 days, and only if you have not used the product beyond onboarding. Skilario's terms rule out refunds for a change of mind, an unused subscription or dissatisfaction. Jobescape's guarantee asks you to follow its plan 28 days in a row in your first month, and prove it. Read as filters, they leave a gap in the middle: someone who tries a few lessons, dislikes the app and stops would not qualify under any of the three as written.
+None of this is illegal, and these are real apps with real content. The terms are where they differ. Coursiv's [refund policy](https://legal.coursiv.io/refund-policy), last updated October 18, 2026, covers a purchase only within 14 days, and only if you have not used the product beyond onboarding. Buyers in the EEA and Switzerland also have a legal right to withdraw within 14 days, minus the part already used. Skilario's terms rule out refunds for a change of mind, an unused subscription or dissatisfaction. Jobescape's guarantee asks you to follow its plan 28 days in a row in your first month, and prove it. Read as filters, they leave a gap in the middle. Outside Europe, someone who tries a few lessons, dislikes the app and stops would not qualify under any of the three as written.
 
 Before you enter a card anywhere, find four things: the **renewal price** (not the intro price), the **renewal date**, **where cancelling happens** (your phone settings or a support inbox), and **what the refund policy requires of you**. The full walkthrough is in [how to spot an AI app subscription trap](/blog/ai-subscription-traps).
 

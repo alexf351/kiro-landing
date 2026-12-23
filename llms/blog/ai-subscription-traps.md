@@ -17,7 +17,7 @@ pillar: "ai-learning-apps"
 
 # How to spot an AI app subscription trap before you pay
 
-> A wave of AI learning apps run the same funnel: a personality quiz, a cheap first week, then a charge several times larger. None of it is illegal. All of it is visible before you enter a card, if you know the four things to look for.
+> A wave of AI learning apps run the same funnel: a personality quiz, a cheap first week, then a larger recurring charge. None of it is illegal. All of it is visible before you enter a card, if you know the four things to look for.
 
 **Canonical:** https://tryiro.com/blog/ai-subscription-traps
 **Published:** 2026-08-06
@@ -27,7 +27,7 @@ pillar: "ai-learning-apps"
 
 ## TL;DR
 
-- The pattern is a quiz that produces a personalised plan, an intro price of a few dollars, then a recurring charge five to fifty times higher.
+- The pattern is a quiz that produces a personalised plan, an intro price of a few dollars, then a higher recurring charge.
 - Read the refund policy as a filter rather than a promise. One app's guarantee applies only if you followed its plan 28 days in a row; another refunds only a purchase you never used.
 - Check where the cancel button lives. An App Store subscription cancels in two taps and cannot be refused; a web subscription cancels through whoever answers the support inbox.
 - The quiz usually has no effect on your price, and in funnels that vary the price, it can work against you.
@@ -39,10 +39,10 @@ Put the sign-up flows of several AI learning apps side by side and the same stru
 
 - **A quiz.** Ten or so questions about your job, your goals and your confidence, producing a personalised plan with your name on it.
 - **A cheap first period.** Usually a few dollars for a week, presented as the headline number.
-- **A much larger recurring charge** once that period ends. Five to fifty times the intro price is the normal range.
+- **A larger recurring charge** once that period ends.
 - **Refund conditions set at sign-up** that are easy to skim past and hard to satisfy later.
 
-Two of these apps ship under names built on the same phrase, _AI Tools Mastery_, from unrelated developers. That is the clearest sign that this is a template being copied rather than a coincidence, which means more of them are coming and the specific brand names in any article will date fast.
+Two of these apps ship under names built on the same phrase, _AI Tools Mastery_, from unrelated developers.
 
 So this page is about the mechanics rather than the brands. Learn the shape and you can evaluate the next one on your own.
 
@@ -62,7 +62,7 @@ A fair test: if the plan you are shown at the end would be identical for someone
 
 Nearly all of these apps advertise a money-back guarantee. The guarantees are real. The conditions are where the work happens.
 
-Two published examples, both checked December 23, 2026. Jobescape's [Subscription Terms](https://jobescape.me/subscription-terms) offer a full refund only if you **followed the plan for at least 28 days in a row within your first 31 days** and can prove it. Not liking the product is excluded. Coursiv's [refund policy](https://legal.coursiv.io/refund-policy) sets the opposite test: you must ask within 14 days, and only qualify with **no activity beyond the initial onboarding**.
+Two published examples, both checked December 23, 2026. Jobescape's [Subscription Terms](https://jobescape.me/subscription-terms) offer a full refund only if you **followed the plan for at least 28 days in a row within your first 31 days** and can prove it. Not liking the product is excluded. Coursiv's [refund policy](https://legal.coursiv.io/refund-policy) sets the opposite test: you must ask within 14 days, and only qualify with **no activity beyond the initial onboarding**. Buyers in the EEA and Switzerland also have a legal right to withdraw within 14 days, minus the part already used.
 
 Read those as filters and the effect is clear. Someone who subscribes, tries a lesson, dislikes it on day two and stops has used the first app too little and the second too much. **The people most likely to want a refund are the least likely to qualify for one.**
 

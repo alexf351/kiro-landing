@@ -7,7 +7,7 @@ app_store: "https://apps.apple.com/app/id6759628066"
 language: en-US
 keywords: ["cancel Finestro", "Finestro cancel subscription", "Finestro refund", "how to cancel Finestro AI Tools Mastery", "Finestro charged me", "Finestro unsubscribe", "Finestro cancel subscription phone number", "Finestro app cancel subscription", "Finestro cost", "Finestro support email", "FINDMY LLC charge", "VELRIO LIMITED"]
 date_published: "2026-08-03"
-date_modified: "2026-11-21"
+date_modified: "2026-12-23"
 reading_time_minutes: 6
 author: "Alex Furukawa"
 license: "© 2026 Iro AI"
@@ -21,7 +21,7 @@ pillar: "ai-learning-apps"
 
 **Canonical:** https://tryiro.com/blog/cancel-finestro
 **Published:** 2026-08-03
-**Updated:** 2026-11-21
+**Updated:** 2026-12-23
 **Reading time:** ~6 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
@@ -79,7 +79,7 @@ Two things to include, because they matter later:
 - **Ask for written confirmation** of the cancellation and its effective date.
 - **Keep the email.** A dated cancellation request is what turns a later charge into a disputable one.
 
-**A name on your statement you do not recognise?** Finestro's terms say the service is published by **VELRIO LIMITED**, a Cyprus company, and that **Findmy LLC** and **GSMT CORP** may act as its web sellers and merchants of record. The website footer gives FINDMY LLC's address in Middletown, Delaware. A web charge may show under one of those names rather than Finestro's.
+**A name on your statement you do not recognise?** Finestro's terms say the service is published by **VELRIO LIMITED**, a Cyprus company, and that **Findmy LLC** and **GSMT CORP** may act as its web sellers and merchants of record. The website footer gives FINDMY LLC's address in Fort Lauderdale, Florida. A web charge may show under one of those names rather than Finestro's.
 
 ## Getting the charge back
 
