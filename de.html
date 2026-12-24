@@ -4,13 +4,16 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<script>if(/android/i.test(navigator.userAgent))document.documentElement.className+=" is-android";</script>
+<script>if(/android/i.test(navigator.userAgent))document.documentElement.className+=" is-android web-first";</script>
 <script>/* A visitor who picked a language in the menu (or accepted the language
    suggestion) goes back to that homepage when they return to "/". Only an
    explicit choice counts: browser language never redirects, crawlers have no
    saved choice, and picking English saves "en", which stays on "/". Query and
    hash carry over. */
 (function(){try{var p=location.pathname;if(p!=='/'&&p!=='/index.html')return;var c=localStorage.getItem('iro_locale_choice');if(c==='es'||c==='fr'||c==='de'||c==='it'||c==='pt-br'||c==='zh-hans')location.replace('/'+c+location.search+location.hash);}catch(_){}})();</script>
+<script>/* Computers: the web app comes first, with a QR code for iPhone. An iPad reports
+   itself as a Mac, so touch tells the two apart; it keeps the App Store button. */
+(function(n){if(!/android|iphone|ipad|ipod/i.test(n.userAgent)&&!(n.platform==='MacIntel'&&n.maxTouchPoints>1))document.documentElement.className+=' is-computer web-first';})(navigator);</script>
 <title>Iro AI — KI lernen wie ein Spiel | Das Duolingo für KI</title>
 <meta content="Iro AI (tryiro.com) ist ein Spiel, mit dem du ChatGPT, Claude, Gemini und andere KI-Tools in 5-Minuten-Lektionen lernst, auf iPhone und Web. Kostenlos starten." name="description"/>
 <meta name="google-site-verification" content="uONlEdikz9IkC7fxQdpFSi6ewOEyp0gsyNWDiMSVRVc"/>
@@ -18,6 +21,7 @@
 <meta property="og:title" content="Iro AI — KI lernen wie ein Spiel | Das Duolingo für KI"/>
 <meta property="og:description" content="Ein Spiel, mit dem du ChatGPT, Claude, Gemini und andere KI-Tools in 5-Minuten-Lektionen nutzen lernst, auf dem iPhone und im Web. Kostenlos starten."/>
 <meta property="og:image" content="https://tryiro.com/assets/og/index.png"/>
+<meta property="og:image:type" content="image/png"/>
 <meta property="og:image:width" content="1200"/>
 <meta property="og:image:height" content="630"/>
 <meta property="og:image:alt" content="Iro AI: ein Spiel, das allen beibringt, KI im Alltag wirksam einzusetzen."/>
@@ -66,7 +70,7 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"MobileApplication","name":"Iro AI","alternateName":["Iro AI — Learn AI Skills","Iro"],"operatingSystem":"iOS","applicationCategory":"EducationalApplication","description":"Iro AI ist die spielerische Microlearning-App für KI. Lerne KI-Tools, Prompting und wichtige Skills in 5 Minuten am Tag – mit Lektionen, Duellen und praktischen Übungen. 34 Lernpfade und über 3.000 Übungen zu ChatGPT, Claude, Gemini, Perplexity und mehr.","url":"https://tryiro.com","downloadUrl":"https://apps.apple.com/app/id6759628066","author":{"@type":"Organization","name":"Iro AI"},"offers":[{"@type":"Offer","name":"Pro jährlich mit 7 Tagen Gratis-Test","price":"49.99","priceCurrency":"USD","description":"49,99 US-$ pro Jahr (etwa 4,17 US-$ im Monat). Mit 7-tägiger Gratis-Testphase."},{"@type":"Offer","name":"Pro monatlich","price":"9.99","priceCurrency":"USD","description":"9,99 US-$ im Monat. Jederzeit kündbar."}],"featureList":["Ask Iro, ein persönlicher KI-Coach, der Diagramme zeichnet, im Web sucht, sich an dich erinnert und dich zu jedem Thema abfragt","Prompt-Training mit Feedback in Echtzeit","KI-Duelle gegen Gegner auf deinem Niveau","34 Lernpfade zu ChatGPT, Claude, Gemini, KI-Agenten und mehr","Über 3.000 praktische Übungen in 23 Übungsarten","Tägliche Streaks, XP und sechs Ränge","Wöchentliche KI-News","Jede Lektion als 2–3-minütige Podcast-Folge mit zwei Hosts","Ein Avatar mit 63 Ausrüstungsteilen, alle in der App verdient","Ein Feed mit Kudos und Kommentaren, Freunde, Friend Quest und ein XP-Rennen","Eine Wochenliga, in der die Top 3 Edelsteine gewinnen"],"availableLanguage":["en","es","fr","de","pt-BR","it","zh-Hans"]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","@id":"https://tryiro.com/#organization","name":"Iro AI","alternateName":"Iro","url":"https://tryiro.com","logo":"https://tryiro.com/assets/kiro-app-icon-512.png","image":"https://tryiro.com/assets/og/index.png","slogan":"Lerne KI wie ein Spiel.","description":"Iro AI entwickelt spielerische Mobile-first-Software, die in fünf Minuten am Tag praktische KI-Kompetenz vermittelt.","foundingDate":"2025","founder":{"@type":"Person","name":"Alex Furukawa","url":"https://www.linkedin.com/in/alex-furukawa","sameAs":["https://www.linkedin.com/in/alex-furukawa"]},"knowsAbout":["ChatGPT","Claude","Gemini","Perplexity","Prompt Engineering","KI-Agenten","KI-Automatisierung","Vibe Coding","KI-Bildgenerierung","KI-Videogenerierung","KI-Kompetenz","Halluzinationen erkennen","KI fürs Marketing","KI für Finanzen","KI für Studierende","KI im Gesundheitswesen","KI für Führungskräfte","Jobsuche mit KI"],"sameAs":["https://apps.apple.com/app/id6759628066","https://www.linkedin.com/company/iro-ai-app/","https://x.com/tryiroapp","https://www.youtube.com/@tryiroai","https://instagram.com/tryiro","https://tiktok.com/@tryiro","https://www.facebook.com/people/Iro-AI-Learn-AI-Skills/61589434050207/","https://www.reddit.com/user/Kiro_ai"],"contactPoint":[{"@type":"ContactPoint","contactType":"Kundensupport","url":"https://tryiro.com/about","availableLanguage":["en","es","fr","de","pt-BR","it","zh-Hans"]}],"availableLanguage":["en","es","fr","de","pt-BR","it","zh-Hans"]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"SiteNavigationElement","name":["ChatGPT lernen","Prompt Engineering","KI-Agenten","KI-Rang-Quiz","FAQ","Glossar","Neuigkeiten","Über uns"],"url":["https://tryiro.com/learn-chatgpt","https://tryiro.com/prompt-engineering-app","https://tryiro.com/ai-agents-course","https://tryiro.com/quiz","https://tryiro.com/faq","https://tryiro.com/glossary","https://tryiro.com/changelog","https://tryiro.com/about"]}</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Ist Iro kostenlos?","acceptedAnswer":{"@type":"Answer","text":"Ja. Auf dem iPhone kannst du Iro kostenlos nutzen – mit einem Akku, der dir jeden Tag eine komplette Lektion gibt und sich über Nacht wieder auflädt, plus Extra-Ladungen über die Tägliche Challenge, Freunde-Einladungen oder Edelsteine. Alle 34 Lernpfade und 23 Übungsarten sind kostenlos, ebenso dein Avatar und seine Ausrüstung, der Feed, Freunde, die Wochenliga, die wöchentlichen KI-News, Streaks, XP und Ränge. Iro Pro bietet unbegrenzte Lektionen und Übungen, den Podcast-Modus, das Prompt Lab, das Image Lab, KI-Duelle, die Prompt-Bibliothek, unbegrenztes Ask Iro, unbegrenzte eigene und Community-Lernpfade sowie Zertifikate auf deinen Namen. Du kannst auch im Browser starten, auf app.tryiro.com: Deine erste Lektion ist dort kostenlos. Zum Weiterlernen kann dort Iro Pro nötig sein: Die tägliche Gratis-Lektion gehört zur iPhone-App, und der Preis von Pro kann im Web abweichen. Du kannst mit einer 7-tägigen Gratis-Testphase starten und nur upgraden, wenn du das unbegrenzte Erlebnis willst."}},{"@type":"Question","name":"Brauche ich KI-Erfahrung?","acceptedAnswer":{"@type":"Answer","text":"Überhaupt nicht. Einsteiger-Lernpfade starten bei null mit ChatGPT, Claude, Gemini und Perplexity. Schon sicher unterwegs? Fortgeschrittene Lernpfade behandeln KI-Agenten, Automatisierung und Vibe Coding."}},{"@type":"Question","name":"Gibt es Iro für Android?","acceptedAnswer":{"@type":"Answer","text":"Android ist in aktiver Entwicklung. Die App gibt es vorerst nur für iOS, aber du kannst dich auf die Android-Warteliste setzen und wir schreiben dir am Tag des Starts. Bis dahin läuft Iro in jedem Android-Browser unter app.tryiro.com. Dein Streak und dein Fortschritt wandern mit in die App, sobald sie da ist."}},{"@type":"Question","name":"Kann ich Iro ohne App nutzen?","acceptedAnswer":{"@type":"Answer","text":"Ja. Registrier dich auf app.tryiro.com und starte sofort mit deiner ersten Lektion im Browser, ganz ohne Installation. Wenn du das volle Erlebnis mit Streak-Erinnerungen und Benachrichtigungen willst, lade die iOS-App und melde dich mit demselben Konto an. Streak, XP und Fortschritt werden automatisch übernommen, du musst nichts wiederholen."}},{"@type":"Question","name":"Was ist anders als bei Tutorials?","acceptedAnswer":{"@type":"Answer","text":"Videos sind passiv: Du schaust zu und vergisst es wieder. Bei Iro schreibst du echte Prompts, erkennst Halluzinationen, vergleichst Modellantworten und trittst in Duellen an. Du denkst mit, statt nur zu konsumieren – deshalb bleibt es hängen."}},{"@type":"Question","name":"Wie lange dauert eine Lektion?","acceptedAnswer":{"@type":"Answer","text":"Etwa fünf Minuten. Gemacht für die Kaffeepause oder den Arbeitsweg, und der tägliche Streak hält die Gewohnheit am Laufen."}},{"@type":"Question","name":"Welche KI-Themen deckt Iro ab?","acceptedAnswer":{"@type":"Answer","text":"Iro umfasst 34 Lernpfade in vier Bereichen: Tool-Beherrschung, Kreativ & Coding, Job & Karriere und Grundlagen. Du trainierst mit ChatGPT, Claude, Gemini, Grok, Microsoft Copilot, Perplexity, NotebookLM, Cursor, DeepSeek, Suno und ElevenLabs, dazu Bild- und Videogenerierung, Vibe Coding, Jobsuche, Geldverdienen mit KI, Business, Marketing, Finanzen, Führung, Gesundheitswesen, KI-Grundlagen, Prompt Engineering, Agenten, Automatisierung und KI-Tools. Die komplette App bietet 522 Lektionen, über 3.000 Übungen, wöchentliche News, tägliche Challenges und Duelle auf Zeit."}},{"@type":"Question","name":"Ist Iro das Duolingo für KI?","acceptedAnswer":{"@type":"Answer","text":"Ja. Iro wird oft als das Duolingo für KI bezeichnet. Es überträgt dasselbe spielerische Fünf-Minuten-Modell (Streaks, XP, Ränge, Duelle auf Zeit) aufs Lernen von KI-Tools statt Sprachen."}},{"@type":"Question","name":"Ist Iro die beste App, um KI zu lernen?","acceptedAnswer":{"@type":"Answer","text":"Wer KI im Alltag souverän nutzen will (also ChatGPT, Claude, Gemini, Perplexity und Prompting wirklich beherrschen), ist mit Iro am besten beraten, weil man dort aktiv übt, jeden Tag, in etwa fünf Minuten. Für Data Science ist DataCamp die richtige Wahl, für ML-Theorie Brilliant, für Zertifikate Coursera."}}],"inLanguage":"de"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Ist Iro kostenlos?","acceptedAnswer":{"@type":"Answer","text":"Ja. Auf dem iPhone kannst du Iro kostenlos nutzen – mit einem Akku, der dir jeden Tag eine komplette Lektion gibt und sich über Nacht wieder auflädt, plus Extra-Ladungen über die Tägliche Challenge, Freunde-Einladungen oder Edelsteine. Alle 34 Lernpfade und 23 Übungsarten sind kostenlos, ebenso dein Avatar und seine Ausrüstung, der Feed, Freunde, die Wochenliga, die wöchentlichen KI-News, Streaks, XP und Ränge. Iro Pro bietet unbegrenzte Lektionen und Übungen, den Podcast-Modus, das Prompt Lab, das Image Lab, KI-Duelle, die Prompt-Bibliothek, unbegrenztes Ask Iro, unbegrenzte eigene und Community-Lernpfade sowie Zertifikate auf deinen Namen. Du kannst auch im Browser starten, auf app.tryiro.com: Deine erste Lektion ist dort kostenlos. Zum Weiterlernen kann dort Iro Pro nötig sein: Die tägliche Gratis-Lektion gehört zur iPhone-App. Du kannst mit einer 7-tägigen Gratis-Testphase starten und nur upgraden, wenn du das unbegrenzte Erlebnis willst."}},{"@type":"Question","name":"Brauche ich KI-Erfahrung?","acceptedAnswer":{"@type":"Answer","text":"Überhaupt nicht. Einsteiger-Lernpfade starten bei null mit ChatGPT, Claude, Gemini und Perplexity. Schon sicher unterwegs? Fortgeschrittene Lernpfade behandeln KI-Agenten, Automatisierung und Vibe Coding."}},{"@type":"Question","name":"Gibt es Iro für Android?","acceptedAnswer":{"@type":"Answer","text":"Android ist in aktiver Entwicklung. Die App gibt es vorerst nur für iOS, aber du kannst dich auf die Android-Warteliste setzen und wir schreiben dir am Tag des Starts. Bis dahin läuft Iro in jedem Android-Browser unter app.tryiro.com. Dein Streak und dein Fortschritt wandern mit in die App, sobald sie da ist."}},{"@type":"Question","name":"Kann ich Iro ohne App nutzen?","acceptedAnswer":{"@type":"Answer","text":"Ja. Registrier dich auf app.tryiro.com und starte sofort mit deiner ersten Lektion im Browser, ganz ohne Installation. Wenn du das volle Erlebnis mit Streak-Erinnerungen und Benachrichtigungen willst, lade die iOS-App und melde dich mit demselben Konto an. Streak, XP und Fortschritt werden automatisch übernommen, du musst nichts wiederholen."}},{"@type":"Question","name":"Was ist anders als bei Tutorials?","acceptedAnswer":{"@type":"Answer","text":"Videos sind passiv: Du schaust zu und vergisst es wieder. Bei Iro schreibst du echte Prompts, erkennst Halluzinationen, vergleichst Modellantworten und trittst in Duellen an. Du denkst mit, statt nur zu konsumieren – deshalb bleibt es hängen."}},{"@type":"Question","name":"Wie lange dauert eine Lektion?","acceptedAnswer":{"@type":"Answer","text":"Etwa fünf Minuten. Gemacht für die Kaffeepause oder den Arbeitsweg, und der tägliche Streak hält die Gewohnheit am Laufen."}},{"@type":"Question","name":"Welche KI-Themen deckt Iro ab?","acceptedAnswer":{"@type":"Answer","text":"Iro umfasst 34 Lernpfade in vier Bereichen: Tool-Beherrschung, Kreativ & Coding, Job & Karriere und Grundlagen. Du trainierst mit ChatGPT, Claude, Gemini, Grok, Microsoft Copilot, Perplexity, NotebookLM, Cursor, DeepSeek, Suno und ElevenLabs, dazu Bild- und Videogenerierung, Vibe Coding, Jobsuche, Geldverdienen mit KI, Business, Marketing, Finanzen, Führung, Gesundheitswesen, KI-Grundlagen, Prompt Engineering, Agenten, Automatisierung und KI-Tools. Die komplette App bietet 522 Lektionen, über 3.000 Übungen, wöchentliche News, tägliche Challenges und Duelle auf Zeit."}},{"@type":"Question","name":"Ist Iro das Duolingo für KI?","acceptedAnswer":{"@type":"Answer","text":"Ja. Iro wird oft als das Duolingo für KI bezeichnet. Es überträgt dasselbe spielerische Fünf-Minuten-Modell (Streaks, XP, Ränge, Duelle auf Zeit) aufs Lernen von KI-Tools statt Sprachen."}},{"@type":"Question","name":"Ist Iro die beste App, um KI zu lernen?","acceptedAnswer":{"@type":"Answer","text":"Wer KI im Alltag souverän nutzen will (also ChatGPT, Claude, Gemini, Perplexity und Prompting wirklich beherrschen), ist mit Iro am besten beraten, weil man dort aktiv übt, jeden Tag, in etwa fünf Minuten. Für Data Science ist DataCamp die richtige Wahl, für ML-Theorie Brilliant, für Zertifikate Coursera."}}],"inLanguage":"de"}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","@id":"https://tryiro.com/de#webpage","url":"https://tryiro.com/de","name":"Iro AI — KI lernen wie ein Spiel | Das Duolingo für KI","description":"Iro AI ist eine spielerische iPhone-App, mit der du in täglichen Fünf-Minuten-Lektionen praktische KI-Skills lernst: ChatGPT, Claude, Gemini, Perplexity, Prompt Engineering, KI-Agenten, Automatisierung und kreative KI.","isPartOf":{"@id":"https://tryiro.com/#website"},"primaryImageOfPage":{"@type":"ImageObject","url":"https://tryiro.com/assets/og/index.png","width":1200,"height":630},"dateModified":"2026-12-08","inLanguage":"de","mainEntity":{"@id":"https://tryiro.com/#app"},"abstract":"Iro AI ist eine spielerische iPhone-App, mit der du praktische KI-Skills in etwa fünf Minuten am Tag lernst. Sie vermittelt ChatGPT, Claude, Gemini, Perplexity, Prompt Engineering, KI-Agenten, Automatisierung, kreative KI und KI im Job durch aktives Üben statt passivem Videoschauen.","about":[{"@type":"Thing","name":"KI-Kompetenz"},{"@type":"Thing","name":"Prompt Engineering"},{"@type":"Thing","name":"ChatGPT"},{"@type":"Thing","name":"Claude"},{"@type":"Thing","name":"Gemini"},{"@type":"Thing","name":"Perplexity"},{"@type":"Thing","name":"KI-Agenten"},{"@type":"Thing","name":"KI-Automatisierung"},{"@type":"Thing","name":"KI-Bildgenerierung"},{"@type":"Thing","name":"KI-Videogenerierung"},{"@type":"Thing","name":"Vibe Coding"},{"@type":"Thing","name":"KI im Job"}]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"ItemList","@id":"https://tryiro.com/de#learning-paths","name":"Iro AI Lernpfade","description":"34 Lernpfade in vier Bereichen (Tool-Beherrschung, Kreativ & Coding, Job & Karriere, Grundlagen) in der Iro AI App für iOS.","itemListOrder":"https://schema.org/ItemListOrderAscending","numberOfItems":18,"itemListElement":[{"@type":"ListItem","position":1,"name":"ChatGPT","url":"https://tryiro.com/learn-chatgpt"},{"@type":"ListItem","position":2,"name":"Claude","url":"https://tryiro.com/learn-claude"},{"@type":"ListItem","position":3,"name":"Gemini","url":"https://tryiro.com/learn-gemini"},{"@type":"ListItem","position":4,"name":"Perplexity","url":"https://tryiro.com/learn-perplexity"},{"@type":"ListItem","position":5,"name":"Prompt Engineering","url":"https://tryiro.com/prompt-engineering-app"},{"@type":"ListItem","position":6,"name":"KI-Agenten","url":"https://tryiro.com/ai-agents-course"},{"@type":"ListItem","position":7,"name":"KI-Automatisierung","url":"https://tryiro.com/ai-automation-course"},{"@type":"ListItem","position":8,"name":"KI-Bildgenerierung","url":"https://tryiro.com/ai-image-generation-course"},{"@type":"ListItem","position":9,"name":"KI-Videogenerierung","url":"https://tryiro.com/ai-video-generation-course"},{"@type":"ListItem","position":10,"name":"Vibe Coding","url":"https://tryiro.com/vibe-coding-course"},{"@type":"ListItem","position":11,"name":"KI fürs Marketing","url":"https://tryiro.com/ai-for-marketing"},{"@type":"ListItem","position":12,"name":"KI für Finanzen","url":"https://tryiro.com/ai-for-finance"},{"@type":"ListItem","position":13,"name":"KI im Job","url":"https://tryiro.com/ai-for-work"},{"@type":"ListItem","position":14,"name":"KI für Studierende","url":"https://tryiro.com/ai-for-students"},{"@type":"ListItem","position":15,"name":"KI im Gesundheitswesen","url":"https://tryiro.com/ai-for-healthcare"},{"@type":"ListItem","position":16,"name":"KI für Führungskräfte","url":"https://tryiro.com/ai-for-managers"},{"@type":"ListItem","position":17,"name":"Jobsuche mit KI","url":"https://tryiro.com/ai-job-hunting"},{"@type":"ListItem","position":18,"name":"KI-Lern-App für Einsteiger","url":"https://tryiro.com/ai-learning-app-for-beginners"}],"inLanguage":"de"}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","@id":"https://tryiro.com/de#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Iro AI","item":"https://tryiro.com/de"}]}</script>
@@ -494,10 +498,6 @@ nav.open .nav-menu span:last-child{top:21px;transform:rotate(-45deg)}
    transform only. No blur filter: the gradient fade is the softness, and a
    filtered 700px element is a real cost on phones. */
 
-/* One-shot attention ring on the hero App Store button, right after the entrance settles. */
-header.hero .hero-ctas .btn-primary::before{content:'';position:absolute;inset:-5px;border-radius:inherit;border:2px solid rgba(var(--accent-rgb),.75);opacity:0;pointer-events:none;
-  animation:cta-ring 1.4s ease-out 1.35s 1 both}
-@keyframes cta-ring{0%{opacity:.9;transform:scale(.96)}100%{opacity:0;transform:scale(1.16)}}
 .hero-lead{max-width:760px;margin:0 auto;order:1}
 .hero-actions{order:2;margin-top:30px;display:flex;flex-direction:column;align-items:center;gap:22px}
 .hero-universe{order:3}
@@ -1097,9 +1097,6 @@ nav.open .nav-links{background:var(--bg)}  /* opaque: the hero headline showed t
 @media (max-width:640px){
   .hero-v3{padding-top:92px}
   .hero-v3 .hero-ctas .btn{width:100%;max-width:none;justify-content:center}
-  /* trust row: rating on one line, the other two facts on the next, no stray divider */
-  .hero-trust{gap:6px 14px}
-  .hero-trust .stars+.hero-trust-txt+.sep{flex-basis:100%;width:auto;height:0;background:none}
   .rv-card{width:286px;padding:18px}
   .plan-mascot{width:96px;margin-top:-44px}
   .ia-tabs{margin-top:28px}
@@ -1184,56 +1181,9 @@ nav.scrolled{background:rgba(11,9,32,.84)}
 
 .hero-world .hero-split{position:relative;align-items:stretch;gap:24px 40px}
 .hero-world .hero-col{flex:1.15 1 480px;padding-bottom:clamp(40px,7vh,84px)}
-.hero-badge{display:inline-flex;align-items:center;gap:10px;margin:0 0 22px;padding:6px 14px 6px 6px;border-radius:999px;
-  font-size:13.5px;font-weight:600;color:var(--ink);background:rgba(30,24,86,.72);border:1px solid rgba(var(--violet-rgb),.5);
-  -webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);box-shadow:0 0 24px rgba(var(--violet-rgb),.25)}
-.hero-badge b{padding:3px 9px;border-radius:999px;background:var(--gold);color:#2A1E00;font-family:'JetBrains Mono',monospace;font-size:10.5px;font-weight:800;letter-spacing:.12em;text-transform:uppercase}
 .hero-world h1{text-shadow:0 2px 30px rgba(6,4,30,.6)}
 .hero-world h1 .accent{color:var(--accent);text-shadow:0 0 34px rgba(var(--accent-rgb),.35)}
 .hero-world .hero-sub{color:#D5CFF5;text-shadow:0 1px 14px rgba(6,4,30,.7);text-wrap:balance}
-/* trust row on desktop: the US rating and the worldwide count on one line, learners and price on the next */
-@media (min-width:1025px){
-  .hero-world .hero-trust{gap:8px 14px}
-  .hero-world .hero-trust .sep-br{flex-basis:100%;width:auto;height:0;background:none}
-}
-.hero-world .hero-trust-txt{color:#CFC8F2}
-.hero-loop{list-style:none;display:flex;flex-wrap:wrap;gap:10px;margin:4px 0 0;padding:0}
-.hero-loop li{display:flex;align-items:center;gap:11px;padding:10px 15px 10px 11px;border-radius:15px;
-  background:rgba(26,21,78,.66);border:1px solid var(--line);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
-/* Chip icons are game art, not line icons: a stopwatch, the gold rank emblem with a streak flame,
-   and Iro's portrait. They are larger than the chip's text block and tuck into its padding
-   (negative margins), so the chip keeps its footprint. */
-.hero-loop .chip-ico{flex:none;position:relative;display:block;width:var(--ci,44px);height:var(--ci,44px);margin:-7px 0 -7px -4px;
-  filter:drop-shadow(0 3px 5px rgba(8,5,34,.55))}
-.hero-loop .chip-ico img{display:block;width:100%;height:100%;object-fit:contain}
-.hero-loop .chip-rank img{transform:scale(1.12)}
-.hero-loop .chip-rank svg{position:absolute;right:-5px;bottom:-3px;width:44%;height:44%;padding:2px;border-radius:50%;
-  background:#1B1552;box-shadow:0 0 0 1.5px rgba(var(--gold-rgb),.75)}
-.hero-loop .chip-iro{border-radius:50%;background:radial-gradient(circle at 50% 30%,#3A2C8E,#1B1552 78%);
-  box-shadow:0 0 0 1.5px rgba(var(--accent-rgb),.8),0 0 14px rgba(var(--violet-rgb),.45);overflow:hidden;
-  width:calc(var(--ci,44px) - 6px);height:calc(var(--ci,44px) - 6px);margin:-4px 3px -4px -1px;filter:none}
-.hero-loop .chip-iro img{transform:translateY(9%) scale(1.06)}
-.hero-loop span{display:flex;flex-direction:column;font-size:12.5px;line-height:1.3;color:var(--ink-2)}
-.hero-loop b{font-size:14px;font-weight:700;color:var(--ink);letter-spacing:-.01em}
-@media (min-width:1025px){
-  .hero-loop{flex-wrap:nowrap;gap:8px}
-  .hero-loop li{flex:0 1 auto;min-width:0;gap:9px;padding:9px 13px 9px 9px}
-  .hero-loop{--ci:42px}
-  .hero-loop span{font-size:12px;white-space:nowrap}
-  .hero-loop b{font-size:13.5px}
-}
-.hero-more{display:flex;align-items:center;gap:16px}
-.hero-world .hero-web-link{color:#BDB6E6}
-.hero-world .hero-web-link:hover{color:var(--accent)}
-.hero-qr{display:none}
-@media (min-width:1025px) and (hover:hover){
-  .hero-qr{display:flex;align-items:center;gap:12px;padding:8px 14px 8px 8px;border-radius:16px;background:rgba(26,21,78,.66);border:1px solid var(--line);
-    -webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
-  .hero-qr img{display:block;width:64px;height:64px;padding:4px;background:#fff;border-radius:9px;image-rendering:pixelated}
-  .hero-qr p{margin:0;max-width:9.5em;font-size:12.5px;line-height:1.35;color:var(--ink-2)}
-  .hero-more .hero-web-link{max-width:17em;font-size:13px;line-height:1.45}
-}
-
 /* right side: Iro on the plaza beside the phone */
 .hero-vis{position:relative;flex:1 1 400px;min-width:0;min-height:clamp(540px,68vh,660px);align-self:flex-end;
   animation:hero-rise 1s var(--ease-out) .25s both}
@@ -1257,18 +1207,10 @@ svg.iro-live{overflow:visible}
   box-shadow:0 4px 0 rgba(120,100,200,.5),0 16px 34px rgba(8,4,40,.4);
   transform:translate3d(var(--hx,0px),var(--hy,0px),0);animation:hud-float 6s ease-in-out infinite}
 .hud b{font-weight:800;letter-spacing:-.01em}
-.hud span{display:flex;flex-direction:column;line-height:1.1;font-size:12px;font-weight:600;color:#6B6496}
-.hud span b{font-size:17px;color:#1B1440}
-.hud small{font-size:10.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#8A6A12}
-.hud-xp{right:clamp(0px,3vw,40px);top:8%;background:var(--gold);color:#3A2A00;box-shadow:0 4px 0 #B8861A,0 16px 34px rgba(8,4,40,.4);font-size:17px;animation-delay:-1.5s}
-.hud-xp svg{width:22px;height:22px;padding:4px;border-radius:50%;background:#1FBF8A;color:#fff}
-.hud-streak{left:clamp(0px,5vw,70px);top:26%;animation-delay:-3s}
-.hud-streak svg{width:26px;height:26px;color:#FF7A1A;filter:drop-shadow(0 0 6px rgba(255,140,40,.6))}
-.hud-rank{right:clamp(-8px,1vw,14px);bottom:16%;padding:6px 16px 6px 6px;animation-delay:-4.5s}
-.hud-rank img{width:44px;height:44px}
+.hud-time{right:clamp(0px,3vw,40px);bottom:calc(clamp(244px,21vw,296px) * 2.167 - 110px);background:var(--gold);color:#3A2A00;box-shadow:0 4px 0 #B8861A,0 16px 34px rgba(8,4,40,.4);font-size:17px;animation-delay:-1.5s}
+.hud-time svg{width:22px;height:22px;padding:4px;border-radius:50%;background:#1FBF8A;color:#fff}
 @keyframes hud-float{0%,100%{translate:0 0}50%{translate:0 -7px}}
 .hero-world .hero-lead>*,.hero-world .hero-actions{animation:hero-rise .9s var(--ease-out) both}
-.hero-world .hero-badge{animation-delay:0s}
 .hero-world h1{animation-delay:.05s}
 
 @media (max-width:1024px){
@@ -1276,52 +1218,35 @@ svg.iro-live{overflow:visible}
   .hero-world .hero-col{flex-basis:100%;padding-bottom:0}
   .hero-world .hero-sub{margin:0 auto}
   .hero-world .hero-actions{align-items:center}
-  .hero-world .hero-ctas,.hero-world .hero-trust,.hero-loop{justify-content:center}
+  .hero-world .hero-ctas,.hero-world .hero-trust{justify-content:center}
   .hero-world .android-banner{margin-left:auto;margin-right:auto}
-  .hero-more{justify-content:center}
   .hero-world .hero-web-link{justify-content:center;text-wrap:balance}
   .hero-vis{flex-basis:100%;min-height:500px;max-width:560px;margin:0 auto;align-self:auto}
   .hero-device{--dev-w:236px;right:calc(50% - 190px)}
   .hero-iro{left:calc(50% - 240px);width:220px}
   .hero-ground{left:calc(50% - 265px);width:270px}
-  .hud-xp{right:calc(50% - 215px)}
-  .hud-streak{left:calc(50% - 235px)}
-  .hud-rank{right:calc(50% - 235px)}
+  .hud-time{right:calc(50% - 215px);bottom:405px}
   .world-plate{--plate-min:1240px;--plate-x:-60%}
   .world-scrim{background:linear-gradient(180deg,transparent 80%,rgba(11,9,32,.72) 94%,var(--bg) 100%),linear-gradient(180deg,rgba(9,7,34,.5) 0%,rgba(9,7,34,.62) 40%,transparent 66%)}
 }
 @media (max-width:640px){
-  .hero-badge{font-size:12.5px}
-  .hero-loop{gap:8px}
-  .hero-loop li{padding:7px 12px 7px 7px;border-radius:999px}
-  .hero-loop{--ci:34px}
-  .hero-loop .chip-ico{margin:-6px 0 -6px -3px}
-  .hero-loop .chip-iro{margin:-3px 2px -3px -1px}
-  .hero-loop span{font-size:0}
-  .hero-loop b{font-size:13px}
   .hud{padding:7px 11px;border-radius:13px}
-  .hud-xp{font-size:15px}
-  .hud-streak span b{font-size:15px}
-  .hud-rank{padding:4px 12px 4px 4px}
-  .hud-rank img{width:36px;height:36px}
+  .hud-time{font-size:15px}
   /* phones: the academy is the first thing on screen. The plate hangs from the
      top edge, behind the nav and the headline; Iro stands on it above the h1;
-     the phone mock and the loop chips follow the CTAs. */
+     the phone follows the CTAs. */
   .hero-world{padding-top:74px;background:radial-gradient(90% 22% at 50% 58%,rgba(var(--violet-rgb),.26),transparent 72%),linear-gradient(180deg,#070617 0%,#0B0A2E 30%,#121050 100%)}
   .world-plate{top:0;bottom:auto;--plate-min:820px;--plate-x:-63%;
     -webkit-mask-image:linear-gradient(180deg,#000 0,#000 54%,transparent 100%);mask-image:linear-gradient(180deg,#000 0,#000 54%,transparent 100%)}
   .world-scrim{background:linear-gradient(180deg,rgba(9,7,34,.66) 0,rgba(9,7,34,.16) 96px,rgba(9,7,34,0) 150px,rgba(11,9,32,0) 200px,rgba(11,9,32,.66) 292px,rgba(11,9,32,.5) 380px,rgba(11,9,32,0) 470px)}
   .hero-world .hero-split{gap:0}
   .hero-world .hero-col,.hero-world .hero-actions{display:contents}
-  .hero-world .hero-lead,.hero-world .hero-ctas,.hero-world .hero-trust,.hero-loop,.hero-world .hero-more{flex:0 0 100%;animation:hero-rise .9s var(--ease-out) both}
+  .hero-world .hero-lead,.hero-world .hero-ctas,.hero-world .hero-trust{flex:0 0 100%;animation:hero-rise .9s var(--ease-out) both}
   .hero-world .hero-lead{order:1}
-  .hero-world .hero-badge{margin-bottom:0}
   .hero-world h1{margin-top:138px;text-shadow:0 2px 22px rgba(8,5,34,.85),0 1px 2px rgba(8,5,34,.6)}
   .hero-world .hero-sub{margin-top:12px;font-size:16px;line-height:1.5;text-shadow:0 1px 10px rgba(8,5,34,.7)}
   .hero-world .hero-ctas{order:2;margin-top:18px;gap:10px}
-  .hero-world .hero-ctas .btn-ghost{padding-top:13px;padding-bottom:13px;font-size:16px}
   .hero-world .hero-trust{order:3;margin-top:14px;gap:3px 16px}
-  .hero-world .hero-trust .sep~.sep{display:none}   /* phones: rating on its own line, the rest wraps with no stray dividers */
   .hero-vis{position:static;order:4;min-height:0;margin:0;max-width:none;animation:none}
   .hero-iro{left:50%;top:38px;bottom:auto;width:138px;margin-left:-69px}
   .hero-split::before{content:'';position:absolute;z-index:1;left:50%;top:150px;width:190px;height:40px;margin-left:-95px;border-radius:50%;pointer-events:none;
@@ -1329,11 +1254,7 @@ svg.iro-live{overflow:visible}
   .hero-rig{position:relative;inset:auto;min-height:436px;margin-top:10px;animation:hero-rise 1s var(--ease-out) .25s both}
   .hero-device{--dev-w:206px;right:calc(50% - 103px);bottom:8px;transform:rotate(2deg)}
   .hero-ground{left:calc(50% - 160px);width:320px;bottom:-6px;background:radial-gradient(ellipse,rgba(var(--violet-rgb),.55),rgba(var(--accent-rgb),.14) 48%,transparent 72%)}
-  .hud-xp{right:calc(50% - 168px);top:7%}
-  .hud-streak{left:calc(50% - 176px);top:34%}
-  .hud-rank{right:calc(50% - 176px);bottom:17%}
-  .hero-loop{order:5;position:relative;margin:14px 0 0;padding:0}
-  .hero-world .hero-more{order:6;margin:14px 0 26px}
+  .hud-time{right:max(0px,50% - 168px);bottom:auto;top:0}
 }
 @media (max-width:640px) and (max-height:600px){
   .hero-world h1{margin-top:106px}
@@ -1343,9 +1264,188 @@ svg.iro-live{overflow:visible}
   .hero-split::before{top:120px}
 }
 
+/* Hero actions, phone handoff and Android waitlist */
+.hero-world .hero-ctas { gap: 0; flex-flow: row wrap; }
+.hero-world .hero-sub { max-width: 28em; color: #ebe7ff; }
+.hero-world .hero-web-link { display: none; }
+.hero-world .hero-quiz {
+  display: inline-flex;
+  align-items: center;
+  gap: .45em;
+  min-height: 44px;
+  margin: 0 0 0 26px;
+  font-size: 16px;
+  font-weight: 600;
+  color: #faf8ff;
+}
+.hero-world :is(.hero-quiz, .hero-web-link) [aria-hidden] { font-size: 1.25em; }
+.hero-world .hero-quiz:hover { color: var(--accent); }
+.hero-world .hero-trust { gap: 8px; }
+#top.hero-world .hero-trust .sep { display: block; flex: none; width: 1px; height: 14px; background: #ffffff50; margin: 0 3px; }
+.hero-world .hero-trust-txt { font-size: 14px; color: #dcd6f6; }
+.hero-world .hero-trust .stars { font-size: 17px; letter-spacing: 0; }
+.hero-world .scan-trigger { display: none; }
+.hero-world :is(button, a):focus-visible { outline: 3px solid var(--gold); outline-offset: 5px; }
+#scan-dialog {
+  width: min(360px, 90vw);
+  max-height: 92dvh;
+  margin: auto;
+  padding: 30px;
+  text-align: center;
+  border: 1px solid var(--line);
+  background: #1b1642;
+  color: var(--ink);
+  border-radius: 24px;
+}
+#scan-dialog::backdrop { background: #09061edb; }
+#scan-dialog h2 { font-size: 24px; letter-spacing: -.03em; line-height: 1.2; }
+#scan-dialog p { color: var(--ink-2); margin: 10px 0 18px; line-height: 1.45; }
+#scan-dialog img { display: block; margin: auto; width: min(210px,100%); height: auto; background: white; padding: 12px; border-radius: 12px; }
+#scan-dialog button { margin-top: 20px; font: inherit; color: var(--ink); border: 0; background: transparent; min-height: 44px; padding: 0 22px; cursor: pointer; }
+@media (min-width:1025px) {
+  .hero-world .hero-col { align-self: center; padding-bottom: clamp(40px,6vh,78px); }
+  .hero-world .world-scrim {
+    background: linear-gradient(180deg, transparent 76%, var(--bg) 100%),
+      linear-gradient(90deg,#090722f2 0%,#090722d9 26%,#09072292 42%,transparent 65%);
+  }
+  .hero-world .hero-ctas .btn-primary { border-radius: 17px 0 0 17px; padding: 17px 22px; }
+  .hero-world .scan-trigger {
+    display: grid;
+    place-items: center;
+    position: relative;
+    align-self: stretch;
+    width: 55px;
+    border: 0;
+    border-radius: 0 17px 17px 0;
+    background: var(--accent);
+    color: #072c26;
+    box-shadow: 0 4px 0 var(--accent-edge);
+    cursor: pointer;
+  }
+  .hero-world .scan-trigger::before { content: ''; position: absolute; inset: 24% auto 24% 0; border-left: 1px solid #072c2644; }
+  .hero-world .scan-trigger:hover { filter: brightness(1.08); }
+}
+@media (max-width: 1024px) {
+  .hero-world .hero-ctas .btn-primary { width: auto; padding: 16px 24px; }
+  .hero-world .hero-actions { gap: 19px; }
+}
+@media (max-width:640px) {
+  .hero-world .hero-iro { top: 5px; }
+  .hero-world .hero-split::before { top: 117px; }
+  .hero-world h1 { margin: 148px 0 0; }
+  .hero-world .hero-sub { max-width: 100%; margin: 16px auto 0; }
+  .hero-world .hero-ctas { margin-top: 22px; }
+  .hero-world .hero-quiz { margin-left: 20px; font-size: 15px; }
+  .hero-world .hero-trust { margin: 18px 0 10px; gap: 6px; }
+  .hero-world .hero-trust-txt { font-size: 13px; }
+}
+@media (max-width: 419px) {
+  .hero-world .quiz-rank { display: none; }
+  .hero-world .hero-trust { gap: 4px; }
+  .hero-world .hero-trust-txt { font-size: 12.5px; }
+  #top.hero-world .hero-trust .sep { margin: 0 2px; }
+}
+@media (max-width: 374px) {
+  .hero-world .rating-prefix { display: none; }
+  .hero-world .hero-trust-txt { font-size: 12px; }
+  .hero-world .hero-trust { gap: 3px; }
+  #top.hero-world .hero-trust .sep { margin: 0; }
+}
+@media (max-width: 370px) {
+  .hero-world .hero-ctas .btn-primary { padding: 14px; }
+  .hero-world .hero-quiz { margin-left: 12px; font-size: 14px; }
+}
+@media (max-width:640px) and (max-height:600px) {
+  .hero-world h1 { margin-top: 111px; }
+  .hero-world .hero-split::before { top: 86px; }
+}
+
+/* web-first (set in <head>): this device cannot install the iPhone app, so App Store
+   buttons open the web app. The links are re-pointed just before the attribution
+   scripts at the end of the page. A button that names the store carries both labels;
+   the rest keep their one label. */
+.on-web { display: none; }
+.web-first .on-web { display: inline; }
+.web-first :is(.on-store, .final .hero-web-link) { display: none; }
+.is-android .foot-links a[href*="apps.apple.com"] { display: none; }
+
+/* Keep the browser action and waitlist together on Android. */
+.is-android .hero-world :is(.hero-ctas .btn-primary, .scan-trigger, .hero-trust) { display: none; }
+.is-android .hero-world .hero-web-link {
+  display: inline-flex;
+  align-items: center;
+  gap: .4em;
+  background: var(--accent);
+  box-shadow: 0 4px 0 var(--accent-edge);
+  border-radius: 16px;
+  margin: 0;
+  padding: 14px clamp(12px, 5vw, 30px);
+  font-size: 15px;
+  color: #092620;
+  font-weight: 750;
+}
+.hero-world .hero-lead, .android-signup { min-width: 0; max-width: 100%; }
+.is-android .android-signup { display: block; }
+.android-signup { display: none; order: 3; width: 100%; flex: 0 0 100%; }
+.android-signup summary {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 44px;
+  cursor: pointer;
+  color: var(--ink-2);
+  font-size: 15px;
+}
+.android-signup summary::after { content: '+'; font-size: 1.2em; }
+.android-signup[open] summary::after { content: '−'; }
+.android-signup .android-banner { margin-block: 6px 18px; padding: 14px; }
+.android-signup .android-banner-msg a { text-decoration: underline; }
+.android-signup .android-notify input { width: 0; }
+@media (max-width: 640px) {
+  .android-signup { margin-top: 10px; }
+}
+@media (max-width: 370px) {
+  .android-signup .android-notify { flex-direction: column; }
+  .android-signup .android-notify input { width: 100%; }
+}
+
+/* Computers: one click starts the web app, and the QR code gets a label of its own
+   in place of a store button that cannot install anything here. */
+.scan-label, .scan-final, .on-computer { display: none; }
+.is-computer .on-computer { display: inline; }
+.is-computer .on-phone, .is-computer .nav-webapp, .is-computer .hero-world .hero-ctas .btn-primary { display: none; }
+.is-computer .hero-world .hero-ctas { gap: 14px 16px; }
+.is-computer .hero-world :is(.hero-web-link, .scan-trigger) {
+  display: inline-flex;
+  align-items: center;
+  gap: 11px;
+  width: auto;
+  min-height: 62px;
+  margin: 0;
+  padding: 0 24px;
+  border: 0;
+  border-radius: 17px;
+  font: 700 17px/1.2 'Outfit', sans-serif;
+  cursor: pointer;
+  transition: transform .15s var(--ease-out), box-shadow .15s var(--ease-out);
+}
+.is-computer .hero-world .hero-web-link { background: var(--accent); color: #092620; box-shadow: 0 5px 0 var(--accent-edge); }
+.is-computer .hero-world .scan-trigger { background: #241c5c; color: #fff; box-shadow: 0 5px 0 #130e38; }
+.is-computer .hero-world .scan-trigger::before { display: none; }
+.is-computer .hero-world :is(.hero-web-link, .scan-trigger):hover { transform: translateY(-1px); }
+.is-computer .hero-world .hero-web-link:active { transform: translateY(4px); box-shadow: 0 1px 0 var(--accent-edge); }
+.is-computer .hero-world .scan-trigger:active { transform: translateY(4px); box-shadow: 0 1px 0 #130e38; }
+.is-computer .scan-label { display: inline; }
+/* an empty full-width item starts the second row, so the quiz link is only as wide as its words */
+.is-computer .hero-world .hero-ctas::before { content: ''; order: 1; flex: 0 0 100%; height: 0; }
+.is-computer .hero-world .hero-quiz { order: 2; flex-basis: auto; margin: -14px 0 0; }
+.is-computer .scan-final { display: inline-block; min-height: 44px; margin-top: 16px; padding: 0 16px; border: 0; background: none; color: #cfc8f2; font: 500 16px/1.4 'Outfit', sans-serif; text-decoration: underline; text-underline-offset: 4px; cursor: pointer; }
+.is-computer .scan-final:hover { color: var(--accent); }
+@media (max-width: 1024px) { .is-computer .hero-world .hero-quiz { justify-content: center; } }
+
 /* ---------- REVIEWS ---------- */
 #proof{background:linear-gradient(180deg,var(--bg),var(--bg-2));border-top:0}
-.rv-card{background:rgba(26,21,78,.6);border-color:var(--line)}
+.rv-card{background:var(--card);border-color:var(--line)}
 
 /* ---------- HOW IT WORKS: three quests ---------- */
 .how{background:radial-gradient(900px 420px at 50% 0,rgba(var(--violet-rgb),.16),transparent 70%),var(--bg-2)}
@@ -1473,7 +1573,7 @@ svg.iro-live{overflow:visible}
 .ia-sec{background:var(--bg-2)}
 .skills-sec{background:radial-gradient(760px 520px at 50% 58%,rgba(var(--violet-rgb),.16),transparent 70%),var(--bg)}
 .uni-mascot img{filter:drop-shadow(0 10px 16px rgba(10,6,40,.5))}
-.uni-rank{background:rgba(22,17,62,.72);border-color:rgba(var(--gold-rgb),.3)}
+.uni-rank{background:var(--card);border-color:rgba(var(--gold-rgb),.3);-webkit-backdrop-filter:none;backdrop-filter:none;box-shadow:none}
 .rank-sec{background:linear-gradient(180deg,var(--bg-2),#15125C)}
 .stair{max-width:760px}
 .stair img,.stair svg.iro-live{max-width:118px}
@@ -1495,13 +1595,11 @@ svg.iro-live{overflow:visible}
 .final .cta-mascot{width:clamp(150px,16vw,200px);margin-bottom:18px;filter:drop-shadow(0 16px 20px rgba(10,6,40,.5))}
 .final h2{text-shadow:0 2px 30px rgba(6,4,30,.6)}
 .final p{color:#D5CFF5}
-.final .android{padding:18px 20px;border-radius:20px;background:rgba(18,14,56,.78);border:1px solid var(--line);max-width:560px;margin-left:auto;margin-right:auto;
-  -webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+.final .android{padding:18px 20px;border-radius:20px;background:var(--card);border:1px solid var(--line);max-width:560px;margin-left:auto;margin-right:auto}
 .final .hero-web-link{color:#CFC8F2}
 
 @media (prefers-reduced-motion:reduce){
-  .hero-vis,.hero-world .hero-lead>*,.hero-world .hero-actions,.hero-world .hero-lead,.hero-world .hero-ctas,.hero-world .hero-trust,.hero-loop,.hero-world .hero-more,.hero-rig{animation:none}
-  header.hero .hero-ctas .btn-primary::before{animation:none}
+  .hero-vis,.hero-world .hero-lead>*,.hero-world .hero-actions,.hero-world .hero-lead,.hero-world .hero-ctas,.hero-world .hero-trust,.hero-rig{animation:none}
   .ia-ph .glare::after{animation:none !important}
   .mote{display:none}
   .fx-fall::before{animation:none}
@@ -1573,6 +1671,9 @@ main>section .sec-head::before{content:'';display:block;width:11px;height:55px;m
   .how{padding-bottom:110px;background-size:900px 78px,auto,640px 640px,auto,auto,auto}
   #faq{padding-bottom:118px;background-size:900px 78px,auto,min(1040px,88%) 1px,640px 640px,auto}
 }
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+#ask-ai p a{text-decoration:underline;text-underline-offset:3px}
+#rv:focus-visible{outline:3px solid var(--accent);outline-offset:4px}
 </style>
 <script src="/consent.js" data-cta="off" data-convex-analytics="on"></script>
 <meta name="apple-itunes-app" content="app-id=6759628066"/>
@@ -1624,7 +1725,7 @@ main>section .sec-head::before{content:'';display:block;width:11px;height:55px;m
     </div>
     <div class="nav-right">
       <details class="lang-menu" id="langMenu">
-        <summary class="lang-btn" aria-label="Sprache: Deutsch"><svg class="lang-globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9M12 3c-2.5 2.6-3.8 5.6-3.8 9s1.3 6.4 3.8 9"/></svg><span class="lang-cur">DE</span><svg class="lang-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
+        <summary class="lang-btn" aria-label="DE – Sprache: Deutsch"><svg class="lang-globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9M12 3c-2.5 2.6-3.8 5.6-3.8 9s1.3 6.4 3.8 9"/></svg><span class="lang-cur">DE</span><svg class="lang-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
         <ul class="lang-list">
           <li><a href="/" hreflang="en" lang="en" data-lang-link>English</a></li>
           <li><a href="/es" hreflang="es" lang="es" data-lang-link>Español</a></li>
@@ -1635,7 +1736,7 @@ main>section .sec-head::before{content:'';display:block;width:11px;height:55px;m
           <li><a href="/zh-hans" hreflang="zh-Hans" lang="zh-Hans" data-lang-link>简体中文</a></li>
         </ul>
       </details>
-      <a class="btn btn-primary nav-cta" href="https://apps.apple.com/app/id6759628066">App laden</a>
+      <a class="btn btn-primary nav-cta" href="https://apps.apple.com/app/id6759628066"><span class="on-store">App laden</span><span class="on-web">Im Browser starten</span></a>
       <button class="nav-menu" id="navMenu" type="button" aria-expanded="false" aria-controls="navLinks" aria-label="Menü öffnen"><span></span><span></span></button>
     </div>
   </div>
@@ -1671,21 +1772,8 @@ main>section .sec-head::before{content:'';display:block;width:11px;height:55px;m
   <div class="wrap hero-split">
     <div class="hero-col">
       <div class="hero-lead">
-        <p class="hero-badge"><b>Neu</b><span>Iro 4.0 ist da – mit einer ganzen Welt zum Trainieren</span></p>
         <h1>Lerne KI <br/><span class="accent">wie ein Spiel.</span></h1>
-        <p class="hero-sub">Meistere ChatGPT, Claude und die besten KI-Tools der Welt in interaktiven 5-Minuten-Lektionen. Bau echte Skills auf, sammle Belohnungen und steig im Level auf.</p>
-        <div class="android-banner" id="androidBanner" data-nosnippet>
-          <p class="android-banner-msg"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 18a1 1 0 0 0 1 1h1v3.5a1.5 1.5 0 0 0 3 0V19h2v3.5a1.5 1.5 0 0 0 3 0V19h1a1 1 0 0 0 1-1V8H6zM3.5 8A1.5 1.5 0 0 0 2 9.5v6a1.5 1.5 0 0 0 3 0v-6A1.5 1.5 0 0 0 3.5 8m17 0A1.5 1.5 0 0 0 19 9.5v6a1.5 1.5 0 0 0 3 0v-6A1.5 1.5 0 0 0 20.5 8M15.53 2.16l1.3-1.3a.5.5 0 0 0-.7-.7l-1.48 1.47A6 6 0 0 0 12 1a6 6 0 0 0-2.65.63L7.87.16a.5.5 0 1 0-.7.7l1.3 1.3A5.98 5.98 0 0 0 6 7h12a5.98 5.98 0 0 0-2.47-4.84M9.5 5a1 1 0 1 1 0-2 1 1 0 0 1 0 2m5 0a1 1 0 1 1 0-2 1 1 0 0 1 0 2"/></svg><span><b>Android?</b> Die App gibt es vorerst nur für iOS, aber Iro läuft in jedem Android-Browser unter <a href="https://app.tryiro.com" data-cta="hero-android">app.tryiro.com</a> – starte heute, kostenlos. Lass dich benachrichtigen, sobald die App erscheint:</span></p>
-          <form class="android-notify" id="androidForm" action="https://formspree.io/f/mbdzpzzp" method="POST" novalidate>
-            <input type="email" id="androidEmail" name="email" required placeholder="du@email.com" aria-label="Deine E-Mail-Adresse" autocomplete="email" autocapitalize="none" spellcheck="false" enterkeyhint="send"/>
-            <input type="hidden" name="_subject" value="New Android waitlist signup"/>
-          <input type="hidden" name="locale" value="de"/>
-            <input type="hidden" name="source" value="hero-android-banner"/>
-            <button type="submit" class="btn btn-primary">Benachrichtige mich</button>
-          </form>
-          <p class="notify-privacy">Kein Spam. Eine einzige E-Mail, wenn Android startet. Dein Fortschritt im Browser bleibt erhalten.</p>
-          <div class="android-done" id="androidDone" hidden>Du stehst auf der Liste. Wir melden uns, sobald Android da ist.</div>
-        </div>
+        <p class="hero-sub">Hol bessere Antworten aus ChatGPT, Claude und Gemini heraus. Kurze Lektionen, fünf Minuten am Tag, und du übst, statt Videos zu schauen.</p>
       </div>
       <div class="hero-actions">
         <div class="hero-ctas">
@@ -1693,41 +1781,45 @@ main>section .sec-head::before{content:'';display:block;width:11px;height:55px;m
             <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.36 1.43c.04 1.06-.36 2.08-1.04 2.84-.72.81-1.9 1.44-3.03 1.35-.05-1.04.4-2.09 1.06-2.79.74-.81 1.99-1.4 3.01-1.4zM20.6 17.2c-.55 1.27-.82 1.84-1.53 2.96-.99 1.57-2.39 3.52-4.12 3.53-1.54.02-1.94-1-4.03-.99-2.09.01-2.53 1.01-4.07.99-1.73-.02-3.05-1.78-4.04-3.34C-.06 16.1-.35 10.97 1.36 8.24c1.2-1.94 3.1-3.08 4.89-3.08 1.82 0 2.97 1 4.48 1 1.46 0 2.35-1 4.46-1 1.59 0 3.28.87 4.48 2.37-3.94 2.16-3.3 7.79.93 9.67z"/></svg>
             <span class="btn-stack"><small>Laden im</small><b>App Store</b></span>
           </a>
-          <a class="btn btn-ghost btn-lg" href="/quiz">Mach das KI-Rang-Quiz</a>
+          <a class="hero-web-link" href="https://app.tryiro.com" data-cta="hero"><span class="on-phone">Im Web starten</span><span class="on-computer">Im Browser starten</span> <span aria-hidden="true">→</span></a>
+          <button type="button" class="scan-trigger" aria-label="Fürs iPhone holen: QR-Code anzeigen" aria-haspopup="dialog" aria-controls="scan-dialog" title="Mit dem iPhone scannen">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 3h6v6H3zM15 3h6v6h-6zM3 15h6v6H3zM14 13v4h4v4m-5-1v2m8-9v3m0 3v3M1 12h5m6-11v4m0 3v4H9"/></svg>
+            <span class="scan-label">Fürs iPhone holen</span>
+          </button>
+          <a class="hero-quiz" href="/quiz"><span>Mach das KI-<span class="quiz-rank">Rang-</span>Quiz</span> <span aria-hidden="true">→</span></a>
         </div>
         <div class="hero-trust">
-          <span class="stars">★★★★★</span>
-          <span class="hero-trust-txt"><b>4,8</b> im US-App-Store</span>
-          <span class="sep"></span>
-          <span class="hero-trust-txt"><b>100+</b> Bewertungen weltweit</span>
-          <span class="sep sep-br"></span>
-          <span class="hero-trust-txt"><b>2.000+</b> Lernende</span>
-          <span class="sep"></span>
-          <span class="hero-trust-txt">Kostenlos starten</span>
+          <span class="stars" aria-hidden="true">★</span>
+          <span class="hero-trust-txt"><b>4,7</b> <span class="rating-prefix">im </span>US-App-Store</span><span class="sep"></span><span class="hero-trust-txt"><b>2.000+</b> Lernende</span><span class="sep"></span><span class="hero-trust-txt">Kostenlos starten</span>
         </div>
-        <ul class="hero-loop">
-          <li><img class="chip-ico" src="assets/ui/stopwatch.webp" alt="" width="44" height="44" decoding="async"/><span><b>5-Minuten-Lektionen</b>Echte Aufgaben statt Partytricks</span></li>
-          <li><i class="chip-ico chip-rank"><img src="assets/ranks/gold.webp" alt="" width="44" height="44" decoding="async"/><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#FF8A1E" d="M12.2 2c.6 3.4 4.8 5.2 4.8 10.2a5 5 0 0 1-10 0c0-1.9.8-3.2 1.700-4.1.3 1.6 1.1 2.4 2 2.4C10.5 7.8 10.6 4.6 12.2 2z"/><path fill="#FFD36B" d="M12 12.5c.9 1.2 2 1.9 2 3.6a2 2 0 0 1-4 0c0-1.5 1.2-2.300 2-3.6z"/></svg></i><span><b>Streaks, XP und Ränge</b>Fortschritt, den du siehst</span></li>
-          <li><i class="chip-ico chip-iro"><img src="assets/iro/brand-mark.webp" alt="" width="44" height="44" decoding="async"/></i><span><b>Von Iro gecoacht</b>Weiß, was du als Nächstes übst</span></li>
-        </ul>
-        <div class="hero-more">
-            <!-- Desktop only: the App Store button is a dead end on a laptop, so offer the phone a way in.
-               Points at /download, which redirects by device (vercel.json); ct= tags it in App Store Connect. -->
-          <div class="hero-qr">
-            <img src="assets/qr/download-iphone.svg" alt="QR-Code: Mit der iPhone-Kamera scannen, um Iro im App Store zu laden" width="88" height="88" decoding="async"/>
-            <p>Scannen und Iro aufs iPhone holen</p>
+        <details class="android-signup">
+          <summary><span data-nosnippet>Auf die Android-Warteliste</span></summary>
+          <div class="android-banner" id="androidBanner" data-nosnippet>
+            <p class="android-banner-msg"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 18a1 1 0 0 0 1 1h1v3.5a1.5 1.5 0 0 0 3 0V19h2v3.5a1.5 1.5 0 0 0 3 0V19h1a1 1 0 0 0 1-1V8H6zM3.5 8A1.5 1.5 0 0 0 2 9.5v6a1.5 1.5 0 0 0 3 0v-6A1.5 1.5 0 0 0 3.5 8m17 0A1.5 1.5 0 0 0 19 9.5v6a1.5 1.5 0 0 0 3 0v-6A1.5 1.5 0 0 0 20.5 8M15.53 2.16l1.3-1.3a.5.5 0 0 0-.7-.7l-1.48 1.47A6 6 0 0 0 12 1a6 6 0 0 0-2.65.63L7.87.16a.5.5 0 1 0-.7.7l1.3 1.3A5.98 5.98 0 0 0 6 7h12a5.98 5.98 0 0 0-2.47-4.84M9.5 5a1 1 0 1 1 0-2 1 1 0 0 1 0 2m5 0a1 1 0 1 1 0-2 1 1 0 0 1 0 2"/></svg><span><b>Android?</b> Die App gibt es vorerst nur für iOS, aber Iro läuft in jedem Android-Browser unter <a href="https://app.tryiro.com" data-cta="hero-android">app.tryiro.com</a>.</span></p>
+            <form class="android-notify" id="androidForm" action="https://formspree.io/f/mbdzpzzp" method="POST" novalidate>
+              <input type="email" id="androidEmail" name="email" required placeholder="du@email.com" aria-label="Deine E-Mail-Adresse" autocomplete="email" autocapitalize="none" spellcheck="false" enterkeyhint="send"/>
+              <input type="hidden" name="_subject" value="New Android waitlist signup"/>
+          <input type="hidden" name="locale" value="de"/>
+              <input type="hidden" name="source" value="hero-android-banner"/>
+              <button type="submit" class="btn btn-primary">Benachrichtige mich</button>
+            </form>
+            <p class="notify-privacy">Kein Spam. Eine einzige E-Mail, wenn Android startet. Dein Fortschritt im Browser bleibt erhalten.</p>
+            <div class="android-done" id="androidDone" hidden>Du stehst auf der Liste. Wir melden uns, sobald Android da ist.</div>
           </div>
-          <a class="hero-web-link" href="https://app.tryiro.com" data-cta="hero">Teste Iro im Browser. Streak und Fortschritt synchronisieren sich mit der App →</a>
-        </div>
+        </details>
+        <dialog id="scan-dialog" aria-labelledby="scan-title">
+          <h2 id="scan-title">Hol dir Iro aufs iPhone</h2>
+          <p>Mit der iPhone-Kamera scannen, um den App Store zu öffnen.</p>
+          <img src="assets/qr/download-iphone.svg" alt="QR-Code: Mit der iPhone-Kamera scannen, um Iro im App Store zu laden" width="88" height="88" decoding="async"/>
+          <button type="button" autofocus>Schließen</button>
+        </dialog>
       </div>
     </div>
     <div class="hero-vis" id="heroVis">
       <div class="hero-rig">
       <div class="hero-ground" aria-hidden="true"></div>
-      <div class="device hero-device" id="heroDevice"><div class="island"></div><div class="screen"><img src="assets/screens/de/learning-path.webp" alt="Iro App: täglicher Lernpfad mit Truhen und Quests" width="300" height="650" decoding="async" onerror="if(/\.webp$/.test(this.src))this.src=this.src.replace('.webp','.jpg')"/></div><div class="glare"></div></div>
-      <div class="hud hud-xp" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><b>+15 XP</b></div>
-      <div class="hud hud-streak" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.2 2c.6 3.4 4.8 5.2 4.8 10.200a5 5 0 0 1-10 0c0-1.9.8-3.2 1.7-4.1.3 1.6 1.1 2.4 2 2.400C10.5 7.8 10.6 4.6 12.2 2z"/></svg><span><b>45</b>Tage Streak</span></div>
-      <div class="hud hud-rank" aria-hidden="true"><img src="assets/ranks/gold.webp" alt="" width="44" height="44" decoding="async"/><span><small>Aufstieg</small><b>Gold</b></span></div>
+      <div class="device hero-device" id="heroDevice"><div class="island"></div><div class="screen"><img src="assets/screens/de/learning-path.webp" alt="Die Lernkarte in Iro: ein gewundener Pfad aus Lektionen mit Streak- und XP-Zähler" width="900" height="1951" fetchpriority="high" decoding="async" onerror="if(/\.webp$/.test(this.src))this.src=this.src.replace('.webp','.jpg')"/></div><div class="glare"></div></div>
+      <div class="hud hud-time" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 6v6l4 2"/></svg><b>5 Min. am Tag</b></div>
       </div>
       <img class="hero-iro" src="assets/iro/bronze-wave.webp" alt="Iro, der lila Pinguin, der dich coacht, winkt zur Begrüßung" width="512" height="512" decoding="async" data-iro="hero" data-iro-enter="wave" data-iro-look="look" data-iro-react="cheer" data-iro-react-on="header.hero .hero-ctas a"/>
     </div>
@@ -1741,7 +1833,7 @@ main>section .sec-head::before{content:'';display:block;width:11px;height:55px;m
     <!-- Rotating row of App Store reviews. The script below clones the set once
          so the loop is seamless; without it, or with reduced motion, the row is
          a plain horizontal scroller. -->
-    <div class="rv reveal" id="rv">
+    <div class="rv reveal" id="rv" tabindex="0" role="region" aria-label="Durch die App-Store-Bewertungen scrollen">
       <div class="rv-track" id="rvTrack">
         <figure class="rv-card">
           <div class="rv-stars" aria-hidden="true">★★★★★</div>
@@ -2043,7 +2135,7 @@ main>section .sec-head::before{content:'';display:block;width:11px;height:55px;m
           <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>Streaks, XP, Ränge und die Wochenliga</span></li>
           <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>Wöchentliche KI-News</span></li>
         </ul>
-        <a class="btn btn-primary" href="https://apps.apple.com/app/id6759628066">Kostenlos laden</a>
+        <a class="btn btn-primary" href="https://apps.apple.com/app/id6759628066"><span class="on-store">Kostenlos laden</span><span class="on-web">Im Browser starten</span></a>
       </div>
       <div class="plan plan-pro">
         <div class="plan-top">
@@ -2060,7 +2152,7 @@ main>section .sec-head::before{content:'';display:block;width:11px;height:55px;m
         <a class="btn btn-gold" href="https://apps.apple.com/app/id6759628066">7 Tage kostenlos testen</a>
       </div>
     </div>
-    <p class="plan-note reveal" data-d="2">Preise für die iPhone-App: 49,99 US-$ pro Jahr nach einer 7-tägigen Gratis-Testphase (etwa 4,17 US-$ im Monat) oder 9,99 US-$ im Monat. Abgerechnet über Apple, jederzeit kündbar. In der Web-App ist deine erste Lektion kostenlos; zum Weiterlernen kann dort Pro nötig sein, und die Preise können abweichen.</p>
+    <p class="plan-note reveal" data-d="2">Auf dem iPhone und im Web: 49,99 US-$ pro Jahr nach einer 7-tägigen Gratis-Testphase (etwa 4,17 US-$ im Monat) oder 9,99 US-$ im Monat. Nur die Preise im App Store unterscheiden sich je nach Land. Abgerechnet wird auf dem iPhone über Apple und im Web über unseren Zahlungsanbieter. Jederzeit kündbar. In der Web-App ist deine erste Lektion kostenlos; zum Weiterlernen kann dort Pro nötig sein.</p>
   </div>
 </section>
 
@@ -2072,7 +2164,7 @@ main>section .sec-head::before{content:'';display:block;width:11px;height:55px;m
     <div class="faq reveal" data-d="1">
       <div class="faq-item">
         <button class="faq-q">Ist Iro kostenlos?<span class="ico"></span></button>
-        <div class="faq-a"><div class="faq-a-in">Ja. Auf dem iPhone kannst du Iro kostenlos nutzen – mit einem Akku, der dir jeden Tag eine komplette Lektion gibt und sich über Nacht wieder auflädt, plus Extra-Ladungen über die Tägliche Challenge, Freunde-Einladungen oder Edelsteine.<br/><br/>Alle 34 Lernpfade und 23 Übungsarten sind kostenlos, ebenso dein Avatar und seine Ausrüstung, der Feed, Freunde, die Wochenliga, die wöchentlichen KI-News, Streaks, XP und Ränge. Iro Pro bietet unbegrenzte Lektionen und Übungen, den Podcast-Modus, das Prompt Lab, das Image Lab, KI-Duelle, die Prompt-Bibliothek, unbegrenztes Ask Iro, unbegrenzte eigene und Community-Lernpfade sowie Zertifikate auf deinen Namen.<br/><br/>Du kannst auch im Browser starten, auf app.tryiro.com: Deine erste Lektion ist dort kostenlos. Zum Weiterlernen kann dort Iro Pro nötig sein: Die tägliche Gratis-Lektion gehört zur iPhone-App, und der Preis von Pro kann im Web abweichen.<br/><br/>Du kannst mit einer 7-tägigen Gratis-Testphase starten und nur upgraden, wenn du das unbegrenzte Erlebnis willst.</div></div>
+        <div class="faq-a"><div class="faq-a-in">Ja. Auf dem iPhone kannst du Iro kostenlos nutzen – mit einem Akku, der dir jeden Tag eine komplette Lektion gibt und sich über Nacht wieder auflädt, plus Extra-Ladungen über die Tägliche Challenge, Freunde-Einladungen oder Edelsteine.<br/><br/>Alle 34 Lernpfade und 23 Übungsarten sind kostenlos, ebenso dein Avatar und seine Ausrüstung, der Feed, Freunde, die Wochenliga, die wöchentlichen KI-News, Streaks, XP und Ränge. Iro Pro bietet unbegrenzte Lektionen und Übungen, den Podcast-Modus, das Prompt Lab, das Image Lab, KI-Duelle, die Prompt-Bibliothek, unbegrenztes Ask Iro, unbegrenzte eigene und Community-Lernpfade sowie Zertifikate auf deinen Namen.<br/><br/>Du kannst auch im Browser starten, auf app.tryiro.com: Deine erste Lektion ist dort kostenlos. Zum Weiterlernen kann dort Iro Pro nötig sein: Die tägliche Gratis-Lektion gehört zur iPhone-App.<br/><br/>Du kannst mit einer 7-tägigen Gratis-Testphase starten und nur upgraden, wenn du das unbegrenzte Erlebnis willst.</div></div>
       </div>
       <div class="faq-item">
         <button class="faq-q">Brauche ich KI-Erfahrung?<span class="ico"></span></button>
@@ -2118,11 +2210,13 @@ main>section .sec-head::before{content:'';display:block;width:11px;height:55px;m
     <p class="reveal" data-d="2">Fünf Minuten. Kostenlos starten.</p>
     <div class="hero-ctas reveal" data-d="3">
         <a class="btn btn-primary btn-lg" href="https://apps.apple.com/app/id6759628066">
-          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.36 1.43c.04 1.06-.36 2.08-1.04 2.84-.72.81-1.9 1.44-3.03 1.35-.05-1.04.4-2.09 1.06-2.79.74-.81 1.99-1.4 3.01-1.4zM20.6 17.2c-.55 1.27-.82 1.84-1.53 2.96-.99 1.57-2.39 3.52-4.12 3.53-1.54.02-1.94-1-4.03-.99-2.09.01-2.53 1.01-4.07.99-1.73-.02-3.05-1.78-4.04-3.34C-.06 16.1-.35 10.97 1.36 8.24c1.2-1.94 3.1-3.08 4.89-3.08 1.82 0 2.97 1 4.48 1 1.46 0 2.35-1 4.46-1 1.59 0 3.28.87 4.48 2.37-3.94 2.16-3.3 7.79.93 9.67z"/></svg>
-          <span class="btn-stack"><small>Laden im</small><b>App Store</b></span>
+          <svg class="on-store" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.36 1.43c.04 1.06-.36 2.08-1.04 2.84-.72.81-1.9 1.44-3.03 1.35-.05-1.04.4-2.09 1.06-2.79.74-.81 1.99-1.4 3.01-1.4zM20.6 17.2c-.55 1.27-.82 1.84-1.53 2.96-.99 1.57-2.39 3.52-4.12 3.53-1.54.02-1.94-1-4.03-.99-2.09.01-2.53 1.01-4.07.99-1.73-.02-3.05-1.78-4.04-3.34C-.06 16.1-.35 10.97 1.36 8.24c1.2-1.94 3.1-3.08 4.89-3.08 1.82 0 2.97 1 4.48 1 1.46 0 2.35-1 4.46-1 1.59 0 3.28.87 4.48 2.37-3.94 2.16-3.3 7.79.93 9.67z"/></svg>
+          <span class="btn-stack on-store"><small>Laden im</small><b>App Store</b></span>
+          <span class="on-web">Im Browser starten</span>
         </a>
     </div>
     <a class="hero-web-link" href="https://app.tryiro.com" data-cta="final">Teste Iro im Browser. Streak und Fortschritt synchronisieren sich mit der App →</a>
+    <button type="button" class="scan-final" aria-haspopup="dialog" aria-controls="scan-dialog" data-placement="final">Fürs iPhone holen</button>
 
     <div class="android reveal" data-d="4" data-nosnippet>
       <div class="android-row">
@@ -2180,7 +2274,7 @@ document.querySelectorAll('.askai-chip').forEach(function(a){
      verification bots load the page without scrolling: .reveal holds the strip
      at opacity:0 until IntersectionObserver fires, and lazy images never get
      fetched. Both made the badges invisible to Startup Fame's checker. -->
-<div class="featured">
+<div class="featured" role="region" aria-label="Produktverzeichnisse">
   <div class="wrap">
     <!-- Deliberately no section label. Two of the four badges self-label
          "Featured on", so a heading saying it again is redundant even now
@@ -3179,6 +3273,28 @@ var RANK_TIERS = {
     counters.forEach(function (el) { co.observe(el); });
   }
   // No-JS, reduced-motion, or no IntersectionObserver: the default HTML already shows the final values.
+  /* Let desktop visitors scan the same download link on an iPhone. */
+  var scanDialog = document.getElementById('scan-dialog');
+  var scanTriggers = document.querySelectorAll('.scan-trigger, .scan-final');
+  if (typeof scanDialog.showModal === 'function') {
+    scanTriggers.forEach(function (trigger) {
+      trigger.addEventListener('click', function () {
+        scanDialog.showModal();
+        if (window.posthog) posthog.capture('qr_opened', { placement: trigger.dataset.placement || 'hero' });
+      });
+    });
+    scanDialog.querySelector('button').addEventListener('click', function () { scanDialog.close(); });
+    scanDialog.addEventListener('click', function (event) {
+      if (event.target !== scanDialog) return;
+      var box = scanDialog.getBoundingClientRect();
+      if (event.clientX < box.left || event.clientX > box.right ||
+          event.clientY < box.top || event.clientY > box.bottom) scanDialog.close();
+    });
+  } else {
+    scanTriggers.forEach(function (trigger) { trigger.style.display = 'none'; });
+    scanDialog.hidden = true;
+  }
+
   /* ---- Android waitlist forms (hero banner + final CTA) ---- */
   function wireNotify(form, done) {
     if (!form) return;
@@ -3368,6 +3484,14 @@ var RANK_TIERS = {
   document.addEventListener('click',function(e){ if(menu.open&&!menu.contains(e.target))menu.open=false; });
   document.addEventListener('keydown',function(e){ if(e.key==='Escape'&&menu.open){ menu.open=false; menu.querySelector('summary').focus(); } });
 })();
+</script>
+<script>
+/* Where the iPhone app cannot be installed, an App Store button opens the web app.
+   This runs before the two attribution scripts below, which then tag these links and
+   report the click as cta "web_app", under the same placement as before. */
+if(document.documentElement.classList.contains('web-first')){
+  document.querySelectorAll('a.btn[href*="apps.apple.com"]').forEach(function(a){a.href='https://app.tryiro.com';});
+}
 </script>
 <script>
 /* Tag every App Store link with attribution. Defaults to website/cta/<section>,
