@@ -109,7 +109,7 @@ Yes, when the game rewards practice rather than passive watching. The parts of D
 
 **Is there a free app like Duolingo for AI?**
 
-Iro AI gives you one full lesson a day, free, so you get a real taste of every feature; Pro is unlimited lessons and everything else at $9.99 a month or $49.99 a year (about $4.17 a month), with a 7-day free trial on the yearly plan. You can also take the free AI IQ test, which needs no signup at all. Iro also runs in your browser at app.tryiro.com.
+Iro AI gives you one full lesson a day, free, with every path open; Pro is unlimited lessons and everything else at $9.99 a month or $49.99 a year (about $4.17 a month), with a 7-day free trial on the yearly plan. You can also take the free AI IQ test, which needs no signup at all. Iro also runs in your browser at app.tryiro.com.
 
 **What's the best gamified app to learn AI?**
 

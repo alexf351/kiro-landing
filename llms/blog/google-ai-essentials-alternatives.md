@@ -41,7 +41,7 @@ Google AI Essentials is a reasonable overview from a name employers recognise. T
 
 ## Is there a free alternative to Google AI Essentials I can do on my phone?
 
-**Yes. Iro is an app on iPhone and the web that covers the same ground as Google AI Essentials in five-minute lessons, and you get one full lesson a day, free.** You get one full lesson a day, free, and every one of its 34 paths is open.
+**Yes. Iro is an app on iPhone and the web that covers the same ground as Google AI Essentials in five-minute lessons, and you get one full lesson a day, free.** Every one of its 34 paths is open.
 
 Google's five courses map onto Iro like this:
 

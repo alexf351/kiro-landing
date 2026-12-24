@@ -110,7 +110,7 @@ Yes, especially if you learn by doing. Coursiv is built around guided lessons in
 
 **How much does Coursiv cost vs Iro AI?**
 
-Coursiv's pricing page lists $6.93 for the first week, $19.99 for the first 4 weeks or $39.99 for the first 12 weeks, then $39.99 every 4 weeks or $79.99 every 12 weeks. On the US App Store it lists $29.99 a month and $79.99 or $39.99 a year. Iro AI Pro is $9.99 a month or $49.99 a year (about $4.17 a month) with a 7-day free trial, and you can start free.
+Coursiv's pricing page lists $6.93 for the first week, $19.99 for the first 4 weeks or $39.99 for the first 12 weeks, then $39.99 every 4 weeks or $79.99 every 12 weeks. On the US App Store it lists $29.99 a month and $79.99 or $39.99 a year. Iro AI Pro is $9.99 a month or $49.99 a year (about $4.17 a month) with a 7-day free trial, and you get one full lesson a day, free.
 
 **What do Coursiv reviews say?**
 
