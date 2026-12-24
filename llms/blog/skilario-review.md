@@ -129,6 +129,8 @@ It is a poor fit in three cases:
 - **You already use ChatGPT or Claude every week.** Most of the praise is about how gentle the start is, so confident users may outgrow it quickly.
 - **You want practice with feedback.** Check in the first session whether you write prompts and get them graded, or mainly read examples.
 
+Comparing other AI courses? Here is what we found on [Outskill](/blog/outskill-review).
+
 ## If you still want to try it
 
 - **Buy through the App Store, not the website.** Apple bills it, you cancel in Settings in two taps, and if something goes wrong you ask Apple for a refund at reportaproblem.apple.com. Apple decides under its own rules, not Skilario's refund policy.

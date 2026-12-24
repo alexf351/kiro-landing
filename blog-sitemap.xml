@@ -4,7 +4,7 @@
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://tryiro.com/blog</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image>
@@ -24,7 +24,7 @@
   </url>
   <url>
     <loc>https://tryiro.com/blog/ai-learning-apps</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.88</priority>
     <image:image>
@@ -1825,6 +1825,16 @@
     <image:image>
       <image:loc>https://tryiro.com/assets/og/what-replaced-custom-gpts.png</image:loc>
       <image:title>What replaced custom GPTs in ChatGPT?</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tryiro.com/blog/outskill-review</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://tryiro.com/assets/og/outskill-review.png</image:loc>
+      <image:title>Is Outskill legit? What it costs and how refunds work</image:title>
     </image:image>
   </url>
   <url>

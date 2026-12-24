@@ -68,6 +68,8 @@ Read those as filters and the effect is clear. Outside the EEA and Switzerland, 
 
 A third app's terms rule out refunds for a change of mind and for a subscription that has not been used. Both of those are the exact circumstances in which people ask for refunds.
 
+Live workshops can have the same problem: Outskill's coupon and flash-sale purchases are final unless it says otherwise when you buy. Our [Outskill review](/blog/outskill-review) has the details.
+
 None of this is hidden or illegal. It is published, and almost nobody reads it at sign-up, which is the point. So read it at sign-up. Look for the word _if_.
 
 ## Check where the cancel button lives

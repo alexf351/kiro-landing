@@ -5,7 +5,7 @@
   <link rel="self" href="https://tryiro.com/blog/atom.xml" type="application/atom+xml"/>
   <link rel="alternate" href="https://tryiro.com/blog" type="text/html"/>
   <id>https://tryiro.com/blog/atom.xml</id>
-  <updated>2026-12-23T00:00:00Z</updated>
+  <updated>2026-12-24T00:00:00Z</updated>
   <rights>© 2026 Iro AI</rights>
   <author><name>Iro AI</name><uri>https://tryiro.com</uri></author>
   <icon>https://tryiro.com/assets/favicon-64.png</icon>
@@ -1739,5 +1739,15 @@
     <author><name>Iro AI</name></author>
     <category term="AI tools"/>
     <summary>OpenAI retired custom GPTs on December 11, 2026. Projects took over for personal workflows and plugins for reusable ones. Here's how to rebuild yours.</summary>
+  </entry>
+  <entry>
+    <title>Is Outskill legit? What it costs and how refunds work</title>
+    <id>https://tryiro.com/blog/outskill-review</id>
+    <link href="https://tryiro.com/blog/outskill-review"/>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <published>2026-12-24T00:00:00Z</published>
+    <author><name>Iro AI</name></author>
+    <category term="AI fluency"/>
+    <summary>Short answer: yes, Outskill is a real company with free AI workshops and paid programs. The part to check is the refund policy, because discounts offered during a free class may be final.</summary>
   </entry>
 </feed>

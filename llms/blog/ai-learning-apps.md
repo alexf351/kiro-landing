@@ -4,7 +4,7 @@ canonical_url: "https://tryiro.com/blog/ai-learning-apps"
 site: "Iro AI"
 site_url: "https://tryiro.com"
 language: en-US
-last_updated: "2026-12-23"
+last_updated: "2026-12-24"
 keywords: ["AI learning apps", "best app to learn AI", "AI learning app reviews", "Coursiv alternatives", "how to cancel Coursiv", "Duolingo for AI", "AI app subscription refund", "how to choose an AI learning app"]
 author: "Iro AI"
 license: "© 2026 Iro AI"
@@ -16,7 +16,7 @@ type: "content-pillar"
 > Honest reviews and head-to-heads for apps like Coursiv, Brilliant and Duolingo, plus how to cancel, get a refund, and pick an app that actually teaches you AI.
 
 **Canonical:** https://tryiro.com/blog/ai-learning-apps
-**Last updated:** 2026-12-23
+**Last updated:** 2026-12-24
 
 This hub collects everything we've written about AI learning apps: honest reviews, alternatives pages, head-to-head comparisons, and step-by-step guides to cancelling and getting refunds from apps like Coursiv, Finestro and Skilario.
 
@@ -62,7 +62,7 @@ None of this is illegal, and these are real apps with real content. The terms ar
 
 Before you enter a card anywhere, find four things: the **renewal price** (not the intro price), the **renewal date**, **where cancelling happens** (your phone settings or a support inbox), and **what the refund policy requires of you**. The full walkthrough is in [how to spot an AI app subscription trap](/blog/ai-subscription-traps).
 
-For side-by-side terms, read [Coursiv vs Finestro vs Learnova](/blog/coursiv-vs-finestro-vs-learnova). For who runs each app and what you agree to, see our [Skilario review](/blog/skilario-review), [Jobescape review](/blog/jobescape-review) and [Cosmo review](/blog/cosmo-review). Cosmo, from CodeSignal, is a useful contrast: its courses are free and its paid tier is sold through Apple or Google rather than a web checkout.
+For side-by-side terms, read [Coursiv vs Finestro vs Learnova](/blog/coursiv-vs-finestro-vs-learnova). For who runs each app and what you agree to, see our [Skilario review](/blog/skilario-review), [Jobescape review](/blog/jobescape-review) and [Cosmo review](/blog/cosmo-review). For live classes, our [Outskill review](/blog/outskill-review) covers free workshops, paid programs and refunds. Cosmo, from CodeSignal, is a useful contrast: its courses are free and its paid tier is sold through Apple or Google rather than a web checkout.
 
 ## How to cancel and get your money back
 
@@ -192,6 +192,7 @@ For direct comparisons, see Iro AI vs [Coursiv](/blog/iro-ai-vs-coursiv), [Learn
 - [Iro AI vs Enki: which app should you use to learn AI?](https://tryiro.com/blog/iro-ai-vs-enki) — Iro AI vs Enki compared: what each app teaches, coding vs AI tools, lesson format, Enki vs Iro Pro pricing, platforms and which to pick.
 - [Is BeFreed shutting down? Key dates, saving your data, and what to use instead](https://tryiro.com/blog/befreed-shutting-down) — BeFreed is closing. Key dates (accounts close from Jan 13, 2027), how to export your data, what happens to paid plans, and the best BeFreed alternatives.
 - [Claude Academy vs OpenAI Academy vs Google: which free AI course should you take first?](https://tryiro.com/blog/claude-academy-vs-openai-academy) — Claude Academy, OpenAI Academy and Google's AI courses compared: cost, length, badges and which to take first, plus how to practice so the course sticks.
+- [Is Outskill legit? What it costs and how refunds work](https://tryiro.com/blog/outskill-review) — Outskill is a real company with free AI workshops. What the paid programs cost, how the refund rules work, and what to check before you buy.
 
 ## FAQ
 
