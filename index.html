@@ -10,6 +10,9 @@
    saved choice, and picking English saves "en", which stays on "/". Query and
    hash carry over. */
 (function(){try{var p=location.pathname;if(p!=='/'&&p!=='/index.html')return;var c=localStorage.getItem('iro_locale_choice');if(c==='es'||c==='fr'||c==='de'||c==='it'||c==='pt-br'||c==='zh-hans')location.replace('/'+c+location.search+location.hash);}catch(_){}})();</script>
+<script>/* Computers: the web app comes first, with a QR code for iPhone. An iPad reports
+   itself as a Mac, so touch tells the two apart; it keeps the App Store button. */
+(function(n){if(!/android|iphone|ipad|ipod/i.test(n.userAgent)&&!(n.platform==='MacIntel'&&n.maxTouchPoints>1))document.documentElement.className+=' is-computer web-first';})(navigator);</script>
 <title>Iro AI — Learn AI Skills | The Duolingo for AI</title>
 <meta content="Iro AI (tryiro.com) is a game that teaches you to use ChatGPT, Claude, Gemini and other AI tools in 5-minute lessons, on iPhone and the web. Free to start." name="description"/>
 <meta name="google-site-verification" content="uONlEdikz9IkC7fxQdpFSi6ewOEyp0gsyNWDiMSVRVc"/>
@@ -1427,6 +1430,40 @@ svg.iro-live{overflow:visible}
   .android-signup .android-notify input { width: 100%; }
 }
 
+/* Computers: one click starts the web app, and the QR code gets a label of its own
+   in place of a store button that cannot install anything here. */
+.scan-label, .scan-final, .on-computer { display: none; }
+.is-computer .on-computer { display: inline; }
+.is-computer .on-phone, .is-computer .nav-webapp, .is-computer .hero-world .hero-ctas .btn-primary { display: none; }
+.is-computer .hero-world .hero-ctas { gap: 14px 16px; }
+.is-computer .hero-world :is(.hero-web-link, .scan-trigger) {
+  display: inline-flex;
+  align-items: center;
+  gap: 11px;
+  width: auto;
+  min-height: 62px;
+  margin: 0;
+  padding: 0 24px;
+  border: 0;
+  border-radius: 17px;
+  font: 700 17px/1.2 'Outfit', sans-serif;
+  cursor: pointer;
+  transition: transform .15s var(--ease-out), box-shadow .15s var(--ease-out);
+}
+.is-computer .hero-world .hero-web-link { background: var(--accent); color: #092620; box-shadow: 0 5px 0 var(--accent-edge); }
+.is-computer .hero-world .scan-trigger { background: #241c5c; color: #fff; box-shadow: 0 5px 0 #130e38; }
+.is-computer .hero-world .scan-trigger::before { display: none; }
+.is-computer .hero-world :is(.hero-web-link, .scan-trigger):hover { transform: translateY(-1px); }
+.is-computer .hero-world .hero-web-link:active { transform: translateY(4px); box-shadow: 0 1px 0 var(--accent-edge); }
+.is-computer .hero-world .scan-trigger:active { transform: translateY(4px); box-shadow: 0 1px 0 #130e38; }
+.is-computer .scan-label { display: inline; }
+/* an empty full-width item starts the second row, so the quiz link is only as wide as its words */
+.is-computer .hero-world .hero-ctas::before { content: ''; order: 1; flex: 0 0 100%; height: 0; }
+.is-computer .hero-world .hero-quiz { order: 2; flex-basis: auto; margin: -14px 0 0; }
+.is-computer .scan-final { display: inline-block; min-height: 44px; margin-top: 16px; padding: 0 16px; border: 0; background: none; color: #cfc8f2; font: 500 16px/1.4 'Outfit', sans-serif; text-decoration: underline; text-underline-offset: 4px; cursor: pointer; }
+.is-computer .scan-final:hover { color: var(--accent); }
+@media (max-width: 1024px) { .is-computer .hero-world .hero-quiz { justify-content: center; } }
+
 /* ---------- REVIEWS ---------- */
 #proof{background:linear-gradient(180deg,var(--bg),var(--bg-2));border-top:0}
 .rv-card{background:rgba(26,21,78,.6);border-color:var(--line)}
@@ -1766,10 +1803,11 @@ main>section .sec-head::before{content:'';display:block;width:11px;height:55px;m
             <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.36 1.43c.04 1.06-.36 2.08-1.04 2.84-.72.81-1.9 1.44-3.03 1.35-.05-1.04.4-2.09 1.06-2.79.74-.81 1.99-1.4 3.01-1.4zM20.6 17.2c-.55 1.27-.82 1.84-1.53 2.96-.99 1.57-2.39 3.52-4.12 3.53-1.54.02-1.94-1-4.03-.99-2.09.01-2.53 1.01-4.07.99-1.73-.02-3.05-1.78-4.04-3.34C-.06 16.1-.35 10.97 1.36 8.24c1.2-1.94 3.1-3.08 4.89-3.08 1.82 0 2.97 1 4.48 1 1.46 0 2.35-1 4.46-1 1.59 0 3.28.87 4.48 2.37-3.94 2.16-3.3 7.79.93 9.67z"/></svg>
             <span class="btn-stack"><small>Download on the</small><b>App Store</b></span>
           </a>
-          <button type="button" class="scan-trigger" aria-label="Show QR code for iPhone" aria-haspopup="dialog" aria-controls="scan-dialog" title="Scan with your iPhone">
+          <a class="hero-web-link" href="https://app.tryiro.com" data-cta="hero"><span class="on-phone">Start on web</span><span class="on-computer">Start in your browser</span> <span aria-hidden="true">→</span></a>
+          <button type="button" class="scan-trigger" aria-label="Get it on iPhone: show QR code" aria-haspopup="dialog" aria-controls="scan-dialog" title="Scan with your iPhone">
             <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 3h6v6H3zM15 3h6v6h-6zM3 15h6v6H3zM14 13v4h4v4m-5-1v2m8-9v3m0 3v3M1 12h5m6-11v4m0 3v4H9"/></svg>
+            <span class="scan-label">Get it on iPhone</span>
           </button>
-          <a class="hero-web-link" href="https://app.tryiro.com" data-cta="hero">Start on web <span aria-hidden="true">→</span></a>
           <a class="hero-quiz" href="/quiz"><span>Take the AI <span class="quiz-rank">rank </span>quiz</span> <span aria-hidden="true">→</span></a>
         </div>
         <div class="hero-trust">
@@ -2199,6 +2237,7 @@ main>section .sec-head::before{content:'';display:block;width:11px;height:55px;m
         </a>
     </div>
     <a class="hero-web-link" href="https://app.tryiro.com" data-cta="final">Try Iro in your browser. Your streak and progress sync to the app →</a>
+    <button type="button" class="scan-final" aria-haspopup="dialog" aria-controls="scan-dialog" data-placement="final">Get it on iPhone</button>
 
     <div class="android reveal" data-d="4" data-nosnippet>
       <div class="android-row">
@@ -3256,9 +3295,14 @@ var RANK_TIERS = {
   // No-JS, reduced-motion, or no IntersectionObserver: the default HTML already shows the final values.
   /* Let desktop visitors scan the same download link on an iPhone. */
   var scanDialog = document.getElementById('scan-dialog');
-  var scanTrigger = document.querySelector('.scan-trigger');
+  var scanTriggers = document.querySelectorAll('.scan-trigger, .scan-final');
   if (typeof scanDialog.showModal === 'function') {
-    scanTrigger.addEventListener('click', function () { scanDialog.showModal(); });
+    scanTriggers.forEach(function (trigger) {
+      trigger.addEventListener('click', function () {
+        scanDialog.showModal();
+        if (window.posthog) posthog.capture('qr_opened', { placement: trigger.dataset.placement || 'hero' });
+      });
+    });
     scanDialog.querySelector('button').addEventListener('click', function () { scanDialog.close(); });
     scanDialog.addEventListener('click', function (event) {
       if (event.target !== scanDialog) return;
@@ -3267,7 +3311,7 @@ var RANK_TIERS = {
           event.clientY < box.top || event.clientY > box.bottom) scanDialog.close();
     });
   } else {
-    scanTrigger.style.display = 'none';
+    scanTriggers.forEach(function (trigger) { trigger.style.display = 'none'; });
     scanDialog.hidden = true;
   }
 
