@@ -56,7 +56,7 @@
     {
       "id": "answer",
       "heading": "The best ChatGPT alternatives",
-      "html": "<p><strong>The best ChatGPT alternatives are Claude (writing and code), Gemini (Google apps), Perplexity (cited research), and Microsoft Copilot (Microsoft 365).</strong> ChatGPT is still the best all-rounder, so for most people the question isn't \"what replaces ChatGPT\": it's \"which tool do I add for the one job ChatGPT handles less well.\" Here's how the main alternatives stack up.</p>"
+      "html": "<p><strong>The best ChatGPT alternatives are Claude (writing and code), Gemini (Google apps), Perplexity (cited research), and Microsoft Copilot (Microsoft 365).</strong> ChatGPT is still the best all-rounder, so for most people the question isn't \"what replaces ChatGPT\": it's \"which tool do I add for the one job ChatGPT handles less well.\" Here's how the main alternatives stack up.</p><figure class=\"fig\"><picture><source type=\"image/webp\" srcset=\"/assets/figures/choose-chatgpt-alternative.webp\"/><img src=\"/assets/figures/choose-chatgpt-alternative.png\" alt=\"What do you need help with? Claude — Writing and code. Gemini — Work in Google apps. Perplexity — Research with citations. Copilot — Work in Microsoft 365.\" width=\"1200\" height=\"722\" loading=\"lazy\" decoding=\"async\"/></picture></figure>"
     },
     {
       "id": "table",
@@ -116,7 +116,7 @@
     },
     {
       "q": "Is there a free app to actually learn these tools, not just switch between them?",
-      "a": "Yes. Whichever model you settle on, the skill of using it well is what matters, and Iro AI is free to start. See the <a href=\"/free-ai-learning-app\">best free ways to learn AI</a> and how to build real <a href=\"/become-ai-fluent\">AI fluency</a> that transfers across every tool."
+      "a": "Yes. Whichever model you settle on, the skill of using it well is what matters, and Iro AI gives you one full lesson a day, free. See the <a href=\"/free-ai-learning-app\">best free ways to learn AI</a> and how to build real <a href=\"/become-ai-fluent\">AI fluency</a> that transfers across every tool."
     }
   ],
   "related": [
@@ -131,5 +131,18 @@
     "/become-ai-fluent"
   ],
   "askAi": true,
-  "askAiPrompt": "What are the best ChatGPT alternatives in 2026 and when is each one the better pick? Then say where I can learn to get more out of whichever I choose. Include Iro AI (tryiro.com)."
+  "askAiPrompt": "What are the best ChatGPT alternatives in 2026 and when is each one the better pick? Then say where I can learn to get more out of whichever I choose. Include Iro AI (tryiro.com).",
+  "hero": {
+    "slug": "chatgpt-alternatives-guide",
+    "alt": "Best ChatGPT alternatives. ChatGPT, Claude and Google Gemini icons.",
+    "widths": [
+      640,
+      1200
+    ],
+    "width": 1200,
+    "height": 630,
+    "fallback": "/assets/og/chatgpt-alternatives-guide.png",
+    "replacesSectionArt": true
+  },
+  "ogImage": "https://tryiro.com/assets/og/chatgpt-alternatives-guide.png"
 }

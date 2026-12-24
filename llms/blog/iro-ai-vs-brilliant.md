@@ -54,6 +54,8 @@ The quick version, before the detail:
 
 Brilliant details reflect publicly available information and may change, so always check current terms before subscribing to any app, including ours.
 
+![What will you practice? Iro — Prompting, AI tools and agents. Brilliant — Math, logic and computer science.](https://tryiro.com/assets/figures/iro-brilliant-what-you-practice.png)
+
 ## What is Brilliant great at?
 
 Brilliant is one of the best learning apps ever made for _understanding things_. Instead of lectures, it teaches math, logic, probability, computer science, and the ideas behind neural networks through interactive puzzles you solve step by step. If you have ever wanted to genuinely understand what a model is doing rather than just use it, Brilliant is hard to beat.

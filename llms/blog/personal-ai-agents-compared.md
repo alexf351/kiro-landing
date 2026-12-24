@@ -64,6 +64,8 @@ Muse's paid-plan prices are [as reported at launch](https://en.wikipedia.org/wik
 - **Claude Duet: a daily brief and admin.** Duet sends a morning brief, checks your connected apps every few hours and messages you only when something needs you. Anthropic's examples are mostly small-business admin: unpaid invoices, payroll prep, contracts. It connects to more than 6,000 connectors and plugins. See [our Claude Duet explainer](/blog/claude-duet).
 - **ChatGPT dots: ongoing projects.** A dot handles ongoing responsibilities between conversations: it tracks progress, runs background tasks in parallel and can hand work to ChatGPT's Work and Codex tools. It can also connect to your own computer if you allow it. It inherits your ChatGPT memory, so it starts out knowing what ChatGPT already knows about you.
 
+![Instinct handles errands, Muse helps with trips and forms, Grok Bot repeats routines across apps, Claude Duet prepares briefs and ChatGPT dots tracks projects. Check approval rules before connecting accounts.](https://tryiro.com/assets/figures/personal-ai-agents-by-task.png)
+
 ## How do these agents ask before they act?
 
 This is the part that matters most, and the part the launch videos skip. All five can act in your name. What differs is where the line sits between doing something and asking you first.

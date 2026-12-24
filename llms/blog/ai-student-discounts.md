@@ -53,6 +53,8 @@ Offers verified as of 28 July 2026. Student programmes change and lapse frequent
 
 Gemini's offer is the outlier in value. Twelve months of a frontier-tier assistant plus 2TB of storage is a real amount of money, and NotebookLM in particular is genuinely well-suited to coursework: it grounds its answers in documents you upload, which is exactly the behaviour you want when working from lecture notes and set readings.
 
+![Google AI Pro offers up to 12 months free for verified US college students. GitHub Copilot is free for verified students. ChatGPT and Claude have no individual student discount. Check current terms.](https://tryiro.com/assets/figures/student-ai-offer-eligibility.png)
+
 ## Why the free tiers matter more than the discounts
 
 The interesting development of 2026 is not the discounts. It is that the free tiers got good enough that paying became optional for most student work.
@@ -74,7 +76,7 @@ If you want a practical setup with no spend:
 
 One caution worth stating, because student AI use is where it bites hardest: none of these tools are reliable on facts, and the confident tone is not evidence. Anything going into graded work needs verification against a real source. The skill that separates students who benefit from AI from students who get burned by it is not tool access; it is knowing which outputs to trust and which to check.
 
-That skill fits the $0 stack too: Iro's [free AI learning app](/free-ai-learning-app) tier opens every lesson, paced to one full lesson a day, with no card required.
+That skill fits the $0 stack too: Iro's [free AI learning app](/free-ai-learning-app) tier opens every path and gives you one full lesson a day, free, with no card required.
 
 And it is the one thing here that transfers after graduation, when nobody is offering you a discount at all.
 

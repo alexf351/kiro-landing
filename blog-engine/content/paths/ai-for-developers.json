@@ -167,5 +167,17 @@
   "ctaHeading": "Practice the developer's AI playbook.",
   "ctaBody": "Iro turns these moves into five-minute exercises with feedback — so writing a debugging prompt with real context becomes a rep you've already done.",
   "datePublished": "2026-07-09",
-  "dateModified": "2026-07-09"
+  "dateModified": "2026-07-09",
+  "hero": {
+    "slug": "ai-for-developers-guide",
+    "alt": "Debug code with AI. Illustrated with code brackets and a slash.",
+    "widths": [
+      640,
+      1200
+    ],
+    "width": 1200,
+    "height": 630,
+    "fallback": "/assets/og/ai-for-developers-guide.png"
+  },
+  "ogImage": "https://tryiro.com/assets/og/ai-for-developers-guide.png"
 }

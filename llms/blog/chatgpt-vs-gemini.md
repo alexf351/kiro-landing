@@ -7,7 +7,7 @@ app_store: "https://apps.apple.com/app/id6759628066"
 language: en-US
 keywords: ["ChatGPT vs Gemini", "Gemini vs ChatGPT", "ChatGPT or Gemini", "is Gemini better than ChatGPT", "ChatGPT vs Google Gemini"]
 date_published: "2026-06-05"
-date_modified: "2026-06-20"
+date_modified: "2026-12-23"
 reading_time_minutes: 7
 author: "Alex Furukawa"
 license: "© 2026 Iro AI"
@@ -21,7 +21,7 @@ pillar: "ai-comparisons"
 
 **Canonical:** https://tryiro.com/blog/chatgpt-vs-gemini
 **Published:** 2026-06-05
-**Updated:** 2026-06-20
+**Updated:** 2026-12-23
 **Reading time:** ~7 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
@@ -34,7 +34,7 @@ pillar: "ai-comparisons"
 
 ## ChatGPT vs Gemini: the short answer
 
-**Use ChatGPT if you want the most versatile, polished all-rounder; use Gemini if your work already lives inside Google.** ChatGPT (OpenAI) has the biggest ecosystem: voice, image generation, custom GPTs, and a huge library of integrations. Gemini (Google) is built into Docs, Gmail, and Sheets and is the natural choice when you want AI right where you already work. Both have generous free tiers, so for most people either one is genuinely good enough.
+**Use ChatGPT if you want the most versatile, polished all-rounder; use Gemini if your work already lives inside Google.** ChatGPT (OpenAI) has the biggest ecosystem: voice, image generation, Projects, plugins, and a huge library of integrations. Gemini (Google) is built into Docs, Gmail, and Sheets and is the natural choice when you want AI right where you already work. Both have generous free tiers, so for most people either one is genuinely good enough.
 
 ## ChatGPT vs Gemini, side by side
 
@@ -42,7 +42,7 @@ pillar: "ai-comparisons"
 | --- | --- | --- |
 | Maker | OpenAI | Google |
 | Best for | Versatile, everyday all-round use | Working inside Google apps |
-| Ecosystem | Largest: voice, image gen, custom GPTs, integrations | Deep Google integration (Docs, Gmail, Sheets, Android) |
+| Ecosystem | Largest: voice, image gen, Projects, plugins, integrations | Deep Google integration (Docs, Gmail, Sheets, Android) |
 | Free tier | Generous | Generous, especially in Google apps |
 | Multimodal | Strong (text, image, voice, data) | Strong (text, image, long context, media) |
 | Cites sources | Limited | Some, when it searches the web |
@@ -55,7 +55,7 @@ Features and plans change often. Check each tool for current details. Last revie
 
 ChatGPT is the safest default if you want one assistant for everything. Its strengths:
 
-- **Breadth.** Voice mode, image generation, data analysis, and custom GPTs in one place.
+- **Breadth.** Voice mode, image generation, data analysis, and [Projects and plugins](/blog/what-replaced-custom-gpts) in one place.
 - **Ecosystem.** The largest set of third-party integrations and community know-how.
 - **Polish.** It tends to feel the most refined for general writing and everyday questions.
 

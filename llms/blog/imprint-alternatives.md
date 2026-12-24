@@ -62,7 +62,7 @@ We publish what we could verify from a company's own listing and mark the rest a
 | App | Best for | What you get | Free tier | Platforms |
 | --- | --- | --- | --- | --- |
 | Imprint | Understanding big ideas quickly | Illustrated lessons, described on its own listing as learning visually | Not verified by us | iOS confirmed. Check the store for your platform. |
-| Iro AI _(ours)_ | Using AI tools well | 34 curated paths, 522 lessons, 3,000+ exercises across 23 exercise types | Every path open, paced by a Battery that gives a lesson a day and recharges overnight | iOS, plus a web app where the first lesson is free with no signup. Android in development. |
+| Iro AI _(ours)_ | Using AI tools well | 34 curated paths, 522 lessons, 3,000+ exercises across 23 exercise types | Every path open, one full lesson a day, free | iOS, plus any browser with no signup to start. Android in development. |
 | Brilliant | Maths, logic, CS foundations | Curated interactive problem sets | Not verified by us | iOS, Android, web |
 | Khan Academy | Academic foundations | Curated courses and exercises, from a non-profit | Free, with no paid tier | iOS, Android, web |
 
@@ -76,12 +76,12 @@ We publish what we could verify from a company's own listing and mark the rest a
 
 The Prompt Lab has you write a real prompt and then scores it on clarity, specificity, constraints and context, telling you which part was weak. Other exercise types have you find the fabricated citation inside an answer that reads perfectly, repair a prompt that is nearly right, or choose between two tools and learn why the other one loses. Duels run the same material under time pressure against a skill-matched opponent. That is retrieval and feedback, which is the mechanism the illustrated format is missing.
 
-The scope is 34 curated paths, 522 lessons and 3,000+ exercises across 23 exercise types, covering ChatGPT, Claude, Gemini, Perplexity, prompt engineering, agents and automation. Streaks, XP and 16 ranks carry the habit; the Battery paces new lessons at one a day and recharges overnight.
+The scope is 34 curated paths, 522 lessons and 3,000+ exercises across 23 exercise types, covering ChatGPT, Claude, Gemini, Perplexity, prompt engineering, agents and automation. Streaks, XP and six ranks carry the habit; the free plan gives you one full lesson a day.
 
 - **Illustrated explanation as a craft.** A visual explainer library is drawn and written by people, and that is a real skill. Iro's curated library is AI-focused and Custom Paths (a Pro feature) generate a path on any topic you name, from a typed subject, a link, a screenshot or a PDF, so breadth exists &mdash; but a generated path will not be illustrated the way a made explainer is.
 - **Low effort on a bad day.** Reading a beautiful lesson when you are tired is achievable. Practising is not, always. There is a real argument for the format that asks less of you on the days you have nothing.
 
-You can test the difference in two minutes at [app.tryiro.com](https://app.tryiro.com), which is free and needs no signup: do one exercise and notice how different it feels from finishing a lesson you only read.
+You can test the difference in two minutes at [app.tryiro.com](https://app.tryiro.com), with no signup to start: do one exercise and notice how different it feels from finishing a lesson you only read.
 
 ## FAQ
 
@@ -103,7 +103,7 @@ Iro's curated library is about using AI tools well, and its sessions end with so
 
 **Is there a free alternative to Imprint?**
 
-Khan Academy is free with no paid tier. Iro AI is free to start on iPhone with every learning path open, paced by a Battery that gives you a lesson a day and recharges overnight, and it runs in any browser at app.tryiro.com, where the first lesson is free with no signup. Compare what each free tier lets you finish, including the feedback, rather than whether one exists.
+Khan Academy is free with no paid tier. Iro AI gives you one full lesson a day, free, with every learning path open, and it runs in any browser at app.tryiro.com, with no signup to start. Compare what each free tier lets you finish, including the feedback, rather than whether one exists.
 
 ## Read next
 

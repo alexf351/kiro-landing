@@ -8,13 +8,33 @@
   "title": "AI for Product Managers: Feedback to PRD | Iro AI",
   "h1": "AI for product managers who ship.",
   "metaDescription": "How product managers use AI to turn feedback into themes, draft PRDs, run teardowns, and write crisp updates. Practice the skills in 5-minute Iro lessons.",
-  "keywords": ["AI for product managers", "AI for PMs", "AI product management", "ChatGPT for product managers", "how PMs use AI", "AI for writing PRDs"],
+  "keywords": [
+    "AI for product managers",
+    "AI for PMs",
+    "AI product management",
+    "ChatGPT for product managers",
+    "how PMs use AI",
+    "AI for writing PRDs"
+  ],
   "lede": "The PM job is synthesis: turning a pile of feedback, data, and stakeholder opinions into one clear decision. Iro teaches you to use AI as a research and drafting partner (cluster feedback into themes, draft the PRD, tear down a competitor) while you keep the judgment and the roadmap.",
-  "pills": ["User research", "PRDs & specs", "Competitive teardowns", "Prioritization", "Stakeholder updates", "Roadmapping"],
+  "pills": [
+    "User research",
+    "PRDs & specs",
+    "Competitive teardowns",
+    "Prioritization",
+    "Stakeholder updates",
+    "Roadmapping"
+  ],
   "about": "AI for product management",
   "level": "Beginner to advanced",
   "audience": "Product managers, associate PMs, product owners, founders wearing the product hat",
-  "teaches": ["Synthesizing user research with AI", "Drafting PRDs and specs", "Running competitive teardowns", "Prompting for product work", "Verifying AI output before it hits the roadmap"],
+  "teaches": [
+    "Synthesizing user research with AI",
+    "Drafting PRDs and specs",
+    "Running competitive teardowns",
+    "Prompting for product work",
+    "Verifying AI output before it hits the roadmap"
+  ],
   "tldr": {
     "answer": "Product managers get the most from AI by using it for synthesis and first drafts, not decisions: cluster raw user feedback into themes, draft PRDs and specs from your notes, run competitive teardowns, and turn a messy analysis into a crisp stakeholder update. The judgment (what to build, what to cut, what a theme really means) stays yours, and you verify anything the model infers before it reaches the roadmap.",
     "bullets": [
@@ -32,21 +52,53 @@
     "Catch when AI is inventing a theme or a competitor feature"
   ],
   "lessons": [
-    { "t": "Feedback to themes", "dur": "6 min", "blurb": "The prompt pattern that clusters raw reviews, tickets, and interviews into counted, named themes." },
-    { "t": "Draft the PRD", "dur": "6 min", "blurb": "Turn your notes and constraints into a first-draft PRD you edit: problem, goals, scope, risks." },
-    { "t": "Tear down a competitor", "dur": "5 min", "blurb": "Get past marketing copy to real feature gaps, positioning, and where you can win." },
-    { "t": "Prioritize with a framework", "dur": "5 min", "blurb": "Use AI to score options against RICE or your own criteria, then make the call yourself." },
-    { "t": "The stakeholder update", "dur": "5 min", "blurb": "Turn a week of noise into a crisp update: decisions, progress, risks, and asks." }
+    {
+      "t": "Feedback to themes",
+      "dur": "6 min",
+      "blurb": "The prompt pattern that clusters raw reviews, tickets, and interviews into counted, named themes."
+    },
+    {
+      "t": "Draft the PRD",
+      "dur": "6 min",
+      "blurb": "Turn your notes and constraints into a first-draft PRD you edit: problem, goals, scope, risks."
+    },
+    {
+      "t": "Tear down a competitor",
+      "dur": "5 min",
+      "blurb": "Get past marketing copy to real feature gaps, positioning, and where you can win."
+    },
+    {
+      "t": "Prioritize with a framework",
+      "dur": "5 min",
+      "blurb": "Use AI to score options against RICE or your own criteria, then make the call yourself."
+    },
+    {
+      "t": "The stakeholder update",
+      "dur": "5 min",
+      "blurb": "Turn a week of noise into a crisp update: decisions, progress, risks, and asks."
+    }
   ],
   "practice": {
     "type": "Prompt practice",
     "scenario": "You've just closed a round of 30 user interviews plus a stack of support tickets and app-store reviews. You want AI to help you find the themes so you know what to build next, but \"summarize this feedback\" gives you one vague paragraph you can't prioritize from.",
     "task": "Pick the prompt that turns a pile of raw feedback into something a PM can act on.",
     "options": [
-      { "text": "\"Summarize this user feedback.\"", "correct": false },
-      { "text": "\"Act as a product analyst. Below are 30 pieces of raw user feedback. Group them into distinct themes, and for each theme give a one-line description, how many pieces mention it, one example quote, and whether it's a bug, a friction point, or a feature request. Flag any theme where the signal is thin or you're inferring intent.\"", "correct": true },
-      { "text": "\"Based on this feedback, what should we build next?\"", "correct": false },
-      { "text": "\"Read this feedback and write the PRD for our next feature.\"", "correct": false }
+      {
+        "text": "\"Summarize this user feedback.\"",
+        "correct": false
+      },
+      {
+        "text": "\"Act as a product analyst. Below are 30 pieces of raw user feedback. Group them into distinct themes, and for each theme give a one-line description, how many pieces mention it, one example quote, and whether it's a bug, a friction point, or a feature request. Flag any theme where the signal is thin or you're inferring intent.\"",
+        "correct": true
+      },
+      {
+        "text": "\"Based on this feedback, what should we build next?\"",
+        "correct": false
+      },
+      {
+        "text": "\"Read this feedback and write the PRD for our next feature.\"",
+        "correct": false
+      }
     ],
     "revealLabel": "See why the second prompt wins",
     "feedback": "The winning prompt sets a <strong>role</strong> (product analyst), gives the model the <strong>raw material</strong> (30 real pieces of feedback), and asks for a <strong>structured output</strong> that a PM can prioritize from: themes with a <strong>frequency count</strong>, an example quote, and a type. Crucially it asks the model to <strong>flag thin signal and inferred intent</strong>, so a single loud review doesn't masquerade as a trend. The other options either hand the model your decision (\"what should we build next?\") or skip straight past validation to a PRD. In Iro you'd write your own version and get feedback on grouping, counts, and where you let the model guess."
@@ -63,26 +115,74 @@
   ],
   "faqHeading": "Product manager AI questions",
   "faq": [
-    { "q": "Can AI write a PRD?", "a": "It can write a strong first draft. Give it your problem statement, goals, constraints, and any research, and it will structure a PRD you then edit — the thinking and trade-offs stay yours. A PRD written entirely by AI without your context reads generic and misses the real constraints." },
-    { "q": "What's the best way to synthesize user feedback with AI?", "a": "Paste the raw feedback and ask the model to group it into distinct themes with a count and an example quote for each, plus a flag for anything it's inferring. That gives you frequency and evidence instead of a vague summary, and it keeps prioritization in your hands." },
-    { "q": "Will AI decide what to build next?", "a": "No, and it shouldn't. AI can score options against a framework like RICE and surface trade-offs, but the roadmap call depends on strategy and context it doesn't have. Use it to structure the decision, not to make it." },
-    { "q": "How do I stop AI from inventing competitor features?", "a": "Ask it to flag uncertainty and say where a claim comes from, then verify anything you'd act on against the actual product or docs. For teardowns especially, a confident wrong detail can send your roadmap the wrong way. Iro has a full path on spotting hallucinations." },
-    { "q": "Do I need to be technical to use AI as a PM?", "a": "No. The most valuable PM uses (synthesis, drafting, research, prioritization) are all plain-English prompting. Iro's paths assume no coding and build up the judgment that makes the output reliable." }
+    {
+      "q": "Can AI write a PRD?",
+      "a": "It can write a strong first draft. Give it your problem statement, goals, constraints, and any research, and it will structure a PRD you then edit — the thinking and trade-offs stay yours. A PRD written entirely by AI without your context reads generic and misses the real constraints."
+    },
+    {
+      "q": "What's the best way to synthesize user feedback with AI?",
+      "a": "Paste the raw feedback and ask the model to group it into distinct themes with a count and an example quote for each, plus a flag for anything it's inferring. That gives you frequency and evidence instead of a vague summary, and it keeps prioritization in your hands."
+    },
+    {
+      "q": "Will AI decide what to build next?",
+      "a": "No, and it shouldn't. AI can score options against a framework like RICE and surface trade-offs, but the roadmap call depends on strategy and context it doesn't have. Use it to structure the decision, not to make it."
+    },
+    {
+      "q": "How do I stop AI from inventing competitor features?",
+      "a": "Ask it to flag uncertainty and say where a claim comes from, then verify anything you'd act on against the actual product or docs. For teardowns especially, a confident wrong detail can send your roadmap the wrong way. Iro has a full path on spotting hallucinations."
+    },
+    {
+      "q": "Do I need to be technical to use AI as a PM?",
+      "a": "No. The most valuable PM uses (synthesis, drafting, research, prioritization) are all plain-English prompting. Iro's paths assume no coding and build up the judgment that makes the output reliable."
+    }
   ],
   "related": [
-    { "href": "/ai-for-founders", "label": "AI for founders" },
-    { "href": "/ai-for-work", "label": "AI for work" },
-    { "href": "/prompt-engineering-app", "label": "Prompt engineering" }
+    {
+      "href": "/ai-for-founders",
+      "label": "AI for founders"
+    },
+    {
+      "href": "/ai-for-work",
+      "label": "AI for work"
+    },
+    {
+      "href": "/prompt-engineering-app",
+      "label": "Prompt engineering"
+    }
   ],
   "readNext": [
-    { "href": "/blog/how-to-analyze-customer-feedback-with-ai", "label": "How to analyze customer feedback with AI" },
-    { "href": "/blog/how-to-use-ai-at-work", "label": "How to use AI at work" },
-    { "href": "/blog/spot-ai-hallucinations", "label": "How to spot AI hallucinations" },
-    { "href": "/blog/prompt-engineering-patterns", "label": "The 7 prompt patterns that work everywhere" }
+    {
+      "href": "/blog/how-to-analyze-customer-feedback-with-ai",
+      "label": "How to analyze customer feedback with AI"
+    },
+    {
+      "href": "/blog/how-to-use-ai-at-work",
+      "label": "How to use AI at work"
+    },
+    {
+      "href": "/blog/spot-ai-hallucinations",
+      "label": "How to spot AI hallucinations"
+    },
+    {
+      "href": "/blog/prompt-engineering-patterns",
+      "label": "The 7 prompt patterns that work everywhere"
+    }
   ],
   "llmsBlurb": "How product managers use AI to synthesize feedback, draft PRDs, run teardowns, and write updates — with the judgment to verify it.",
   "ctaHeading": "Practice the PM AI playbook.",
   "ctaBody": "Iro turns feedback synthesis, PRD drafting, and teardowns into five-minute exercises with feedback — so your next round of research or a spec is a rep you've already done.",
   "datePublished": "2026-07-09",
-  "dateModified": "2026-07-09"
+  "dateModified": "2026-07-09",
+  "hero": {
+    "slug": "ai-for-product-managers-guide",
+    "alt": "Turn feedback into a PRD. Illustrated with two speech bubbles.",
+    "widths": [
+      640,
+      1200
+    ],
+    "width": 1200,
+    "height": 630,
+    "fallback": "/assets/og/ai-for-product-managers-guide.png"
+  },
+  "ogImage": "https://tryiro.com/assets/og/ai-for-product-managers-guide.png"
 }

@@ -26,7 +26,7 @@ pillar: "ai-learning-apps"
 
 ## TL;DR
 
-- If what you really want is to use AI tools well, not to code, Iro AI is the closest alternative: daily scored prompt practice, a free lesson every day, one price.
+- If what you really want is to use AI tools well, not to code, Iro AI is the closest alternative: daily scored prompt practice, one full lesson a day, free, one price.
 - For coding, Sololearn, Mimo and Codecademy teach in a similar bite-size way; freeCodeCamp is free.
 - For data and AI, DataCamp goes deeper than Enki. Brilliant covers the maths and computer science underneath.
 - Check renewal prices and trial terms before you subscribe to any of them.
@@ -51,7 +51,7 @@ For the details, see [our Enki review](/blog/enki-review).
 
 | App | Best for | How you learn | Free tier |
 | --- | --- | --- | --- |
-| Iro AI _(ours)_ | Using AI tools well, without coding | Gamified practice with scored prompts, iPhone and web | Yes, a full lesson a day |
+| Iro AI _(ours)_ | Using AI tools well, without coding | Gamified practice with scored prompts, iPhone and web | Yes, one full lesson a day, free |
 | [Sololearn](/blog/iro-ai-vs-sololearn) | Bite-size coding with a community | Short coding lessons and challenges | Limited |
 | Mimo | Learning to code on your phone | Interactive coding lessons | Limited |
 | Codecademy | Structured coding paths on a computer | In-browser coding exercises | Basic courses free |
@@ -68,8 +68,8 @@ Plans change often. Check each app's current pricing and renewal terms before yo
 Iro AI is our app, so weigh this accordingly. If you came to Enki to learn AI rather than code, Iro is built for exactly that. Every lesson is about using AI tools: you write real prompts in the Prompt Lab and get them scored, spot AI mistakes, and duel a skill-matched opponent, across ChatGPT, Claude, Gemini, Perplexity, prompting, agents and automation.
 
 - **Depth on AI.** **34 learning paths, 522 lessons and 3,000+ exercises across 23 exercise types**, all on AI tools.
-- **Price.** Free to start, with a full lesson every day. Pro is one price: **$9.99 a month or $49.99 a year**, with a 7-day free trial on the annual plan, billed by Apple.
-- **Same habit loop.** Five-minute lessons, streaks, ranks and timed duels. It runs on iPhone and the web and is rated 4.8 on the US App Store, with 100+ ratings worldwide.
+- **Price.** One full lesson a day, free. Pro is one price: **$9.99 a month or $49.99 a year**, with a 7-day free trial on the annual plan, billed by Apple in the iPhone app.
+- **Same habit loop.** Five-minute lessons, streaks, ranks and timed duels. It runs on iPhone and the web and is rated 4.7 on the US App Store, with 100+ ratings worldwide.
 
 Iro does not teach programming. If code is your goal, pick one of the coding apps below. Head-to-head: [Iro AI vs Enki](/blog/iro-ai-vs-enki).
 
@@ -95,7 +95,7 @@ A nonprofit's full coding curriculum with free certifications. **Pick it if** pr
 - **You want data and machine learning:** DataCamp.
 - **You want it free:** freeCodeCamp, or the Iro free tier for AI.
 
-Not sure where your AI skills stand? Take the free [AI rank quiz](/quiz), ten questions and about two minutes.
+Not sure where your AI skills stand? Take the free [AI rank quiz](/quiz), ten questions and about four minutes.
 
 ## Sources
 
@@ -109,7 +109,7 @@ For AI skills without coding, Iro AI. For coding in a similar bite-size format, 
 
 **Is there a free alternative to Enki?**
 
-Yes. freeCodeCamp is fully free for coding, Codecademy has free basic courses, and Iro AI gives you a full AI lesson every day for free.
+Yes. freeCodeCamp is fully free for coding, Codecademy has free basic courses, and Iro AI gives you one full AI lesson a day, free.
 
 **Is Iro AI like Enki?**
 

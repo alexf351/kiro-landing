@@ -123,5 +123,18 @@
     "/ai-for-work",
     "/how-to-learn-ai",
     "/quiz"
-  ]
+  ],
+  "hero": {
+    "slug": "ai-for-real-estate-guide",
+    "alt": "AI for real estate. Illustrated with a house with a yellow door.",
+    "widths": [
+      640,
+      1200
+    ],
+    "width": 1200,
+    "height": 630,
+    "fallback": "/assets/og/ai-for-real-estate-guide.png",
+    "replacesSectionArt": true
+  },
+  "ogImage": "https://tryiro.com/assets/og/ai-for-real-estate-guide.png"
 }

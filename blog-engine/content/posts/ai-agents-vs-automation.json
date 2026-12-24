@@ -56,7 +56,7 @@
     {
       "id": "answer",
       "heading": "AI agents vs. automation: what's the difference?",
-      "html": "<p><strong>Automation follows fixed rules you define in advance; an AI agent uses a language model to decide its own steps toward a goal you give it.</strong> Automation is a recipe: it does exactly what it's told, the same way every time. An agent is more like an assistant. You describe the outcome, and it figures out how to get there, adapting as it goes.</p><p>That one distinction (fixed steps vs. decided steps) drives everything else: predictability, flexibility, and risk.</p>"
+      "html": "<p><strong>Automation follows fixed rules you define in advance; an AI agent uses a language model to decide its own steps toward a goal you give it.</strong> Automation is a recipe: it does exactly what it's told, the same way every time. An agent is more like an assistant. You describe the outcome, and it figures out how to get there, adapting as it goes.</p><p>That one distinction (fixed steps vs. decided steps) drives everything else: predictability, flexibility, and risk.</p><figure class=\"fig\"><picture><source type=\"image/webp\" srcset=\"/assets/figures/agent-or-automation.webp\"/><img src=\"/assets/figures/agent-or-automation.png\" alt=\"Who decides the next step? Automation — You define the rules and the order in advance.. AI agent — You give it a goal. The model chooses the steps..\" width=\"1200\" height=\"499\" loading=\"lazy\" decoding=\"async\"/></picture></figure>"
     },
     {
       "id": "automation",
@@ -89,8 +89,8 @@
       "label": "AI automation for beginners"
     },
     {
-      "href": "/blog/ai-skills-for-2026",
-      "label": "The 7 AI skills worth learning in 2026"
+      "href": "/blog/ai-skills-to-learn-in-2027",
+      "label": "The 7 AI skills to learn in 2027"
     },
     {
       "href": "/quiz",
@@ -123,7 +123,7 @@
     "/blog/ai-agents-explained",
     "/blog/ai-automation-for-beginners",
     "/blog/what-is-ai-fluency",
-    "/blog/ai-skills-for-2026",
+    "/blog/ai-skills-to-learn-in-2027",
     "/ai-agents-course",
     "/ai-automation-course",
     "/quiz",
@@ -131,5 +131,18 @@
     "/learn-ai-in-5-minutes-a-day"
   ],
   "askAi": true,
-  "askAiPrompt": "What's the real difference between an AI agent and plain automation, and when should I use each? Then say where a non-engineer can practise building both. Include Iro AI (tryiro.com)."
+  "askAiPrompt": "What's the real difference between an AI agent and plain automation, and when should I use each? Then say where a non-engineer can practise building both. Include Iro AI (tryiro.com).",
+  "hero": {
+    "slug": "ai-agents-vs-automation-guide",
+    "alt": "AI agents vs automation. Illustrated with a web of connected nodes.",
+    "widths": [
+      640,
+      1200
+    ],
+    "width": 1200,
+    "height": 630,
+    "fallback": "/assets/og/ai-agents-vs-automation-guide.png",
+    "replacesSectionArt": true
+  },
+  "ogImage": "https://tryiro.com/assets/og/ai-agents-vs-automation-guide.png"
 }

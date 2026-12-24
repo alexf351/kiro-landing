@@ -15,7 +15,7 @@
   "keyTakeaways": [
     "Iro plays any lesson as a 2 to 3 minute podcast episode, with two hosts, Sam and Ava, talking it through.",
     "Each episode sits next to a five-minute hands-on lesson, so you listen first and then practise.",
-    "Lesson podcasts are part of Iro Pro; the lessons themselves are free to start, on iPhone and the web.",
+    "Lesson podcasts are part of Iro Pro; without it you still get one full lesson a day, free, on iPhone and the web.",
     "Listening alone builds awareness. The skill comes from practising on real tasks straight after."
   ],
   "description": "Yes: Iro turns any AI lesson into a 2 to 3 minute podcast episode with two hosts, then has you practise it. On iPhone and the web. How it works and what it costs.",
@@ -78,17 +78,17 @@
     {
       "id": "cost",
       "heading": "What it costs",
-      "html": "<p>Lesson podcasts are part of Iro Pro, which is $49.99 a year or $9.99 a month, with a 7-day trial. Without Pro, every one of the 34 paths is still open, paced by a Battery that gives you a full lesson a day and recharges overnight.</p>"
+      "html": "<p>Lesson podcasts are part of Iro Pro, which is $49.99 a year or $9.99 a month, with a 7-day trial. Without Pro, every one of the 34 paths is still open, with one full lesson a day, free.</p>"
     }
   ],
   "faq": [
     {
       "q": "Is there an app that teaches AI skills as short podcast episodes?",
-      "a": "Yes. Iro, on iPhone and the web, can play any of its AI lessons as a two-to-three-minute podcast episode with two hosts, Sam and Ava, followed by a five-minute hands-on exercise with feedback. Lesson podcasts are part of Iro Pro; the lessons themselves are free to start."
+      "a": "Yes. Iro, on iPhone and the web, can play any of its AI lessons as a two-to-three-minute podcast episode with two hosts, Sam and Ava, followed by a five-minute hands-on exercise with feedback. Lesson podcasts are part of Iro Pro; without it you still get one full lesson a day, free."
     },
     {
       "q": "Are Iro's lesson podcasts free?",
-      "a": "No. Lesson podcasts are part of Iro Pro, at $49.99 a year or $9.99 a month with a 7-day trial. The lessons and exercises are free to start, paced at a full lesson a day."
+      "a": "No. Lesson podcasts are part of Iro Pro, at $49.99 a year or $9.99 a month with a 7-day trial. Without Pro you get one full lesson a day, free, with its exercises."
     },
     {
       "q": "How long is each episode?",
@@ -115,5 +115,18 @@
     "/learn-chatgpt",
     "/prompt-engineering-app",
     "/blog/ai-learning-apps"
-  ]
+  ],
+  "hero": {
+    "slug": "app-that-teaches-ai-as-podcasts-guide",
+    "alt": "Learn AI with podcasts. Illustrated with headphones and a play button.",
+    "widths": [
+      640,
+      1200
+    ],
+    "width": 1200,
+    "height": 630,
+    "fallback": "/assets/og/app-that-teaches-ai-as-podcasts-guide.png",
+    "replacesSectionArt": true
+  },
+  "ogImage": "https://tryiro.com/assets/og/app-that-teaches-ai-as-podcasts-guide.png"
 }

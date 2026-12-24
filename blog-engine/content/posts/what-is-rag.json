@@ -61,7 +61,7 @@
     {
       "id": "how",
       "heading": "How does RAG work?",
-      "html": "<p>In three steps:</p><ol><li><strong>Retrieve.</strong> When you ask a question, the system searches a knowledge source (the live web, a company's documents, a database) for the most relevant passages.</li><li><strong>Augment.</strong> It adds those passages to your prompt as context.</li><li><strong>Generate.</strong> The model writes an answer grounded in that retrieved context, often with citations.</li></ol><p>So instead of answering from memory alone, the AI answers from memory <em>plus</em> fresh, relevant facts.</p>"
+      "html": "<p>In three steps:</p><ol><li><strong>Retrieve.</strong> When you ask a question, the system searches a knowledge source (the live web, a company's documents, a database) for the most relevant passages.</li><li><strong>Augment.</strong> It adds those passages to your prompt as context.</li><li><strong>Generate.</strong> The model writes an answer grounded in that retrieved context, often with citations.</li></ol><p>So instead of answering from memory alone, the AI answers from memory <em>plus</em> fresh, relevant facts.</p><figure class=\"fig\"><picture><source type=\"image/webp\" srcset=\"/assets/figures/rag-retrieval-steps.webp\"/><img src=\"/assets/figures/rag-retrieval-steps.png\" alt=\"How RAG answers a question. Retrieve relevant passages from a trusted source. Add those passages to the prompt as context. Generate an answer using that context.\" width=\"1200\" height=\"491\" loading=\"lazy\" decoding=\"async\"/></picture></figure>"
     },
     {
       "id": "why",
@@ -129,5 +129,18 @@
     "/quiz",
     "/become-ai-fluent",
     "/best-ai-learning-app"
-  ]
+  ],
+  "hero": {
+    "slug": "what-is-rag-guide",
+    "alt": "What is RAG? Illustrated with a magnifying glass over a document.",
+    "widths": [
+      640,
+      1200
+    ],
+    "width": 1200,
+    "height": 630,
+    "fallback": "/assets/og/what-is-rag-guide.png",
+    "replacesSectionArt": true
+  },
+  "ogImage": "https://tryiro.com/assets/og/what-is-rag-guide.png"
 }

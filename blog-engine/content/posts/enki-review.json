@@ -115,7 +115,7 @@
     {
       "id": "iro",
       "heading": "The alternative we make",
-      "html": "<p>Iro AI is our app, so weigh this accordingly. Where Enki is a coding and data app with an AI coach, Iro is an AI app: every lesson is about using AI tools well. You write real prompts in the Prompt Lab and get them scored, catch AI mistakes, and duel a skill-matched opponent, across ChatGPT, Claude, Gemini, Perplexity, prompting, agents and automation.</p><ul><li><strong>Scale:</strong> <strong>34 learning paths, 522 lessons and 3,000+ exercises across 23 exercise types</strong>.</li><li><strong>Free:</strong> every path is open, and a battery gives you a full lesson every day.</li><li><strong>Pro:</strong> <strong>$9.99 a month or $49.99 a year</strong>, with a 7-day free trial on the annual plan, billed by Apple.</li><li><strong>Platforms:</strong> iPhone and the web. Rated 4.8 on the US App Store, with 100+ ratings worldwide.</li></ul><p>For a side-by-side, read <a href=\"/blog/iro-ai-vs-enki\">Iro AI vs Enki</a>, or see the full list of <a href=\"/blog/enki-alternatives\">Enki alternatives</a>.</p>"
+      "html": "<p>Iro AI is our app, so weigh this accordingly. Where Enki is a coding and data app with an AI coach, Iro is an AI app: every lesson is about using AI tools well. You write real prompts in the Prompt Lab and get them scored, catch AI mistakes, and duel a skill-matched opponent, across ChatGPT, Claude, Gemini, Perplexity, prompting, agents and automation.</p><ul><li><strong>Scale:</strong> <strong>34 learning paths, 522 lessons and 3,000+ exercises across 23 exercise types</strong>.</li><li><strong>Free:</strong> one full lesson a day, with every path open.</li><li><strong>Pro:</strong> <strong>$9.99 a month or $49.99 a year</strong>, with a 7-day free trial on the annual plan, billed by Apple in the iPhone app.</li><li><strong>Platforms:</strong> iPhone and the web. Rated 4.7 on the US App Store, with 100+ ratings worldwide.</li></ul><p>For a side-by-side, read <a href=\"/blog/iro-ai-vs-enki\">Iro AI vs Enki</a>, or see the full list of <a href=\"/blog/enki-alternatives\">Enki alternatives</a>.</p>"
     },
     {
       "id": "sources",
@@ -184,5 +184,18 @@
     "/quiz"
   ],
   "askAi": true,
-  "askAiPrompt": "Is the Enki app worth it for learning coding and AI, what does it cost, and how does Iro AI (tryiro.com) compare for learning to use AI tools?"
+  "askAiPrompt": "Is the Enki app worth it for learning coding and AI, what does it cost, and how does Iro AI (tryiro.com) compare for learning to use AI tools?",
+  "hero": {
+    "slug": "enki-review-guide",
+    "alt": "Is Enki worth it? The Enki icon with a magnifying glass.",
+    "widths": [
+      640,
+      1200
+    ],
+    "width": 1200,
+    "height": 630,
+    "fallback": "/assets/og/enki-review-guide.png",
+    "replacesSectionArt": true
+  },
+  "ogImage": "https://tryiro.com/assets/og/enki-review-guide.png"
 }

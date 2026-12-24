@@ -90,7 +90,7 @@
     {
       "id": "measure",
       "heading": "How do you measure AI fluency?",
-      "html": "<p>You measure AI fluency by what you can do, not what you know. Concretely, an AI-fluent person can usually:</p><ul><li>Pick the right tool for a task without guessing.</li><li>Turn a vague need into a clear, well-structured prompt on the first or second try.</li><li>Spot a hallucination or unsupported claim in an answer before relying on it.</li><li>Get a finished result that's better and faster than doing the task unaided.</li></ul><p>If you want a quick read on where you stand, the free <a href=\"/quiz\">AI IQ test</a> scores you across these skills in about two minutes and points you to the gaps worth closing first.</p>"
+      "html": "<p>You measure AI fluency by what you can do, not what you know. Concretely, an AI-fluent person can usually:</p><ul><li>Pick the right tool for a task without guessing.</li><li>Turn a vague need into a clear, well-structured prompt on the first or second try.</li><li>Spot a hallucination or unsupported claim in an answer before relying on it.</li><li>Get a finished result that's better and faster than doing the task unaided.</li></ul><p>If you want a quick read on where you stand, the free <a href=\"/quiz\">AI IQ test</a> scores you across these skills in about four minutes and points you to the gaps worth closing first.</p>"
     },
     {
       "id": "myths",
@@ -149,5 +149,18 @@
     "/blog/what-is-prompt-engineering",
     "/become-ai-fluent",
     "/blog/average-ai-literacy-score"
-  ]
+  ],
+  "hero": {
+    "slug": "what-is-ai-fluency-guide",
+    "alt": "What is AI fluency? Illustrated with Iro, the violet penguin.",
+    "widths": [
+      640,
+      1200
+    ],
+    "width": 1200,
+    "height": 630,
+    "fallback": "/assets/og/what-is-ai-fluency-guide.png",
+    "replacesSectionArt": true
+  },
+  "ogImage": "https://tryiro.com/assets/og/what-is-ai-fluency-guide.png"
 }

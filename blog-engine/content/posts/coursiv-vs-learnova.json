@@ -12,6 +12,7 @@
     "If lessons feel like homework you never finish, the real answer may be neither: practice-first apps like Iro AI build the habit instead."
   ],
   "description": "An honest Coursiv vs Learnova comparison for 2026: how the two AI learning apps differ on teaching style, pricing and free access, plus a third option.",
+  "disclosure": true,
   "keywords": [
     "Coursiv vs Learnova",
     "Coursiv review",
@@ -74,7 +75,7 @@
     {
       "id": "learnova",
       "heading": "Where Learnova wins",
-      "html": "<p>Breadth and checkpoints are where Learnova pulls ahead. Instead of one challenge, it breaks AI tools into a library of step-by-step courses with quizzes along the way and a hands-on playground to try things. It also offers a free basic tier, which makes it easier to evaluate before paying. If you want to browse a catalog and pick your own route through it, Learnova fits that shape better.</p>"
+      "html": "<p>Breadth and checkpoints are where Learnova pulls ahead. Instead of one challenge, it breaks AI tools into a library of step-by-step courses with quizzes along the way and a hands-on playground to try things. It also offers a free basic tier, which makes it easier to evaluate before paying. If you want to browse a catalog and pick your own route through it, Learnova fits that shape better.</p><figure class=\"fig\"><picture><source type=\"image/webp\" srcset=\"/assets/figures/coursiv-learnova-learning-formats.webp\"/><img src=\"/assets/figures/coursiv-learnova-learning-formats.png\" alt=\"Coursiv offers a guided 28-day challenge. Learnova offers a library of courses with quizzes and a practice playground.\" width=\"1200\" height=\"710\" loading=\"lazy\" decoding=\"async\"/></picture></figure>"
     },
     {
       "id": "pricing",
@@ -84,7 +85,7 @@
     {
       "id": "third",
       "heading": "The third option: skip the course format entirely",
-      "html": "<p>Here's the uncomfortable question about both apps: <em>do you actually finish course-style lessons?</em> If guided lessons feel like homework (you start the challenge, fall behind by day 9, and quietly stop opening the app), the fix isn't a different course app. It's a different learning model.</p>\n<p><a href=\"/\">Iro AI</a> is built on active practice instead: game-like drills where you write real prompts, get instant feedback, keep a streak, and climb ranks, about five minutes a day, more Duolingo than curriculum. <a href=\"/quiz\">A free AI IQ test</a> shows you where to start (no signup), the built-in <strong>Ask Iro</strong> coach explains anything you get stuck on by chat or voice, and <strong>Custom Paths</strong> generate a structured path on any topic you type, not just AI. It's free to start on iOS or <a href=\"https://app.tryiro.com\">in the browser</a>, and Pro is one predictable price: $49.99 a year (about $4.17 a month) with a 7-day free trial.</p>\n<p>The scale, since a drills app can read as the lighter option against two course catalogues when it is the reverse: <strong>34 learning paths, 522 lessons and 3,000+ hands-on exercises across 23 exercise types</strong>, covering ChatGPT, Claude, Gemini, Perplexity, Grok, Copilot, prompting, agents and automation. The <strong>Prompt Lab</strong> grades prompts you write against a live model, and there are live <strong>duels</strong>, an <strong>Image Lab</strong>, and certificates you earn free and claim with Pro. Every path is open on the free tier.</p>\n<p>For the deeper dives, see <a href=\"/blog/iro-ai-vs-coursiv\">Iro AI vs Coursiv</a> and <a href=\"/blog/iro-ai-vs-learnova\">Iro AI vs Learnova</a>.</p><p class=\"note\">Third-party prices and ratings here are US figures at the time of writing and change without notice. Last reviewed August 2026.</p>"
+      "html": "<p>Here's the uncomfortable question about both apps: <em>do you actually finish course-style lessons?</em> If guided lessons feel like homework (you start the challenge, fall behind by day 9, and quietly stop opening the app), the fix isn't a different course app. It's a different learning model.</p>\n<p><a href=\"/\">Iro AI</a> is built on active practice instead: game-like drills where you write real prompts, get instant feedback, keep a streak, and climb ranks, about five minutes a day, more Duolingo than curriculum. <a href=\"/quiz\">A free AI IQ test</a> shows you where to start (no signup), the built-in <strong>Ask Iro</strong> coach explains anything you get stuck on by chat or voice, and <strong>Custom Paths</strong> generate a structured path on any topic you type, not just AI. You get one full lesson a day, free, on iPhone or <a href=\"https://app.tryiro.com\">in the browser</a>, and Pro is one predictable price: $49.99 a year (about $4.17 a month) with a 7-day free trial.</p>\n<p>The scale, since a drills app can read as the lighter option against two course catalogues when it is the reverse: <strong>34 learning paths, 522 lessons and 3,000+ hands-on exercises across 23 exercise types</strong>, covering ChatGPT, Claude, Gemini, Perplexity, Grok, Copilot, prompting, agents and automation. The <strong>Prompt Lab</strong> grades prompts you write against a live model, and there are live <strong>duels</strong>, an <strong>Image Lab</strong>, and certificates you earn free and claim with Pro. Every path is open on the free tier.</p>\n<p>For the deeper dives, see <a href=\"/blog/iro-ai-vs-coursiv\">Iro AI vs Coursiv</a> and <a href=\"/blog/iro-ai-vs-learnova\">Iro AI vs Learnova</a>.</p><p class=\"note\">Third-party prices and ratings here are US figures at the time of writing and change without notice. Last reviewed August 2026.</p>"
     },
     {
       "id": "choose",
@@ -125,7 +126,7 @@
     },
     {
       "q": "Do Coursiv or Learnova have free versions?",
-      "a": "Learnova offers a free basic tier with limited access. Coursiv usually leads with a paid introductory offer rather than a free tier. Iro AI is free to start, and the <a href=\"/quiz\">free AI IQ test</a> requires no signup at all."
+      "a": "Learnova offers a free basic tier with limited access. Coursiv usually leads with a paid introductory offer rather than a free tier. Iro AI gives you one full lesson a day, free, and the <a href=\"/quiz\">free AI IQ test</a> requires no signup at all."
     },
     {
       "q": "Is there a better alternative to both?",
@@ -165,16 +166,15 @@
   "askAi": true,
   "askAiPrompt": "Coursiv vs Learnova: which AI learning app is actually worth it, and what does each refund policy require? Compare both with Iro AI (tryiro.com) on pricing and cancellation.",
   "hero": {
-    "slug": "coursiv-vs-learnova",
-    "alt": "A balance scale with two glass weights and a small gold sphere set apart beside it",
+    "slug": "coursiv-learnova-course-comparison",
+    "alt": "Coursiv vs Learnova, comparing a daily challenge with a course library.",
     "widths": [
       640,
-      1000,
-      1400
+      1200
     ],
-    "width": 1400,
-    "height": 788,
-    "fallback": "/assets/hero/coursiv-vs-learnova-1000.jpg"
+    "width": 1200,
+    "height": 630,
+    "fallback": "/assets/og/coursiv-learnova-course-comparison.png"
   },
-  "ogImage": "https://tryiro.com/assets/hero/coursiv-vs-learnova-og.jpg"
+  "ogImage": "https://tryiro.com/assets/og/coursiv-learnova-course-comparison.png"
 }

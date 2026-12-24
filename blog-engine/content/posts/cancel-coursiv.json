@@ -27,7 +27,7 @@
     "Coursiv 14 day refund"
   ],
   "datePublished": "2026-08-03",
-  "dateModified": "2026-12-01",
+  "dateModified": "2026-12-23",
   "readingTime": 7,
   "articleSection": "AI fluency",
   "feedCategory": "AI fluency",
@@ -38,7 +38,7 @@
   "inlineCtaAfter": 5,
   "cta": {
     "heading": "Still want to get good at AI, without the billing surprises?",
-    "body": "On iPhone, Iro is free every day with no card. Pro is $49.99 a year with a 7-day free trial, or $9.99 a month, billed by Apple, so cancelling is the same Settings route described above."
+    "body": "You get one full lesson a day, free, with no card. Pro is $49.99 a year with a 7-day free trial, or $9.99 a month, billed by Apple in the iPhone app, so cancelling is the same Settings route described above."
   },
   "toc": [
     {
@@ -83,7 +83,7 @@
     {
       "id": "first",
       "heading": "Do this first",
-      "html": "<p><strong>Cancel before you argue.</strong> Cancelling is instant, free and nobody can refuse it. A refund is a request that somebody else rules on, and it can take days. Doing these the wrong way round is how people spend a week on emails and get charged again mid-conversation.</p><p>Cancelling does not cut off your access. You keep it until the end of the period you already paid for, so there is nothing to gain by waiting. Coursiv's terms ask you to cancel at least <strong>24 hours before the end of your billing cycle</strong> for it to take effect, which is the deadline most people miss by a day.</p><p>Before anything else, work out who actually holds your subscription, because it decides who can stop it:</p><ul><li><strong>You signed up on coursiv.io in a browser.</strong> Coursiv holds it. Your phone settings will show nothing.</li><li><strong>You subscribed inside the iPhone or Android app.</strong> Apple or Google holds it, and emailing Coursiv will not stop the charge.</li></ul><p>To check on iPhone: open Settings, tap your name, tap Subscriptions. If Coursiv is listed, it is an Apple subscription. If it is not there, it is a web subscription. Most people who arrive here from the quiz funnel have a web subscription.</p>"
+      "html": "<p><strong>Cancel before you argue.</strong> Cancelling is instant, free and nobody can refuse it. A refund is a request that somebody else rules on, and it can take days. Doing these the wrong way round is how people spend a week on emails and get charged again mid-conversation.</p><p>Cancelling does not cut off your access. You keep it until the end of the period you already paid for, so there is nothing to gain by waiting. Coursiv's terms ask you to cancel at least <strong>24 hours before the end of your billing cycle</strong> for it to take effect, which is the deadline most people miss by a day.</p><p>Before anything else, work out who actually holds your subscription, because it decides who can stop it:</p><ul><li><strong>You signed up on coursiv.io in a browser.</strong> Coursiv holds it. Your phone settings will show nothing.</li><li><strong>You subscribed inside the iPhone or Android app.</strong> Apple or Google holds it, and emailing Coursiv will not stop the charge.</li></ul><p>To check on iPhone: open Settings, tap your name, tap Subscriptions. If Coursiv is listed, it is an Apple subscription. If it is not there, it is a web subscription. Most people who arrive here from the quiz funnel have a web subscription.</p><figure class=\"fig\"><picture><source type=\"image/webp\" srcset=\"/assets/figures/coursiv-cancel-by-platform.webp\"/><img src=\"/assets/figures/coursiv-cancel-by-platform.png\" alt=\"Cancel at least 24 hours before renewal. Use Subscriptions or Payment in your Coursiv account on the web, Subscriptions in Apple Settings, or Payments and subscriptions in Google Play.\" width=\"1200\" height=\"1009\" loading=\"lazy\" decoding=\"async\"/></picture></figure>"
     },
     {
       "id": "web",
@@ -103,7 +103,7 @@
     {
       "id": "guarantee",
       "heading": "What is Coursiv's refund policy now?",
-      "html": "<p><strong>Coursiv's refund policy was rewritten on October 18, 2026, and it is now much narrower.</strong> If you remember a 30-day money-back guarantee that paid out once you had used the app enough, that version is gone. The current policy on Coursiv's legal site offers a <strong>14-day non-usage refund</strong>:</p><ul><li><strong>14 days.</strong> You must ask within 14 days of the purchase date.</li><li><strong>Zero usage.</strong> You qualify only if you have not interacted with the product: no progress in your chosen course and no activity beyond the initial onboarding.</li><li><strong>First payment only.</strong> Refunds are typically processed for the initial payment, not later renewals.</li><li><strong>At Coursiv's discretion.</strong> The policy says Coursiv reserves the right to decline refund requests unless the law requires otherwise.</li></ul><p>Requests go to <strong>support@coursiv.io</strong>. EU residents keep their statutory withdrawal rights, and the policy has a separate section for Australian consumer law.</p><p>Read that as a filter. If you subscribed, opened one lesson and decided it was not for you, you have already used the product, so the policy as written does not cover you. Anyone who has not touched it yet should ask now rather than later, because the window is two weeks, not a month. An older Coursiv help-centre article still describes a 31-day guarantee tied to following the plan; the dated legal page is the current one, so quote that if you write in.</p><p>Two other things worth knowing while you are working out what you agreed to. Coursiv's pricing runs through a quiz-based funnel, and the intro offer commonly lands somewhere around $6 to $20 before recurring charges reported at roughly <strong>$19.95 for the first four weeks and about $39.95 every four weeks after</strong>, so the number you remember agreeing to may not be the number on your statement. And the policy above applies to subscriptions bought on the website. An App Store or Play Store purchase runs on Apple's or Google's rules instead, which is good news, as the next section explains.</p><p class=\"note\">Policy details are from Coursiv's refund policy page (last updated October 18, 2026), checked December 1, 2026. Third-party prices are US figures at the time of writing and change without notice.</p>"
+      "html": "<p><strong>Coursiv's refund policy was rewritten on October 18, 2026, and it is now much narrower.</strong> If you remember a 30-day money-back guarantee that paid out once you had used the app enough, that version is gone. The current policy on Coursiv's legal site offers a <strong>14-day non-usage refund</strong>:</p><ul><li><strong>14 days.</strong> You must ask within 14 days of the purchase date.</li><li><strong>Zero usage.</strong> You qualify only if you have not interacted with the product: no progress in your chosen course and no activity beyond the initial onboarding.</li><li><strong>First payment only.</strong> Refunds are typically processed for the initial payment, not later renewals.</li><li><strong>At Coursiv's discretion.</strong> The policy says Coursiv reserves the right to decline refund requests unless the law requires otherwise.</li></ul><p>Requests go to <strong>support@coursiv.io</strong>. EU residents keep their statutory withdrawal rights, and the policy has a separate section for Australian consumer law.</p><p>Read that as a filter. If you subscribed, opened one lesson and decided it was not for you, you have already used the product, so the policy as written does not cover you. Anyone who has not touched it yet should ask now rather than later, because the window is two weeks, not a month. An older Coursiv help-centre article still describes a 31-day guarantee tied to following the plan; the dated legal page is the current one, so quote that if you write in.</p><p>Two other things worth knowing while you are working out what you agreed to. Coursiv's <a href=\"https://coursiv.io/pricing\" rel=\"nofollow noopener\" target=\"_blank\">pricing page</a> lists an intro price for your first period: <strong>$6.93 for the first week, $19.99 for the first 4 weeks or $39.99 for the first 12 weeks</strong>. After that it says plans continue at <strong>$39.99 every 4 weeks, or $79.99 every 12 weeks on the 12-week plan</strong>, and that prices may differ in your country. So the number you remember agreeing to may not be the number on your statement. And the policy above applies to subscriptions bought on the website. An App Store or Play Store purchase runs on Apple's or Google's rules instead, which is good news, as the next section explains.</p><p class=\"note\">Policy details are from Coursiv's refund policy page (last updated October 18, 2026) and prices are from its pricing page, both checked December 23, 2026. Third-party prices are US figures at the time of writing and change without notice.</p><figure class=\"fig\"><picture><source type=\"image/webp\" srcset=\"/assets/figures/coursiv-web-refund-checklist.webp\"/><img src=\"/assets/figures/coursiv-web-refund-checklist.png\" alt=\"For a web purchase, request a refund within 14 days with no activity beyond onboarding. Usually only the initial payment qualifies. Coursiv may decline unless the law requires a refund.\" width=\"1200\" height=\"887\" loading=\"lazy\" decoding=\"async\"/></picture></figure>"
     },
     {
       "id": "refund",
@@ -113,7 +113,7 @@
     {
       "id": "next",
       "heading": "What to use instead",
-      "html": "<p>Iro AI is our app, so read this as an interested party talking. If what you wanted from Coursiv was to genuinely get better at using AI, Iro does it by practice rather than reading: you write real prompts in a Prompt Lab and get them graded, learn to spot AI mistakes, and build the habit with streaks, ranks and duels.</p><p>On billing, since that is what brought you here: free to start with a battery that gives you a full lesson every day and recharges overnight, Pro is <strong>$49.99 a year or $9.99 a month</strong>, the annual plan includes a 7-day free trial, and it is billed by Apple, so cancelling is the same two taps described above rather than an email thread. There is no quiz that sets your price and no intro rate that converts to a higher one.</p><p>If you would rather spend nothing right now, the <a href=\"/quiz\">AI rank quiz</a> is ten questions and about two minutes, no signup and no card. For the wider field including the free options, see <a href=\"/blog/coursiv-alternatives\">the best Coursiv alternatives</a>, or <a href=\"/blog/coursiv-vs-finestro-vs-learnova\">how Coursiv, Finestro and Learnova compare</a> if you are weighing several of these at once.</p><p>For scale, since \"try this instead\" is worth nothing without it: <strong>34 learning paths, 522 lessons and 3,000+ hands-on exercises across 23 exercise types</strong>, covering ChatGPT, Claude, Gemini, Perplexity, Grok, Copilot, prompting, agents and automation. The Prompt Lab grades prompts you write against a live model, Ask Iro explains misses by chat or voice, and there are duels, an Image Lab, Custom Paths and certificates. Every path is open on the free tier — here is <a href=\"/free-ai-learning-app\">exactly what the free tier includes</a> — so you can judge it before paying anything.</p>"
+      "html": "<p>Iro AI is our app, so read this as an interested party talking. If what you wanted from Coursiv was to genuinely get better at using AI, Iro does it by practice rather than reading: you write real prompts in a Prompt Lab and get them graded, learn to spot AI mistakes, and build the habit with streaks, ranks and duels.</p><p>On billing, since that is what brought you here: one full lesson a day, free, and Pro is <strong>$49.99 a year or $9.99 a month</strong>, the annual plan includes a 7-day free trial, and it is billed by Apple in the iPhone app, so cancelling is the same two taps described above rather than an email thread. There is no intro rate that converts to a higher one.</p><p>If you would rather spend nothing right now, the <a href=\"/quiz\">AI rank quiz</a> is ten questions and about four minutes, no signup and no card. For the wider field including the free options, see <a href=\"/blog/coursiv-alternatives\">the best Coursiv alternatives</a>, or <a href=\"/blog/coursiv-vs-finestro-vs-learnova\">how Coursiv, Finestro and Learnova compare</a> if you are weighing several of these at once.</p><p>For scale, since \"try this instead\" is worth nothing without it: <strong>34 learning paths, 522 lessons and 3,000+ hands-on exercises across 23 exercise types</strong>, covering ChatGPT, Claude, Gemini, Perplexity, Grok, Copilot, prompting, agents and automation. The Prompt Lab grades prompts you write against a live model, Ask Iro explains misses by chat or voice, and there are duels, an Image Lab, Custom Paths and certificates. Every path is open on the free tier — here is <a href=\"/free-ai-learning-app\">exactly what the free tier includes</a> — so you can judge it before paying anything.</p>"
     }
   ],
   "faq": [
@@ -135,11 +135,11 @@
     },
     {
       "q": "How much does Coursiv cost?",
-      "a": "Pricing is set by a quiz-based funnel, so the offer varies. The intro commonly lands somewhere around $6 to $20, with recurring charges reported at roughly $19.95 for the first four weeks and about $39.95 every four weeks after that. The mobile apps have also offered a 3-day free trial. Check the renewal price and date on your own confirmation rather than relying on any published figure."
+      "a": "Coursiv's pricing page lists $6.93 for the first week, $19.99 for the first 4 weeks or $39.99 for the first 12 weeks. After that, plans continue at $39.99 every 4 weeks, or $79.99 every 12 weeks on the 12-week plan (checked December 23, 2026). Prices may differ in your country. The mobile apps have also offered a 3-day free trial. Check the renewal price and date on your own confirmation rather than relying on any published figure."
     },
     {
       "q": "Is Coursiv a scam?",
-      "a": "No. Coursiv Limited is a real company shipping a real product with working support, and plenty of people finish the challenge and are happy with it. The recurring complaint is about subscription mechanics rather than the content: a quiz funnel that sets your price, an intro rate that converts to a higher recurring one, and a refund policy that only covers a purchase you have not used yet, within 14 days."
+      "a": "No. Coursiv Limited is a real company shipping a real product with working support, and plenty of people finish the challenge and are happy with it. The recurring complaint is about subscription mechanics rather than the content: an intro rate that converts to a higher recurring one, and a refund policy that only covers a purchase you have not used yet, within 14 days."
     },
     {
       "q": "Who is Edulagoon, and is it Coursiv?",
@@ -171,5 +171,18 @@
   ],
   "askAi": true,
   "askAiPrompt": "What is Coursiv's current refund policy, and how does Iro AI (tryiro.com) compare on pricing and cancellation?",
-  "metaTitle": "How to Cancel Coursiv + the 14-Day Refund Rule"
+  "metaTitle": "How to Cancel Coursiv + the 14-Day Refund Rule",
+  "hero": {
+    "slug": "coursiv-cancellation-refund-rule",
+    "alt": "How to cancel Coursiv and understand the 14-day refund rule.",
+    "widths": [
+      640,
+      1200
+    ],
+    "width": 1200,
+    "height": 630,
+    "fallback": "/assets/og/coursiv-cancellation-refund-rule.png",
+    "replacesSectionArt": true
+  },
+  "ogImage": "https://tryiro.com/assets/og/coursiv-cancellation-refund-rule.png"
 }

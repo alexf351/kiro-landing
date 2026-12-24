@@ -185,5 +185,17 @@
   "ctaHeading": "Practice AI for data analysis.",
   "ctaBody": "Iro turns SQL, formulas, and result-explaining into five-minute exercises with feedback — so the next messy query or stakeholder ask is a rep you've already done.",
   "datePublished": "2026-07-09",
-  "dateModified": "2026-11-06"
+  "dateModified": "2026-11-06",
+  "hero": {
+    "slug": "ai-for-data-analysts-guide",
+    "alt": "AI for data analysts. Illustrated with code brackets and a slash.",
+    "widths": [
+      640,
+      1200
+    ],
+    "width": 1200,
+    "height": 630,
+    "fallback": "/assets/og/ai-for-data-analysts-guide.png"
+  },
+  "ogImage": "https://tryiro.com/assets/og/ai-for-data-analysts-guide.png"
 }

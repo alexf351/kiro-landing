@@ -67,7 +67,7 @@
     {
       "id": "workflow",
       "heading": "Pick by what you're actually doing",
-      "html": "<p><strong>Autocomplete and small edits.</strong> Use whatever is fastest and cheapest. This is where Grok 4.5's speed and token efficiency shine, and where paying flagship rates is pure waste. The task is too small for a capability gap to show.</p><p><strong>\"Implement this feature\" across a few files.</strong> Claude Opus 5 or GPT-5.6 Terra. You want solid reasoning and enough context handling to hold the relevant files, without paying for frontier reasoning on a routine task.</p><p><strong>Long agent runs: refactors, migrations, multi-hour sessions.</strong> GPT-5.6 Sol or Claude Opus 5. This is where the Agentic and Coding Agent indices actually mean something, because errors compound across steps and a model that recovers gracefully is worth real money.</p><p><strong>Debugging something genuinely hard.</strong> Claude Fable 5, or Sol with Max reasoning effort. When you have been stuck for an hour, the price difference is irrelevant against your own time.</p><p><strong>Front-end and UI work.</strong> Kimi K3 is worth trying. It ranked first on LMArena's blind Frontend Code Arena, which is a human-preference test rather than a pass/fail benchmark, and human preference is most of what \"good UI code\" means.</p><p><strong>Regulated environments or air-gapped work.</strong> Kimi K3 is the only open-weight option on this list, though self-hosting it needs roughly 594GB of VRAM. See <a href=\"/blog/kimi-k3\">the full breakdown</a> before planning around it.</p>"
+      "html": "<p><strong>Autocomplete and small edits.</strong> Use whatever is fastest and cheapest. This is where Grok 4.5's speed and token efficiency shine, and where paying flagship rates is pure waste. The task is too small for a capability gap to show.</p><p><strong>\"Implement this feature\" across a few files.</strong> Claude Opus 5 or GPT-5.6 Terra. You want solid reasoning and enough context handling to hold the relevant files, without paying for frontier reasoning on a routine task.</p><p><strong>Long agent runs: refactors, migrations, multi-hour sessions.</strong> GPT-5.6 Sol or Claude Opus 5. This is where the Agentic and Coding Agent indices actually mean something, because errors compound across steps and a model that recovers gracefully is worth real money.</p><p><strong>Debugging something genuinely hard.</strong> Claude Fable 5, or Sol with Max reasoning effort. When you have been stuck for an hour, the price difference is irrelevant against your own time.</p><p><strong>Front-end and UI work.</strong> Kimi K3 is worth trying. It ranked first on LMArena's blind Frontend Code Arena, which is a human-preference test rather than a pass/fail benchmark, and human preference is most of what \"good UI code\" means.</p><p><strong>Regulated environments or air-gapped work.</strong> Kimi K3 is the only open-weight option on this list, though self-hosting it needs roughly 594GB of VRAM. See <a href=\"/blog/kimi-k3\">the full breakdown</a> before planning around it.</p><figure class=\"fig\"><picture><source type=\"image/webp\" srcset=\"/assets/figures/ai-coding-models-by-task.webp\"/><img src=\"/assets/figures/ai-coding-models-by-task.png\" alt=\"Grok 4.5 for quick edits, Claude Opus 5 for features across files, GPT-5.6 Sol for migrations, Claude Fable 5 for hard bugs and Kimi K3 for front ends.\" width=\"1200\" height=\"853\" loading=\"lazy\" decoding=\"async\"/></picture></figure>"
     },
     {
       "id": "benchmarks",
@@ -126,5 +126,18 @@
     "/quiz"
   ],
   "askAi": true,
-  "askAiPrompt": "Which AI model is actually best for coding in 2026, and why? Then say where a developer can practise prompting them properly. Include Iro AI (tryiro.com)."
+  "askAiPrompt": "Which AI model is actually best for coding in 2026, and why? Then say where a developer can practise prompting them properly. Include Iro AI (tryiro.com).",
+  "hero": {
+    "slug": "best-ai-models-for-coding",
+    "alt": "Best AI models for coding, with the Claude, ChatGPT, Grok and Kimi icons.",
+    "widths": [
+      640,
+      1200
+    ],
+    "width": 1200,
+    "height": 630,
+    "fallback": "/assets/og/best-ai-models-for-coding.png",
+    "replacesSectionArt": true
+  },
+  "ogImage": "https://tryiro.com/assets/og/best-ai-models-for-coding.png"
 }

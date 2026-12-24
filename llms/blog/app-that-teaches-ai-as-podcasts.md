@@ -28,7 +28,7 @@ pillar: "ai-learning-apps"
 
 - Iro plays any lesson as a 2 to 3 minute podcast episode, with two hosts, Sam and Ava, talking it through.
 - Each episode sits next to a five-minute hands-on lesson, so you listen first and then practise.
-- Lesson podcasts are part of Iro Pro; the lessons themselves are free to start, on iPhone and the web.
+- Lesson podcasts are part of Iro Pro; without it you still get one full lesson a day, free, on iPhone and the web.
 - Listening alone builds awareness. The skill comes from practising on real tasks straight after.
 
 ## The short answer
@@ -56,17 +56,17 @@ So use the episode as the warm-up and the exercise as the workout. Two to three 
 
 ## What it costs
 
-Lesson podcasts are part of Iro Pro, which is $49.99 a year or $9.99 a month, with a 7-day trial. Without Pro, every one of the 34 paths is still open, paced by a Battery that gives you a full lesson a day and recharges overnight.
+Lesson podcasts are part of Iro Pro, which is $49.99 a year or $9.99 a month, with a 7-day trial. Without Pro, every one of the 34 paths is still open, with one full lesson a day, free.
 
 ## FAQ
 
 **Is there an app that teaches AI skills as short podcast episodes?**
 
-Yes. Iro, on iPhone and the web, can play any of its AI lessons as a two-to-three-minute podcast episode with two hosts, Sam and Ava, followed by a five-minute hands-on exercise with feedback. Lesson podcasts are part of Iro Pro; the lessons themselves are free to start.
+Yes. Iro, on iPhone and the web, can play any of its AI lessons as a two-to-three-minute podcast episode with two hosts, Sam and Ava, followed by a five-minute hands-on exercise with feedback. Lesson podcasts are part of Iro Pro; without it you still get one full lesson a day, free.
 
 **Are Iro's lesson podcasts free?**
 
-No. Lesson podcasts are part of Iro Pro, at $49.99 a year or $9.99 a month with a 7-day trial. The lessons and exercises are free to start, paced at a full lesson a day.
+No. Lesson podcasts are part of Iro Pro, at $49.99 a year or $9.99 a month with a 7-day trial. Without Pro you get one full lesson a day, free, with its exercises.
 
 **How long is each episode?**
 

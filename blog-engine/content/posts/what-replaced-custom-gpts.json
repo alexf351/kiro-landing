@@ -1,0 +1,217 @@
+{
+  "slug": "what-replaced-custom-gpts",
+  "order": 184,
+  "pillar": "ai-tools",
+  "title": "What replaced custom GPTs in ChatGPT?",
+  "metaTitle": "What Replaced Custom GPTs? How to Make One Now",
+  "lede": "OpenAI retired custom GPTs on December 11, 2026. Projects took over for personal workflows and plugins for reusable ones. Here's how to rebuild yours.",
+  "keyTakeaways": [
+    "You can't make a new custom GPT anymore. Free, Go, Plus and Pro accounts can't create them, and GPTs retired on standard plans on December 11, 2026 at 10 a.m. Pacific.",
+    "Use a ChatGPT Project for your own repeat work. Every plan has Projects, including Free.",
+    "Use a plugin for workflows you reuse or share. Migrated GPTs became plugins: instructions turned into a skill, files into reference files.",
+    "Your old chats with a GPT are still in your history, but the GPT and its setup are gone unless you saved a copy."
+  ],
+  "description": "OpenAI retired custom GPTs on Dec 11, 2026. What replaced them (Projects and plugins), what happened to old GPTs, and how to rebuild yours step by step.",
+  "keywords": [
+    "what replaced custom gpts",
+    "how to make a custom gpt",
+    "how to create a custom gpt",
+    "custom gpt retired",
+    "custom gpts gone",
+    "custom gpt alternative",
+    "chatgpt projects",
+    "chatgpt plugins",
+    "gpt not found"
+  ],
+  "datePublished": "2026-12-20",
+  "dateModified": "2026-12-20",
+  "updatedNote": "Last updated: December 2026. Checked against OpenAI's own Help Center on December 20, 2026. ChatGPT's menus change often.",
+  "readingTime": 7,
+  "articleSection": "AI tools",
+  "feedCategory": "AI tools",
+  "feedTags": [
+    "AI tools",
+    "ChatGPT",
+    "Custom GPTs",
+    "Prompting"
+  ],
+  "inlineCtaAfter": 4,
+  "howToName": "How to rebuild a custom GPT as a ChatGPT Project",
+  "howToListSection": "project",
+  "toc": [
+    {
+      "href": "#answer",
+      "label": "What replaced custom GPTs?"
+    },
+    {
+      "href": "#timeline",
+      "label": "Can you still make one?"
+    },
+    {
+      "href": "#which-one",
+      "label": "Project or plugin?"
+    },
+    {
+      "href": "#migrated",
+      "label": "If your GPT was migrated"
+    },
+    {
+      "href": "#project",
+      "label": "Rebuild it as a Project"
+    },
+    {
+      "href": "#plugin",
+      "label": "Or build a plugin"
+    },
+    {
+      "href": "#sources",
+      "label": "Sources"
+    }
+  ],
+  "sections": [
+    {
+      "id": "answer",
+      "heading": "What replaced custom GPTs in ChatGPT?",
+      "html": "<p><strong>Two things replaced custom GPTs: Projects for your own repeat work, and plugins for workflows you want to reuse or hand to a team.</strong> A Project holds your instructions and files in one place, and every plan has them, including Free. A plugin packages instructions as a skill, plus reference files and connected apps, and it's what OpenAI moves old GPTs into.</p><p>If you came here to make a custom GPT, you can't anymore. Don't go looking for the old GPT builder. The steps below rebuild the same thing as a Project in about 10 minutes, or as a plugin if your plan lets you make one.</p>"
+    },
+    {
+      "id": "timeline",
+      "heading": "Can you still make a custom GPT?",
+      "html": "<p>No. Here's what OpenAI's Help Center says:</p><ul><li><strong>Personal accounts:</strong> Free, Go, Plus and Pro accounts can't create or publish new GPTs (<a href=\"https://help.openai.com/en/articles/8554397-creating-and-editing-gpts\" rel=\"nofollow noopener\" target=\"_blank\">Creating and editing GPTs</a>).</li><li><strong>October 26, 2026:</strong> new GPT creation ended for affected Enterprise workspaces, except FedRAMP.</li><li><strong>December 11, 2026 at 10 a.m. Pacific:</strong> custom GPTs retired on standard plans. Voice with custom GPTs ended the same day.</li><li><strong>February 28, 2027:</strong> FedRAMP workspaces and Enterprise workspaces with an approved deferral retire. It's also the last day Enterprise admins can migrate GPTs, but that doesn't bring back GPTs that already retired. If your workspace got its own notice, follow that.</li></ul><p>What you'll see now (<a href=\"https://help.openai.com/en/articles/20001519-custom-gpt-retirement-and-migration-faq\" rel=\"nofollow noopener\" target=\"_blank\">retirement and migration FAQ</a>):</p><ul><li><strong>Old GPT links:</strong> a GPT that wasn't migrated shows Not Found. A migrated one opens the plugin's details, but only if you have access to that plugin. It doesn't open the original GPT.</li><li><strong>The GPT directory:</strong> chatgpt.com/gpts now sends you to Plugins.</li><li><strong>Old chats:</strong> your conversations with a GPT stay readable in your chat history. That doesn't bring the GPT back, and you can't move those chats into a Project.</li></ul><p>If a guide tells you to click Explore GPTs, then Create, it was written before the change.</p>"
+    },
+    {
+      "id": "which-one",
+      "heading": "Project or plugin: which one should you use?",
+      "html": "<div class=\"cmp-wrap\"><table class=\"cmp-table\"><thead><tr><th></th><th>ChatGPT Project</th><th>ChatGPT plugin</th></tr></thead><tbody><tr><th>Best for</th><td>Your own repeat work, like a writing helper or a study buddy</td><td>A workflow you call by name or share with a team</td></tr><tr><th>Who can make one</th><td>Every plan, including Free</td><td>Business, Enterprise and Edu, if your workspace allows it. Create plugin also shows on Pro on the web. Plus isn't confirmed (see below)</td></tr><tr><th>Your old instructions</th><td>Paste them into Project settings</td><td>Become the plugin's skill</td></tr><tr><th>Your old files</th><td>Add them as project sources (Free 5, Go and Plus 25, Pro and work plans 40)</td><td>Become reference files</td></tr><tr><th>Apps and actions</th><td>No custom actions</td><td>Connected apps come along. Custom actions must be rebuilt</td></tr><tr><th>Sharing</th><td>You can share a Project with other people</td><td>Starts private. Sharing and publishing need separate permissions</td></tr></tbody></table></div><p>A simple rule: if it's just for you, make a Project. If a team will use it, or it needs to reach other apps, make a plugin. File limits are from OpenAI's <a href=\"https://help.openai.com/en/articles/10169521-projects-in-chatgpt\" rel=\"nofollow noopener\" target=\"_blank\">Projects help page</a>.</p>"
+    },
+    {
+      "id": "what-a-gpt-was",
+      "heading": "What a custom GPT really was",
+      "html": "<p>A custom GPT was three things stuck together:</p><ol><li><strong>Instructions:</strong> a long prompt that told ChatGPT who to be and how to answer.</li><li><strong>Knowledge:</strong> files it could read, like a style guide or a price list.</li><li><strong>Tools:</strong> web search, image making, code, and sometimes custom actions that called other apps.</li></ol><p>The instructions did most of the work. That's good news, because instructions are just a <a href=\"/blog/how-to-write-a-prompt\">well-written prompt</a>, and you can move a prompt anywhere.</p>"
+    },
+    {
+      "id": "migrated",
+      "heading": "If your GPT was migrated to a plugin",
+      "html": "<p>Some GPTs were moved into plugins before they retired. Here's what carried over, per OpenAI's <a href=\"https://help.openai.com/en/articles/20001519-custom-gpt-retirement-and-migration-faq\" rel=\"nofollow noopener\" target=\"_blank\">migration FAQ</a>:</p><ul><li><strong>Instructions</strong> became a skill inside the plugin.</li><li><strong>Knowledge files</strong> became the plugin's reference files.</li><li><strong>Connected apps</strong> came along, but each app still needs its own access and sign-in.</li><li><strong>Custom actions</strong> and the <strong>model you picked</strong> didn't transfer. Neither did sharing settings or the public link.</li><li><strong>Drafts</strong> didn't transfer. Migration used the last published version of the GPT.</li></ul><p>A newly migrated plugin starts private, so people who used your GPT don't get it automatically. After December 11, 2026, migrating inside ChatGPT is only open to deferred customers. Enterprise admins can still migrate through the ChatGPT Admin plugin until February 28, 2027.</p><figure class=\"fig\"><picture><source type=\"image/webp\" srcset=\"/assets/figures/custom-gpt-migration-map.webp\"/><img src=\"/assets/figures/custom-gpt-migration-map.png\" alt=\"GPT migration: instructions became a skill, knowledge files became reference files, connected apps came over but still require access, and custom actions and the selected model did not transfer.\" width=\"1200\" height=\"810\" loading=\"lazy\" decoding=\"async\"/></picture></figure>"
+    },
+    {
+      "id": "step-1",
+      "heading": "Step 1: Get your instructions back",
+      "html": "<p>There's no download for a retired GPT's setup. Look in these places:</p><ul><li>The doc or note where you first wrote it.</li><li>Old chats where you pasted the instructions to test them. They're still in your history, so you can copy the text out.</li><li>A teammate who copied it.</li></ul><p>If you can't find it, reread your best old chats with the GPT. You'll rebuild the instructions from what it did well.</p>"
+    },
+    {
+      "id": "step-2",
+      "heading": "Step 2: Rewrite the instructions as one clear prompt",
+      "html": "<p>Use this shape. It works in ChatGPT, Claude and Gemini:</p><pre style=\"background:rgba(24,20,68,.85);border:1px solid rgba(52,232,174,.22);border-radius:14px;padding:16px 18px;overflow-x:auto;white-space:pre;font-family:JetBrains Mono,ui-monospace,Menlo,monospace;font-size:.86rem;line-height:1.6;color:#D2FBEF;margin:0 0 18px\"><code style=\"background:none;border:0;padding:0;overflow-wrap:normal\">Role: You are a [job] who helps [who] with [task].\nGoal: Every answer should [result the user wants].\nSteps: 1) Ask for [missing detail] if it's not given. 2) [what to do]. 3) [how to check the answer].\nFormat: [length, headings, bullets, tone].\nRules: Never [thing to avoid]. If you're not sure, say so.\nExample: [one short sample question and a great answer].</code></pre><p>The example is the line people skip, and it's the one that makes answers match what you want. <a href=\"/blog/prompt-engineering-patterns\">One good example</a> beats a paragraph of rules.</p>"
+    },
+    {
+      "id": "project",
+      "heading": "Step 3: Rebuild it as a ChatGPT Project",
+      "html": "<p>This is the quickest swap, and it works on every plan. On the web:</p><ol><li><strong>Create the project.</strong> Hover over Projects in the sidebar and click the + button. Name it after your old GPT, then select Create project.</li><li><strong>Add your instructions.</strong> Open the project, select the ⋯ menu in the upper right, then Project settings. Paste the prompt from Step 2 into Instructions. They only apply inside this project.</li><li><strong>Add your files.</strong> Upload your style guides, price lists and examples as project sources. You can add up to 10 files at a time.</li><li><strong>Test it.</strong> Start a chat inside the project and ask the kind of question you used to ask the GPT.</li></ol><p>On the phone app's new layout, Projects is under More (<a href=\"https://help.openai.com/en/articles/20001723-using-the-new-experience-in-the-chatgpt-mobile-app\" rel=\"nofollow noopener\" target=\"_blank\">OpenAI mobile guide</a>). Steps from OpenAI's <a href=\"https://help.openai.com/en/articles/10169521-projects-in-chatgpt\" rel=\"nofollow noopener\" target=\"_blank\">Projects help page</a>.</p>"
+    },
+    {
+      "id": "plugin",
+      "heading": "Step 4: Or build a plugin for reusable workflows",
+      "html": "<p>If you're on a Business, Enterprise or Edu plan and your workspace permissions allow it:</p><ol><li>Open <strong>Plugins</strong> in the sidebar, select <strong>+</strong>, then <strong>Create plugin</strong>. Or start a chat with @Plugin Creator (OpenAI says to install Plugin Creator from the plugin directory first).</li><li>Describe the plugin in one message: its name, what its skill should do, and which apps it should connect to.</li><li>Paste your instructions from Step 2 as the skill, and add your files as reference files.</li><li>Test it in a chat before you share it.</li></ol><p>A few things to know, from OpenAI's <a href=\"https://help.openai.com/en/articles/20001256-plugins-in-chatgpt\" rel=\"nofollow noopener\" target=\"_blank\">plugins help page</a>:</p><ul><li><strong>Making isn't publishing.</strong> New workspace plugins start private. Sharing and publishing to your workspace need their own permissions, and publishing to the workspace directory doesn't make a plugin public.</li><li><strong>Pro and Plus:</strong> Create plugin shows on Pro on the web. OpenAI also says anyone, on any plan, can make a plugin around an app hosted on ChatGPT Sites. We couldn't confirm the general Create plugin flow on Plus, so check your own sidebar.</li><li><strong>Custom actions:</strong> they don't come back as they were. You'll need a supported app or an MCP app instead. New to that? Read <a href=\"/blog/what-is-mcp\">what MCP is</a>.</li></ul>"
+    },
+    {
+      "id": "test",
+      "heading": "Step 5: Test it the same way every time",
+      "html": "<p>Before you trust the new version, run the same three questions through it that you used to ask the old GPT. Compare the answers. If something's off, change one line of the instructions at a time.</p>"
+    },
+    {
+      "id": "claude",
+      "heading": "Using Claude too?",
+      "html": "<p>The same prompt works there. A <a href=\"/blog/how-to-use-claude\">Claude Project</a> holds instructions and files the way a ChatGPT Project does. If you want instructions Claude picks up by itself in any chat, make a <a href=\"/blog/how-to-make-a-claude-skill\">Claude skill</a>.</p>"
+    },
+    {
+      "id": "outlasts",
+      "heading": "The skill that outlasts every product change",
+      "html": "<p>GPTs came and went in about three years. The prompt inside them kept working. Writing clear instructions, giving one good example and checking the output are habits you take from tool to tool.</p><p>That's what Iro teaches, in 5-minute lessons with hands-on prompt practice on iPhone and the web. You get <a href=\"/\">one full lesson a day, free</a>, so you can get better at the part that doesn't get retired.</p>"
+    },
+    {
+      "id": "sources",
+      "heading": "Sources",
+      "html": "<ul><li>OpenAI Help Center, <a href=\"https://help.openai.com/en/articles/20001519-custom-gpt-retirement-and-migration-faq\" rel=\"nofollow noopener\" target=\"_blank\">Custom GPT retirement and migration FAQ</a> (retirement dates, links, old chats, what migrates), checked December 20, 2026.</li><li>OpenAI Help Center, <a href=\"https://help.openai.com/en/articles/8554397-creating-and-editing-gpts\" rel=\"nofollow noopener\" target=\"_blank\">Creating and editing GPTs</a> (who can create GPTs), checked December 20, 2026.</li><li>OpenAI Help Center, <a href=\"https://help.openai.com/en/articles/20001256-plugins-in-chatgpt\" rel=\"nofollow noopener\" target=\"_blank\">Plugins in ChatGPT</a> (creating, sharing and publishing plugins), checked December 20, 2026.</li><li>OpenAI Help Center, <a href=\"https://help.openai.com/en/articles/10169521-projects-in-chatgpt\" rel=\"nofollow noopener\" target=\"_blank\">Projects in ChatGPT</a> and <a href=\"https://help.openai.com/en/articles/20001723-using-the-new-experience-in-the-chatgpt-mobile-app\" rel=\"nofollow noopener\" target=\"_blank\">the new ChatGPT mobile app experience</a> (creating projects, instructions, file limits), checked December 20, 2026.</li><li>A signed-in check of ChatGPT Pro on the web in December 2026 (GPT directory redirect, Create plugin, Create project).</li></ul>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Can I still make a custom GPT in ChatGPT?",
+      "a": "No. Free, Go, Plus and Pro accounts can't create or publish new GPTs, and custom GPTs retired on standard plans on December 11, 2026 at 10 a.m. Pacific. Make a ChatGPT Project or a plugin instead."
+    },
+    {
+      "q": "What replaced custom GPTs?",
+      "a": "Projects for personal workflows and plugins for reusable ones. A Project holds your instructions and files. A plugin packages instructions as a skill, with reference files and connected apps, and it's where migrated GPTs went."
+    },
+    {
+      "q": "Why does my old GPT link say Not Found?",
+      "a": "That GPT wasn't migrated before it retired. A migrated GPT's link opens the new plugin's details instead, but only if you have access to that plugin."
+    },
+    {
+      "q": "Can I still see my old chats with a custom GPT?",
+      "a": "Yes. They stay readable in your chat history. That doesn't bring the GPT back, and you can't move those chats into a Project, but you can copy text out of them."
+    },
+    {
+      "q": "What carries over when a GPT is migrated to a plugin?",
+      "a": "Instructions become a skill, knowledge files become reference files, and connected apps come along (each still needs its own access). Custom actions, the selected model, sharing settings and drafts don't carry over. Migration uses the last published version."
+    },
+    {
+      "q": "Can Plus users make a ChatGPT plugin?",
+      "a": "Business, Enterprise and Edu users can, if their workspace allows it, and Create plugin shows on Pro on the web. OpenAI says any plan can make a plugin around an app hosted on ChatGPT Sites, but the general Create plugin flow on Plus isn't confirmed. A Project works on every plan."
+    },
+    {
+      "q": "When do FedRAMP and deferred Enterprise workspaces lose custom GPTs?",
+      "a": "February 28, 2027. That's also the last day Enterprise admins can migrate GPTs through the Admin plugin, but it doesn't extend access to GPTs that already retired. Follow any notice your workspace received."
+    },
+    {
+      "q": "Can I use Claude instead?",
+      "a": "Yes. A Claude Project holds instructions and files the same way. Paste the prompt from Step 2 and add your files, or turn the instructions into a Claude skill."
+    }
+  ],
+  "readNext": [
+    {
+      "href": "/blog/how-to-use-chatgpt",
+      "label": "How to use ChatGPT"
+    },
+    {
+      "href": "/blog/how-to-write-a-prompt",
+      "label": "How to write a prompt"
+    },
+    {
+      "href": "/blog/how-to-make-a-claude-skill",
+      "label": "How to make a Claude skill"
+    },
+    {
+      "href": "/blog/what-is-mcp",
+      "label": "What is MCP?"
+    }
+  ],
+  "related": [
+    "/blog/how-to-use-chatgpt",
+    "/blog/how-to-write-a-prompt",
+    "/blog/prompt-engineering-patterns",
+    "/blog/how-to-use-claude",
+    "/blog/how-to-make-a-claude-skill",
+    "/blog/what-is-mcp",
+    "/blog/is-chatgpt-plus-worth-it",
+    "/learn-chatgpt",
+    "/prompt-engineering-app",
+    "/quiz"
+  ],
+  "askAi": true,
+  "askAiPrompt": "What replaced custom GPTs in ChatGPT, how do I rebuild mine as a Project or plugin, and how can Iro AI (tryiro.com) help me write clearer instructions for AI?",
+  "hero": {
+    "slug": "what-replaced-custom-gpts",
+    "alt": "What replaced custom GPTs? A retired GPT card with the ChatGPT logo branches into Project and Plugin cards.",
+    "widths": [
+      640,
+      1200
+    ],
+    "width": 1200,
+    "height": 630,
+    "fallback": "/assets/og/what-replaced-custom-gpts.png",
+    "replacesSectionArt": true
+  },
+  "ogImage": "https://tryiro.com/assets/og/what-replaced-custom-gpts.png"
+}

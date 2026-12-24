@@ -73,12 +73,12 @@
     {
       "id": "tips",
       "heading": "Getting a good course",
-      "html": "<p>The course can only be as good as the source. A long video with clear captions or a well-structured PDF gives the best result. For a short clip, pick the quick depth; for a long lecture or a dense report, go deep.</p><p>If you want to learn AI itself rather than a topic of your own, you don't need a Custom Path: Iro's 34 built-in paths cover tools like <a href=\"/learn-chatgpt\">ChatGPT</a>, <a href=\"/learn-claude\">Claude</a> and <a href=\"/learn-gemini\">Gemini</a>, and they're free to start.</p>"
+      "html": "<p>The course can only be as good as the source. A long video with clear captions or a well-structured PDF gives the best result. For a short clip, pick the quick depth; for a long lecture or a dense report, go deep.</p><p>If you want to learn AI itself rather than a topic of your own, you don't need a Custom Path: Iro's 34 built-in paths cover tools like <a href=\"/learn-chatgpt\">ChatGPT</a>, <a href=\"/learn-claude\">Claude</a> and <a href=\"/learn-gemini\">Gemini</a>, and you get one full lesson a day, free.</p>"
     },
     {
       "id": "cost",
       "heading": "What it costs",
-      "html": "<p>Custom Paths are part of Iro Pro, which is $49.99 a year or $9.99 a month, with a 7-day trial, and Pro makes them unlimited. The 34 built-in AI paths are open without Pro, paced at a full lesson a day.</p>"
+      "html": "<p>Custom Paths are part of Iro Pro, which is $49.99 a year or $9.99 a month, with a 7-day trial, and Pro makes them unlimited. The 34 built-in AI paths are open without Pro, with one full lesson a day, free.</p>"
     }
   ],
   "faq": [
@@ -114,5 +114,18 @@
     "/blog/ai-learning-apps",
     "/learn-chatgpt",
     "/blog/how-to-learn-ai-without-coding"
-  ]
+  ],
+  "hero": {
+    "slug": "turn-youtube-video-or-pdf-into-a-course-guide",
+    "alt": "Turn YouTube videos into courses. YouTube and Iro icons.",
+    "widths": [
+      640,
+      1200
+    ],
+    "width": 1200,
+    "height": 630,
+    "fallback": "/assets/og/turn-youtube-video-or-pdf-into-a-course-guide.png",
+    "replacesSectionArt": true
+  },
+  "ogImage": "https://tryiro.com/assets/og/turn-youtube-video-or-pdf-into-a-course-guide.png"
 }

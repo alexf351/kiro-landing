@@ -88,7 +88,7 @@
     {
       "id": "price",
       "heading": "What it costs",
-      "html": "<p>Cosmo is free to download, and its App Store listing says every course is free. The limit is <strong>energy</strong>: practice uses it up, and when it runs out you wait. <strong>Cosmo+</strong> is the paid upgrade, and the listing describes it as unlimited energy so you can learn faster.</p><p>VentureBeat's launch report put Cosmo+ at <strong>$24.99 a month or $149.99 a year</strong>, and both prices still appear in the US App Store's in-app purchase list. The same list shows two more options, at <strong>$12.99</strong> and <strong>$78.00</strong>, all four named Unlimited Access, with no label saying what period each covers. They may be offers or different plan lengths; check what the paywall shows you before you tap.</p><p>Cosmo+ is sold in the app through Apple or Google. That matters: the store shows the renewal terms at checkout, and you manage or cancel the subscription in your phone's settings.</p>"
+      "html": "<p>Cosmo is free to download, and its App Store listing says every course is free. The limit is <strong>energy</strong>: practice uses it up, and when it runs out you wait. <strong>Cosmo+</strong> is the paid upgrade, and the listing describes it as unlimited energy so you can learn faster.</p><p>VentureBeat's launch report put Cosmo+ at <strong>$24.99 a month or $149.99 a year</strong>, and both prices still appear in the US App Store's in-app purchase list. The same list shows two more options, at <strong>$12.99</strong> and <strong>$78.00</strong>, all four named Unlimited Access, with no label saying what period each covers. They may be offers or different plan lengths; check what the paywall shows you before you tap.</p><p>Cosmo+ is sold in the app through Apple or Google. That matters: the store shows the renewal terms at checkout, and you manage or cancel the subscription in your phone's settings.</p><figure class=\"fig\"><picture><source type=\"image/webp\" srcset=\"/assets/figures/cosmo-free-vs-plus.webp\"/><img src=\"/assets/figures/cosmo-free-vs-plus.png\" alt=\"Cosmo offers free courses with energy limits on practice. Cosmo+ removes the wait for energy to refill. Check the app store renewal terms.\" width=\"1200\" height=\"872\" loading=\"lazy\" decoding=\"async\"/></picture></figure>"
     },
     {
       "id": "terms",
@@ -108,7 +108,7 @@
     {
       "id": "iro",
       "heading": "The alternative we make",
-      "html": "<p>Iro AI is our app, so weigh this accordingly. Where Cosmo covers 200+ skills, Iro covers one: using AI well. That focus is the point. You write real prompts in the Prompt Lab and get them scored, learn to spot AI mistakes and hallucinations, and keep the habit going with streaks, ranks and timed duels against a skill-matched opponent.</p><p>On price: Iro is <strong>free to start</strong>, with a battery that gives you a full lesson every day and recharges overnight, much like Cosmo's energy. Pro is <strong>$9.99 a month or $49.99 a year</strong>, the annual plan includes a 7-day free trial, and it is billed by Apple, so cancelling is the same two taps in Settings. That is less than half of Cosmo+'s $24.99 monthly price and a third of its $149.99 yearly one.</p><p>For scale: <strong>34 learning paths, 522 lessons and 3,000+ exercises across 23 exercise types</strong>, covering ChatGPT, Claude, Gemini, Perplexity, prompting, agents and automation, with every path open on the free tier. One honest limit: Iro is on iPhone today, and Android is still in development. See <a href=\"/free-ai-learning-app\">exactly what the free tier includes</a>, or take the <a href=\"/quiz\">two-minute AI rank quiz</a> first.</p>"
+      "html": "<p>Iro AI is our app, so weigh this accordingly. Where Cosmo covers 200+ skills, Iro covers one: using AI well. That focus is the point. You write real prompts in the Prompt Lab and get them scored, learn to spot AI mistakes and hallucinations, and keep the habit going with streaks, ranks and timed duels against a skill-matched opponent.</p><p>On price: Iro gives you <strong>one full lesson a day, free</strong>, a daily limit much like Cosmo's energy. Pro is <strong>$9.99 a month or $49.99 a year</strong>, the annual plan includes a 7-day free trial, and it is billed by Apple in the iPhone app, so cancelling is the same two taps in Settings. That is less than half of Cosmo+'s $24.99 monthly price and a third of its $149.99 yearly one.</p><p>For scale: <strong>34 learning paths, 522 lessons and 3,000+ exercises across 23 exercise types</strong>, covering ChatGPT, Claude, Gemini, Perplexity, prompting, agents and automation, with every path open on the free tier. One honest limit: Iro is on iPhone today, and Android is still in development. See <a href=\"/free-ai-learning-app\">exactly what the free tier includes</a>, or take the <a href=\"/quiz\">four-minute AI rank quiz</a> first.</p>"
     }
   ],
   "faq": [
@@ -170,5 +170,18 @@
     "/blog/enki-review"
   ],
   "askAi": true,
-  "askAiPrompt": "What does CodeSignal's Cosmo app cost, what do its terms say, and how does Iro AI (tryiro.com) compare for learning to use AI at work?"
+  "askAiPrompt": "What does CodeSignal's Cosmo app cost, what do its terms say, and how does Iro AI (tryiro.com) compare for learning to use AI at work?",
+  "hero": {
+    "slug": "cosmo-codesignal-review",
+    "alt": "Is Cosmo worth it? A closer look at the CodeSignal tutor app.",
+    "widths": [
+      640,
+      1200
+    ],
+    "width": 1200,
+    "height": 630,
+    "fallback": "/assets/og/cosmo-codesignal-review.png",
+    "replacesSectionArt": true
+  },
+  "ogImage": "https://tryiro.com/assets/og/cosmo-codesignal-review.png"
 }

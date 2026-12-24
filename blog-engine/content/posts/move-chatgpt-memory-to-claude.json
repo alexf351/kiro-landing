@@ -1,0 +1,172 @@
+{
+  "slug": "move-chatgpt-memory-to-claude",
+  "order": 181,
+  "pillar": "ai-tools",
+  "title": "How to move your ChatGPT memory to Claude (and check it worked)",
+  "metaTitle": "How to Move Your ChatGPT Memory to Claude",
+  "lede": "Claude can import what ChatGPT knows about you, on every plan including Free. Here's how to export it, clean it, paste it in and test what Claude kept.",
+  "keyTakeaways": [
+    "Claude can import memory from ChatGPT and other AI tools on every plan, including Free, on the web and the desktop app.",
+    "What moves is a written summary of what ChatGPT knows about you, not your chats or files.",
+    "Clean the list before you paste it: remove other people's details, client data and anything out of date.",
+    "Paste it at Settings > Your Claude > Start import, then ask Claude three test questions to see what it kept.",
+    "Claude's memory leans toward work, so some personal details may not stick."
+  ],
+  "description": "Move what ChatGPT knows about you into Claude in about 5 minutes. Step-by-step, with a cleanup prompt, a 3-question test, and what Claude won't keep.",
+  "keywords": [
+    "move chatgpt memory to claude",
+    "import chatgpt memory into claude",
+    "transfer chatgpt memory",
+    "claude import memory",
+    "export chatgpt memory",
+    "switch from chatgpt to claude",
+    "claude memory import"
+  ],
+  "datePublished": "2026-12-13",
+  "dateModified": "2026-12-23",
+  "updatedNote": "Last updated: December 2026. Steps checked against Anthropic's and OpenAI's own help pages on December 13, 2026. Both companies change their settings menus often.",
+  "readingTime": 6,
+  "articleSection": "AI tools",
+  "feedCategory": "AI tools",
+  "feedTags": [
+    "AI tools",
+    "Claude",
+    "ChatGPT",
+    "Memory"
+  ],
+  "inlineCtaAfter": 3,
+  "howToName": "How to move your ChatGPT memory to Claude",
+  "howToStepIds": [
+    "step-1",
+    "step-2",
+    "step-3",
+    "step-4",
+    "step-5"
+  ],
+  "toc": [
+    {
+      "href": "#what-moves",
+      "label": "What moves (and what doesn't)"
+    },
+    {
+      "href": "#step-1",
+      "label": "5 steps to move your memory"
+    },
+    {
+      "href": "#reverse",
+      "label": "Going the other way"
+    },
+    {
+      "href": "#skill",
+      "label": "The skill underneath"
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-moves",
+      "heading": "What actually moves (and what doesn't)",
+      "html": "<p>ChatGPT remembers you in a few ways. <strong>Saved memories</strong> are facts it stored on purpose, like your job or that you prefer short answers. <strong>Reference chat history</strong> is softer: it pulls relevant bits from past chats as you talk. There's no button that sends either one to Claude. What you can do is ask ChatGPT to write out everything it knows about you, and hand that text to Claude.</p><p>So what moves is a summary, not your chats. Your old conversations stay in ChatGPT. Your files don't come along either.</p><p>Claude also files memories with a lean toward work. Anthropic's own help page says Claude's memory focuses on work-related topics, so it may not keep personal details that have nothing to do with work, and it calls importing experimental, so not every entry may land. Expect most of your work context to come across, and some personal trivia to drop.</p><figure class=\"fig\"><picture><source type=\"image/webp\" srcset=\"/assets/figures/chatgpt-claude-memory-transfer.webp\"/><img src=\"/assets/figures/chatgpt-claude-memory-transfer.png\" alt=\"Ask ChatGPT for saved facts, remove sensitive details, choose Start import in Claude settings, then check what Claude remembers in a new chat.\" width=\"1200\" height=\"956\" loading=\"lazy\" decoding=\"async\"/></picture></figure>"
+    },
+    {
+      "id": "step-1",
+      "heading": "Step 1: Ask ChatGPT for everything it knows about you",
+      "html": "<p>Open a normal chat in ChatGPT (not a Temporary Chat, which doesn't use your memory by default) and send this:</p><blockquote><p>List every memory you have stored about me, plus any context you've learned about me from past conversations. Include my preferences for how you answer, my work and projects, tools I use, and anything I asked you to remember. Put it all in one code block, one item per line, with the date you learned it if you know it.</p></blockquote><p>If the list looks thin, follow up with: &ldquo;What else do you know about how I like answers written?&rdquo; Preferences are the part that makes Claude feel like it already knows you.</p>"
+    },
+    {
+      "id": "step-2",
+      "heading": "Step 2: Clean the list before it leaves",
+      "html": "<p>This is the step most guides skip. Read the list line by line and delete:</p><ul><li>anything about other people (a coworker's situation, a family member's health)</li><li>client names, account numbers or anything under an NDA</li><li>old facts that are no longer true (last year's job, a finished project)</li><li>anything you'd rather Claude didn't know</li></ul><p>Then tighten the rest with one more prompt in ChatGPT:</p><blockquote><p>Rewrite this list as short, present-tense facts. Merge duplicates, drop anything outdated, and group it under: About me, How I like answers, My work, Tools I use.</p></blockquote><p>A tidy list imports better than a wall of text, and you get to see exactly what you're handing over. (If you use ChatGPT for client work, <a href=\"/blog/client-data-in-chatgpt\">is it safe to put client data in ChatGPT?</a> covers what to strip out.)</p>"
+    },
+    {
+      "id": "step-3",
+      "heading": "Step 3: Paste it into Claude",
+      "html": "<ol><li>In Claude on the web or the desktop app, open <strong>Settings &gt; Your Claude</strong>. On the older layout it's <strong>Settings &gt; Memory</strong>.</li><li>Make sure memory is turned on, then choose <strong>Start import</strong>.</li><li>Paste your cleaned list and choose <strong>Add to memory</strong>.</li></ol><p>Claude splits the text into separate memory entries. On the current memory layout they show up shortly after; on the older layout it can take up to 24 hours.</p>"
+    },
+    {
+      "id": "step-4",
+      "heading": "Step 4: Test what Claude kept",
+      "html": "<p>Don't assume it worked. Open a new chat and ask:</p><ol><li>&ldquo;I updated my memory. What did you learn about me?&rdquo;</li><li>&ldquo;How do I like my answers written?&rdquo;</li><li>&ldquo;What am I working on right now?&rdquo;</li></ol><p>Compare the answers with your list. If something important is missing, tell Claude directly (&ldquo;Remember that I write for a non-technical audience&rdquo;). If something is wrong, open <strong>Manage</strong> next to Your memory and use the box that asks Claude what to change or remove, or just tell Claude in chat.</p>"
+    },
+    {
+      "id": "step-5",
+      "heading": "Step 5: Decide what stays on the ChatGPT side",
+      "html": "<p>Moving memory doesn't delete it from ChatGPT. If you're leaving for good, go to <strong>Settings &gt; Personalization &gt; Memory</strong> in ChatGPT and delete what you no longer want stored there. OpenAI notes that deleting a chat doesn't necessarily delete a saved memory made from it, so clear both if that matters to you.</p>"
+    },
+    {
+      "id": "reverse",
+      "heading": "Going the other way: Claude to ChatGPT",
+      "html": "<p>It works in reverse too. In Claude, open <strong>Settings &gt; Your Claude</strong> and choose <strong>Manage</strong> next to Your memory, or ask Claude: &ldquo;Write out your memories of me verbatim.&rdquo; Clean the list the same way, then paste it into a ChatGPT chat with &ldquo;Please remember these facts about me&rdquo; and check <strong>Settings &gt; Personalization &gt; Memory</strong> to see what it saved.</p><p>Still deciding which one to keep? See <a href=\"/blog/chatgpt-vs-claude\">ChatGPT vs Claude</a> and <a href=\"/blog/is-claude-pro-worth-it\">whether Claude Pro is worth it</a>.</p>"
+    },
+    {
+      "id": "skill",
+      "heading": "The skill underneath this",
+      "html": "<p>Memory is just context you don't have to retype. The people who get the most from either assistant are the ones who know what context to give: who the answer is for, what good looks like, what to avoid. (Memory isn't the same as a <a href=\"/blog/what-is-a-context-window\">context window</a>, but both reward clear context.)</p><p>That's a prompting skill, and it's the one <a href=\"/prompt-engineering-app\">Iro</a> teaches in short daily lessons where you write real prompts and get feedback on them. You get one full lesson a day, free, on iPhone and the web. Want to see where you stand first? Take the <a href=\"/quiz\">AI IQ test</a>.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Can I transfer my ChatGPT memory to Claude for free?",
+      "a": "Yes. Claude's memory import works on every plan, including Free, on the web and the desktop app."
+    },
+    {
+      "q": "Does importing move my old ChatGPT conversations?",
+      "a": "No. It moves a written summary of what ChatGPT knows about you. Your chats and files stay in ChatGPT."
+    },
+    {
+      "q": "How long does a Claude memory import take?",
+      "a": "A few minutes of your time. On Claude's current memory layout the entries appear shortly after; on the older layout it can take up to 24 hours."
+    },
+    {
+      "q": "Why didn't Claude keep everything I imported?",
+      "a": "Claude's memory leans toward work-related topics and may skip personal details, and Anthropic calls importing experimental, so some entries may not land. Tell Claude directly what to remember, or edit its memory in Settings."
+    },
+    {
+      "q": "Is it safe to import my memory?",
+      "a": "It's as safe as what you paste. Remove other people's private details, client data and anything confidential before you import."
+    }
+  ],
+  "readNext": [
+    {
+      "href": "/blog/chatgpt-vs-claude",
+      "label": "ChatGPT vs Claude"
+    },
+    {
+      "href": "/blog/how-to-use-claude",
+      "label": "How to use Claude"
+    },
+    {
+      "href": "/blog/is-claude-pro-worth-it",
+      "label": "Is Claude Pro worth it?"
+    },
+    {
+      "href": "/blog/what-is-a-context-window",
+      "label": "What is a context window?"
+    }
+  ],
+  "related": [
+    "/blog/chatgpt-vs-claude",
+    "/blog/how-to-use-claude",
+    "/blog/is-claude-pro-worth-it",
+    "/blog/what-is-a-context-window",
+    "/blog/client-data-in-chatgpt",
+    "/learn-claude",
+    "/learn-chatgpt",
+    "/prompt-engineering-app",
+    "/quiz"
+  ],
+  "askAi": true,
+  "askAiPrompt": "How do I move my ChatGPT memory to Claude and check what Claude kept, and how can Iro AI (tryiro.com) help me write better context for AI assistants?",
+  "hero": {
+    "slug": "chatgpt-memory-to-claude",
+    "alt": "How to move saved ChatGPT memories into Claude, with both app icons.",
+    "widths": [
+      640,
+      1200
+    ],
+    "width": 1200,
+    "height": 630,
+    "fallback": "/assets/og/chatgpt-memory-to-claude.png",
+    "replacesSectionArt": true
+  },
+  "ogImage": "https://tryiro.com/assets/og/chatgpt-memory-to-claude.png"
+}

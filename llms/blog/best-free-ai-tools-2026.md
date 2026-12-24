@@ -38,6 +38,8 @@ Every AI tool you read about claims to be the best at everything. Most aren't. E
 
 This list is for the free tiers as of 2026. Paid plans often unlock significantly more, but the free tiers are enough to do real work if you know which one to reach for. The bigger skill is knowing when to use which.
 
+![Which free tool should you try? ChatGPT — Draft or summarize a text. Claude — Review a long document. Perplexity — Look up sources you can check. Cursor — Edit code in place.](https://tryiro.com/assets/figures/free-tools-first-task.png)
+
 ## Writing & general work
 
 **ChatGPT (free tier).** Best default for drafting, summarising, brainstorming, and most writing tasks. Strong at structure. Iro AI has a dedicated [ChatGPT path](/learn-chatgpt).
@@ -80,7 +82,7 @@ Caveat: the free tiers move fast. Treat any specific tool name in this list as a
 
 The tool that beats every other tool is whichever one you actually open every day. The compounding effect of [structured daily practice](/blog/how-to-learn-chatgpt-in-2026) is bigger than any model upgrade you're waiting for.
 
-If you want that habit built for you, Iro AI's [gamified daily lessons](/duolingo-for-ai) are designed exactly for that. Free to start; Pro from $4.17 a month ($49.99 a year) with a 7-day free trial.
+If you want that habit built for you, Iro AI's [gamified daily lessons](/duolingo-for-ai) are designed exactly for that. One full lesson a day, free; Pro from $4.17 a month ($49.99 a year) with a 7-day free trial.
 
 ## FAQ
 

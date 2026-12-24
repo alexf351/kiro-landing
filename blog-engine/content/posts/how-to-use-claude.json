@@ -75,7 +75,7 @@
     {
       "id": "vs",
       "heading": "Claude vs ChatGPT: which should you use?",
-      "html": "<p>Use Claude when text quality matters most — long writing, careful reasoning, code. Use ChatGPT as the more versatile all-rounder with the biggest ecosystem. Many people keep both. The full breakdown is in <a href=\"/blog/chatgpt-vs-claude\">ChatGPT vs Claude</a>. Whichever you pick, the skill of directing it (<a href=\"/blog/what-is-ai-fluency\">AI fluency</a>) matters more than the choice. Check yours with the free <a href=\"/quiz\">AI IQ test</a>.</p>"
+      "html": "<p>Use Claude when text quality matters most — long writing, careful reasoning, code. Use ChatGPT as the more versatile all-rounder with the biggest ecosystem. Many people keep both. The full breakdown is in <a href=\"/blog/chatgpt-vs-claude\">ChatGPT vs Claude</a>. Whichever you pick, the skill of directing it (<a href=\"/blog/what-is-ai-fluency\">AI fluency</a>) matters more than the choice. Check yours with the free <a href=\"/quiz\">AI IQ test</a>.</p><p>Coming from ChatGPT? Here's <a href=\"/blog/move-chatgpt-memory-to-claude\">how to move your ChatGPT memory to Claude</a>.</p>"
     }
   ],
   "readNext": [
@@ -116,6 +116,10 @@
     {
       "q": "How do I get good at Claude quickly?",
       "a": "Use it daily on real work and practice writing clear, constrained prompts. A few minutes a day compounds fast. Here is how to <a href=\"/learn-ai-in-5-minutes-a-day\">learn AI in 5 minutes a day</a> and build overall <a href=\"/become-ai-fluent\">AI fluency</a>, not just one tool."
+    },
+    {
+      "q": "Can Claude remember how I like things done?",
+      "a": "Yes. A Claude skill saves a set of instructions that Claude uses by itself whenever a task matches, in any chat. See our <a href=\"/blog/how-to-make-a-claude-skill\">step-by-step guide to making a Claude skill</a>."
     }
   ],
   "related": [
@@ -129,6 +133,20 @@
     "/quiz",
     "/learn-ai-in-5-minutes-a-day",
     "/become-ai-fluent",
-    "/blog/why-is-claude-lazy"
-  ]
+    "/blog/why-is-claude-lazy",
+    "/blog/how-to-make-a-claude-skill"
+  ],
+  "hero": {
+    "slug": "how-to-use-claude-guide",
+    "alt": "How to use Claude. The Claude icon with a pointer.",
+    "widths": [
+      640,
+      1200
+    ],
+    "width": 1200,
+    "height": 630,
+    "fallback": "/assets/og/how-to-use-claude-guide.png",
+    "replacesSectionArt": true
+  },
+  "ogImage": "https://tryiro.com/assets/og/how-to-use-claude-guide.png"
 }

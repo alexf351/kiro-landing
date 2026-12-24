@@ -48,6 +48,8 @@ _"Summarize this thread in three bullets, flag anything that needs a decision fr
 
 For a typical morning inbox, ten minutes of reading and dithering becomes two of reviewing — and the thing that actually needed a decision stops getting buried under newsletters.
 
+![Turn a thread into a reply. Summarize the conversation. Flag decisions you need to make. Draft a reply in your usual tone. Review the draft yourself before sending.](https://tryiro.com/assets/figures/ai-inbox-triage.png)
+
 ## 2. Research summaries
 
 Instead of reading five articles end to end, drop the links or text into a grounded tool and ask for a summary of each with the key claims and any disagreements. Use [Perplexity](/learn-perplexity) when you need sources you can click, and always [verify the facts](/blog/spot-ai-hallucinations) before you rely on them.

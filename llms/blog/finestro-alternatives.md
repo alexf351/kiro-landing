@@ -67,7 +67,7 @@ For who runs Finestro and what its reviews and BBB complaints say, see our [Fine
 
 | App | Best for | How you learn | Pricing shape |
 | --- | --- | --- | --- |
-| **Iro AI** | Using AI tools well, plus generated paths on any topic | Active, gamified practice with feedback and an AI coach | free to start; $49.99 a year or $9.99 a month |
+| **Iro AI** | Using AI tools well, plus generated paths on any topic | Active, gamified practice with feedback and an AI coach | One full lesson a day, free; $49.99 a year or $9.99 a month |
 | Brilliant | Maths, logic and CS foundations | Interactive lessons | Subscription, limited free tier |
 | Khan Academy | Free foundational learning | Video and practice, plus the Khanmigo tutor | Free |
 | DataCamp | Data science and coding | In-browser coding exercises | Subscription, limited free tier |
@@ -81,7 +81,7 @@ Plans change often. Check each app's current pricing and renewal terms, includin
 
 If what drew you to Finestro was learning to use AI in a few minutes a day, Iro AI does the same job by a different method: active practice instead of guided reading. You write real prompts in a Prompt Lab and get instant feedback, spot AI mistakes, and duel a skill-matched opponent across ChatGPT, Claude, Gemini, Perplexity, prompting, and agents. It is often called [the Duolingo for AI](/duolingo-for-ai).
 
-On the billing question specifically, since that is why you are here: Iro is free to start with a battery that gives you a full lesson every day and recharges overnight, Pro is $49.99 a year or $9.99 a month, the annual plan includes a 7-day free trial, and everything is billed through the Apple App Store, so cancelling takes two taps in your iPhone subscription settings. There is no discounted intro week that converts to a higher monthly rate. To see how that compares with the other free options, read our pick for the best [free AI learning app](/free-ai-learning-app).
+On the billing question specifically, since that is why you are here: Iro gives you one full lesson a day, free, and Pro is $49.99 a year or $9.99 a month, the annual plan includes a 7-day free trial, and everything is billed through the Apple App Store, so cancelling takes two taps in your iPhone subscription settings. There is no discounted intro week that converts to a higher monthly rate. To see how that compares with the other free options, read our pick for the best [free AI learning app](/free-ai-learning-app).
 
 Two 2026 additions widen the gap on the learning side. **Custom Paths** turn any topic you type into a structured path in seconds, five short lessons, a quiz, and a recap card. **Ask Iro**, the built-in AI coach, explains graded answers by chat or voice. There is also a web app, so you can start on any device and your progress syncs to iOS.
 
@@ -97,7 +97,7 @@ For the full head-to-head, see [Iro vs Finestro](/blog/iro-ai-vs-finestro).
 - You want data and coding skills: **DataCamp**.
 - You want a recognised certificate: **Coursera**.
 
-If you are still deciding, see where your AI skills actually stand with the [free AI rank quiz](/quiz). Ten questions, about two minutes, no signup and no card.
+If you are still deciding, see where your AI skills actually stand with the [free AI rank quiz](/quiz). Ten questions, about four minutes, no signup and no card.
 
 ## FAQ
 
@@ -119,7 +119,7 @@ No, it is a real app with real content. The recurring complaint is about its sub
 
 **Is there a free app to learn AI instead?**
 
-Yes. Iro AI is free to start on iOS with a battery that gives you a full lesson every day and recharges overnight, and the AI rank quiz needs no signup at all. Khan Academy is fully free. Brilliant, DataCamp, and Coursera offer limited free access.
+Yes. Iro AI gives you one full lesson a day, free, and the AI rank quiz needs no signup at all. Khan Academy is fully free. Brilliant, DataCamp, and Coursera offer limited free access.
 
 ## Read next
 

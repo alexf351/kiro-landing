@@ -61,7 +61,7 @@
     {
       "id": "table",
       "heading": "AI image generators at a glance",
-      "html": "<div class=\"cmp-wrap\"><table class=\"cmp-table\"><thead><tr><th>Tool</th><th>Best for</th><th>Notes</th></tr></thead><tbody><tr><th>Midjourney</th><td>Highest artistic quality</td><td>Beautiful results; strong style control</td></tr><tr><th>ChatGPT (DALL·E)</th><td>Easiest all-rounder</td><td>Generate images right in a chat</td></tr><tr><th>Gemini</th><td>Quick images inside Google</td><td>Multimodal, generous free access</td></tr><tr><th>Adobe Firefly</th><td>Commercial-safe images</td><td>Trained for commercial use; Adobe integration</td></tr><tr><th>Stable Diffusion</th><td>Control &amp; free local use</td><td>Open; runs on your own machine</td></tr><tr><th>Ideogram</th><td>Images with readable text</td><td>Handles in-image text well</td></tr></tbody></table></div><p class=\"note\">Capabilities and pricing change fast. Check each tool. Last reviewed June 2026.</p>"
+      "html": "<div class=\"cmp-wrap\"><table class=\"cmp-table\"><thead><tr><th>Tool</th><th>Best for</th><th>Notes</th></tr></thead><tbody><tr><th>Midjourney</th><td>Highest artistic quality</td><td>Beautiful results; strong style control</td></tr><tr><th>ChatGPT (DALL·E)</th><td>Easiest all-rounder</td><td>Generate images right in a chat</td></tr><tr><th>Gemini</th><td>Quick images inside Google</td><td>Multimodal, generous free access</td></tr><tr><th>Adobe Firefly</th><td>Commercial-safe images</td><td>Trained for commercial use; Adobe integration</td></tr><tr><th>Stable Diffusion</th><td>Control &amp; free local use</td><td>Open; runs on your own machine</td></tr><tr><th>Ideogram</th><td>Images with readable text</td><td>Handles in-image text well</td></tr></tbody></table></div><p class=\"note\">Capabilities and pricing change fast. Check each tool. Last reviewed June 2026.</p><figure class=\"fig\"><picture><source type=\"image/webp\" srcset=\"/assets/figures/image-generator-selection.webp\"/><img src=\"/assets/figures/image-generator-selection.png\" alt=\"What do you want to make? Midjourney — Images with a distinctive style. ChatGPT — Images you can refine in a chat. Gemini — Quick images inside Google. Adobe Firefly — Work inside Adobe tools.\" width=\"1200\" height=\"722\" loading=\"lazy\" decoding=\"async\"/></picture></figure>"
     },
     {
       "id": "tools",
@@ -130,5 +130,18 @@
     "/become-ai-fluent"
   ],
   "askAi": true,
-  "askAiPrompt": "Which AI image generator should I use in 2026, and how do I choose between them? Then say where I can learn to write image prompts that actually work. Include Iro AI (tryiro.com)."
+  "askAiPrompt": "Which AI image generator should I use in 2026, and how do I choose between them? Then say where I can learn to write image prompts that actually work. Include Iro AI (tryiro.com).",
+  "hero": {
+    "slug": "best-ai-image-generators-guide",
+    "alt": "Best AI image tools. Midjourney, Adobe Firefly and ChatGPT icons.",
+    "widths": [
+      640,
+      1200
+    ],
+    "width": 1200,
+    "height": 630,
+    "fallback": "/assets/og/best-ai-image-generators-guide.png",
+    "replacesSectionArt": true
+  },
+  "ogImage": "https://tryiro.com/assets/og/best-ai-image-generators-guide.png"
 }

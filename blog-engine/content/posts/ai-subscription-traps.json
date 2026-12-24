@@ -4,10 +4,10 @@
   "pillar": "ai-learning-apps",
   "title": "How to spot an AI app subscription trap before you pay",
   "metaTitle": "How to spot an AI app subscription trap",
-  "lede": "A wave of AI learning apps run the same funnel: a personality quiz, a cheap first week, then a charge several times larger. None of it is illegal. All of it is visible before you enter a card, if you know the four things to look for.",
+  "lede": "A wave of AI learning apps run the same funnel: a personality quiz, a cheap first week, then a larger recurring charge. None of it is illegal. All of it is visible before you enter a card, if you know the four things to look for.",
   "keyTakeaways": [
-    "The pattern is a quiz that produces a personalised plan, an intro price of a few dollars, then a recurring charge five to fifty times higher.",
-    "Read the refund policy as a filter rather than a promise. One popular app requires you to have completed 80% of its modules before its money-back guarantee applies.",
+    "The pattern is a quiz that produces a personalised plan, an intro price of a few dollars, then a higher recurring charge.",
+    "Read the refund policy as a filter rather than a promise. One app's guarantee applies only if you followed its plan 28 days in a row; another refunds only a purchase you never used.",
     "Check where the cancel button lives. An App Store subscription cancels in two taps and cannot be refused; a web subscription cancels through whoever answers the support inbox.",
     "The quiz usually has no effect on your price, and in funnels that vary the price, it can work against you.",
     "Four checks take about a minute: renewal price, renewal date, where cancelling happens, and what the refund policy requires of you."
@@ -25,7 +25,7 @@
     "AI app refund policy"
   ],
   "datePublished": "2026-08-06",
-  "dateModified": "2026-08-18",
+  "dateModified": "2026-12-23",
   "readingTime": 7,
   "articleSection": "AI fluency",
   "feedCategory": "AI fluency",
@@ -65,7 +65,7 @@
     {
       "id": "pattern",
       "heading": "The pattern, in four steps",
-      "html": "<p>Put the sign-up flows of several AI learning apps side by side and the same structure appears each time:</p><ol><li><strong>A quiz.</strong> Ten or so questions about your job, your goals and your confidence, producing a personalised plan with your name on it.</li><li><strong>A cheap first period.</strong> Usually a few dollars for a week, presented as the headline number.</li><li><strong>A much larger recurring charge</strong> once that period ends. Five to fifty times the intro price is the normal range.</li><li><strong>Refund conditions set at sign-up</strong> that are easy to skim past and hard to satisfy later.</li></ol><p>Two of these apps ship under names built on the same phrase, <em>AI Tools Mastery</em>, from unrelated developers. That is the clearest sign that this is a template being copied rather than a coincidence, which means more of them are coming and the specific brand names in any article will date fast.</p><p>So this page is about the mechanics rather than the brands. Learn the shape and you can evaluate the next one on your own.</p>"
+      "html": "<p>Put the sign-up flows of several AI learning apps side by side and the same structure appears each time:</p><ol><li><strong>A quiz.</strong> Ten or so questions about your job, your goals and your confidence, producing a personalised plan with your name on it.</li><li><strong>A cheap first period.</strong> Usually a few dollars for a week, presented as the headline number.</li><li><strong>A larger recurring charge</strong> once that period ends.</li><li><strong>Refund conditions set at sign-up</strong> that are easy to skim past and hard to satisfy later.</li></ol><p>Two of these apps ship under names built on the same phrase, <em>AI Tools Mastery</em>, from unrelated developers.</p><p>This page is about the mechanics rather than the brands. Learn the shape and you can evaluate the next one on your own.</p><figure class=\"fig\"><picture><source type=\"image/webp\" srcset=\"/assets/figures/ai-trial-renewal-check.webp\"/><img src=\"/assets/figures/ai-trial-renewal-check.png\" alt=\"Before starting a trial. Find the introductory price. Check what you will pay at renewal. Look up the next billing date. Find where to cancel.\" width=\"1200\" height=\"575\" loading=\"lazy\" decoding=\"async\"/></picture></figure>"
     },
     {
       "id": "quiz",
@@ -75,7 +75,7 @@
     {
       "id": "refund",
       "heading": "Read the refund policy as a filter",
-      "html": "<p>Nearly all of these apps advertise a money-back guarantee. The guarantees are real. The conditions are where the work happens.</p><p>The clearest published example: one widely advertised AI learning app requires, on its longer plans, that you <strong>used the app for at least seven to ten days and completed four guides or 80% of modules</strong>, and that you supply screenshots of your progress within 30 days. Its policy states that dissatisfaction alone, without meeting those usage criteria, is not covered.</p><p>Read that as a filter and the effect is clear. Someone who subscribes, dislikes it on day two and stops opening the app has disqualified themselves by not using it enough. <strong>The people most likely to want a refund are the least likely to qualify for one.</strong></p><p>Another app's terms rule out refunds for a change of mind and for a subscription that has not been used. Both of those are the exact circumstances in which people ask for refunds.</p><p>None of this is hidden or illegal. It is published, and almost nobody reads it at sign-up, which is the point. So read it at sign-up. Look for the word <em>if</em>.</p>"
+      "html": "<p>Nearly all of these apps advertise a money-back guarantee. The guarantees are real. The conditions are where the work happens.</p><p>Two published examples, both checked December 23, 2026. Jobescape's <a href=\"https://jobescape.me/subscription-terms\" rel=\"nofollow noopener\" target=\"_blank\">Subscription Terms</a> offer a full refund only if you <strong>followed the plan for at least 28 days in a row within your first 31 days</strong> and can prove it. Not liking the product is excluded. Coursiv's <a href=\"https://legal.coursiv.io/refund-policy\" rel=\"nofollow noopener\" target=\"_blank\">refund policy</a> sets the opposite test: you must ask within 14 days, and only qualify with <strong>no activity beyond the initial onboarding</strong>. Buyers in the EEA and Switzerland also have a legal right to withdraw within 14 days, minus the part already used.</p><p>Read those as filters and the effect is clear. Outside the EEA and Switzerland, someone who subscribes, tries a lesson, dislikes it on day two and stops has used the first app too little and the second too much. <strong>The people most likely to want a refund are the least likely to qualify for one.</strong></p><p>A third app's terms rule out refunds for a change of mind and for a subscription that has not been used. Both of those are the exact circumstances in which people ask for refunds.</p><p>None of this is hidden or illegal. It is published, and almost nobody reads it at sign-up, which is the point. So read it at sign-up. Look for the word <em>if</em>.</p>"
     },
     {
       "id": "cancel",
@@ -85,12 +85,12 @@
     {
       "id": "check",
       "heading": "The 60-second check",
-      "html": "<p>Before you enter a card into any AI app, ours included, find these four things. All are visible before you pay, and an app that makes one hard to find has told you something.</p><ol><li><strong>The renewal price.</strong> Not the intro price. The number you pay in week two.</li><li><strong>The renewal date.</strong> Put it in your calendar with a reminder a day early. This one step prevents most of the complaints in this article.</li><li><strong>Where cancelling happens.</strong> Phone settings, or an email to support?</li><li><strong>What the refund policy requires of you.</strong> Not whether one exists. What you must have done to qualify.</li></ol><p>Since we are asking you to apply this to us: <strong>Iro AI is our app.</strong> It is free to start, every lesson in all 34 paths is <a href=\"/free-ai-learning-app\">free, with a battery pacing practice</a>, and Pro is $49.99 a year with a 7-day trial or $9.99 a month. It is billed through the App Store, so cancelling is the two-tap route. There is no discounted intro week that converts to a higher rate. Check those claims against our App Store listing before you believe them.</p><p>And since we are asking you to apply the four checks to us, the product behind them: <strong>34 paths, 522 lessons and 3,000+ exercises across 23 exercise types</strong>, Prompt Lab, Ask Iro, an Image Lab, duels, Custom Paths and certificates, with every path open on the free tier so you can test the claim before paying.</p><p class=\"note\">Third-party prices and ratings here are US figures at the time of writing and change without notice. Last reviewed August 2026.</p>"
+      "html": "<p>Before you enter a card into any AI app, ours included, find these four things. All are visible before you pay, and an app that makes one hard to find has told you something.</p><ol><li><strong>The renewal price.</strong> Not the intro price. The number you pay in week two.</li><li><strong>The renewal date.</strong> Put it in your calendar with a reminder a day early. This one step prevents most of the complaints in this article.</li><li><strong>Where cancelling happens.</strong> Phone settings, or an email to support?</li><li><strong>What the refund policy requires of you.</strong> Not whether one exists. What you must have done to qualify.</li></ol><p>Since we are asking you to apply this to us: <strong>Iro AI is our app.</strong> You get <a href=\"/free-ai-learning-app\">one full lesson a day, free</a>, all 34 paths are open, and Pro is $49.99 a year with a 7-day trial or $9.99 a month. In the iPhone app it is billed by Apple, so cancelling is the two-tap route. There is no discounted intro week that converts to a higher rate. Check those claims against our App Store listing before you believe them.</p><p>And since we are asking you to apply the four checks to us, the product behind them: <strong>34 paths, 522 lessons and 3,000+ exercises across 23 exercise types</strong>, Prompt Lab, Ask Iro, an Image Lab, duels, Custom Paths and certificates, with every path open on the free tier so you can test the claim before paying.</p><p class=\"note\">Third-party prices and ratings here are US figures at the time of writing and change without notice. Last reviewed August 2026.</p>"
     },
     {
       "id": "already",
       "heading": "If you already paid",
-      "html": "<p>Cancel first, then pursue the refund. Cancelling is instant and cannot be refused; a refund is a decision somebody else makes, and doing them in the wrong order is how people get charged again mid-conversation.</p><p>For an App Store charge, request the refund through Apple at reportaproblem.apple.com rather than the app's support inbox. Apple decides it under Apple's rules, which means the app's usage thresholds do not apply. That is usually the better route and it costs nothing to try.</p><p>We have step-by-step guides for the two apps people ask about most: <a href=\"/blog/cancel-coursiv\">how to cancel Coursiv</a> and <a href=\"/blog/cancel-finestro\">how to cancel Finestro</a>. For how the main three compare on terms, see <a href=\"/blog/coursiv-vs-finestro-vs-learnova\">Coursiv vs Finestro vs Learnova</a>.</p><p>And if what you wanted in the first place was to actually get good at AI, the <a href=\"/quiz\">AI rank quiz</a> takes two minutes, needs no signup and no card, and tells you which topics you are weakest on.</p>"
+      "html": "<p>Cancel first, then pursue the refund. Cancelling is instant and cannot be refused; a refund is a decision somebody else makes, and doing them in the wrong order is how people get charged again mid-conversation.</p><p>For an App Store charge, request the refund through Apple at reportaproblem.apple.com rather than the app's support inbox. Apple decides it under Apple's rules, which means the app's usage thresholds do not apply. That is usually the better route and it costs nothing to try.</p><p>We have step-by-step guides for the two apps people ask about most: <a href=\"/blog/cancel-coursiv\">how to cancel Coursiv</a> and <a href=\"/blog/cancel-finestro\">how to cancel Finestro</a>. For how the main three compare on terms, see <a href=\"/blog/coursiv-vs-finestro-vs-learnova\">Coursiv vs Finestro vs Learnova</a>.</p><p>And if what you wanted in the first place was to actually get good at AI, the <a href=\"/quiz\">AI rank quiz</a> takes about four minutes, needs no signup and no card, and tells you which topics you are weakest on.</p>"
     }
   ],
   "faq": [
@@ -137,5 +137,18 @@
     "/blog/how-to-choose-an-ai-learning-app",
     "/best-ai-learning-app",
     "/quiz"
-  ]
+  ],
+  "hero": {
+    "slug": "ai-subscription-traps-guide",
+    "alt": "Avoid AI subscription traps. Illustrated with a closed padlock.",
+    "widths": [
+      640,
+      1200
+    ],
+    "width": 1200,
+    "height": 630,
+    "fallback": "/assets/og/ai-subscription-traps-guide.png",
+    "replacesSectionArt": true
+  },
+  "ogImage": "https://tryiro.com/assets/og/ai-subscription-traps-guide.png"
 }

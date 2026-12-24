@@ -129,5 +129,18 @@
     "/quiz",
     "/blog/average-ai-literacy-score",
     "/become-ai-fluent"
-  ]
+  ],
+  "hero": {
+    "slug": "what-is-ai-literacy-guide",
+    "alt": "What is AI literacy? Illustrated with Iro, the violet penguin.",
+    "widths": [
+      640,
+      1200
+    ],
+    "width": 1200,
+    "height": 630,
+    "fallback": "/assets/og/what-is-ai-literacy-guide.png",
+    "replacesSectionArt": true
+  },
+  "ogImage": "https://tryiro.com/assets/og/what-is-ai-literacy-guide.png"
 }

@@ -28,14 +28,6 @@
     "AI automation",
     "AI tools"
   ],
-  "howToName": "How to start automating with AI",
-  "howToStepIds": [
-    "email",
-    "research",
-    "data",
-    "content",
-    "meetings"
-  ],
   "inlineCtaAfter": 2,
   "toc": [
     {
@@ -80,7 +72,7 @@
     {
       "id": "email",
       "heading": "1. Inbox triage and replies",
-      "html": "<p>Paste a long email or thread and ask AI to summarize it, flag what needs a decision, and draft a reply in your tone. The machine does the reading; you do the judgment, then send.</p><p>Prompt to steal:</p><p><em>\"Summarize this thread in three bullets, flag anything that needs a decision from me, and draft a reply in my usual tone — direct but friendly: [paste thread]\"</em></p><p>For a typical morning inbox, ten minutes of reading and dithering becomes two of reviewing — and the thing that actually needed a decision stops getting buried under newsletters.</p>"
+      "html": "<p>Paste a long email or thread and ask AI to summarize it, flag what needs a decision, and draft a reply in your tone. The machine does the reading; you do the judgment, then send.</p><p>Prompt to steal:</p><p><em>\"Summarize this thread in three bullets, flag anything that needs a decision from me, and draft a reply in my usual tone — direct but friendly: [paste thread]\"</em></p><p>For a typical morning inbox, ten minutes of reading and dithering becomes two of reviewing — and the thing that actually needed a decision stops getting buried under newsletters.</p><figure class=\"fig\"><picture><source type=\"image/webp\" srcset=\"/assets/figures/ai-inbox-triage.webp\"/><img src=\"/assets/figures/ai-inbox-triage.png\" alt=\"Turn a thread into a reply. Summarize the conversation. Flag decisions you need to make. Draft a reply in your usual tone. Review the draft yourself before sending.\" width=\"1200\" height=\"575\" loading=\"lazy\" decoding=\"async\"/></picture></figure>"
     },
     {
       "id": "research",
@@ -159,5 +151,18 @@
     "/ai-agents-course",
     "/learn-perplexity",
     "/glossary"
-  ]
+  ],
+  "hero": {
+    "slug": "ai-automation-for-beginners-guide",
+    "alt": "5 tasks to automate with AI. Illustrated with a web of connected nodes.",
+    "widths": [
+      640,
+      1200
+    ],
+    "width": 1200,
+    "height": 630,
+    "fallback": "/assets/og/ai-automation-for-beginners-guide.png",
+    "replacesSectionArt": true
+  },
+  "ogImage": "https://tryiro.com/assets/og/ai-automation-for-beginners-guide.png"
 }

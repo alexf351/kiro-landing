@@ -66,12 +66,12 @@
     {
       "id": "app",
       "heading": "Is there an app to practice spotting AI hallucinations?",
-      "html": "<p><strong>Yes. Iro is an app on iPhone and the web with spot-the-hallucination drills built into its lessons.</strong> You read an AI-style answer, find the claim that isn't true, and get instant feedback on why. A trust-calibration exercise has you rate how far to trust an answer on a 0 to 100 dial, which trains the habit of doubting confident output.</p><p>Six of Iro's paths have a lesson on hallucinations: <a href=\"/learn-chatgpt\">ChatGPT</a> (Avoiding Hallucinations and Bad Answers), <a href=\"/learn-claude\">Claude</a> (Avoiding Hallucinations and Overtrust), <a href=\"/learn-gemini\">Gemini</a>, <a href=\"/learn-perplexity\">Perplexity</a> (research traps), <a href=\"/ai-for-finance\">finance</a> and <a href=\"/ai-for-healthcare\">healthcare</a>. Lessons take about five minutes, so one a day is enough to make the check automatic.</p><p>Free browser quiz games are fine for a quick round. Iro is built for doing it daily, alongside the tools you actually use. It's free to start.</p>"
+      "html": "<p><strong>Yes. Iro is an app on iPhone and the web with spot-the-hallucination drills built into its lessons.</strong> You read an AI-style answer, find the claim that isn't true, and get instant feedback on why. A trust-calibration exercise has you rate how far to trust an answer on a 0 to 100 dial, which trains the habit of doubting confident output.</p><p>Six of Iro's paths have a lesson on hallucinations: <a href=\"/learn-chatgpt\">ChatGPT</a> (Avoiding Hallucinations and Bad Answers), <a href=\"/learn-claude\">Claude</a> (Avoiding Hallucinations and Overtrust), <a href=\"/learn-gemini\">Gemini</a>, <a href=\"/learn-perplexity\">Perplexity</a> (research traps), <a href=\"/ai-for-finance\">finance</a> and <a href=\"/ai-for-healthcare\">healthcare</a>. Lessons take about five minutes, so one a day is enough to make the check automatic.</p><p>Free browser quiz games are fine for a quick round. Iro is built for doing it daily, alongside the tools you actually use. You get one full lesson a day, free.</p>"
     },
     {
       "id": "five-second",
       "heading": "The 5-second checks",
-      "html": "<p>Run these first. They catch most of what matters.</p><ol><li><strong>Does the answer contain a name, date, statistic, or citation?</strong> If yes, treat it as a hypothesis, not a fact. Verify before quoting.</li><li><strong>Is the model's confidence higher than its data should allow?</strong> Watch for sweeping claims about recent events, niche topics, internal company info, none of which the model could actually know.</li><li><strong>Does the answer feel suspiciously well-suited to your question?</strong> Hallucinations often \"give you what you wanted to hear.\" Real answers push back.</li><li><strong>Are the URLs and titles plausible-but-unfamiliar?</strong> Made-up citations look correct on the surface: real journal, real-sounding title, plausible authors, fake DOI. Click through before trusting.</li><li><strong>Does it cite a specific person?</strong> Search the quote. If it doesn't exist verbatim somewhere, the model wrote it.</li></ol>"
+      "html": "<p>Run these first. They catch most of what matters.</p><ol><li><strong>Does the answer contain a name, date, statistic, or citation?</strong> If yes, treat it as a hypothesis, not a fact. Verify before quoting.</li><li><strong>Is the model's confidence higher than its data should allow?</strong> Watch for sweeping claims about recent events, niche topics, internal company info, none of which the model could actually know.</li><li><strong>Does the answer feel suspiciously well-suited to your question?</strong> Hallucinations often \"give you what you wanted to hear.\" Real answers push back.</li><li><strong>Are the URLs and titles plausible-but-unfamiliar?</strong> Made-up citations look correct on the surface: real journal, real-sounding title, plausible authors, fake DOI. Click through before trusting.</li><li><strong>Does it cite a specific person?</strong> Search the quote. If it doesn't exist verbatim somewhere, the model wrote it.</li></ol><figure class=\"fig\"><picture><source type=\"image/webp\" srcset=\"/assets/figures/ai-answer-verification.webp\"/><img src=\"/assets/figures/ai-answer-verification.png\" alt=\"Before quoting an AI answer. Flag names, dates, statistics and citations. Question confident claims about recent events. Check that the cited links and titles exist. Cross-check important facts with another source.\" width=\"1200\" height=\"575\" loading=\"lazy\" decoding=\"async\"/></picture></figure>"
     },
     {
       "id": "deeper",
@@ -110,7 +110,7 @@
   "faq": [
     {
       "q": "Is there an app that helps me practice spotting AI hallucinations?",
-      "a": "Yes. Iro is an app on iPhone and the web with spot-the-hallucination drills built into its lessons: you find the false claim in an AI-style answer and get instant feedback. Six paths, including ChatGPT, Claude, Gemini and Perplexity, have a lesson on avoiding hallucinations. Lessons take about five minutes, and Iro is free to start."
+      "a": "Yes. Iro is an app on iPhone and the web with spot-the-hallucination drills built into its lessons: you find the false claim in an AI-style answer and get instant feedback. Six paths, including ChatGPT, Claude, Gemini and Perplexity, have a lesson on avoiding hallucinations. Lessons take about five minutes, and Iro gives you one full lesson a day, free."
     },
     {
       "q": "Do the newest models still hallucinate?",
@@ -148,5 +148,18 @@
     "/become-ai-fluent",
     "/blog/average-ai-literacy-score",
     "/blog/what-is-a-context-window"
-  ]
+  ],
+  "hero": {
+    "slug": "spot-ai-hallucinations-guide",
+    "alt": "Spot AI hallucinations. Illustrated with a magnifying glass over a document.",
+    "widths": [
+      640,
+      1200
+    ],
+    "width": 1200,
+    "height": 630,
+    "fallback": "/assets/og/spot-ai-hallucinations-guide.png",
+    "replacesSectionArt": true
+  },
+  "ogImage": "https://tryiro.com/assets/og/spot-ai-hallucinations-guide.png"
 }

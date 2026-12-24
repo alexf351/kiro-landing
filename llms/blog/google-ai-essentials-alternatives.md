@@ -31,7 +31,7 @@ pillar: "ai-learning-apps"
 - If you want a free certificate-style course, OpenAI Academy and Anthropic's AI Fluency course are both free and short.
 - If you want foundations rather than tools, Elements of AI is free and needs no programming for Part 1.
 - If the gap is practice, pick something you do every day rather than another course you watch: that is what Iro AI is for.
-- If you want to learn on your phone, Iro is an app on iPhone and the web that covers the same skills in five-minute lessons, free to start.
+- If you want to learn on your phone, Iro is an app on iPhone and the web that covers the same skills in five-minute lessons, one full lesson a day, free.
 
 ## The short answer
 
@@ -41,7 +41,7 @@ Google AI Essentials is a reasonable overview from a name employers recognise. T
 
 ## Is there a free alternative to Google AI Essentials I can do on my phone?
 
-**Yes. Iro is an app on iPhone and the web that covers the same ground as Google AI Essentials in five-minute lessons, and it's free to start.** Every one of its 34 paths is open on the free tier, paced by a Battery that gives you a full lesson a day and recharges overnight.
+**Yes. Iro is an app on iPhone and the web that covers the same ground as Google AI Essentials in five-minute lessons, and you get one full lesson a day, free.** Every one of its 34 paths is open.
 
 Google's five courses map onto Iro like this:
 
@@ -83,7 +83,7 @@ Grouped by what each is good for. Everything here except our own row is from the
 | Anthropic AI Fluency | A free framework for working with AI | Not verified by us | Free | Not verified by us |
 | Elements of AI | Foundations, no coding | 4 to 8 hours (Part 1) | Free | Exercises alongside the theory |
 | Prompt Engineering for ChatGPT (Vanderbilt) | A deeper prompting course | About 18 hours over 6 modules | Free to enroll; certificate is paid | 7 assignments, including building a prompt-based app |
-| Iro AI _(ours)_ | Daily practice using AI tools | 5-minute lessons; 34 paths, 522 lessons, 3,000+ exercises | Every path open, paced by a Battery that gives a lesson a day and recharges overnight. Pro is $49.99/year or $9.99/month with a 7-day trial | You write real prompts in every lesson |
+| Iro AI _(ours)_ | Daily practice using AI tools | 5-minute lessons; 34 paths, 522 lessons, 3,000+ exercises | Every path open, one full lesson a day, free. Pro is $49.99/year or $9.99/month with a 7-day trial | You write real prompts in every lesson |
 
 
 
@@ -94,7 +94,7 @@ Grouped by what each is good for. Everything here except our own row is from the
 - **You need a certificate for a résumé or an employer:** Google AI Essentials is the most recognisable name. If cost is the blocker, OpenAI Academy and Anthropic's AI Fluency both give a certificate of completion for free. OpenAI notes its certificates are not a formal credential.
 - **You want to understand AI before using it:** Elements of AI, Part 1. It is free and needs no programming.
 - **You want to get better at prompting specifically:** the Vanderbilt course goes deepest of the courses here. For more options, see our list of the [best prompt engineering courses](/blog/best-prompt-engineering-courses).
-- **You have taken a course and still don't use AI much:** the missing piece is repetition, not information. A few minutes of real practice every day builds the habit a course can't. That is the job Iro AI does, and you can start free on iPhone or at [app.tryiro.com](https://app.tryiro.com).
+- **You have taken a course and still don't use AI much:** the missing piece is repetition, not information. A few minutes of real practice every day builds the habit a course can't. That is the job Iro AI does, and you get one full lesson a day, free, on iPhone or at [app.tryiro.com](https://app.tryiro.com).
 
 ## What to take after AI For Everyone
 
@@ -104,7 +104,7 @@ AI For Everyone explains what AI can do for an organisation. The natural next st
 
 **Is there a free alternative to Google AI Essentials I can do on my phone?**
 
-Yes. Iro is an app on iPhone and the web that teaches the same skills in five-minute lessons: AI foundations, prompting, everyday productivity with ChatGPT, Gemini, Claude and Copilot, and using AI responsibly. All 34 paths are open on the free tier, paced at a full lesson a day. Its certificates are not accredited.
+Yes. Iro is an app on iPhone and the web that teaches the same skills in five-minute lessons: AI foundations, prompting, everyday productivity with ChatGPT, Gemini, Claude and Copilot, and using AI responsibly. All 34 paths are open, with one full lesson a day, free. Its certificates are not accredited.
 
 **Is Google AI Essentials free?**
 

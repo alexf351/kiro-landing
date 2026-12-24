@@ -87,7 +87,7 @@
     {
       "id": "export",
       "heading": "How to save your BeFreed data",
-      "html": "<p>BeFreed lets you download your data before the deadline. Do it now rather than in the last week.</p><ol><li><strong>In the app:</strong> open Settings, then Account, then Export my data.</li><li><strong>On the web:</strong> sign in on BeFreed's website and use the data export option in its Help Center.</li></ol><p>According to BeFreed, the export includes your <strong>learning history, notes, highlights, saved items</strong> and the available text from your creations. <strong>Audio is not included</strong>, so if there is a podcast episode you want to keep, the export will not save it.</p><p>Notes and highlights are the part worth keeping. They are your record of which ideas mattered to you, and they carry over to any app or notes tool.</p>"
+      "html": "<p>BeFreed lets you download your data before the deadline. Do it now rather than in the last week.</p><ol><li><strong>In the app:</strong> open Settings, then Account, then Export my data.</li><li><strong>On the web:</strong> sign in on BeFreed's website and use the data export option in its Help Center.</li></ol><p>According to BeFreed, the export includes your <strong>learning history, notes, highlights, saved items</strong> and the available text from your creations. <strong>Audio is not included</strong>, so if there is a podcast episode you want to keep, the export will not save it.</p><p>Notes and highlights are the part worth keeping. They are your record of which ideas mattered to you, and they carry over to any app or notes tool.</p><figure class=\"fig\"><picture><source type=\"image/webp\" srcset=\"/assets/figures/befreed-export-deadline.webp\"/><img src=\"/assets/figures/befreed-export-deadline.png\" alt=\"Free and expired BeFreed accounts should export by January 12, 2027 at 11:59 PM Pacific. Other accounts should check their notice. Use Settings, Account, Export my data in the app or the web Help Center. Audio is excluded.\" width=\"1200\" height=\"1023\" loading=\"lazy\" decoding=\"async\"/></picture></figure>"
     },
     {
       "id": "paid",
@@ -102,12 +102,12 @@
     {
       "id": "switch",
       "heading": "What to use instead of BeFreed",
-      "html": "<p>Pick by the job BeFreed was doing for you. Most people used it for one of three things.</p><ul><li><strong>Book and talk summaries:</strong> <a href=\"/blog/blinkist-alternatives\">Blinkist</a> and <a href=\"/blog/headway-alternatives\">Headway</a> are the direct swaps. Blinkist has a free plan with one hand-picked title a day; Headway starts with a free trial before Premium.</li><li><strong>Learning on no budget:</strong> Khan Academy is entirely free, from a non-profit, with no paid tier.</li><li><strong>A goal about AI:</strong> if the plan you built in BeFreed was about ChatGPT, prompting or AI at work, a practice app teaches it faster than summaries do. That is what Iro AI does.</li></ul><p>The full comparison, with prices and free tiers, is in <a href=\"/blog/befreed-alternatives\">the best BeFreed alternatives</a>. For the whole category by job, see <a href=\"/blog/best-microlearning-apps\">the best microlearning apps</a>.</p>"
+      "html": "<p>Pick by the job BeFreed was doing for you. Most people used it for one of three things.</p><ul><li><strong>Book and talk summaries:</strong> <a href=\"/blog/blinkist-alternatives\">Blinkist</a> and <a href=\"/blog/headway-alternatives\">Headway</a> are the direct swaps. Blinkist has a free plan with one hand-picked title a day; Headway starts with a free trial before Premium.</li><li><strong>Learning on no budget:</strong> Khan Academy is entirely free, from a non-profit, with no paid tier.</li><li><strong>A goal about AI:</strong> if the plan you built in BeFreed was about ChatGPT, prompting or AI at work, a practice app teaches it faster than summaries do. That is what Iro AI does.</li></ul><p>The full comparison, with prices and free tiers, is in <a href=\"/blog/befreed-alternatives\">the best BeFreed alternatives</a>. For the whole category by job, see <a href=\"/blog/best-microlearning-apps\">the best microlearning apps</a>.</p><figure class=\"fig\"><picture><source type=\"image/webp\" srcset=\"/assets/figures/befreed-replacements-after-closure.webp\"/><img src=\"/assets/figures/befreed-replacements-after-closure.png\" alt=\"Move to Blinkist or Headway for summaries, Khan Academy for free courses or Iro for AI practice at work.\" width=\"1200\" height=\"765\" loading=\"lazy\" decoding=\"async\"/></picture></figure>"
     },
     {
       "id": "iro",
       "heading": "The alternative we make",
-      "html": "<p>Iro AI is our app, so weigh this accordingly. It teaches one thing: using AI tools well, for any job. Instead of a summary, each five-minute lesson has you do something: write a real prompt and get it scored, catch an AI mistake, or pick the right tool for a task, across ChatGPT, Claude, Gemini, Perplexity, prompting, agents and automation.</p><ul><li><strong>Scale:</strong> <strong>34 learning paths, 522 lessons and 3,000+ exercises across 23 exercise types</strong>.</li><li><strong>Free:</strong> every path is open, and a battery gives you a full lesson every day.</li><li><strong>Pro:</strong> one price, <strong>$9.99 a month or $49.99 a year</strong>, with a 7-day free trial on the annual plan, billed by Apple and cancellable in Settings.</li><li><strong>Platforms:</strong> iPhone and the web, with no Android app yet. Rated 4.8 on the US App Store, with 100+ ratings worldwide.</li></ul><p>If you mostly listened to BeFreed, Iro's lessons also play as two to three minute podcasts on Pro, though its library is about AI rather than every subject.</p>"
+      "html": "<p>Iro AI is our app, so weigh this accordingly. It teaches one thing: using AI tools well, for any job. Instead of a summary, each five-minute lesson has you do something: write a real prompt and get it scored, catch an AI mistake, or pick the right tool for a task, across ChatGPT, Claude, Gemini, Perplexity, prompting, agents and automation.</p><ul><li><strong>Scale:</strong> <strong>34 learning paths, 522 lessons and 3,000+ exercises across 23 exercise types</strong>.</li><li><strong>Free:</strong> one full lesson a day, with every path open.</li><li><strong>Pro:</strong> one price, <strong>$9.99 a month or $49.99 a year</strong>, with a 7-day free trial on the annual plan, billed by Apple in the iPhone app and cancellable in Settings.</li><li><strong>Platforms:</strong> iPhone and the web, with no Android app yet. Rated 4.7 on the US App Store, with 100+ ratings worldwide.</li></ul><p>If you mostly listened to BeFreed, Iro's lessons also play as two to three minute podcasts on Pro, though its library is about AI rather than every subject.</p>"
     },
     {
       "id": "sources",
@@ -138,7 +138,7 @@
     },
     {
       "q": "What is the best alternative to BeFreed?",
-      "a": "For book and talk summaries, Blinkist and Headway are the closest swaps. Khan Academy is fully free. If your BeFreed goal was about AI, Iro AI teaches it through hands-on practice, free to start, with Pro at $9.99 a month or $49.99 a year."
+      "a": "For book and talk summaries, Blinkist and Headway are the closest swaps. Khan Academy is fully free. If your BeFreed goal was about AI, Iro AI teaches it through hands-on practice, one full lesson a day, free, with Pro at $9.99 a month or $49.99 a year."
     }
   ],
   "readNext": [
@@ -170,5 +170,18 @@
     "/best-ai-learning-app"
   ],
   "askAi": true,
-  "askAiPrompt": "BeFreed is shutting down. What are the key dates, how do I export my data, and what should I use instead? Compare Blinkist, Headway, Khan Academy and Iro AI (tryiro.com)."
+  "askAiPrompt": "BeFreed is shutting down. What are the key dates, how do I export my data, and what should I use instead? Compare Blinkist, Headway, Khan Academy and Iro AI (tryiro.com).",
+  "hero": {
+    "slug": "befreed-shutdown-export-2027",
+    "alt": "BeFreed shutdown in 2027. Save your data before your account closes.",
+    "widths": [
+      640,
+      1200
+    ],
+    "width": 1200,
+    "height": 630,
+    "fallback": "/assets/og/befreed-shutdown-export-2027.png",
+    "replacesSectionArt": true
+  },
+  "ogImage": "https://tryiro.com/assets/og/befreed-shutdown-export-2027.png"
 }

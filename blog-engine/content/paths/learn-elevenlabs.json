@@ -164,5 +164,17 @@
   "ctaHeading": "Practise directing AI voice.",
   "ctaBody": "Iro turns settings judgment, script writing, and knowing when AI audio is the wrong choice into five-minute exercises with feedback.",
   "datePublished": "2026-07-29",
-  "dateModified": "2026-07-29"
+  "dateModified": "2026-07-29",
+  "hero": {
+    "slug": "learn-elevenlabs-guide",
+    "alt": "Natural voices with ElevenLabs. The ElevenLabs icon with a magnifying glass.",
+    "widths": [
+      640,
+      1200
+    ],
+    "width": 1200,
+    "height": 630,
+    "fallback": "/assets/og/learn-elevenlabs-guide.png"
+  },
+  "ogImage": "https://tryiro.com/assets/og/learn-elevenlabs-guide.png"
 }

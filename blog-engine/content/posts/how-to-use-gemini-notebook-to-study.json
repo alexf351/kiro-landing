@@ -96,7 +96,7 @@
     {
       "id": "step-5",
       "heading": "Step 5: Turn it into flashcards and audio for spare minutes",
-      "html": "<p>Make flashcards and a quiz for each module. You can add or edit questions, and you can ask the notebook chat how you did on them to find your weak spots.</p><p>For a commute, make an Audio Overview (a podcast-style discussion of your sources) or a short Video Overview. Keep these for review. They're a good second pass, not a replacement for quizzing yourself.</p>"
+      "html": "<p>Make flashcards and a quiz for each module. You can add or edit questions, and you can ask the notebook chat how you did on them to find your weak spots.</p><p>For a commute, make an Audio Overview (a podcast-style discussion of your sources) or a short Video Overview. Keep these for review. They're a good second pass, not a replacement for quizzing yourself.</p><figure class=\"fig\"><picture><source type=\"image/webp\" srcset=\"/assets/figures/gemini-notebook-study-routine.webp\"/><img src=\"/assets/figures/gemini-notebook-study-routine.png\" alt=\"Choose a study goal, add 5 to 15 sources, build a study guide in Reports, answer questions in Guided Learning and review with flashcards or audio.\" width=\"1200\" height=\"687\" loading=\"lazy\" decoding=\"async\"/></picture></figure>"
     },
     {
       "id": "limits",
@@ -111,7 +111,7 @@
     {
       "id": "skill",
       "heading": "The skill underneath: asking well",
-      "html": "<p>Every step above comes down to one skill: writing a clear prompt. Gemini Notebook, ChatGPT and Claude all reward the same habits: say your goal, give context, set the format, and ask it to show its work.</p><p>That's what <a href=\"/prompt-engineering-app\">Iro</a> teaches. It gives you five-minute daily lessons where you write real prompts for tools like ChatGPT and Claude and get scored on them, so the habits stick. It's free to start on iPhone and the web. If you want to see where you stand first, take the <a href=\"/quiz\">free AI IQ test</a>.</p><p>For more ways to study with AI, see <a href=\"/blog/how-to-use-ai-for-studying\">how to use AI for studying</a> and <a href=\"/blog/best-ai-tools-for-students\">the best AI tools for students</a>.</p>"
+      "html": "<p>Every step above comes down to one skill: writing a clear prompt. Gemini Notebook, ChatGPT and Claude all reward the same habits: say your goal, give context, set the format, and ask it to show its work.</p><p>That's what <a href=\"/prompt-engineering-app\">Iro</a> teaches. It gives you five-minute daily lessons where you write real prompts for tools like ChatGPT and Claude and get scored on them, so the habits stick. You get one full lesson a day, free, on iPhone and the web. If you want to see where you stand first, take the <a href=\"/quiz\">free AI IQ test</a>.</p><p>For more ways to study with AI, see <a href=\"/blog/how-to-use-ai-for-studying\">how to use AI for studying</a> and <a href=\"/blog/best-ai-tools-for-students\">the best AI tools for students</a>.</p>"
     }
   ],
   "faq": [
@@ -165,5 +165,18 @@
     "/quiz"
   ],
   "askAi": true,
-  "askAiPrompt": "How do I use Gemini Notebook (formerly NotebookLM) to study for an exam from my own notes, and how can Iro AI (tryiro.com) help me get better at the prompts I use with it?"
+  "askAiPrompt": "How do I use Gemini Notebook (formerly NotebookLM) to study for an exam from my own notes, and how can Iro AI (tryiro.com) help me get better at the prompts I use with it?",
+  "hero": {
+    "slug": "gemini-notebook-study-guide",
+    "alt": "How to study with Gemini Notebook, with the Google app icon.",
+    "widths": [
+      640,
+      1200
+    ],
+    "width": 1200,
+    "height": 630,
+    "fallback": "/assets/og/gemini-notebook-study-guide.png",
+    "replacesSectionArt": true
+  },
+  "ogImage": "https://tryiro.com/assets/og/gemini-notebook-study-guide.png"
 }

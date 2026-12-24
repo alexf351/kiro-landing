@@ -58,7 +58,7 @@ For the general-knowledge fork. Every cell here is either published by the compa
 | App | Best for | What you get | Free tier | Platforms |
 | --- | --- | --- | --- | --- |
 | Kinnu | General knowledge | Curated pathways across subjects like history, science and philosophy | Not verified by us | iOS confirmed. Check the store for your platform. |
-| Iro AI _(ours)_ | Using AI tools well | 34 curated paths, 522 lessons, 3,000+ exercises across 23 exercise types | Every path open, paced by a Battery that gives a lesson a day and recharges overnight | iOS, plus a web app where the first lesson is free with no signup. Android in development. |
+| Iro AI _(ours)_ | Using AI tools well | 34 curated paths, 522 lessons, 3,000+ exercises across 23 exercise types | Every path open, one full lesson a day, free | iOS, plus any browser with no signup to start. Android in development. |
 | Brilliant | Maths, logic, CS foundations | Curated interactive problem sets | Not verified by us | iOS, Android, web |
 | Khan Academy | Academic foundations | Curated courses and exercises, from a non-profit | Free, with no paid tier | iOS, Android, web |
 
@@ -72,12 +72,12 @@ Different search entirely. Kinnu's SQE1 product ships a bank of 3,000+ multiple-
 
 **Iro is the alternative for exactly one goal: getting good at using AI.** Same five-minute daily shape you are used to, same curated-rather-than-generated approach, but the subject is narrow and the sessions are hands-on: 34 paths across ChatGPT, Claude, Gemini, Perplexity, prompt engineering, agents and automation, with 522 lessons and 3,000+ exercises across 23 exercise types.
 
-The difference you will feel immediately is what a lesson asks of you. A knowledge pathway explains a thing and then checks you were paying attention. Iro's Prompt Lab has you write an actual prompt and then tells you which part was weak, scoring it on clarity, specificity, constraints and context. Duels put the same material under time pressure against a skill-matched opponent. 16 ranks, streaks and XP carry the habit.
+The difference you will feel immediately is what a lesson asks of you. A knowledge pathway explains a thing and then checks you were paying attention. Iro's Prompt Lab has you write an actual prompt and then tells you which part was weak, scoring it on clarity, specificity, constraints and context. Duels put the same material under time pressure against a skill-matched opponent. Six ranks, streaks and XP carry the habit.
 
 - **A curated library, not a general one.** Iro's 34 curated paths are all about using AI. If you enjoyed Kinnu for moving from the Roman Republic to quantum mechanics in the same week, Custom Paths (a Pro feature) generate a path on any topic you name, from a typed subject, a link, a screenshot or a PDF &mdash; so you can, it is just generated rather than editorially curated.
 - **No credential.** Iro issues certificates for completed paths. It is not aligned to a professional exam and does not pretend to be. If you need something a regulator recognises, this is not it.
 
-Iro runs in any browser at [app.tryiro.com](https://app.tryiro.com), where the first lesson is free with no signup, so the fastest way to find out whether the format suits you is to open a lesson rather than read about one.
+Iro runs in any browser at [app.tryiro.com](https://app.tryiro.com), with no signup to start, so the fastest way to find out whether the format suits you is to open a lesson rather than read about one.
 
 ## How to choose
 
@@ -109,7 +109,7 @@ Scope and session type. Kinnu's general-knowledge app spans many subjects as a c
 
 **Is there a free alternative to Kinnu?**
 
-Khan Academy is free with no paid tier and covers academic foundations properly. Iro AI is free to start on iPhone with every learning path open, paced by a Battery that gives you a lesson a day and recharges overnight, and it also runs in any browser at app.tryiro.com, where the first lesson is free with no signup. Free means very different things across this category, so compare what each tier lets you do rather than whether it exists.
+Khan Academy is free with no paid tier and covers academic foundations properly. Iro AI gives you one full lesson a day, free, with every learning path open, and it also runs in any browser at app.tryiro.com, with no signup to start. Free means very different things across this category, so compare what each tier lets you do rather than whether it exists.
 
 ## Read next
 

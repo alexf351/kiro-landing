@@ -40,7 +40,7 @@ They solve different problems. DataCamp teaches you to work with data and build 
 | What it teaches | Using AI tools: ChatGPT, Claude, Gemini, Perplexity, prompting, agents | Data science, coding, machine learning and AI; 800+ courses |
 | Coding needed? | None | Most of the catalogue is Python, SQL or R; the AI Fundamentals track needs none |
 | How you learn | Five-minute lessons; you write prompts and get them scored | Short videos, code-alongs and hands-on exercises in the browser |
-| Free tier | Every path open; a battery gives a full lesson a day | First chapter of every course |
+| Free tier | Every path open, one full lesson a day, free | First chapter of every course |
 | Price | Pro: $9.99/mo or $49.99/yr, 7-day free trial on annual | Premium: $35/mo; $330/yr ($132 first year until Nov 29, 2026) |
 | Billing and cancelling | Apple; cancel any time in iPhone Settings | Website or app store; cancel any time, monthly plans can pause |
 | Platforms | iPhone and web; Android in development | Web, iPhone, iPad and Android |
@@ -66,15 +66,15 @@ DataCamp also covers the beginner side. Its AI Fundamentals track is about nine 
 
 Iro AI is our app. It fits the person who will never write Python but wants ChatGPT, Claude and Gemini to save them hours every week. The difference is practice. A course explains what makes a good prompt; Iro has you write one, sends it to a live model, scores it and shows you what to fix. Then it does that again tomorrow, which is how the skill sticks.
 
-It is **34 learning paths, 522 lessons and 3,000+ exercises across 23 exercise types**, in five-minute lessons, with streaks, ranks and timed duels against a skill-matched opponent. Iro makes no job or income promises; it is rated 4.8 on the US App Store, with 100+ ratings worldwide.
+It is **34 learning paths, 522 lessons and 3,000+ exercises across 23 exercise types**, in five-minute lessons, with streaks, ranks and timed duels against a skill-matched opponent. Iro makes no job or income promises; it is rated 4.7 on the US App Store, with 100+ ratings worldwide.
 
-It is also simpler to pay for: one price, $9.99 a month or $49.99 a year, billed by Apple and cancellable any time in Settings. At list prices, Iro's yearly plan costs about a seventh of DataCamp Premium's.
+It is also simpler to pay for: one price, $9.99 a month or $49.99 a year, billed by Apple in the iPhone app and cancellable any time in Settings. At list prices, Iro's yearly plan costs about a seventh of DataCamp Premium's.
 
 ## How much do Iro AI and DataCamp cost?
 
 **DataCamp:** free for the first chapter of every course. Its pricing page lists Premium at **$35 a month** billed monthly. Its Black Friday page lists annual Premium at **$330**, reduced to **$132 for the first year** until November 29, 2026. Its iPhone app lists different in-app prices, so compare before you buy there.
 
-**Iro AI:** free to start, with every path open and a battery that gives you a full lesson a day. Pro is **$9.99 a month or $49.99 a year**, with a 7-day free trial on the annual plan.
+**Iro AI:** one full lesson a day, free, with every path open. Pro is **$9.99 a month or $49.99 a year**, with a 7-day free trial on the annual plan.
 
 Value depends on the job. If you need data skills, DataCamp's catalogue is worth far more than Iro to you. If you only want AI fluency, you would be paying for hundreds of courses you won't open.
 

@@ -84,6 +84,8 @@ Make flashcards and a quiz for each module. You can add or edit questions, and y
 
 For a commute, make an Audio Overview (a podcast-style discussion of your sources) or a short Video Overview. Keep these for review. They're a good second pass, not a replacement for quizzing yourself.
 
+![Choose a study goal, add 5 to 15 sources, build a study guide in Reports, answer questions in Guided Learning and review with flashcards or audio.](https://tryiro.com/assets/figures/gemini-notebook-study-routine.png)
+
 ## What's free, and the limits you'll hit
 
 With a personal Google account, Gemini Notebook is free to use on the web and in the mobile apps. Google's help page lists up to 100 notebooks and 50 sources per notebook on the free plan. Google's education page lists daily caps for the no-cost version: 50 chat questions, 10 quizzes and flashcard sets, and 3 Audio Overviews. Paid Google AI plans raise those limits, and Google marks all of them as subject to change.
@@ -103,7 +105,7 @@ School accounts work too, once your school's admin turns Gemini Notebook on. Stu
 
 Every step above comes down to one skill: writing a clear prompt. Gemini Notebook, ChatGPT and Claude all reward the same habits: say your goal, give context, set the format, and ask it to show its work.
 
-That's what [Iro](/prompt-engineering-app) teaches. It gives you five-minute daily lessons where you write real prompts for tools like ChatGPT and Claude and get scored on them, so the habits stick. It's free to start on iPhone and the web. If you want to see where you stand first, take the [free AI IQ test](/quiz).
+That's what [Iro](/prompt-engineering-app) teaches. It gives you five-minute daily lessons where you write real prompts for tools like ChatGPT and Claude and get scored on them, so the habits stick. You get one full lesson a day, free, on iPhone and the web. If you want to see where you stand first, take the [free AI IQ test](/quiz).
 
 For more ways to study with AI, see [how to use AI for studying](/blog/how-to-use-ai-for-studying) and [the best AI tools for students](/blog/best-ai-tools-for-students).
 

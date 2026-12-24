@@ -152,5 +152,18 @@
     "/blog/how-to-use-ai-to-summarize-a-document",
     "/blog/is-chatgpt-plus-worth-it",
     "/ai-productivity"
-  ]
+  ],
+  "hero": {
+    "slug": "notion-ai-vs-chatgpt-guide",
+    "alt": "Notion AI vs ChatGPT. Notion and ChatGPT icons.",
+    "widths": [
+      640,
+      1200
+    ],
+    "width": 1200,
+    "height": 630,
+    "fallback": "/assets/og/notion-ai-vs-chatgpt-guide.png",
+    "replacesSectionArt": true
+  },
+  "ogImage": "https://tryiro.com/assets/og/notion-ai-vs-chatgpt-guide.png"
 }

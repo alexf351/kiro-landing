@@ -4,7 +4,7 @@ canonical_url: "https://tryiro.com/blog/ai-fluency"
 site: "Iro AI"
 site_url: "https://tryiro.com"
 language: en-US
-last_updated: "2026-11-25"
+last_updated: "2026-12-16"
 keywords: ["learn AI", "AI for beginners", "AI concepts explained", "how to learn AI", "AI skills", "AI literacy", "AI fluency", "learn AI without coding"]
 author: "Iro AI"
 license: "© 2026 Iro AI"
@@ -16,7 +16,7 @@ type: "content-pillar"
 > Everything a beginner needs to understand AI and use it well: the core ideas in plain English, the skills worth building, and a realistic plan to get there.
 
 **Canonical:** https://tryiro.com/blog/ai-fluency
-**Last updated:** 2026-11-25
+**Last updated:** 2026-12-16
 
 Learning AI sounds like a technical project. For most people it isn't. You don't need to build models. You need to understand roughly how tools like ChatGPT, Claude and Gemini work, what they're good and bad at, and how to direct and check them.
 
@@ -54,19 +54,19 @@ For anything else, the [AI glossary](/glossary) has plain-language definitions, 
 
 ## The skills that matter more than the theory
 
-Concepts help you understand AI. Skills change what you get out of it. The seven that matter most, from [the AI skills worth learning in 2026](/blog/ai-skills-for-2026), are all communication and judgment, not code:
+Concepts help you understand AI. Skills change what you get out of it. The seven that matter most, from [the AI skills worth learning in 2027](/blog/ai-skills-to-learn-in-2027), are about directing and checking AI, not coding it:
 
-- **Prompting**: turning a vague need into clear instructions.
-- **Tool choice**: knowing which assistant fits which job.
-- **Output judgment**: telling a good answer from a confident wrong one.
-- **Verification**: checking facts, numbers and sources before relying on them.
-- **Workflow design**: folding AI into how you already work.
-- **Working with AI agents**: knowing when to hand over a multi-step task, and where agents fail.
-- **Continuous learning**: picking up whatever comes next, quickly.
+- **AI literacy**: knowing what AI can and can&rsquo;t do, and what never to paste into it.
+- **Briefing AI well**: giving it the goal, context, audience and format, like a brief to a colleague.
+- **Checking AI output**: spotting the claim, number or missing caveat that needs a second look.
+- **Delegating to AI agents**: scoping a multi-step task, setting limits and reviewing the result.
+- **Building AI into your workflow**: turning a weekly task into a prompt or template you reuse.
+- **Choosing the right tool**: knowing which assistant fits which job.
+- **Learning as the tools change**: a few minutes a day with new features, not one course every few years.
 
 [The AI Fluency Pyramid](/blog/the-ai-fluency-pyramid) shows how these stack, in five levels: Access, Operation, Direction, Judgment and Leverage. Most people stall at Operation, typing a question and taking whatever comes back, and decide AI is overhyped. The biggest jump is from Operation to Direction, which is mostly one habit: stop asking, start directing.
 
-Prompting is the highest-leverage of the seven, so it has its own hub: [prompt engineering patterns, examples and practice](/blog/prompt-engineering). For a step-by-step route to fluency, see [how to become AI fluent](/become-ai-fluent).
+Briefing AI well is the highest-leverage of the seven, so prompting has its own hub: [prompt engineering patterns, examples and practice](/blog/prompt-engineering). For a step-by-step route to fluency, see [how to become AI fluent](/become-ai-fluent).
 
 ## How long it takes to learn AI
 
@@ -131,7 +131,7 @@ The tools change monthly. The direction is steadier: [the big AI trends in 2026]
 
 You don't need to try every new model. Keep a small daily practice habit, learn new tools as you need them, and apply what you learn to real work. [AI for work](/ai-for-work) covers the job-specific side.
 
-To find your starting point, take the free [AI literacy test](/quiz). It takes about two minutes and shows your weakest topic. Curious how other people do? We publish the results in [our AI literacy score report](/blog/average-ai-literacy-score). Then pick one gap and close it, a few minutes a day. That's what Iro is for.
+To find your starting point, take the free [AI literacy test](/quiz). It takes about four minutes and shows your weakest topic. Curious how other people do? We publish the results in [our AI literacy score report](/blog/average-ai-literacy-score). Then pick one gap and close it, a few minutes a day. That's what Iro is for.
 
 ## Posts in this pillar
 
@@ -141,7 +141,6 @@ To find your starting point, take the free [AI literacy test](/quiz). It takes a
 - [How to learn AI without coding (a no-code path for 2026)](https://tryiro.com/blog/how-to-learn-ai-without-coding) — You don't need to code to learn AI. The no-code path, the best app for non-technical beginners, and a five-minute-a-day routine that works.
 - [What is an LLM? Large language models explained simply](https://tryiro.com/blog/what-is-an-llm) — What is an LLM? A large language model is an AI trained on text to predict the next word. How LLMs work, examples, and what they're bad at, in plain English.
 - [How long does it take to learn AI? A realistic timeline](https://tryiro.com/blog/how-long-to-learn-ai) — How long does it take to learn AI? With five minutes of daily practice you can be useful in two to three weeks. A realistic week-by-week timeline.
-- [The 7 AI skills worth learning in 2026](https://tryiro.com/blog/ai-skills-for-2026) — Prompting, tool choice, judgment, verification, workflow design, agents, and continuous learning: why these seven skills are durable and how to build each.
 - [What is generative AI? A simple explanation with examples](https://tryiro.com/blog/what-is-generative-ai) — A plain-English answer: how generative AI works, real examples across text, images, video and code, how it differs from traditional AI, and where it fails.
 - [The AI Fluency Pyramid: the 5 levels of getting good at AI](https://tryiro.com/blog/the-ai-fluency-pyramid) — A five-level framework for getting good at AI: Access, Operation, Direction, Judgment and Leverage. Find your level and see why most people stall at Level 2.
 - [What is AI literacy? A clear definition for 2026](https://tryiro.com/blog/what-is-ai-literacy) — What is AI literacy? A clear 2026 definition: understanding what AI is, how it works, its limits, and how to use it responsibly — and how to build it.
@@ -153,6 +152,7 @@ To find your starting point, take the free [AI literacy test](/quiz). It takes a
 - [What is a context window in AI?](https://tryiro.com/blog/what-is-a-context-window) — What is a context window in AI? A plain-English explainer: what it is, how it relates to tokens, why models 'forget', and practical tips for working within it.
 - [What are tokens in AI?](https://tryiro.com/blog/what-are-tokens-in-ai) — A plain-English explainer: what a token is, how tokenization works, the words-per-token rule of thumb, and why tokens drive AI cost and limits.
 - [Are AI certifications worth it in 2026?](https://tryiro.com/blog/are-ai-certifications-worth-it) — What AI certifications actually cost, the two situations where they pay off, why the salary stats you see are unreliable, and what employers check instead.
+- [The 7 AI skills to learn in 2027](https://tryiro.com/blog/ai-skills-to-learn-in-2027) — The WEF's Future of Jobs Report 2027 ranks AI literacy the #1 skill employers want. The 7 AI skills to learn in 2027, no coding needed, and how to practice each.
 
 ## FAQ
 

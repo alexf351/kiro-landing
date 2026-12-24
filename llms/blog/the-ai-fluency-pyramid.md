@@ -61,7 +61,7 @@ This is exactly the climb Iro AI is built for: five-minute daily reps that move 
 
 ## Find your level
 
-A quick self-check: if you take whatever the AI gives you, you're around Level 2; if you steer it and refine, Level 3; if you reliably catch its mistakes, Level 4; if AI is woven into your daily work, Level 5. For a sharper read, the free [AI IQ test](/quiz) scores you in about two minutes and points you to the next level to climb.
+A quick self-check: if you take whatever the AI gives you, you're around Level 2; if you steer it and refine, Level 3; if you reliably catch its mistakes, Level 4; if AI is woven into your daily work, Level 5. For a sharper read, the free [AI IQ test](/quiz) scores you in about four minutes and points you to the next level to climb.
 
 ## FAQ
 
@@ -84,7 +84,7 @@ Climb one level at a time with short, active daily practice: learn to direct the
 ## Read next
 
 - [What is AI fluency?](https://tryiro.com/blog/what-is-ai-fluency)
-- [The 7 AI skills worth learning in 2026](https://tryiro.com/blog/ai-skills-for-2026)
+- [The 7 AI skills to learn in 2027](https://tryiro.com/blog/ai-skills-to-learn-in-2027)
 - [How to write a good AI prompt](https://tryiro.com/blog/how-to-write-a-prompt)
 - [Take the free AI IQ test](https://tryiro.com/quiz)
 

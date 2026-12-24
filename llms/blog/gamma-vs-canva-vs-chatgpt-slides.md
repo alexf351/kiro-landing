@@ -40,6 +40,8 @@ All three can now turn a prompt into a full deck, so "can it make slides?" no lo
 
 None of them will fix a talk with no argument, which is why the last section matters more than the comparison. For the wider tool landscape, see [the best AI apps](/blog/best-ai-apps).
 
+![What is the hardest part? Gamma — Get a complete first draft quickly. Canva — Keep slides on brand. ChatGPT — Work through the argument before exporting.](https://tryiro.com/assets/figures/choose-ai-slide-maker.png)
+
 ## Gamma vs Canva vs ChatGPT at a glance
 
 |  | Gamma | Canva | ChatGPT |

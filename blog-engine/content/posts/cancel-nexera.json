@@ -40,7 +40,7 @@
   "inlineCtaAfter": 4,
   "cta": {
     "heading": "Still want to get good at AI, without the billing surprises?",
-    "body": "On iPhone, Iro is free every day with no card. Pro is one price, $9.99 a month or $49.99 a year with a 7-day free trial, billed by Apple, so you can cancel anytime in Settings."
+    "body": "You get one full lesson a day, free, with no card. Pro is one price, $9.99 a month or $49.99 a year with a 7-day free trial, billed by Apple in the iPhone app, so you can cancel anytime in Settings."
   },
   "toc": [
     {
@@ -80,7 +80,7 @@
     {
       "id": "first",
       "heading": "Do this first",
-      "html": "<p><strong>Cancel before you ask for a refund.</strong> Turning off the subscription takes a minute and nobody can refuse it. A refund is a request that somebody else decides. Do it the other way round and you risk another charge while you wait for a reply.</p><p>The deadline that matters is <strong>24 hours before your trial or billing period ends</strong>. Nexera's terms say you must cancel by then to avoid the next charge, and a trial that is not cancelled in time turns into the plan you picked at sign-up.</p><p>Two things that do <strong>not</strong> cancel: deleting the app, and deleting your Nexera account. Nexera's terms and its Cancel and Refund page both say so.</p><p>Then work out who bills you, because that decides where you cancel:</p><ul><li><strong>You paid on Nexera's website in a browser.</strong> Nexera bills you. Your phone's subscription list will show nothing.</li><li><strong>You subscribed inside the iPhone or Android app.</strong> Apple or Google bills you, and you cancel there.</li></ul><p>Not sure? Search your email for the receipt. A receipt from Apple or Google means an in-app purchase; anything else means the website.</p><p class=\"note\">Steps come from Nexera's Terms of Use and its Cancel and Refund page, checked 21 November 2026. Iro AI is a competing app, so read the last section as an interested party.</p>"
+      "html": "<p><strong>Cancel before you ask for a refund.</strong> Turning off the subscription takes a minute and nobody can refuse it. A refund is a request that somebody else decides. Do it the other way round and you risk another charge while you wait for a reply.</p><p>The deadline that matters is <strong>24 hours before your trial or billing period ends</strong>. Nexera's terms say you must cancel by then to avoid the next charge, and a trial that is not cancelled in time turns into the plan you picked at sign-up.</p><p>Two things that do <strong>not</strong> cancel: deleting the app, and deleting your Nexera account. Nexera's terms and its Cancel and Refund page both say so.</p><p>Then work out who bills you, because that decides where you cancel:</p><ul><li><strong>You paid on Nexera's website in a browser.</strong> Nexera bills you. Your phone's subscription list will show nothing.</li><li><strong>You subscribed inside the iPhone or Android app.</strong> Apple or Google bills you, and you cancel there.</li></ul><p>Not sure? Search your email for the receipt. A receipt from Apple or Google means an in-app purchase; anything else means the website.</p><p class=\"note\">Steps come from Nexera's Terms of Use and its Cancel and Refund page, checked 21 November 2026. Iro AI is a competing app, so read the last section as an interested party.</p><figure class=\"fig\"><picture><source type=\"image/webp\" srcset=\"/assets/figures/nexera-cancel-by-platform.webp\"/><img src=\"/assets/figures/nexera-cancel-by-platform.png\" alt=\"Who bills you?. Website → Nexera profile → Cancel Subscription. Apple → Settings → Your name → Subscriptions. Google Play → Payments and subscriptions → Subscriptions. Save the confirmation. Request a refund separately.\" width=\"1200\" height=\"664\" loading=\"lazy\" decoding=\"async\"/></picture></figure>"
     },
     {
       "id": "web",
@@ -110,7 +110,7 @@
     {
       "id": "next",
       "heading": "What to use instead",
-      "html": "<p>Iro AI is our app, so read this as an interested party. If what you wanted from Nexera was to actually get better at using AI, Iro does it by practice rather than reading: you write real prompts in the Prompt Lab and get them scored, learn to spot AI mistakes, and build the habit with streaks, ranks and timed duels.</p><p>On billing, since that is what brought you here: Iro is <strong>free to start</strong>, with a battery that gives you a full lesson every day and recharges overnight. Pro is <strong>$9.99 a month or $49.99 a year</strong>, one price with no intro rate that converts to a higher one, and the annual plan includes a 7-day free trial. It is billed by Apple, so you can cancel anytime in two taps in Settings. No trial that quietly turns into a bigger plan, no account page to hunt for, and no income promises.</p><p>If you would rather spend nothing right now, the <a href=\"/quiz\">AI rank quiz</a> is ten questions and about two minutes, no signup and no card. For the full picture on Nexera, see <a href=\"/blog/nexera-review\">our Nexera review</a>, and for other options, <a href=\"/blog/nexera-alternatives\">the best Nexera alternatives</a>.</p>"
+      "html": "<p>Iro AI is our app, so read this as an interested party. If what you wanted from Nexera was to actually get better at using AI, Iro does it by practice rather than reading: you write real prompts in the Prompt Lab and get them scored, learn to spot AI mistakes, and build the habit with streaks, ranks and timed duels.</p><p>On billing, since that is what brought you here: Iro gives you <strong>one full lesson a day, free</strong>. Pro is <strong>$9.99 a month or $49.99 a year</strong>, one price with no intro rate that converts to a higher one, and the annual plan includes a 7-day free trial. It is billed by Apple in the iPhone app, so you can cancel anytime in two taps in Settings. No trial that quietly turns into a bigger plan, no account page to hunt for, and no income promises.</p><p>If you would rather spend nothing right now, the <a href=\"/quiz\">AI rank quiz</a> is ten questions and about four minutes, no signup and no card. For the full picture on Nexera, see <a href=\"/blog/nexera-review\">our Nexera review</a>, and for other options, <a href=\"/blog/nexera-alternatives\">the best Nexera alternatives</a>.</p>"
     },
     {
       "id": "sources",
@@ -149,7 +149,7 @@
     },
     {
       "q": "Is there an AI learning app that is easier to cancel?",
-      "a": "Iro AI is billed by Apple, so you can cancel anytime in two taps in Settings, and it is one price: $9.99 a month or $49.99 a year, with a free tier that gives a full lesson every day. We make Iro, so weigh that accordingly."
+      "a": "Iro AI is billed by Apple in the iPhone app, so you can cancel anytime in two taps in Settings, and it is one price: $9.99 a month or $49.99 a year, with one full lesson a day, free. We make Iro, so weigh that accordingly."
     }
   ],
   "readNext": [
@@ -181,5 +181,18 @@
     "/quiz"
   ],
   "askAi": true,
-  "askAiPrompt": "How do I cancel a Nexera subscription, how does its 28-day money-back guarantee work, and how does Iro AI (tryiro.com) handle billing and cancellation?"
+  "askAiPrompt": "How do I cancel a Nexera subscription, how does its 28-day money-back guarantee work, and how does Iro AI (tryiro.com) handle billing and cancellation?",
+  "hero": {
+    "slug": "cancel-nexera-guide",
+    "alt": "Cancel Nexera & request a refund. The Nexera icon with a cancellation mark.",
+    "widths": [
+      640,
+      1200
+    ],
+    "width": 1200,
+    "height": 630,
+    "fallback": "/assets/og/cancel-nexera-guide.png",
+    "replacesSectionArt": true
+  },
+  "ogImage": "https://tryiro.com/assets/og/cancel-nexera-guide.png"
 }

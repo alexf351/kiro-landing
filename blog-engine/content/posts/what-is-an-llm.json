@@ -146,5 +146,18 @@
     "/best-ai-learning-app",
     "/blog/what-is-a-context-window",
     "/blog/what-are-tokens-in-ai"
-  ]
+  ],
+  "hero": {
+    "slug": "what-is-an-llm-guide",
+    "alt": "What is an LLM? Illustrated with two speech bubbles.",
+    "widths": [
+      640,
+      1200
+    ],
+    "width": 1200,
+    "height": 630,
+    "fallback": "/assets/og/what-is-an-llm-guide.png",
+    "replacesSectionArt": true
+  },
+  "ogImage": "https://tryiro.com/assets/og/what-is-an-llm-guide.png"
 }

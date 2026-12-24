@@ -50,7 +50,12 @@
       var target = isIOS ? APPSTORE : WEBAPP;
 
       var link = document.getElementById('downloadLink');
-      if (!isIOS) { link.href = WEBAPP; link.textContent = 'Open the web app'; }
+      if (!isIOS) {
+        link.href = WEBAPP;
+        link.textContent = 'Open the web app';
+        document.getElementById('dlSub').textContent = 'Opening Iro in your browser.';
+        document.querySelector('#dlSteps li:last-child').innerHTML = 'Tap <b>Open the web app</b> again';
+      }
 
       var APPS = [
         { name:'instagram', label:'Instagram', re:/Instagram/i },
@@ -99,10 +104,10 @@
       function showManual(){
         if (handedOff) return;
         track('download_escape_failed');
-        document.getElementById('dlTitle').textContent = 'Open in your browser to install';
-        document.getElementById('dlSub').textContent =
-          (hit ? hit.label : 'This app') +
-          "'s built-in browser can't open the App Store. It takes a second to switch.";
+        document.getElementById('dlTitle').textContent = isIOS ? 'Open in your browser to install' : 'Open Iro in your browser';
+        document.getElementById('dlSub').textContent = isIOS
+          ? (hit ? hit.label : 'This app') + "'s built-in browser can't open the App Store. It takes a second to switch."
+          : 'Iro works better in your normal browser. It takes a second to switch.';
         document.getElementById('dlHint').hidden = true;
         document.getElementById('dlSteps').hidden = false;
 

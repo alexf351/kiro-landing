@@ -251,6 +251,8 @@ function integratePost(p) {
   const file = path.join(POSTS, `${p.slug}.json`);
   if (!exists(file)) throw new Error(`post JSON not found: ${path.relative(ROOT, file)}`);
   const post = JSON.parse(fs.readFileSync(file, 'utf8'));
+  // Keep publisher artwork when replaying a pre-existing illustration manifest.
+  if (post.hero?.fallback?.endsWith('.png')) return `posts/${p.slug}.json: keeping editorial cover`;
   post.hero = { slug: p.slug, alt: p.alt, widths: WIDTHS, width: WIDTHS[2], height: Math.round(WIDTHS[2] * 9 / 16), fallback: `/assets/hero/${p.slug}-${FALLBACK_W}.jpg` };
   post.ogImage = `${SITE}/assets/hero/${p.slug}-og.jpg`;
   fs.writeFileSync(file, JSON.stringify(post, null, 2) + '\n');

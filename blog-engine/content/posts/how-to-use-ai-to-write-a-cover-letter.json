@@ -63,7 +63,7 @@
     {
       "id": "faster",
       "heading": "Do it faster next time",
-      "html": "<p>Once you've written one good prompt, save it. The scaffolding (paste the job, list achievements, set tone, ask for a draft) doesn't change between applications. Swap in the new job description and your most relevant wins, and you've got a tailored draft for the next role in two minutes instead of an evening.</p>\n<p>That's the real payoff: the skill is reusable. Getting good at this kind of prompting (giving the model context, evidence, and constraints) pays off far beyond cover letters. It's the same technique that makes AI useful for <a href=\"/blog/how-to-use-ai-to-write-a-resume\">writing a resume</a>, drafting emails, and prepping for interviews, and it's worth <a href=\"/blog/how-to-write-a-prompt\">learning to write a prompt</a> properly. <a href=\"/\">Iro AI</a> turns prompting into short daily practice: you write real prompts, get instant feedback, and level up the exact skill that makes AI produce work worth sending. It's free to start on iOS or runs <a href=\"https://app.tryiro.com\">in your browser</a>. Start with a <a href=\"/quiz\">free AI IQ test</a> to see where you stand, or drill on <a href=\"/prompt-engineering-app\">real prompt exercises</a>.</p>"
+      "html": "<p>Once you've written one good prompt, save it. The scaffolding (paste the job, list achievements, set tone, ask for a draft) doesn't change between applications. Swap in the new job description and your most relevant wins, and you've got a tailored draft for the next role in two minutes instead of an evening.</p>\n<p>That's the real payoff: the skill is reusable. Getting good at this kind of prompting (giving the model context, evidence, and constraints) pays off far beyond cover letters. It's the same technique that makes AI useful for <a href=\"/blog/how-to-use-ai-to-write-a-resume\">writing a resume</a>, drafting emails, and prepping for interviews, and it's worth <a href=\"/blog/how-to-write-a-prompt\">learning to write a prompt</a> properly. <a href=\"/\">Iro AI</a> turns prompting into short daily practice: you write real prompts, get instant feedback, and level up the exact skill that makes AI produce work worth sending. You get one full lesson a day, free, on iPhone or <a href=\"https://app.tryiro.com\">in your browser</a>. Start with a <a href=\"/quiz\">free AI IQ test</a> to see where you stand, or drill on <a href=\"/prompt-engineering-app\">real prompt exercises</a>.</p>"
     }
   ],
   "readNext": [
@@ -131,5 +131,18 @@
       "href": "/quiz",
       "label": "AI IQ test"
     }
-  ]
+  ],
+  "hero": {
+    "slug": "how-to-use-ai-to-write-a-cover-letter-guide",
+    "alt": "Write a cover letter with AI. Illustrated with an envelope with a check mark.",
+    "widths": [
+      640,
+      1200
+    ],
+    "width": 1200,
+    "height": 630,
+    "fallback": "/assets/og/how-to-use-ai-to-write-a-cover-letter-guide.png",
+    "replacesSectionArt": true
+  },
+  "ogImage": "https://tryiro.com/assets/og/how-to-use-ai-to-write-a-cover-letter-guide.png"
 }

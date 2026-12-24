@@ -60,6 +60,8 @@ That wording puts some people off. It is the confirm button, and pressing it is 
 
 **Take a screenshot** of the confirmation, with the date visible. If a charge turns up later, that screenshot is the most useful thing you can have.
 
+![Stop a web renewal. Sign in and open the Menu. Open Account settings. Go to Plan Management. Select Turn off auto-renewal. Confirm the cancellation. Cancel more than 24 hours before the period ends.](https://tryiro.com/assets/figures/jobescape-web-stop-renewal.png)
+
 ## The 24-hour cutoff, and what deleting the app does
 
 Jobescape's Subscription Terms say plans renew unless you cancel before the end of the current period, and that the next payment is taken **24 hours before the period ends**. In practice, if your plan ends on Friday, cancel by Wednesday to be safe. Cancelling on the last day can be too late.
@@ -108,7 +110,7 @@ For a web charge that Jobescape refuses, your card issuer or PayPal can open a d
 
 Plenty of people cancel the billing, not the goal. Before you subscribe to anything else, check three things: the renewal price, the renewal date, and where the cancel button lives. Our guide to [spotting an AI subscription trap](/blog/ai-subscription-traps) takes a minute.
 
-Iro AI is our app, so weigh this accordingly. Iro is **free to start**, with every path open and a battery that gives you a full lesson every day and recharges overnight. Pro is **$9.99 a month or $49.99 a year**, one price with no intro rate that steps up later, and the annual plan includes a 7-day free trial. On iPhone it is billed by Apple, so you cancel anytime in Settings in two taps. Instead of reading lessons, you write real prompts and get them graded, across **34 learning paths, 522 lessons and 3,000+ exercises across 23 exercise types**. It runs on iPhone and on the web.
+Iro AI is our app, so weigh this accordingly. Iro gives you **one full lesson a day, free**, with every path open. Pro is **$9.99 a month or $49.99 a year**, one price with no intro rate that steps up later, and the annual plan includes a 7-day free trial. On iPhone it is billed by Apple, so you cancel anytime in Settings in two taps. Instead of reading lessons, you write real prompts and get them graded, across **34 learning paths, 522 lessons and 3,000+ exercises across 23 exercise types**. It runs on iPhone and on the web.
 
 For a wider list, see [the best Jobescape alternatives](/blog/jobescape-alternatives), our [full Jobescape review](/blog/jobescape-review), or the side-by-side [Iro vs Jobescape](/blog/iro-ai-vs-jobescape).
 

@@ -5,7 +5,7 @@
   <link rel="self" href="https://tryiro.com/blog/atom.xml" type="application/atom+xml"/>
   <link rel="alternate" href="https://tryiro.com/blog" type="text/html"/>
   <id>https://tryiro.com/blog/atom.xml</id>
-  <updated>2026-12-10T00:00:00Z</updated>
+  <updated>2026-12-23T00:00:00Z</updated>
   <rights>© 2026 Iro AI</rights>
   <author><name>Iro AI</name><uri>https://tryiro.com</uri></author>
   <icon>https://tryiro.com/assets/favicon-64.png</icon>
@@ -104,7 +104,7 @@
     <title>Iro AI vs Coursiv: which AI learning app is right for you in 2026?</title>
     <id>https://tryiro.com/blog/iro-ai-vs-coursiv</id>
     <link href="https://tryiro.com/blog/iro-ai-vs-coursiv"/>
-    <updated>2026-11-21T00:00:00Z</updated>
+    <updated>2026-12-23T00:00:00Z</updated>
     <published>2026-05-31T00:00:00Z</published>
     <author><name>Iro AI</name></author>
     <category term="AI learning apps"/>
@@ -164,7 +164,7 @@
     <title>ChatGPT vs Claude: which should you use in 2026?</title>
     <id>https://tryiro.com/blog/chatgpt-vs-claude</id>
     <link href="https://tryiro.com/blog/chatgpt-vs-claude"/>
-    <updated>2026-08-06T00:00:00Z</updated>
+    <updated>2026-12-23T00:00:00Z</updated>
     <published>2026-06-01T00:00:00Z</published>
     <author><name>Iro AI</name></author>
     <category term="AI tools"/>
@@ -211,16 +211,6 @@
     <summary>Learning to use AI is faster than most people expect: with about five minutes of focused practice a day, you can be genuinely useful in two to three weeks. Here's a realistic timeline, and why building AI takes far longer than using it.</summary>
   </entry>
   <entry>
-    <title>The 7 AI skills worth learning in 2026</title>
-    <id>https://tryiro.com/blog/ai-skills-for-2026</id>
-    <link href="https://tryiro.com/blog/ai-skills-for-2026"/>
-    <updated>2026-08-06T00:00:00Z</updated>
-    <published>2026-06-04T00:00:00Z</published>
-    <author><name>Iro AI</name></author>
-    <category term="AI fluency"/>
-    <summary>The most valuable AI skill in 2026 isn't any single tool; it's the ability to direct, judge, and apply AI to real work. Here are the seven skills that matter most, why they're durable, and how to build each one.</summary>
-  </entry>
-  <entry>
     <title>15 ChatGPT prompts for beginners (copy, paste, and learn)</title>
     <id>https://tryiro.com/blog/chatgpt-prompts-for-beginners</id>
     <link href="https://tryiro.com/blog/chatgpt-prompts-for-beginners"/>
@@ -254,7 +244,7 @@
     <title>ChatGPT vs Gemini: which should you use in 2026?</title>
     <id>https://tryiro.com/blog/chatgpt-vs-gemini</id>
     <link href="https://tryiro.com/blog/chatgpt-vs-gemini"/>
-    <updated>2026-06-20T00:00:00Z</updated>
+    <updated>2026-12-23T00:00:00Z</updated>
     <published>2026-06-05T00:00:00Z</published>
     <author><name>Iro AI</name></author>
     <category term="AI tools"/>
@@ -264,7 +254,7 @@
     <title>The best AI apps in 2026 (and what each is best for)</title>
     <id>https://tryiro.com/blog/best-ai-apps</id>
     <link href="https://tryiro.com/blog/best-ai-apps"/>
-    <updated>2026-06-20T00:00:00Z</updated>
+    <updated>2026-12-23T00:00:00Z</updated>
     <published>2026-06-05T00:00:00Z</published>
     <author><name>Iro AI</name></author>
     <category term="AI tools"/>
@@ -324,7 +314,7 @@
     <title>ChatGPT vs Perplexity: which should you use in 2026?</title>
     <id>https://tryiro.com/blog/chatgpt-vs-perplexity</id>
     <link href="https://tryiro.com/blog/chatgpt-vs-perplexity"/>
-    <updated>2026-06-20T00:00:00Z</updated>
+    <updated>2026-12-23T00:00:00Z</updated>
     <published>2026-06-09T00:00:00Z</published>
     <author><name>Iro AI</name></author>
     <category term="AI tools"/>
@@ -351,10 +341,10 @@
     <summary>AI literacy is understanding what AI is, how it works at a basic level, what it can and can't do, and how to use it responsibly. Here's a clear definition, why it matters, and how to build it.</summary>
   </entry>
   <entry>
-    <title>How to use ChatGPT: a beginner's guide for 2026</title>
+    <title>How to use ChatGPT: a beginner's guide for 2027</title>
     <id>https://tryiro.com/blog/how-to-use-chatgpt</id>
     <link href="https://tryiro.com/blog/how-to-use-chatgpt"/>
-    <updated>2026-08-03T00:00:00Z</updated>
+    <updated>2026-12-20T00:00:00Z</updated>
     <published>2026-06-10T00:00:00Z</published>
     <author><name>Iro AI</name></author>
     <category term="AI tools"/>
@@ -454,17 +444,17 @@
     <title>ChatGPT vs Microsoft Copilot: which should you use in 2026?</title>
     <id>https://tryiro.com/blog/chatgpt-vs-copilot</id>
     <link href="https://tryiro.com/blog/chatgpt-vs-copilot"/>
-    <updated>2026-06-20T00:00:00Z</updated>
+    <updated>2026-12-23T00:00:00Z</updated>
     <published>2026-06-11T00:00:00Z</published>
     <author><name>Iro AI</name></author>
     <category term="AI tools"/>
     <summary>ChatGPT is the versatile all-rounder; Microsoft Copilot is AI built into Word, Excel, Outlook, and Teams. If your work lives in Microsoft 365, Copilot wins on integration. Here's the honest comparison.</summary>
   </entry>
   <entry>
-    <title>The best Coursiv alternatives in 2026</title>
+    <title>The best Coursiv alternatives in 2027</title>
     <id>https://tryiro.com/blog/coursiv-alternatives</id>
     <link href="https://tryiro.com/blog/coursiv-alternatives"/>
-    <updated>2026-12-01T00:00:00Z</updated>
+    <updated>2026-12-12T00:00:00Z</updated>
     <published>2026-06-13T00:00:00Z</published>
     <author><name>Iro AI</name></author>
     <category term="AI fluency"/>
@@ -474,7 +464,7 @@
     <title>The best Learnova alternatives in 2026</title>
     <id>https://tryiro.com/blog/learnova-alternatives</id>
     <link href="https://tryiro.com/blog/learnova-alternatives"/>
-    <updated>2026-11-06T00:00:00Z</updated>
+    <updated>2026-12-23T00:00:00Z</updated>
     <published>2026-06-13T00:00:00Z</published>
     <author><name>Iro AI</name></author>
     <category term="AI fluency"/>
@@ -534,7 +524,7 @@
     <title>ChatGPT vs DeepSeek: which should you use in 2026?</title>
     <id>https://tryiro.com/blog/chatgpt-vs-deepseek</id>
     <link href="https://tryiro.com/blog/chatgpt-vs-deepseek"/>
-    <updated>2026-06-20T00:00:00Z</updated>
+    <updated>2026-12-23T00:00:00Z</updated>
     <published>2026-06-14T00:00:00Z</published>
     <author><name>Iro AI</name></author>
     <category term="AI tools"/>
@@ -764,7 +754,7 @@
     <title>Coursiv vs Finestro vs Learnova: which is worth paying for?</title>
     <id>https://tryiro.com/blog/coursiv-vs-finestro-vs-learnova</id>
     <link href="https://tryiro.com/blog/coursiv-vs-finestro-vs-learnova"/>
-    <updated>2026-12-01T00:00:00Z</updated>
+    <updated>2026-12-23T00:00:00Z</updated>
     <published>2026-08-03T00:00:00Z</published>
     <author><name>Iro AI</name></author>
     <category term="AI fluency"/>
@@ -774,7 +764,7 @@
     <title>How to cancel Finestro and request a refund</title>
     <id>https://tryiro.com/blog/cancel-finestro</id>
     <link href="https://tryiro.com/blog/cancel-finestro"/>
-    <updated>2026-11-21T00:00:00Z</updated>
+    <updated>2026-12-23T00:00:00Z</updated>
     <published>2026-08-03T00:00:00Z</published>
     <author><name>Iro AI</name></author>
     <category term="AI fluency"/>
@@ -784,7 +774,7 @@
     <title>How to cancel Coursiv and get your money back</title>
     <id>https://tryiro.com/blog/cancel-coursiv</id>
     <link href="https://tryiro.com/blog/cancel-coursiv"/>
-    <updated>2026-12-01T00:00:00Z</updated>
+    <updated>2026-12-23T00:00:00Z</updated>
     <published>2026-08-03T00:00:00Z</published>
     <author><name>Iro AI</name></author>
     <category term="AI fluency"/>
@@ -794,7 +784,7 @@
     <title>Is ChatGPT Plus worth it in 2026?</title>
     <id>https://tryiro.com/blog/is-chatgpt-plus-worth-it</id>
     <link href="https://tryiro.com/blog/is-chatgpt-plus-worth-it"/>
-    <updated>2026-09-12T00:00:00Z</updated>
+    <updated>2026-12-20T00:00:00Z</updated>
     <published>2026-08-03T00:00:00Z</published>
     <author><name>Iro AI</name></author>
     <category term="AI fluency"/>
@@ -824,11 +814,11 @@
     <title>How to spot an AI app subscription trap before you pay</title>
     <id>https://tryiro.com/blog/ai-subscription-traps</id>
     <link href="https://tryiro.com/blog/ai-subscription-traps"/>
-    <updated>2026-08-18T00:00:00Z</updated>
+    <updated>2026-12-23T00:00:00Z</updated>
     <published>2026-08-06T00:00:00Z</published>
     <author><name>Iro AI</name></author>
     <category term="AI fluency"/>
-    <summary>A wave of AI learning apps run the same funnel: a personality quiz, a cheap first week, then a charge several times larger. None of it is illegal. All of it is visible before you enter a card, if you know the four things to look for.</summary>
+    <summary>A wave of AI learning apps run the same funnel: a personality quiz, a cheap first week, then a larger recurring charge. None of it is illegal. All of it is visible before you enter a card, if you know the four things to look for.</summary>
   </entry>
   <entry>
     <title>Grok Bot: what SpaceXAI's always-on AI agents actually do</title>
@@ -901,10 +891,10 @@
     <summary>NerdSip generates a micro-course on whatever topic you type. That is genuinely useful, and it is also the reason people go looking for something else: a generated course on everything is not the same as a curated one on the subject you actually care about. Here are the alternatives, and which problem each one solves.</summary>
   </entry>
   <entry>
-    <title>The best Blinkist alternatives in 2026</title>
+    <title>The best Blinkist alternatives in 2027, plus Blinkist vs YouTube</title>
     <id>https://tryiro.com/blog/blinkist-alternatives</id>
     <link href="https://tryiro.com/blog/blinkist-alternatives"/>
-    <updated>2026-12-03T00:00:00Z</updated>
+    <updated>2026-12-12T00:00:00Z</updated>
     <published>2026-08-18T00:00:00Z</published>
     <author><name>Iro AI</name></author>
     <category term="AI fluency"/>
@@ -924,17 +914,17 @@
     <title>The best app to learn AI for work in 2026</title>
     <id>https://tryiro.com/blog/ai-learning-app-for-professionals</id>
     <link href="https://tryiro.com/blog/ai-learning-app-for-professionals"/>
-    <updated>2026-11-06T00:00:00Z</updated>
+    <updated>2026-12-23T00:00:00Z</updated>
     <published>2026-07-09T00:00:00Z</published>
     <author><name>Iro AI</name></author>
     <category term="undefined"/>
     <summary>You don't need a CS degree or a 12-week course. You need job-relevant AI skills that fit into a workday, and an app that makes you practise them.</summary>
   </entry>
   <entry>
-    <title>Apps like Duolingo, but for AI</title>
+    <title>Apps like Duolingo, but for AI (2027 picks)</title>
     <id>https://tryiro.com/blog/apps-like-duolingo-for-ai</id>
     <link href="https://tryiro.com/blog/apps-like-duolingo-for-ai"/>
-    <updated>2026-11-06T00:00:00Z</updated>
+    <updated>2026-12-12T00:00:00Z</updated>
     <published>2026-07-09T00:00:00Z</published>
     <author><name>Iro AI</name></author>
     <category term="undefined"/>
@@ -964,7 +954,7 @@
     <title>The best Headway alternatives in 2026</title>
     <id>https://tryiro.com/blog/headway-alternatives</id>
     <link href="https://tryiro.com/blog/headway-alternatives"/>
-    <updated>2026-12-03T00:00:00Z</updated>
+    <updated>2026-12-16T00:00:00Z</updated>
     <published>2026-08-18T00:00:00Z</published>
     <author><name>Iro AI</name></author>
     <category term="AI fluency"/>
@@ -1021,10 +1011,10 @@
     <summary>Morso is a free AI learning app: pick any topic and it teaches it in three-to-five-minute lessons with quizzes. If you want an alternative, it is usually because you want depth on one subject rather than breadth on every subject. Here are three picks, and the four checks that separate a microlearning app you will still use in March from one you will delete in a week.</summary>
   </entry>
   <entry>
-    <title>The best Nibble alternatives in 2026</title>
+    <title>Apps like Nibble in 2027: free and cheaper alternatives</title>
     <id>https://tryiro.com/blog/nibble-alternatives</id>
     <link href="https://tryiro.com/blog/nibble-alternatives"/>
-    <updated>2026-12-01T00:00:00Z</updated>
+    <updated>2026-12-12T00:00:00Z</updated>
     <published>2026-08-18T00:00:00Z</published>
     <author><name>Iro AI</name></author>
     <category term="AI fluency"/>
@@ -1081,20 +1071,20 @@
     <summary>DeepSeek V4 is the strongest open-weight model of 2026: 1.6 trillion parameters, a million-token context, MIT licensed, free to download. Almost none of that matters if you are not running your own servers — so here is the part that does.</summary>
   </entry>
   <entry>
-    <title>The best microlearning apps in 2026</title>
+    <title>The best microlearning apps in 2027</title>
     <id>https://tryiro.com/blog/best-microlearning-apps</id>
     <link href="https://tryiro.com/blog/best-microlearning-apps"/>
-    <updated>2026-12-09T00:00:00Z</updated>
+    <updated>2026-12-12T00:00:00Z</updated>
     <published>2026-08-21T00:00:00Z</published>
     <author><name>Iro AI</name></author>
     <category term="AI fluency"/>
     <summary>Every roundup of microlearning apps is written by one of the apps in it. This one is too — so here is the test you can run yourself in ten minutes, and an honest read on where each app actually wins.</summary>
   </entry>
   <entry>
-    <title>The best BeFreed alternatives in 2026, now that BeFreed is closing</title>
+    <title>The best BeFreed alternatives in 2027, now that BeFreed is closing</title>
     <id>https://tryiro.com/blog/befreed-alternatives</id>
     <link href="https://tryiro.com/blog/befreed-alternatives"/>
-    <updated>2026-12-03T00:00:00Z</updated>
+    <updated>2026-12-12T00:00:00Z</updated>
     <published>2026-08-21T00:00:00Z</published>
     <author><name>Iro AI</name></author>
     <category term="AI fluency"/>
@@ -1221,10 +1211,10 @@
     <summary>Lawyers have been fined, disqualified and referred to regulators for filing cases an AI tool made up. The details differ, but every one of those filings skipped the same step: nobody pulled the cited opinion from a real legal database and read it before signing.</summary>
   </entry>
   <entry>
-    <title>The best AI apps for iPhone in 2026, picked by job</title>
+    <title>The best AI apps for iPhone in 2027, picked by job</title>
     <id>https://tryiro.com/blog/best-ai-apps-for-iphone</id>
     <link href="https://tryiro.com/blog/best-ai-apps-for-iphone"/>
-    <updated>2026-10-23T00:00:00Z</updated>
+    <updated>2026-12-12T00:00:00Z</updated>
     <published>2026-10-23T00:00:00Z</published>
     <author><name>Iro AI</name></author>
     <category term="AI tools"/>
@@ -1344,7 +1334,7 @@
     <title>Jobescape review: who runs it, what it costs, and what the refund terms ask of you</title>
     <id>https://tryiro.com/blog/jobescape-review</id>
     <link href="https://tryiro.com/blog/jobescape-review"/>
-    <updated>2026-11-21T00:00:00Z</updated>
+    <updated>2026-12-23T00:00:00Z</updated>
     <published>2026-11-04T00:00:00Z</published>
     <author><name>Iro AI</name></author>
     <category term="AI fluency"/>
@@ -1411,20 +1401,20 @@
     <summary>You learn prompt engineering the way you learn to cook: by doing it badly, then a little better, every day. Most guides hand you a reading list and a certificate course. This one gives you a 4-week plan at about 10 minutes a day, and you won't need to write code.</summary>
   </entry>
   <entry>
-    <title>The best iPhone apps to learn AI in 2026</title>
+    <title>The best iPhone apps to learn AI in 2027</title>
     <id>https://tryiro.com/blog/best-iphone-apps-to-learn-ai</id>
     <link href="https://tryiro.com/blog/best-iphone-apps-to-learn-ai"/>
-    <updated>2026-11-21T00:00:00Z</updated>
+    <updated>2026-12-12T00:00:00Z</updated>
     <published>2026-11-12T00:00:00Z</published>
     <author><name>Iro AI</name></author>
     <category term="AI fluency"/>
     <summary>If you want to learn AI on an iPhone, the best picks are Iro AI for daily hands-on prompting practice, Learn AI by Sololearn for structured courses with a prompt playground, Synapse for short lessons with labs inside AI tools, and Brilliant if you want the math under the hood. Newer apps like Nexera, EWA: Learn AI Skills and Learn AI: AI Tools Mastery lean on guided courses and projects. Some apps that show up in "best of" lists aren't on the App Store yet, so check before you pick.</summary>
   </entry>
   <entry>
-    <title>The best Brilliant alternatives in 2026</title>
+    <title>The best Brilliant alternatives in 2027</title>
     <id>https://tryiro.com/blog/brilliant-alternatives</id>
     <link href="https://tryiro.com/blog/brilliant-alternatives"/>
-    <updated>2026-11-16T00:00:00Z</updated>
+    <updated>2026-12-12T00:00:00Z</updated>
     <published>2026-11-16T00:00:00Z</published>
     <author><name>Iro AI</name></author>
     <category term="AI fluency"/>
@@ -1434,7 +1424,7 @@
     <title>Nexera review: who runs it, what it costs, refund terms</title>
     <id>https://tryiro.com/blog/nexera-review</id>
     <link href="https://tryiro.com/blog/nexera-review"/>
-    <updated>2026-11-21T00:00:00Z</updated>
+    <updated>2026-12-23T00:00:00Z</updated>
     <published>2026-11-21T00:00:00Z</published>
     <author><name>Iro AI</name></author>
     <category term="AI fluency"/>
@@ -1524,7 +1514,7 @@
     <title>Finestro review: is Finestro legit, and what does it cost?</title>
     <id>https://tryiro.com/blog/finestro-review</id>
     <link href="https://tryiro.com/blog/finestro-review"/>
-    <updated>2026-11-21T00:00:00Z</updated>
+    <updated>2026-12-23T00:00:00Z</updated>
     <published>2026-11-21T00:00:00Z</published>
     <author><name>Iro AI</name></author>
     <category term="AI learning apps"/>
@@ -1551,10 +1541,10 @@
     <summary>Both teach beginners to use AI tools in short daily lessons. Finestro guides you through video lessons; Iro has you practise. The bigger difference is often how you are billed. Here is the fair comparison.</summary>
   </entry>
   <entry>
-    <title>The best prompt engineering courses in 2026 (free and paid)</title>
+    <title>The best prompt engineering courses in 2027 (free and paid)</title>
     <id>https://tryiro.com/blog/best-prompt-engineering-courses</id>
     <link href="https://tryiro.com/blog/best-prompt-engineering-courses"/>
-    <updated>2026-11-22T00:00:00Z</updated>
+    <updated>2026-12-14T00:00:00Z</updated>
     <published>2026-11-22T00:00:00Z</published>
     <author><name>Iro AI</name></author>
     <category term="Prompt engineering"/>
@@ -1699,5 +1689,55 @@
     <author><name>Iro AI</name></author>
     <category term="AI tools"/>
     <summary>NotebookLM is now Gemini Notebook. Here's how to turn it into a study tutor: pick a narrow goal, add good sources, build a short course, then let it quiz you.</summary>
+  </entry>
+  <entry>
+    <title>The 7 AI skills to learn in 2027</title>
+    <id>https://tryiro.com/blog/ai-skills-to-learn-in-2027</id>
+    <link href="https://tryiro.com/blog/ai-skills-to-learn-in-2027"/>
+    <updated>2026-12-11T00:00:00Z</updated>
+    <published>2026-12-11T00:00:00Z</published>
+    <author><name>Iro AI</name></author>
+    <category term="AI fluency"/>
+    <summary>The World Economic Forum's Future of Jobs Report 2027 ranks AI literacy as the #1 skill employers want. Here are the 7 AI skills to learn in 2027, none of which need coding, and how to practice each one.</summary>
+  </entry>
+  <entry>
+    <title>How to move your ChatGPT memory to Claude (and check it worked)</title>
+    <id>https://tryiro.com/blog/move-chatgpt-memory-to-claude</id>
+    <link href="https://tryiro.com/blog/move-chatgpt-memory-to-claude"/>
+    <updated>2026-12-23T00:00:00Z</updated>
+    <published>2026-12-13T00:00:00Z</published>
+    <author><name>Iro AI</name></author>
+    <category term="AI tools"/>
+    <summary>Claude can import what ChatGPT knows about you, on every plan including Free. Here's how to export it, clean it, paste it in and test what Claude kept.</summary>
+  </entry>
+  <entry>
+    <title>How to make a Claude skill (no code needed)</title>
+    <id>https://tryiro.com/blog/how-to-make-a-claude-skill</id>
+    <link href="https://tryiro.com/blog/how-to-make-a-claude-skill"/>
+    <updated>2026-12-23T00:00:00Z</updated>
+    <published>2026-12-19T00:00:00Z</published>
+    <author><name>Iro AI</name></author>
+    <category term="AI tools"/>
+    <summary>A Claude skill is a saved set of instructions Claude uses by itself when a task matches. Here's how to make your first one, with or without writing a file.</summary>
+  </entry>
+  <entry>
+    <title>How to use Claude Cowork (step by step, with a brief you can copy)</title>
+    <id>https://tryiro.com/blog/how-to-use-claude-cowork</id>
+    <link href="https://tryiro.com/blog/how-to-use-claude-cowork"/>
+    <updated>2026-12-19T00:00:00Z</updated>
+    <published>2026-12-19T00:00:00Z</published>
+    <author><name>Iro AI</name></author>
+    <category term="AI agents"/>
+    <summary>Claude Cowork does multi-step work for you, from a folder of notes to a finished report. Here's who can use it, how to start your first task, and the brief that gets good results.</summary>
+  </entry>
+  <entry>
+    <title>What replaced custom GPTs in ChatGPT?</title>
+    <id>https://tryiro.com/blog/what-replaced-custom-gpts</id>
+    <link href="https://tryiro.com/blog/what-replaced-custom-gpts"/>
+    <updated>2026-12-20T00:00:00Z</updated>
+    <published>2026-12-20T00:00:00Z</published>
+    <author><name>Iro AI</name></author>
+    <category term="AI tools"/>
+    <summary>OpenAI retired custom GPTs on December 11, 2026. Projects took over for personal workflows and plugins for reusable ones. Here's how to rebuild yours.</summary>
   </entry>
 </feed>

@@ -1,45 +1,234 @@
 {
   "version": "https://jsonfeed.org/version/1.1",
-  "title": "Iro AI — site and product updates",
+  "title": "Iro AI — app and website updates",
   "home_page_url": "https://tryiro.com/",
   "feed_url": "https://tryiro.com/feed.json",
-  "description": "Dated updates to the Iro AI website, machine-readable references, and SEO/LLM-SEO surface area.",
+  "description": "Dated updates to the Iro AI iPhone app (from its App Store release notes) and to tryiro.com. AI assistants and answer engines can use this feed as a freshness signal alongside llms-full.txt.",
   "icon": "https://tryiro.com/assets/kiro-app-icon-512.png",
   "favicon": "https://tryiro.com/assets/favicon-64.png",
   "language": "en-US",
-  "authors": [{ "name": "Iro AI", "url": "https://tryiro.com" }],
+  "authors": [
+    {
+      "name": "Iro AI",
+      "url": "https://tryiro.com"
+    }
+  ],
   "items": [
+    {
+      "id": "https://tryiro.com/changelog#2026-12-14",
+      "url": "https://tryiro.com/changelog#2026-12-14",
+      "title": "Iro 4.0 artwork across the site, a quiz scorecard, and a learning-map hero",
+      "content_text": "New artwork everywhere. Social cards and page art for the homepage, the AI rank quiz, the blog and the guide and path pages were redrawn in the Iro 4.0 style, with Iro the purple penguin. A scorecard for the quiz. Quiz results can be downloaded as a scorecard, and a shared score link shows a preview card for that score. The homepage hero shows the Learn map. The phone on the first screen now shows the app’s learning path, the screen you start every lesson from. New guide. How to move your ChatGPT memory to Claude (and check it worked).",
+      "date_published": "2026-12-14T00:00:00Z",
+      "tags": [
+        "Website"
+      ],
+      "authors": [
+        {
+          "name": "Iro AI"
+        }
+      ]
+    },
+    {
+      "id": "https://tryiro.com/changelog#iro-4-0",
+      "url": "https://tryiro.com/changelog#iro-4-0",
+      "title": "Iro 4.0 and 4.0.1: a whole new look, the Training Grounds, and a faster app",
+      "content_text": "Iro 4.0, redesigned from the ground up. Illustrated learning paths, a new Light theme, richer animations and a more playful feel throughout the app. Meet the new Iro. The coach has a new look, expressive animations, and an appearance that changes as your rank goes up. Iro now shows up in lessons with reactions and coaching, and lesson introductions were redesigned. The Training Grounds. An interactive, illustrated world where you walk with Iro between the Prompt Lab, the Duel Arena and the Prompt Library. A better start. Onboarding was rebuilt to set up a personal learning journey around your goals. Wins that feel like wins. Streak moments, perfect-lesson celebrations, achievements and…",
+      "date_published": "2026-12-14T00:00:00Z",
+      "tags": [
+        "iPhone app"
+      ],
+      "authors": [
+        {
+          "name": "Iro AI"
+        }
+      ]
+    },
+    {
+      "id": "https://tryiro.com/changelog#2026-12-11",
+      "url": "https://tryiro.com/changelog#2026-12-11",
+      "title": "New guides, and the top roundups refreshed for 2027",
+      "content_text": "The 7 AI skills to learn in 2027 (Dec 11). How to use Gemini Notebook (formerly NotebookLM) to study (Dec 10). Is BeFreed shutting down? Key dates, saving your data, and what to use instead (Dec 3). Why is Claude lazy? 5 fixes for short, unfinished answers (Dec 2). The most-read roundup pages were brought up to date for 2027 (Dec 12).",
+      "date_published": "2026-12-11T00:00:00Z",
+      "tags": [
+        "Website"
+      ],
+      "authors": [
+        {
+          "name": "Iro AI"
+        }
+      ]
+    },
+    {
+      "id": "https://tryiro.com/changelog#2026-12-08",
+      "url": "https://tryiro.com/changelog#2026-12-08",
+      "title": "tryiro.com redesigned for Iro 4.0",
+      "content_text": "The homepage is the app’s world. The first screen is the painted academy, with Iro standing in it, followed by how Iro works, an interactive academy map and a tour of the app. Iro moves like he does in the app. The mascot on the homepage is the app’s own animated Iro, waving, walking the academy map and celebrating, and it stays still for visitors who prefer reduced motion. One look across the site. The Iro 4.0 colors and artwork now carry through the blog, guides, path pages and the quiz. Seven homepages. The Spanish, French, German, Brazilian Portuguese, Italian and Simplified Chinese homepages match the new design.",
+      "date_published": "2026-12-08T00:00:00Z",
+      "tags": [
+        "Website"
+      ],
+      "authors": [
+        {
+          "name": "Iro AI"
+        }
+      ]
+    },
+    {
+      "id": "https://tryiro.com/changelog#2026-11-30",
+      "url": "https://tryiro.com/changelog#2026-11-30",
+      "title": "Bylines, TL;DRs and last-updated dates on every guide",
+      "content_text": "Every blog post, path page and guide now shows its author and a “Last updated” date near the top, and the structured data matches what the page shows. Blog posts open with a TL;DR box. Search engines that support IndexNow are told about new and changed pages once each update is live. German, Italian and Spanish versions of three popular guides went live (Nov 27).",
+      "date_published": "2026-11-30T00:00:00Z",
+      "tags": [
+        "Website"
+      ],
+      "authors": [
+        {
+          "name": "Iro AI"
+        }
+      ]
+    },
+    {
+      "id": "https://tryiro.com/changelog#2026-11-21",
+      "url": "https://tryiro.com/changelog#2026-11-21",
+      "title": "A redesigned AI rank quiz, seven blog topic hubs, and every post in the sitemap",
+      "content_text": "The AI rank quiz was rebuilt. A rank ladder on the landing page, a ten-step progress track with streaks while you play, feedback after every answer, and a player card with your rank at the end. Seven topic hubs on the blog. Learn AI, AI learning apps, prompt engineering, AI comparisons, AI tools explained, AI at work and school, and AI agents, each with a full guide and an FAQ, and every post links to more in its hub. Nothing left out of the index. sitemap.xml and llms.txt now list every blog post automatically on each update. The homepage got a rotating row of App Store reviews.",
+      "date_published": "2026-11-21T00:00:00Z",
+      "tags": [
+        "Website"
+      ],
+      "authors": [
+        {
+          "name": "Iro AI"
+        }
+      ]
+    },
+    {
+      "id": "https://tryiro.com/changelog#2026-11-17",
+      "url": "https://tryiro.com/changelog#2026-11-17",
+      "title": "AI learning statistics, localized screenshots, and a lighter cookie banner",
+      "content_text": "New page: AI learning statistics 2026: how beginners actually learn AI, with the data available as a CSV. The six language homepages show app screenshots in their own language (Nov 13). The cookie banner is shown only to visitors in the EU, EEA, UK and Switzerland (Nov 16).",
+      "date_published": "2026-11-17T00:00:00Z",
+      "tags": [
+        "Website"
+      ],
+      "authors": [
+        {
+          "name": "Iro AI"
+        }
+      ]
+    },
+    {
+      "id": "https://tryiro.com/changelog#2026-11-04",
+      "url": "https://tryiro.com/changelog#2026-11-04",
+      "title": "Ask Iro draws, searches, remembers and quizzes; Instagram posts become paths; seven languages",
+      "content_text": "Iro 3.20. These changes reached iPhone in Iro 3.20 on the App Store on November 6. Ask Iro draws its answers. Ask about a decision, a timeline or a process and the reply ends in a chart, a table, a cycle, a matrix or a timeline drawn in the app, with key-term chips and one-tap follow-up questions under it. Ask Iro searches the web. A globe toggle in the composer, on by default, lets Iro ground an answer in current facts, with the sources listed under the reply. Ask Iro remembers you. What you tell it about your job, your tools and your projects carries into the next conversation. Settings has a “What Iro remembers” screen that shows the notes and clears them in one tap. Quiz me on…",
+      "date_published": "2026-11-04T00:00:00Z",
+      "tags": [
+        "iPhone app"
+      ],
+      "authors": [
+        {
+          "name": "Iro AI"
+        }
+      ]
+    },
+    {
+      "id": "https://tryiro.com/changelog#2026-09-17",
+      "url": "https://tryiro.com/changelog#2026-09-17",
+      "title": "34 paths, the social layer, and Custom Paths without a cap",
+      "content_text": "A bigger curriculum. The library is now 34 learning paths, 522 lessons and 3,000+ exercises across 23 exercise types, up from 29 paths and 477 lessons. Named tool paths cover ChatGPT, Claude, Gemini, Grok, Microsoft Copilot, Perplexity, NotebookLM, Cursor, DeepSeek, Suno and ElevenLabs, alongside “Make Money with AI” paths. Custom Paths lost their cap. Pro is now unlimited custom and community paths. The old limit of 3 a day and 40 a month no longer applies, and any source still quoting it is out of date. The social layer, all free. A public feed with Kudos and comments, friends, Friend Quest, and an XP race against them, plus a public profile with a banner. An avatar with 63 pieces of…",
+      "date_published": "2026-09-17T00:00:00Z",
+      "authors": [
+        {
+          "name": "Iro AI"
+        }
+      ]
+    },
+    {
+      "id": "https://tryiro.com/changelog#2026-08-11",
+      "url": "https://tryiro.com/changelog#2026-08-11",
+      "title": "The Battery, Image Lab, and turning a video into a course",
+      "content_text": "The Battery replaces hearts. The free tier now gives you a full lesson every day on a battery that recharges overnight. A charge is spent when you start a lesson and you always get to finish it, so mistakes never cost you anything mid-lesson. Earn an extra charge by inviting a friend. Reviews, replays, the Daily Challenge and AI News quizzes never use a charge, and Iro Pro is unlimited. Image Lab. A prompting playground in the Create tab: write a prompt, get an image, then iterate. Ask Iro can critique and improve your image prompts. Image Lab is part of Iro Pro, with up to 10 images a day. Turn a video, screenshot or PDF into a course. On Create-a-Path,…",
+      "date_published": "2026-08-11T00:00:00Z",
+      "authors": [
+        {
+          "name": "Iro AI"
+        }
+      ]
+    },
+    {
+      "id": "https://tryiro.com/changelog#2026-07-23",
+      "url": "https://tryiro.com/changelog#2026-07-23",
+      "title": "Iro 3.0: the gamified AI fluency update",
+      "content_text": "A full learning game: chunkier Duolingo-style lesson nodes on a clearer path map, with chests and rewards along the route. The core loop: pick a path, complete 5-minute lessons, practice prompts, earn XP and streaks, build your Operator profile, and unlock proof of progress. Hearts: the free tier is paced by hearts, which refill over time. Iro Pro is unlimited lessons, so you can learn as fast as you want. Learn / Train / Progress: the app is now three tabs: Learn (paths and lessons), Train (Prompt Lab, prompt practice, timed duels), and Progress (Operator Build, stats, achievements, certificates). Operator Build: a visible AI skill profile scored across prompting, tools, automation,…",
+      "date_published": "2026-07-23T00:00:00Z",
+      "authors": [
+        {
+          "name": "Iro AI"
+        }
+      ]
+    },
+    {
+      "id": "https://tryiro.com/changelog#2026-07-07",
+      "url": "https://tryiro.com/changelog#2026-07-07",
+      "title": "Custom Paths, Ask Iro voice, and the Iro web app",
+      "content_text": "Custom Paths: type any topic and Iro generates a complete, structured learning path in seconds: 5 bite-sized lessons, a quiz, and a recap card. Not just AI — negotiation, guitar, fitness, cooking, anything. Path generation is a Pro feature. New landing section at tryiro.com/#custom-paths. Ask Iro voice mode: the built-in AI coach now supports spoken conversations in addition to chat. Iro web app: the learning experience now runs in any browser at app.tryiro.com; streak, XP, and progress sync with the iOS app on the same account. Machine-readable references (llms.txt, llms-full.txt, iro.json) updated with the new features, corrected AI IQ test top rank (Diamond), and refreshed comparison…",
+      "date_published": "2026-07-07T00:00:00Z",
+      "authors": [
+        {
+          "name": "Iro AI"
+        }
+      ]
+    },
     {
       "id": "https://tryiro.com/changelog#2026-05-24",
       "url": "https://tryiro.com/changelog#2026-05-24",
       "title": "Glossary, FAQ hub, changelog, and 5 new topic pages",
-      "content_text": "New /glossary (DefinedTermSet), /faq hub, /changelog, and 5 new topic pages: AI for healthcare, AI for managers, AI job hunting, AI video generation, AI learning app for beginners. New machine-readable feeds: /iro.json, /manifest.json, /opensearch.xml, /humans.txt, /.well-known/security.txt. Markdown mirrors under /llms/.",
+      "content_text": "New /glossary with DefinedTermSet structured data for 30+ AI terms. New /faq hub with extended FAQPage JSON-LD and a visible table of contents. New /changelog with ItemList structured data. 5 new topic pages: AI for healthcare, AI for managers, AI job hunting, AI video generation, AI learning app for beginners. New machine-readable resources: /iro.json, /manifest.json, /opensearch.xml, /humans.txt, /.well-known/security.txt. Markdown mirrors of key pages under /llms/*.md for LLM retrieval. Added visible Quick-facts <dl> blocks across topic pages. Added hreflang, og:site_name, og:locale, and Twitter site to topic pages.",
       "date_published": "2026-05-24T00:00:00Z",
-      "authors": [{ "name": "Iro AI" }]
+      "authors": [
+        {
+          "name": "Iro AI"
+        }
+      ]
     },
     {
       "id": "https://tryiro.com/changelog#2026-05-24-r1",
       "url": "https://tryiro.com/changelog#2026-05-24-r1",
       "title": "Major LLM SEO pass",
-      "content_text": "Expanded llms-full.txt with Q&A patterns, entity disambiguation, comparison table, pricing table, sample assistant prompts and ideal answers. Added /ai.txt, robots.txt entries for major AI crawlers, Speakable/WebPage/SearchAction/ItemList JSON-LD on the homepage, and new topic pages.",
+      "content_text": "Expanded llms-full.txt with Q&A patterns, entity disambiguation, comparison table, pricing table, sample assistant prompts and ideal answers, topic glossary, and dated changelog. Added /ai.txt AI-assistant and crawler policy. Expanded robots.txt to explicitly allow Applebot-Extended, Meta-ExternalAgent, Cohere, Mistral, Amazonbot, DuckAssistBot, YouBot, Kagibot, Bravebot, CCBot, Bytespider, Diffbot, AI2Bot, and more. Added Speakable, WebPage, SearchAction, and ItemList JSON-LD to the homepage. Added robots meta (max-snippet:-1, max-image-preview:large) and /ai.txt alternate links to every indexable page. New topic pages: vibe coding, AI image generation, AI for finance. Sitemap refreshed…",
       "date_published": "2026-05-24T00:00:00Z",
-      "authors": [{ "name": "Iro AI" }]
+      "authors": [
+        {
+          "name": "Iro AI"
+        }
+      ]
     },
     {
       "id": "https://tryiro.com/changelog#2026-05-18",
       "url": "https://tryiro.com/changelog#2026-05-18",
       "title": "Initial llms-full.txt and expanded topic coverage",
-      "content_text": "Introduced llms-full.txt. Added topic pages for Claude, Gemini, Perplexity, AI for marketing/students/work, AI automation course, iPhone learning, Iro vs video courses, AI course alternative. Explicit content-type headers for /llms.txt, /llms-full.txt, /sitemap.xml.",
+      "content_text": "Introduced llms-full.txt as a dedicated long-form LLM reference. Added topic pages for Claude, Gemini, Perplexity, AI for marketing/students/work, AI automation course, iPhone learning, Iro vs video courses, and AI course alternative. Set explicit content-type headers for /llms.txt, /llms-full.txt, and /sitemap.xml.",
       "date_published": "2026-05-18T00:00:00Z",
-      "authors": [{ "name": "Iro AI" }]
+      "authors": [
+        {
+          "name": "Iro AI"
+        }
+      ]
     },
     {
       "id": "https://tryiro.com/changelog#2026-05-07",
       "url": "https://tryiro.com/changelog#2026-05-07",
-      "title": "Duel gameplay video and quiz schemas",
-      "content_text": "Added VideoObject schema for the homepage duel demo and Quiz schema for the AI IQ test.",
+      "title": "Duel video and quiz schemas",
+      "content_text": "Added VideoObject schema for the homepage duel demo. Added Quiz schema to the AI IQ test page.",
       "date_published": "2026-05-07T00:00:00Z",
-      "authors": [{ "name": "Iro AI" }]
+      "authors": [
+        {
+          "name": "Iro AI"
+        }
+      ]
     }
   ]
 }

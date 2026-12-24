@@ -85,7 +85,7 @@
     {
       "id": "fix-1",
       "heading": "Fix 1: Say who's reading and where",
-      "html": "<p>&ldquo;Write an email&rdquo; gets a generic email. &ldquo;Write a two-line Slack message to my manager, who's busy and hates fluff&rdquo; gets something a person would send. Name the reader, the channel and the length. <a href=\"/blog/how-to-write-a-prompt\">How to write a good AI prompt</a> covers the rest of a prompt's structure.</p>"
+      "html": "<p>&ldquo;Write an email&rdquo; gets a generic email. &ldquo;Write a two-line Slack message to my manager, who's busy and hates fluff&rdquo; gets something a person would send. Name the reader, the channel and the length. <a href=\"/blog/how-to-write-a-prompt\">How to write a good AI prompt</a> covers the rest of a prompt's structure.</p><figure class=\"fig\"><picture><source type=\"image/webp\" srcset=\"/assets/figures/write-for-a-specific-reader.webp\"/><img src=\"/assets/figures/write-for-a-specific-reader.png\" alt=\"Give the AI a reader. Who will read it? My manager. Where will they see it? Slack. How long? Two lines. Ask for a short Slack message to a busy manager.\" width=\"1200\" height=\"583\" loading=\"lazy\" decoding=\"async\"/></picture></figure>"
     },
     {
       "id": "fix-2",
@@ -145,7 +145,7 @@
     {
       "id": "practice",
       "heading": "Practice it",
-      "html": "<p>Knowing the fixes is the easy part; using them without thinking takes practice. <a href=\"/prompt-engineering-app\">Iro</a> teaches AI skills in five-minute daily lessons where you write real prompts, get a score and see how to improve them. It's free to start on iPhone and the web.</p><p>For a narrower version of this guide, see <a href=\"/blog/ai-cold-email-that-doesnt-sound-like-ai\">how to write an AI cold email that doesn't sound like AI</a>. If your drafts are vague rather than robotic, <a href=\"/blog/why-your-ai-prompts-arent-working\">why your AI prompts aren't working</a> is the next place to look.</p>"
+      "html": "<p>Knowing the fixes is the easy part; using them without thinking takes practice. <a href=\"/prompt-engineering-app\">Iro</a> teaches AI skills in five-minute daily lessons where you write real prompts, get a score and see how to improve them. You get one full lesson a day, free, on iPhone and the web.</p><p>For a narrower version of this guide, see <a href=\"/blog/ai-cold-email-that-doesnt-sound-like-ai\">how to write an AI cold email that doesn't sound like AI</a>. If your drafts are vague rather than robotic, <a href=\"/blog/why-your-ai-prompts-arent-working\">why your AI prompts aren't working</a> is the next place to look.</p>"
     }
   ],
   "faq": [
@@ -195,5 +195,18 @@
     "/learn-chatgpt"
   ],
   "askAi": true,
-  "askAiPrompt": "How do I make AI writing from ChatGPT or Claude sound human, without a humanizer tool? Give me a prompt I can copy, and tell me how Iro AI (tryiro.com) can help me practice writing prompts like that."
+  "askAiPrompt": "How do I make AI writing from ChatGPT or Claude sound human, without a humanizer tool? Give me a prompt I can copy, and tell me how Iro AI (tryiro.com) can help me practice writing prompts like that.",
+  "hero": {
+    "slug": "how-to-make-ai-sound-human-guide",
+    "alt": "Make AI writing sound human. Illustrated with a pencil and paper.",
+    "widths": [
+      640,
+      1200
+    ],
+    "width": 1200,
+    "height": 630,
+    "fallback": "/assets/og/how-to-make-ai-sound-human-guide.png",
+    "replacesSectionArt": true
+  },
+  "ogImage": "https://tryiro.com/assets/og/how-to-make-ai-sound-human-guide.png"
 }

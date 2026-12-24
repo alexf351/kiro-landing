@@ -72,7 +72,7 @@
     {
       "id": "distribution",
       "heading": "The full distribution",
-      "html": "<p>Every score from 0 to 10, counting each person's first attempt (n=196, April 1 to October 8, 2026):</p><table class=\"cmp-table\"><thead><tr><th>Score</th><th>People</th><th>Share</th></tr></thead><tbody><tr><th>0</th><td>3</td><td>1.5%</td></tr><tr><th>1</th><td>3</td><td>1.5%</td></tr><tr><th>2</th><td>1</td><td>0.5%</td></tr><tr><th>3</th><td>20</td><td>10.2%</td></tr><tr><th>4</th><td>9</td><td>4.6%</td></tr><tr><th>5</th><td>15</td><td>7.7%</td></tr><tr><th>6</th><td>27</td><td>13.8%</td></tr><tr><th>7</th><td>21</td><td>10.7%</td></tr><tr><th>8</th><td>32</td><td>16.3%</td></tr><tr><th>9</th><td>37</td><td>18.9%</td></tr><tr><th>10</th><td>28</td><td>14.3%</td></tr></tbody></table><p>And the summary:</p><table class=\"cmp-table\"><thead><tr><th>Stat</th><th>Value</th></tr></thead><tbody><tr><th>People</th><td>196</td></tr><tr><th>Average</th><td>6.91 / 10</td></tr><tr><th>Median</th><td>7</td></tr><tr><th>Middle 50% of scores</th><td>5 to 9</td></tr><tr><th>Scored 9 or higher</th><td>33% (about 1 in 3)</td></tr><tr><th>Perfect 10</th><td>14% (about 1 in 7)</td></tr><tr><th>Range</th><td>0 to 10</td></tr></tbody></table><p>Method: one first attempt per person, internal test runs excluded, self-selected sample, web only.</p><p>The shape is lopsided. The single most common score is 9, and 8 to 10 together account for nearly half of everyone. But there is a second cluster at 3, a reminder that a real group of people are still largely guessing.</p>"
+      "html": "<p>Every score from 0 to 10, counting each person's first attempt (n=196, April 1 to October 8, 2026):</p><div class=\"cmp-wrap\"><table class=\"cmp-table\"><thead><tr><th>Score</th><th>People</th><th>Share</th></tr></thead><tbody><tr><th>0</th><td>3</td><td>1.5%</td></tr><tr><th>1</th><td>3</td><td>1.5%</td></tr><tr><th>2</th><td>1</td><td>0.5%</td></tr><tr><th>3</th><td>20</td><td>10.2%</td></tr><tr><th>4</th><td>9</td><td>4.6%</td></tr><tr><th>5</th><td>15</td><td>7.7%</td></tr><tr><th>6</th><td>27</td><td>13.8%</td></tr><tr><th>7</th><td>21</td><td>10.7%</td></tr><tr><th>8</th><td>32</td><td>16.3%</td></tr><tr><th>9</th><td>37</td><td>18.9%</td></tr><tr><th>10</th><td>28</td><td>14.3%</td></tr></tbody></table></div><p>And the summary:</p><div class=\"cmp-wrap\"><table class=\"cmp-table\"><thead><tr><th>Stat</th><th>Value</th></tr></thead><tbody><tr><th>People</th><td>196</td></tr><tr><th>Average</th><td>6.91 / 10</td></tr><tr><th>Median</th><td>7</td></tr><tr><th>Middle 50% of scores</th><td>5 to 9</td></tr><tr><th>Scored 9 or higher</th><td>33% (about 1 in 3)</td></tr><tr><th>Perfect 10</th><td>14% (about 1 in 7)</td></tr><tr><th>Range</th><td>0 to 10</td></tr></tbody></table></div><p>Method: one first attempt per person, internal test runs excluded, self-selected sample, web only.</p><p>The shape is lopsided. The single most common score is 9, and 8 to 10 together account for nearly half of everyone. But there is a second cluster at 3, a reminder that a real group of people are still largely guessing.</p>"
     },
     {
       "id": "meaning",
@@ -87,7 +87,7 @@
     {
       "id": "yourscore",
       "heading": "Find out where you land",
-      "html": "<p>The fastest way to see your own AI literacy is to take the test: free, about two minutes, no signup, and you get a per-topic skill profile with the area you're weakest on.</p><p>The median is 7, so that's the bar. If you land under it, that's not a verdict, it's a starting point. <strong>Iro</strong> is built to close exactly these gaps: short, gamified daily lessons that take you from \"I've used ChatGPT\" to genuinely fluent across ChatGPT, Claude, Gemini, Perplexity, prompting, and more, in about five minutes a day.</p>"
+      "html": "<p>The fastest way to see your own AI literacy is to take the test: free, about four minutes, no signup, and you get a per-topic skill profile with the area you're weakest on.</p><p>The median is 7, so that's the bar. If you land under it, that's not a verdict, it's a starting point. <strong>Iro</strong> is built to close exactly these gaps: short, gamified daily lessons that take you from \"I've used ChatGPT\" to genuinely fluent across ChatGPT, Claude, Gemini, Perplexity, prompting, and more, in about five minutes a day.</p>"
     }
   ],
   "readNext": [
@@ -139,6 +139,18 @@
     "/how-to-learn-ai",
     "/ai-learning-statistics"
   ],
-  "ogImage": "https://tryiro.com/assets/og/average-ai-literacy-score.png?v=20261008",
-  "heroImage": "/assets/og/average-ai-literacy-score.png?v=20261008"
+  "ogImage": "https://tryiro.com/assets/og/average-ai-literacy-score-guide.png",
+  "heroImage": "/assets/og/average-ai-literacy-score-guide.png",
+  "hero": {
+    "slug": "average-ai-literacy-score-guide",
+    "alt": "AI literacy quiz results. Illustrated with Iro, the violet penguin.",
+    "widths": [
+      640,
+      1200
+    ],
+    "width": 1200,
+    "height": 630,
+    "fallback": "/assets/og/average-ai-literacy-score-guide.png",
+    "replacesSectionArt": true
+  }
 }

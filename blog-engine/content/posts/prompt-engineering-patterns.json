@@ -85,7 +85,7 @@
     {
       "id": "p4",
       "heading": "4. Self-critique loop",
-      "html": "<p>Ask the model to grade its own first draft before producing the final answer:</p><blockquote>Step 1: draft an answer. Step 2: list three specific weaknesses of the draft. Step 3: produce a second draft that fixes those weaknesses. Return only step 3.</blockquote><p>This costs you a few seconds and almost always improves the answer. It works because the model is better at evaluating writing than at writing first drafts.</p>"
+      "html": "<p>Ask the model to grade its own first draft before producing the final answer:</p><blockquote>Step 1: draft an answer. Step 2: list three specific weaknesses of the draft. Step 3: produce a second draft that fixes those weaknesses. Return only step 3.</blockquote><p>This costs you a few seconds and almost always improves the answer. It works because the model is better at evaluating writing than at writing first drafts.</p><figure class=\"fig\"><picture><source type=\"image/webp\" srcset=\"/assets/figures/self-critique-prompt-pattern.webp\"/><img src=\"/assets/figures/self-critique-prompt-pattern.png\" alt=\"Ask for a stronger second draft. Write a first draft. Identify three specific weaknesses. Rewrite the draft to address those weaknesses. Ask to see only the revised answer.\" width=\"1200\" height=\"583\" loading=\"lazy\" decoding=\"async\"/></picture></figure>"
     },
     {
       "id": "p5",
@@ -161,5 +161,18 @@
     "/ai-prompts",
     "/blog/is-prompt-engineering-dead",
     "/blog/new-ai-models-2026"
-  ]
+  ],
+  "hero": {
+    "slug": "prompt-engineering-patterns-guide",
+    "alt": "7 AI prompt patterns. Illustrated with a sentence broken into distinct pieces.",
+    "widths": [
+      640,
+      1200
+    ],
+    "width": 1200,
+    "height": 630,
+    "fallback": "/assets/og/prompt-engineering-patterns-guide.png",
+    "replacesSectionArt": true
+  },
+  "ogImage": "https://tryiro.com/assets/og/prompt-engineering-patterns-guide.png"
 }

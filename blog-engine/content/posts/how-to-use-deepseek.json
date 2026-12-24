@@ -113,5 +113,18 @@
     "/blog/how-to-write-a-prompt",
     "/become-ai-fluent",
     "/quiz"
-  ]
+  ],
+  "hero": {
+    "slug": "how-to-use-deepseek-guide",
+    "alt": "How to use DeepSeek. The DeepSeek icon with a pointer.",
+    "widths": [
+      640,
+      1200
+    ],
+    "width": 1200,
+    "height": 630,
+    "fallback": "/assets/og/how-to-use-deepseek-guide.png",
+    "replacesSectionArt": true
+  },
+  "ogImage": "https://tryiro.com/assets/og/how-to-use-deepseek-guide.png"
 }

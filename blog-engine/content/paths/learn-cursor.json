@@ -38,7 +38,7 @@
   "tldr": {
     "answer": "Yes. Iro is an app that teaches Cursor in 15 lessons of about five minutes each, on iPhone and in any browser. It starts with what Cursor is best for and its Tab, inline edit and chat modes, then moves to agent mode, rules files, debugging, git habits and building a small app end to end. It suits beginners who can read a little code. The skill that matters most is reviewing every AI edit, especially what it deleted, before you accept it.",
     "bullets": [
-      "15 lessons, about 5 minutes each, on iPhone and the web. Free to start.",
+      "15 lessons, about 5 minutes each, on iPhone and the web. One full lesson a day, free.",
       "Agent mode runs a longer loop, including terminal commands, so commit before it runs.",
       "Rules files keep Cursor on your conventions; re-mention key files in long sessions."
     ]
@@ -139,7 +139,7 @@
   "faq": [
     {
       "q": "Is there an app to learn Cursor AI coding for beginners?",
-      "a": "Yes. Iro has a Cursor path of 15 lessons, each about five minutes, on iPhone and the web. It starts with what Cursor is best for and its Tab, inline edit and chat modes, then covers context, reviewing AI edits, agent mode, rules files, debugging, git and building a small app end to end. It works best if you can read a little code, and Iro is free to start."
+      "a": "Yes. Iro has a Cursor path of 15 lessons, each about five minutes, on iPhone and the web. It starts with what Cursor is best for and its Tab, inline edit and chat modes, then covers context, reviewing AI edits, agent mode, rules files, debugging, git and building a small app end to end. It works best if you can read a little code, and Iro gives you one full lesson a day, free."
     },
     {
       "q": "What is Cursor?",
@@ -191,5 +191,17 @@
   "ctaBody": "Iro turns specification, adversarial review, and knowing when not to delegate into five-minute exercises with feedback.",
   "datePublished": "2026-07-29",
   "dateModified": "2026-11-25",
-  "lessonsHeading": "Eight of the 15 lessons in Iro's Cursor path"
+  "lessonsHeading": "Eight of the 15 lessons in Iro's Cursor path",
+  "hero": {
+    "slug": "learn-cursor-guide",
+    "alt": "Learn to code with Cursor. The Cursor icon with a pointer.",
+    "widths": [
+      640,
+      1200
+    ],
+    "width": 1200,
+    "height": 630,
+    "fallback": "/assets/og/learn-cursor-guide.png"
+  },
+  "ogImage": "https://tryiro.com/assets/og/learn-cursor-guide.png"
 }

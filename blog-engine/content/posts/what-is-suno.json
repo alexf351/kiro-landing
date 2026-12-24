@@ -97,7 +97,7 @@
     {
       "id": "worth",
       "heading": "Is it worth it?",
-      "html": "<p>Worth paying for if you need original music regularly and licensing costs or turnaround are the constraint: video creators, game developers, marketers, podcasters. The paid tier pays for itself against a couple of stock licences.</p><p>Not worth paying for if you need one track once. Generate on the free tier to see whether the quality suits you, and remember the export limitation before you plan around it.</p><p>Worth trying regardless if you are curious, because the experience of describing something precisely and watching the description turn into an artefact is the clearest lesson in prompting anyone can have. It is the same skill as every other generative tool, just with a more obvious scorecard.</p><p>If you want to build that deliberately, our <a href=\"/ai-image-generation-course\">creative AI paths</a> teach the prompting patterns, and the <a href=\"/quiz\">AI rank quiz</a> takes about two minutes with no signup.</p>"
+      "html": "<p>Worth paying for if you need original music regularly and licensing costs or turnaround are the constraint: video creators, game developers, marketers, podcasters. The paid tier pays for itself against a couple of stock licences.</p><p>Not worth paying for if you need one track once. Generate on the free tier to see whether the quality suits you, and remember the export limitation before you plan around it.</p><p>Worth trying regardless if you are curious, because the experience of describing something precisely and watching the description turn into an artefact is the clearest lesson in prompting anyone can have. It is the same skill as every other generative tool, just with a more obvious scorecard.</p><p>If you want to build that deliberately, our <a href=\"/ai-image-generation-course\">creative AI paths</a> teach the prompting patterns, and the <a href=\"/quiz\">AI rank quiz</a> takes about four minutes with no signup.</p>"
     }
   ],
   "faq": [
@@ -148,5 +148,18 @@
     "/ai-video-generation-course",
     "/ai-tools-comparison",
     "/quiz"
-  ]
+  ],
+  "hero": {
+    "slug": "what-is-suno-guide",
+    "alt": "What is Suno? The Suno icon with a pointer.",
+    "widths": [
+      640,
+      1200
+    ],
+    "width": 1200,
+    "height": 630,
+    "fallback": "/assets/og/what-is-suno-guide.png",
+    "replacesSectionArt": true
+  },
+  "ogImage": "https://tryiro.com/assets/og/what-is-suno-guide.png"
 }

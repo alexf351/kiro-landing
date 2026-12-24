@@ -175,5 +175,17 @@
   "ctaHeading": "Practice AI legal skills in Iro.",
   "ctaBody": "Iro turns document summaries, first drafts, and citation checks into five-minute exercises with feedback — so the safe habits are reps you've already done, not lessons you learn in a filing.",
   "datePublished": "2026-07-09",
-  "dateModified": "2026-07-09"
+  "dateModified": "2026-07-09",
+  "hero": {
+    "slug": "ai-for-lawyers-guide",
+    "alt": "AI for lawyers. Illustrated with a balance scale.",
+    "widths": [
+      640,
+      1200
+    ],
+    "width": 1200,
+    "height": 630,
+    "fallback": "/assets/og/ai-for-lawyers-guide.png"
+  },
+  "ogImage": "https://tryiro.com/assets/og/ai-for-lawyers-guide.png"
 }

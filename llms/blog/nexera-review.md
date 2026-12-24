@@ -7,7 +7,7 @@ app_store: "https://apps.apple.com/app/id6759628066"
 language: en-US
 keywords: ["Nexera review", "Nexera reviews", "is Nexera legit", "Nexera scam", "Nexera app", "Nexera AI app", "Nexera price", "Nexera Trustpilot", "Nexera EmberTech", "nexera-app.com legit", "Nexera learn AI tools", "what is Nexera", "Nexera complaints", "Nexera AI learning app review"]
 date_published: "2026-11-21"
-date_modified: "2026-11-21"
+date_modified: "2026-12-23"
 reading_time_minutes: 7
 author: "Alex Furukawa"
 license: "© 2026 Iro AI"
@@ -21,6 +21,7 @@ pillar: "ai-learning-apps"
 
 **Canonical:** https://tryiro.com/blog/nexera-review
 **Published:** 2026-11-21
+**Updated:** 2026-12-23
 **Reading time:** ~7 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
@@ -28,7 +29,7 @@ pillar: "ai-learning-apps"
 
 - Nexera is published by EmberTech Ltd, a company registered in Cyprus (registration HE 458701, office in Nicosia). The iPhone app first went live in April 2026.
 - It is a real company with a working app and published terms. Nothing we found suggests a scam; the things worth reading are the trial and renewal terms.
-- On the US App Store it lists a $9.99 monthly plan and yearly plans at $69.99 and $59.99, plus promotional annual prices. Website prices are shown only at checkout.
+- On the US App Store it lists a $7.99 weekly plan, a $9.99 monthly plan and yearly plans at $69.99 and $59.99, plus promotional annual prices. Website prices are shown only at checkout.
 - Website purchases come with a 28-day money-back guarantee, counted from your first payment. App Store and Google Play purchases are refunded only by Apple or Google.
 - Most billing complaints on Trustpilot are about renewals after a trial. Cancel at least 24 hours before the trial or period ends, and deleting the app does not cancel.
 
@@ -38,7 +39,7 @@ pillar: "ai-learning-apps"
 
 If you have not paid yet, decide how you are buying before you enter a card, for the reasons below. If you already have and want out, go straight to [how to cancel Nexera](/blog/cancel-nexera).
 
-We make Iro AI, a competing app, so read this as an interested party. Every claim about Nexera below comes from its App Store and Google Play listings, its own website, its published Terms of Use or its public Trustpilot page, as they read on 21 November 2026. Prices are US App Store figures and change without notice. Last reviewed November 2026.
+We make Iro AI, a competing app, so read this as an interested party. Every claim about Nexera below comes from its App Store and Google Play listings, its own website, its published Terms of Use or its public Trustpilot page, as they read on 21 November 2026. App Store prices and ratings were rechecked on 23 December 2026. Prices are US App Store figures and change without notice.
 
 ## Who makes Nexera?
 
@@ -48,8 +49,6 @@ The terms name a few more companies you may see on a receipt or statement:
 
 - **Authorised resellers:** Syncrotech Solutions, Inc. (Wyoming, USA) and AdvancePro Solutions FZ-LLC (Dubai, UAE).
 - **Merchants of record:** DMORE Merchant of Record Ltd (Ireland) and Paddle. The terms say their role is limited to invoicing, collecting payments and taxes, and that EmberTech runs the service itself.
-
-One more name: the web app at app.nexera.cc carries a copyright line for **Fortunai Limited**, and its privacy policy names Fortunai as the data controller. Nexera does not explain the link between the two companies on the pages we read. If an unfamiliar name appears on your card, check your Nexera confirmation email before assuming it is something else.
 
 The app itself is young. The iPhone version, listed as _Nexera: AI Tools Learning App_, first went live on the App Store in April 2026, so there is only a few months of track record to judge it by. And it is unrelated to other businesses called Nexera, which is worth knowing if you search the name.
 
@@ -65,8 +64,9 @@ We have not paid for Nexera, so we are not rating lesson quality here. Reviewers
 
 ## How much does Nexera cost?
 
-Nexera is free to download. On the US App Store it lists these in-app purchases:
+Nexera is free to download. On the US App Store it lists these in-app purchases (checked 23 December 2026):
 
+- **Weekly subscription:** $7.99
 - **Monthly subscription:** $9.99
 - **Yearly subscription:** $69.99 or $59.99
 - **Annual promo subscription:** $59.99 or $39.99
@@ -85,13 +85,15 @@ This is the same web-funnel model used by Coursiv and similar AI course apps. No
 
 This is where Nexera is better than many apps like it. For **purchases on its website**, Nexera's terms offer a **28-day money-back guarantee**: you can ask for a full refund of payments made within 28 calendar days of your purchase time. The clock starts when your trial payment (or, with no trial, your first subscription payment) is charged, not when you sign up or first open the app. You ask by emailing support@nexera-app.com from the address on your account.
 
-The terms set no usage condition on that guarantee, unlike Coursiv's, which pays out only if you used the app enough (see [how to cancel Coursiv](/blog/cancel-coursiv)). Nexera says refunds are issued within two business days and can take up to ten to reach your card. After 28 days, the terms say web purchases are final except where local law gives you more.
+The terms set no usage condition on that guarantee, unlike Coursiv's policy, which covers only a purchase you have not used, within 14 days (see [how to cancel Coursiv](/blog/cancel-coursiv)). Nexera says refunds are issued within two business days and can take up to ten to reach your card. After 28 days, the terms say web purchases are final except where local law gives you more.
 
 **App Store and Google Play purchases are different.** Nexera's terms say it cannot refund in-app purchases at all, because Apple and Google process them. You ask Apple at reportaproblem.apple.com or Google through your Play order history, and they decide under their own rules.
 
+![For Nexera web purchases, email support@nexera-app.com within 28 days of the trial or first subscription charge. Request in-app refunds from Apple or Google Play.](https://tryiro.com/assets/figures/nexera-refunds-by-seller.png)
+
 ## What do Nexera reviews and complaints say?
 
-Nexera rates well on every platform we checked: **4.4 stars from more than 800 ratings** on the US App Store, **4.4 on Google Play** with about 1,000 reviews and 50K+ downloads, and a **TrustScore of 4.4** from about 210 reviews on Trustpilot, where Nexera claimed its profile in February 2026 and replies to negative reviews.
+Nexera rates well on every platform we checked: **4.4 stars from about 1,300 ratings** on the US App Store (23 December 2026), **4.4 on Google Play** with about 1,000 reviews and 50K+ downloads, and a **TrustScore of 4.4** from about 210 reviews on Trustpilot, where Nexera claimed its profile in February 2026 and replies to negative reviews.
 
 The pattern in the reviews:
 
@@ -111,16 +113,16 @@ Read that together and the picture is consistent: the trial-to-full-price renewa
 
 Iro AI is our app, so weigh this accordingly. If what drew you to Nexera was learning AI tools in a few minutes a day, Iro does it by practice rather than reading: you write real prompts in the Prompt Lab and get them scored, learn to spot AI mistakes, and keep the habit going with streaks, ranks and timed duels against a skill-matched opponent.
 
-On billing, since that is what brings most people to a review like this: Iro is **free to start**, with a battery that gives you a full lesson every day and recharges overnight. Pro is **$9.99 a month or $49.99 a year**, one price with no intro rate that converts to a higher one, and the annual plan includes a 7-day free trial. It is billed by Apple, so you can cancel anytime in two taps in Settings. Iro makes no income promises: it teaches you to use AI well, and that is the claim.
+On billing, since that is what brings most people to a review like this: Iro gives you **one full lesson a day, free**. Pro is **$9.99 a month or $49.99 a year**, one price with no intro rate that converts to a higher one, and the annual plan includes a 7-day free trial. It is billed by Apple in the iPhone app, so you can cancel anytime in two taps in Settings. Iro makes no income promises: it teaches you to use AI well, and that is the claim.
 
-For scale: **34 learning paths, 522 lessons and 3,000+ exercises across 23 exercise types**, covering ChatGPT, Claude, Gemini, Perplexity, prompting, agents and automation, on iPhone and the web. It is rated 4.8 on the US App Store, with 100+ ratings worldwide. See [exactly what the free tier includes](/free-ai-learning-app), or take the [two-minute AI rank quiz](/quiz) first. For the wider field, see [the best Nexera alternatives](/blog/nexera-alternatives).
+For scale: **34 learning paths, 522 lessons and 3,000+ exercises across 23 exercise types**, covering ChatGPT, Claude, Gemini, Perplexity, prompting, agents and automation, on iPhone and the web. It is rated 4.7 on the US App Store, with 100+ ratings worldwide. See [exactly what the free tier includes](/free-ai-learning-app), or take the [four-minute AI rank quiz](/quiz) first. For the wider field, see [the best Nexera alternatives](/blog/nexera-alternatives).
 
 ## Sources
 
-- Nexera's US App Store listing (seller, ratings, in-app purchase prices, version history), checked 21 November 2026.
+- Nexera's US App Store listing (seller, ratings, in-app purchase prices, version history), checked 21 November 2026; ratings and prices rechecked 23 December 2026.
 - Nexera's Google Play listing (developer, address, ratings, downloads), checked 21 November 2026.
 - Nexera's Terms of Use, linked from nexera-app.com/terms (operator, resellers, merchants of record, trials, renewals, 28-day refund, disclaimers).
-- Nexera's website FAQ, "Is Nexera legit" and Cancel and Refund pages, and the app.nexera.cc support and privacy pages.
+- Nexera's website FAQ, "Is Nexera legit" and Cancel and Refund pages on nexera-app.com.
 - Nexera's Trustpilot page (score, star split, review themes), checked 21 November 2026.
 
 ## FAQ
@@ -139,7 +141,7 @@ Nothing we found suggests a scam. It is a registered company with a working prod
 
 **How much does Nexera cost?**
 
-On the US App Store, Nexera lists a $9.99 monthly plan, yearly plans at $69.99 and $59.99, and promotional annual plans at $59.99 and $39.99. On the website, the price depends on the offer shown at checkout, and trials renew into the plan you picked.
+On the US App Store, Nexera lists a $7.99 weekly plan, a $9.99 monthly plan, yearly plans at $69.99 and $59.99, and promotional annual plans at $59.99 and $39.99. On the website, the price depends on the offer shown at checkout, and trials renew into the plan you picked.
 
 **Does Nexera offer refunds?**
 
@@ -147,7 +149,7 @@ For website purchases, yes: Nexera's terms give a full refund if you email suppo
 
 **Who owns Nexera?**
 
-Nexera's terms name EmberTech Limited, a Cyprus company with an office in Nicosia, as the operator. Its web app at app.nexera.cc also carries the name Fortunai Limited, which Nexera does not explain on the pages we read.
+Nexera's terms name EmberTech Limited, a Cyprus company with an office in Nicosia, as the operator. Its official website is nexera-app.com.
 
 **What do Nexera reviews say?**
 
@@ -159,7 +161,7 @@ For a website subscription, open your account profile in the app or at web.nexer
 
 **Is Iro AI cheaper than Nexera?**
 
-On the App Store, the monthly price is the same: $9.99. Iro's annual plan is $49.99, against Nexera's $69.99 or $59.99 yearly plans, and Iro has a free tier with a full lesson every day. Iro is billed by Apple, so you can cancel anytime in Settings.
+On the App Store, the monthly price is the same: $9.99. Iro's annual plan is $49.99, against Nexera's $69.99 or $59.99 yearly plans, and Iro gives you one full lesson a day, free. Iro is billed by Apple in the iPhone app, so you can cancel anytime in Settings.
 
 ## Read next
 

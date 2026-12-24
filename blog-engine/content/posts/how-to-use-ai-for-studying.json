@@ -12,20 +12,46 @@
     "The skill that lasts isn't the answer it gives; it's learning to direct and check it. That's AI fluency."
   ],
   "description": "How to use AI for studying the right way: the 5 best ways to study with ChatGPT or Claude, what to avoid so you actually learn, and copy-paste study prompts.",
-  "keywords": ["how to use AI for studying", "AI for studying", "ChatGPT for studying", "study with AI", "AI study tips", "best AI for students"],
+  "keywords": [
+    "how to use AI for studying",
+    "AI for studying",
+    "ChatGPT for studying",
+    "study with AI",
+    "AI study tips",
+    "best AI for students"
+  ],
   "datePublished": "2026-06-01",
   "dateModified": "2026-12-10",
   "readingTime": 7,
   "articleSection": "AI fluency",
   "feedCategory": "AI fluency",
-  "feedTags": ["AI for students", "studying", "learning with AI"],
+  "feedTags": [
+    "AI for students",
+    "studying",
+    "learning with AI"
+  ],
   "inlineCtaAfter": 2,
   "toc": [
-    { "href": "#short-answer", "label": "The short answer" },
-    { "href": "#ways", "label": "5 ways to study with AI" },
-    { "href": "#avoid", "label": "What to avoid" },
-    { "href": "#tools", "label": "Which tool to use" },
-    { "href": "#prompts", "label": "Study prompts to steal" }
+    {
+      "href": "#short-answer",
+      "label": "The short answer"
+    },
+    {
+      "href": "#ways",
+      "label": "5 ways to study with AI"
+    },
+    {
+      "href": "#avoid",
+      "label": "What to avoid"
+    },
+    {
+      "href": "#tools",
+      "label": "Which tool to use"
+    },
+    {
+      "href": "#prompts",
+      "label": "Study prompts to steal"
+    }
   ],
   "sections": [
     {
@@ -55,10 +81,22 @@
     }
   ],
   "readNext": [
-    { "href": "/ai-prompts", "label": "The free AI prompt library" },
-    { "href": "/blog/spot-ai-hallucinations", "label": "How to spot AI hallucinations" },
-    { "href": "/blog/what-is-ai-fluency", "label": "What is AI fluency?" },
-    { "href": "/quiz", "label": "Take the free AI IQ test" }
+    {
+      "href": "/ai-prompts",
+      "label": "The free AI prompt library"
+    },
+    {
+      "href": "/blog/spot-ai-hallucinations",
+      "label": "How to spot AI hallucinations"
+    },
+    {
+      "href": "/blog/what-is-ai-fluency",
+      "label": "What is AI fluency?"
+    },
+    {
+      "href": "/quiz",
+      "label": "Take the free AI IQ test"
+    }
   ],
   "faq": [
     {
@@ -88,5 +126,18 @@
     "/ai-for-students",
     "/glossary",
     "/quiz"
-  ]
+  ],
+  "hero": {
+    "slug": "how-to-use-ai-for-studying-guide",
+    "alt": "Study better with AI. Illustrated with two books and a bookmark.",
+    "widths": [
+      640,
+      1200
+    ],
+    "width": 1200,
+    "height": 630,
+    "fallback": "/assets/og/how-to-use-ai-for-studying-guide.png",
+    "replacesSectionArt": true
+  },
+  "ogImage": "https://tryiro.com/assets/og/how-to-use-ai-for-studying-guide.png"
 }

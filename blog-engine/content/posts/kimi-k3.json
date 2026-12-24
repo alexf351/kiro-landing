@@ -124,5 +124,18 @@
     "/blog/grok-4-5",
     "/blog/meta-muse-spark",
     "/quiz"
-  ]
+  ],
+  "hero": {
+    "slug": "kimi-k3-guide",
+    "alt": "Who can run Kimi K3? The Kimi icon with a magnifying glass.",
+    "widths": [
+      640,
+      1200
+    ],
+    "width": 1200,
+    "height": 630,
+    "fallback": "/assets/og/kimi-k3-guide.png",
+    "replacesSectionArt": true
+  },
+  "ogImage": "https://tryiro.com/assets/og/kimi-k3-guide.png"
 }

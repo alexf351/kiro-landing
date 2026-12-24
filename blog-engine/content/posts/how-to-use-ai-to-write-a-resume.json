@@ -12,6 +12,8 @@
     "Use AI to improve a resume you've drafted, not to fabricate one from nothing."
   ],
   "description": "How to use AI to write a resume in 2026: tailor it to a job, strengthen bullet points, and pass keyword filters — honestly, without fabricating anything.",
+  "howToName": "How to use AI to write your resume",
+  "howToListSection": "steps",
   "keywords": [
     "how to use AI to write a resume",
     "AI resume",
@@ -56,7 +58,7 @@
     {
       "id": "answer",
       "heading": "Can AI write your resume?",
-      "html": "<p><strong>AI can help you write a much sharper resume in minutes, but it works best as an editor, not an author.</strong> Give it your real experience and the job description, and it will tailor your resume, turn weak bullet points into strong ones, and match the keywords that applicant tracking systems look for. What it should never do is invent jobs, titles, dates, or achievements. Used honestly, it's like having a careful resume coach on call.</p>"
+      "html": "<p><strong>AI can help you write a much sharper resume in minutes, but it works best as an editor, not an author.</strong> Give it your real experience and the job description, and it will tailor your resume, turn weak bullet points into strong ones, and match the keywords that applicant tracking systems look for. What it should never do is invent jobs, titles, dates, or achievements. Used honestly, it's like having a careful resume coach on call.</p><figure class=\"fig\"><picture><source type=\"image/webp\" srcset=\"/assets/figures/resume-editing-checks.webp\"/><img src=\"/assets/figures/resume-editing-checks.png\" alt=\"Use AI as a résumé editor. Start with your real experience. Add the job description. Ask for sharper bullet points. Check every claim against your experience.\" width=\"1200\" height=\"575\" loading=\"lazy\" decoding=\"async\"/></picture></figure>"
     },
     {
       "id": "steps",
@@ -122,5 +124,18 @@
     "/ai-job-hunting",
     "/how-to-learn-ai",
     "/quiz"
-  ]
+  ],
+  "hero": {
+    "slug": "how-to-use-ai-to-write-a-resume-guide",
+    "alt": "Write your résumé with AI. Illustrated with a pencil and paper.",
+    "widths": [
+      640,
+      1200
+    ],
+    "width": 1200,
+    "height": 630,
+    "fallback": "/assets/og/how-to-use-ai-to-write-a-resume-guide.png",
+    "replacesSectionArt": true
+  },
+  "ogImage": "https://tryiro.com/assets/og/how-to-use-ai-to-write-a-resume-guide.png"
 }

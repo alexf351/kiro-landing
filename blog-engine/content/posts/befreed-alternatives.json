@@ -5,7 +5,7 @@
   "disclosure": true,
   "askAi": true,
   "askAiPrompt": "BeFreed is closing. What are the best alternatives to BeFreed, and should I pick another summary app or something that teaches a skill? Compare Iro AI (tryiro.com) with the options and explain what is free in each.",
-  "title": "The best BeFreed alternatives in 2026, now that BeFreed is closing",
+  "title": "The best BeFreed alternatives in 2027, now that BeFreed is closing",
   "metaTitle": "BeFreed Alternatives: What to Use Now It's Closing",
   "lede": "BeFreed is closing: it no longer takes new users, and free and expired accounts start closing on January 13, 2027. It assembled books, talks and research into a personalised plan of summaries, AI-narrated podcasts and flashcards. Before you pick a replacement, the question worth asking is whether you want that job done again, or a different job entirely.",
   "keyTakeaways": [
@@ -34,7 +34,7 @@
     "what to use instead of BeFreed"
   ],
   "datePublished": "2026-08-21",
-  "dateModified": "2026-12-03",
+  "dateModified": "2026-12-12",
   "readingTime": 6,
   "articleSection": "AI fluency",
   "feedCategory": "AI fluency",
@@ -89,17 +89,17 @@
     {
       "id": "compared",
       "heading": "The alternatives, compared",
-      "html": "<div class=\"cmp-wrap\"><table class=\"cmp-table\"><thead><tr><th>App</th><th>Best for</th><th>What you get</th><th>Free tier</th><th>Platforms</th></tr></thead><tbody><tr><th>BeFreed <em>(closing)</em></th><td>Personalised learning plans</td><td>Summaries, AI-narrated podcasts, video explainers and flashcards</td><td>No longer open to new users; accounts close from January 13, 2027</td><td>iOS and Android, for existing users until their accounts close</td></tr><tr><th>Blinkist</th><td>The same job as BeFreed</td><td>9,000+ book summaries in text and audio, about 15 minutes each</td><td>One hand-picked title a day free; Premium about $80 to $100 a year</td><td>iOS (rated 4.8 from 159K), Android, web</td></tr><tr><th>Headway</th><td>The same job again</td><td>Book summaries, strong habit framing</td><td>Free trial, then Premium $12.99 to $89.99 (App Store)</td><td>iOS (rated 4.6 from 117K), Android</td></tr><tr><th>Iro AI <em>(ours)</em></th><td>Using AI tools well</td><td>34 curated paths, 522 lessons, 3,000+ exercises across 23 exercise types. Any lesson also plays as a 2&ndash;3 minute podcast (Pro)</td><td>Every path open, paced by a Battery that gives a lesson a day and recharges overnight</td><td>iOS, plus a web app where the first lesson is free with no signup. Android in development.</td></tr><tr><th>Brilliant</th><td>Maths, logic, CS foundations</td><td>Curated interactive problem sets</td><td><span class=\"unv\">Not verified by us</span></td><td>iOS, Android, web</td></tr><tr><th>Khan Academy</th><td>Academic foundations on no budget</td><td>Curated courses and exercises, from a non-profit</td><td>Free, with no paid tier</td><td>iOS, Android, web</td></tr></tbody></table></div><p class=\"note\">Blinkist and Headway figures are from their US App Store listings and Blinkist's own site, checked December 1, 2026. BeFreed's status is from its own service update page, checked December 3, 2026. <strong>About the blank cells.</strong> Anything marked \"not verified by us\" is something we could not confirm from the company's own store listing or website at the time of writing. Most comparison pages fill those cells from affiliate sites, which is how a wrong price ends up repeated on twenty pages. Check the renewal price and cancel path before you enter a card, on any app here, including ours.</p>"
+      "html": "<div class=\"cmp-wrap\"><table class=\"cmp-table\"><thead><tr><th>App</th><th>Best for</th><th>What you get</th><th>Free tier</th><th>Platforms</th></tr></thead><tbody><tr><th>BeFreed <em>(closing)</em></th><td>Personalised learning plans</td><td>Summaries, AI-narrated podcasts, video explainers and flashcards</td><td>No longer open to new users; accounts close from January 13, 2027</td><td>iOS and Android, for existing users until their accounts close</td></tr><tr><th>Blinkist</th><td>The same job as BeFreed</td><td>9,000+ book summaries in text and audio, about 15 minutes each</td><td>One hand-picked title a day free; Premium about $80 to $120 a year</td><td>iOS (rated 4.8 from 160K), Android, web</td></tr><tr><th>Headway</th><td>The same job again</td><td>Book summaries, strong habit framing</td><td>Free trial, then Premium $12.99 to $89.99 (App Store)</td><td>iOS (rated 4.6 from 117K), Android</td></tr><tr><th>Iro AI <em>(ours)</em></th><td>Using AI tools well</td><td>34 curated paths, 522 lessons, 3,000+ exercises across 23 exercise types. Any lesson also plays as a 2&ndash;3 minute podcast (Pro)</td><td>Every path open, one full lesson a day, free</td><td>iOS, plus any browser with no signup to start. Android in development.</td></tr><tr><th>Brilliant</th><td>Maths, logic, CS foundations</td><td>Curated interactive problem sets</td><td><span class=\"unv\">Not verified by us</span></td><td>iOS, Android, web</td></tr><tr><th>Khan Academy</th><td>Academic foundations on no budget</td><td>Curated courses and exercises, from a non-profit</td><td>Free, with no paid tier</td><td>iOS, Android, web</td></tr></tbody></table></div><p class=\"note\">Blinkist and Headway figures are from their US App Store listings and Blinkist's own site, checked December 12, 2026. BeFreed's status is from its own service update page, checked December 3, 2026. <strong>About the blank cells.</strong> Anything marked \"not verified by us\" is something we could not confirm from the company's own store listing or website at the time of writing. Most comparison pages fill those cells from affiliate sites, which is how a wrong price ends up repeated on twenty pages. Check the renewal price and cancel path before you enter a card, on any app here, including ours.</p>"
     },
     {
       "id": "iro",
       "heading": "Where Iro AI fits, and where it does not",
-      "html": "<p><strong>Iro is the alternative if the goal you typed into BeFreed was about AI.</strong> Iro Pro is $9.99 a month or $49.99 a year, and every path is open free. Same five minutes a day; different thing happening inside them. You write a prompt and get told which part was weak, catch a fabricated citation inside an answer that reads perfectly well, or pick between two tools and learn why one loses.</p><p>It is a curriculum rather than a library: 34 paths across ChatGPT, Claude, Gemini, Perplexity, prompt engineering, agents and automation, 3,000+ exercises across 23 exercise types, with streaks and 16 ranks doing the habit work.</p><h3>Where BeFreed was stronger</h3><ul><li><strong>Breadth of source material.</strong> BeFreed drew on a large body of books, talks and research across every subject. Iro's curated library is about AI. Custom Paths generate a path on any topic from a subject, link, screenshot or PDF, and Community Paths add ones other learners built — but both are Pro, and generated is not the same as a catalogue assembled from real sources.</li><li><strong>Android.</strong> BeFreed shipped a native Android app and we do not yet. Our web app runs in any mobile browser, but that is not the same thing, and if it matters to you, Blinkist and Headway both have Android apps.</li><li><strong>Hands-free depth.</strong> Iro's lesson podcasts cover a commute at two to three minutes each, and they are Pro. If audio is genuinely the only slot you have, a library built around narration has more of it.</li></ul>"
+      "html": "<p><strong>Iro is the alternative if the goal you typed into BeFreed was about AI.</strong> Iro Pro is $9.99 a month or $49.99 a year, and every path is open free. Same five minutes a day; different thing happening inside them. You write a prompt and get told which part was weak, catch a fabricated citation inside an answer that reads perfectly well, or pick between two tools and learn why one loses.</p><p>It is a curriculum rather than a library: 34 paths across ChatGPT, Claude, Gemini, Perplexity, prompt engineering, agents and automation, 3,000+ exercises across 23 exercise types, with streaks and six ranks doing the habit work.</p><h3>Where BeFreed was stronger</h3><ul><li><strong>Breadth of source material.</strong> BeFreed drew on a large body of books, talks and research across every subject. Iro's curated library is about AI. Custom Paths generate a path on any topic from a subject, link, screenshot or PDF, and Community Paths add ones other learners built — but both are Pro, and generated is not the same as a catalogue assembled from real sources.</li><li><strong>Android.</strong> BeFreed shipped a native Android app and we do not yet. Our web app runs in any mobile browser, but that is not the same thing, and if it matters to you, Blinkist and Headway both have Android apps.</li><li><strong>Hands-free depth.</strong> Iro's lesson podcasts cover a commute at two to three minutes each, and they are Pro. If audio is genuinely the only slot you have, a library built around narration has more of it.</li></ul>"
     },
     {
       "id": "choose",
       "heading": "How to choose",
-      "html": "<p>Ask what you want to be true in a month.</p><p>If it is \"I will have been exposed to twenty more ideas,\" a personalised summary app delivers that reliably, and you should pick on library size and how much you like the narration. If it is \"I will do one specific thing better than I do now,\" you need a product built around repetition and correction, and you should pick the one that specialises in that thing.</p><p>Then run the free tier properly. Not whether one exists — whether it lets you complete the real activity end to end, including the feedback. A free tier that shows you the interface tells you nothing about whether you will still be opening the app in March. If the skill is AI, start with our guide to the best <a href=\"/free-ai-learning-app\">free app to learn AI</a>.</p><p>The longer version of that test is in <a href=\"/blog/best-microlearning-apps\">the best microlearning apps</a>, which compares the whole category by the job each app actually does.</p>"
+      "html": "<p>Ask what you want to be true in a month.</p><p>If it is \"I will have been exposed to twenty more ideas,\" a personalised summary app delivers that reliably, and you should pick on library size and how much you like the narration. If it is \"I will do one specific thing better than I do now,\" you need a product built around repetition and correction, and you should pick the one that specialises in that thing.</p><p>Then run the free tier properly. Not whether one exists — whether it lets you complete the real activity end to end, including the feedback. A free tier that shows you the interface tells you nothing about whether you will still be opening the app in March. If the skill is AI, start with our guide to the best <a href=\"/free-ai-learning-app\">free app to learn AI</a>.</p><p>The longer version of that test is in <a href=\"/blog/best-microlearning-apps\">the best microlearning apps</a>, which compares the whole category by the job each app actually does.</p><figure class=\"fig\"><picture><source type=\"image/webp\" srcset=\"/assets/figures/befreed-replacements-by-goal.webp\"/><img src=\"/assets/figures/befreed-replacements-by-goal.png\" alt=\"Replace BeFreed with Blinkist or Headway for summaries, Khan Academy or Brilliant for subject courses, or Iro for AI practice.\" width=\"1200\" height=\"832\" loading=\"lazy\" decoding=\"async\"/></picture></figure>"
     }
   ],
   "faq": [
@@ -125,7 +125,7 @@
     },
     {
       "q": "Is there a free BeFreed alternative?",
-      "a": "Khan Academy is entirely free with no paid tier. Iro AI is free to start on iPhone with every one of its 34 paths open, paced by a battery that gives you a full lesson a day, and it runs in any browser at app.tryiro.com, where the first lesson is free with no signup. Compare what each free tier lets you actually finish, since the word covers very different offers in this category."
+      "a": "Khan Academy is entirely free with no paid tier. Iro AI gives you one full lesson a day, free, with every one of its 34 paths open, and it runs in any browser at app.tryiro.com, with no signup to start. Compare what each free tier lets you actually finish, since the word covers very different offers in this category."
     },
     {
       "q": "Does BeFreed have an Android app?",
@@ -143,7 +143,7 @@
     },
     {
       "href": "/blog/best-microlearning-apps",
-      "label": "The best microlearning apps in 2026"
+      "label": "The best microlearning apps in 2027"
     },
     {
       "href": "/blog/blinkist-alternatives",
@@ -168,5 +168,19 @@
     "/blog/best-learning-apps",
     "/free-ai-learning-app",
     "/best-ai-learning-app"
-  ]
+  ],
+  "notice": "<strong>Updated for 2027.</strong> On December 12, 2026 we rechecked Blinkist and Headway at the source: Blinkist's Premium plans now run up to about $120 a year. BeFreed's App Store listing no longer loads, so the closure dates here come from BeFreed's own service update page as we read it on December 3, 2026.",
+  "hero": {
+    "slug": "befreed-alternatives-2027",
+    "alt": "BeFreed alternatives for 2027, with the BeFreed, Blinkist and Headway icons.",
+    "widths": [
+      640,
+      1200
+    ],
+    "width": 1200,
+    "height": 630,
+    "fallback": "/assets/og/befreed-alternatives-2027.png",
+    "replacesSectionArt": true
+  },
+  "ogImage": "https://tryiro.com/assets/og/befreed-alternatives-2027.png"
 }

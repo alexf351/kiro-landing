@@ -98,7 +98,7 @@
     {
       "id": "skill",
       "heading": "The skill this actually demands from you",
-      "html": "<p>Agentic tools quietly move the work rather than removing it. You stop writing the output and start doing three other things: <strong>specifying</strong> the job precisely enough that an unsupervised system cannot drift, <strong>bounding</strong> what it is allowed to touch, and <strong>verifying</strong> results you did not watch being produced.</p><p>Those are learnable, and they are the same skills whether the agent is Grok Bot, a Copilot agent or something that ships next quarter. Delegation was always a skill. It just used to only apply to people.</p><p>If you want to build it deliberately rather than by accident, our <a href=\"/ai-agents-course\">AI agents path</a> covers what agents are and when to trust them, and <a href=\"/blog/what-is-agentic-ai\">what agentic AI actually means</a> is the shorter read. To see where you stand first, the <a href=\"/quiz\">AI rank quiz</a> is ten questions and about two minutes.</p>"
+      "html": "<p>Agentic tools quietly move the work rather than removing it. You stop writing the output and start doing three other things: <strong>specifying</strong> the job precisely enough that an unsupervised system cannot drift, <strong>bounding</strong> what it is allowed to touch, and <strong>verifying</strong> results you did not watch being produced.</p><p>Those are learnable, and they are the same skills whether the agent is Grok Bot, a Copilot agent or something that ships next quarter. Delegation was always a skill. It just used to only apply to people.</p><p>If you want to build it deliberately rather than by accident, our <a href=\"/ai-agents-course\">AI agents path</a> covers what agents are and when to trust them, and <a href=\"/blog/what-is-agentic-ai\">what agentic AI actually means</a> is the shorter read. To see where you stand first, the <a href=\"/quiz\">AI rank quiz</a> is ten questions and about four minutes.</p>"
     }
   ],
   "faq": [
@@ -149,5 +149,18 @@
     "/blog/ai-automation-for-beginners",
     "/ai-agents-course",
     "/quiz"
-  ]
+  ],
+  "hero": {
+    "slug": "grok-bot-guide",
+    "alt": "What can Grok Bot do? The Grok Bot icon with a magnifying glass.",
+    "widths": [
+      640,
+      1200
+    ],
+    "width": 1200,
+    "height": 630,
+    "fallback": "/assets/og/grok-bot-guide.png",
+    "replacesSectionArt": true
+  },
+  "ogImage": "https://tryiro.com/assets/og/grok-bot-guide.png"
 }

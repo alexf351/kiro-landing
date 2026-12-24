@@ -54,6 +54,8 @@ Rankings reflect published evaluations as of 27 July 2026. Creative-writing asse
 
 One pattern worth noticing: the flagship creative model earns its keep on _voice-sensitive_ work, fiction, personal essays, anything where the writing itself is the product. For work where the writing is a delivery mechanism for information, the mid-tier models are indistinguishable in practice.
 
+![Try Claude Fable 5 for fiction and editing, GPT-5.6 Terra or Sol for brainstorming and Terra for business writing. Include a style sample, audience and constraints.](https://tryiro.com/assets/figures/claude-gpt-writing-tasks.png)
+
 ## Why what you feed it beats which model you pick
 
 Swap Fable 5 for GPT-5.6 on the prompt "write a blog post about productivity" and you get two similar pieces of forgettable content. The model was never the limiting factor.

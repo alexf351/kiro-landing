@@ -35,7 +35,7 @@
   "inlineCtaAfter": 4,
   "cta": {
     "heading": "Still want to get good at AI, without the billing surprises?",
-    "body": "On iPhone, Iro is free every day with no card. Pro is $49.99 a year with a 7-day free trial, or $9.99 a month, billed by Apple, so cancelling is the same Settings route described above."
+    "body": "You get one full lesson a day, free, with no card. Pro is $49.99 a year with a 7-day free trial, or $9.99 a month, billed by Apple in the iPhone app, so cancelling is the same Settings route described above."
   },
   "toc": [
     {
@@ -76,7 +76,7 @@
     {
       "id": "web",
       "heading": "Cancel a website subscription",
-      "html": "<ol><li>Log in to your account on <strong>skilario.com</strong>.</li><li>Open your <strong>Web Profile</strong>.</li><li>Go to the <strong>Subscriptions</strong> tab.</li><li>Choose <strong>Turn off auto-renewal</strong> and confirm.</li></ol><p>If you cannot log in or cannot find the option, Skilario's terms also accept a cancellation request through its contact form or by email to <strong>support@skilario.com</strong>. Send it from the address on the account, say plainly that you are cancelling, and ask for written confirmation with the effective date.</p><p><strong>Screenshot the confirmation.</strong> A dated cancellation is what turns a later charge into one you can dispute.</p>"
+      "html": "<ol><li>Log in to your account on <strong>skilario.com</strong>.</li><li>Open your <strong>Web Profile</strong>.</li><li>Go to the <strong>Subscriptions</strong> tab.</li><li>Choose <strong>Turn off auto-renewal</strong> and confirm.</li></ol><p>If you cannot log in or cannot find the option, Skilario's terms also accept a cancellation request through its contact form or by email to <strong>support@skilario.com</strong>. Send it from the address on the account, say plainly that you are cancelling, and ask for written confirmation with the effective date.</p><p><strong>Screenshot the confirmation.</strong> A dated cancellation is what turns a later charge into one you can dispute.</p><figure class=\"fig\"><picture><source type=\"image/webp\" srcset=\"/assets/figures/skilario-web-cancellation.webp\"/><img src=\"/assets/figures/skilario-web-cancellation.png\" alt=\"Cancel a web plan. Sign in at skilario.com. Open Web Profile → Subscriptions. Turn off auto-renewal and confirm. Save a dated confirmation. Can’t sign in? Email support@skilario.com from your account address.\" width=\"1200\" height=\"741\" loading=\"lazy\" decoding=\"async\"/></picture></figure>"
     },
     {
       "id": "iphone",
@@ -101,7 +101,7 @@
     {
       "id": "next",
       "heading": "What to use instead",
-      "html": "<p>Iro AI is our app, so read this as an interested party talking. If what you wanted from Skilario was to genuinely get better at using AI, Iro does it by practice rather than reading: you write real prompts in the Prompt Lab and get them scored, learn to spot AI mistakes, and build the habit with streaks, ranks and timed duels.</p><p>On billing, since that is what brought you here: Iro is free to start, with a battery that gives you a full lesson every day and recharges overnight. Pro is <strong>$9.99 a month or $49.99 a year</strong>, the annual plan includes a 7-day free trial, and it is billed by Apple, so cancelling is the same two taps described above rather than an email thread. There is no intro rate that converts to a higher one.</p><p>If you would rather spend nothing right now, the <a href=\"/quiz\">AI rank quiz</a> is ten questions and about two minutes, no signup and no card. If you are choosing from scratch, start with our guide to the <a href=\"/best-ai-learning-app\">best app to learn AI</a>. For the wider field, including the free options, see <a href=\"/blog/skilario-alternatives\">the best Skilario alternatives</a>, and for the full picture of what you signed up to, <a href=\"/blog/skilario-review\">our Skilario review</a>.</p>"
+      "html": "<p>Iro AI is our app, so read this as an interested party talking. If what you wanted from Skilario was to genuinely get better at using AI, Iro does it by practice rather than reading: you write real prompts in the Prompt Lab and get them scored, learn to spot AI mistakes, and build the habit with streaks, ranks and timed duels.</p><p>On billing, since that is what brought you here: Iro gives you one full lesson a day, free. Pro is <strong>$9.99 a month or $49.99 a year</strong>, the annual plan includes a 7-day free trial, and it is billed by Apple in the iPhone app, so cancelling is the same two taps described above rather than an email thread. There is no intro rate that converts to a higher one.</p><p>If you would rather spend nothing right now, the <a href=\"/quiz\">AI rank quiz</a> is ten questions and about four minutes, no signup and no card. If you are choosing from scratch, start with our guide to the <a href=\"/best-ai-learning-app\">best app to learn AI</a>. For the wider field, including the free options, see <a href=\"/blog/skilario-alternatives\">the best Skilario alternatives</a>, and for the full picture of what you signed up to, <a href=\"/blog/skilario-review\">our Skilario review</a>.</p>"
     }
   ],
   "faq": [
@@ -154,5 +154,18 @@
     "/quiz"
   ],
   "askAi": true,
-  "askAiPrompt": "How do I cancel a Skilario subscription, what does its refund policy allow, and how does Iro AI (tryiro.com) handle billing and cancellation?"
+  "askAiPrompt": "How do I cancel a Skilario subscription, what does its refund policy allow, and how does Iro AI (tryiro.com) handle billing and cancellation?",
+  "hero": {
+    "slug": "cancel-skilario-guide",
+    "alt": "Cancel Skilario & request a refund. The Skilario icon with a cancellation mark.",
+    "widths": [
+      640,
+      1200
+    ],
+    "width": 1200,
+    "height": 630,
+    "fallback": "/assets/og/cancel-skilario-guide.png",
+    "replacesSectionArt": true
+  },
+  "ogImage": "https://tryiro.com/assets/og/cancel-skilario-guide.png"
 }

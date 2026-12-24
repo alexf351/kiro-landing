@@ -144,5 +144,18 @@
     "/blog/chatgpt-vs-gemini",
     "/blog/claude-vs-gemini",
     "/blog/spot-ai-hallucinations"
-  ]
+  ],
+  "hero": {
+    "slug": "gemini-4-argon-guide",
+    "alt": "Gemini 4 Argon explained. The Google Gemini icon with a pointer.",
+    "widths": [
+      640,
+      1200
+    ],
+    "width": 1200,
+    "height": 630,
+    "fallback": "/assets/og/gemini-4-argon-guide.png",
+    "replacesSectionArt": true
+  },
+  "ogImage": "https://tryiro.com/assets/og/gemini-4-argon-guide.png"
 }

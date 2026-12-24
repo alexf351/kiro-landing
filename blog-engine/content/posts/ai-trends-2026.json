@@ -80,8 +80,8 @@
       "label": "Will AI take your job?"
     },
     {
-      "href": "/blog/ai-skills-for-2026",
-      "label": "The 7 AI skills worth learning in 2026"
+      "href": "/blog/ai-skills-to-learn-in-2027",
+      "label": "The 7 AI skills to learn in 2027"
     },
     {
       "href": "/quiz",
@@ -109,10 +109,23 @@
   "related": [
     "/blog/what-is-agentic-ai",
     "/blog/will-ai-take-your-job",
-    "/blog/ai-skills-for-2026",
+    "/blog/ai-skills-to-learn-in-2027",
     "/blog/the-ai-fluency-pyramid",
     "/how-to-learn-ai",
     "/quiz",
     "/best-ai-learning-app"
-  ]
+  ],
+  "hero": {
+    "slug": "ai-trends-guide",
+    "alt": "AI trends to watch. Illustrated with a presentation screen and pointer.",
+    "widths": [
+      640,
+      1200
+    ],
+    "width": 1200,
+    "height": 630,
+    "fallback": "/assets/og/ai-trends-guide.png",
+    "replacesSectionArt": true
+  },
+  "ogImage": "https://tryiro.com/assets/og/ai-trends-guide.png"
 }

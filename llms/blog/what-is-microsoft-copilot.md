@@ -99,7 +99,7 @@ The organisations that get value from Copilot are not the ones with the best lic
 
 Three habits do most of the work. **Ask it about things it can see**, since it is far stronger on your documents than on general knowledge. **Say what the output is for**, because "summarise this" and "summarise this for someone who missed the meeting and owns the budget decision" produce different answers. **Verify anything load-bearing**, because a grounded assistant retrieving a stale document sounds exactly as confident as one retrieving the right one.
 
-Practising that is the difference between a licence and a habit. Our [Copilot path](/learn-copilot) walks through it hands-on, and the [AI rank quiz](/quiz) takes two minutes if you want to see where you stand first.
+Practising that is the difference between a licence and a habit. Our [Copilot path](/learn-copilot) walks through it hands-on, and the [AI rank quiz](/quiz) takes about four minutes if you want to see where you stand first.
 
 ## FAQ
 

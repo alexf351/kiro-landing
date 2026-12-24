@@ -7,7 +7,7 @@ app_store: "https://apps.apple.com/app/id6759628066"
 language: en-US
 keywords: ["Headway alternatives", "Headway alternative", "apps like Headway", "Headway vs Blinkist", "better than Headway", "alternative to Headway", "apps like Headway but free", "Headway free alternative", "Headway app price", "is Headway free", "Headway Premium"]
 date_published: "2026-08-18"
-date_modified: "2026-12-03"
+date_modified: "2026-12-16"
 reading_time_minutes: 6
 author: "Alex Furukawa"
 license: "© 2026 Iro AI"
@@ -21,7 +21,7 @@ pillar: "ai-learning-apps"
 
 **Canonical:** https://tryiro.com/blog/headway-alternatives
 **Published:** 2026-08-18
-**Updated:** 2026-12-03
+**Updated:** 2026-12-16
 **Reading time:** ~6 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
@@ -41,7 +41,7 @@ The more useful fork is the second one. If you have a shelf of finished summarie
 
 ## Is there a free app like Headway?
 
-**Yes: Khan Academy is entirely free, with no paid tier.** Iro AI is free to start on iPhone with every path open, paced by a Battery that gives you a lesson a day, and it runs in any browser at app.tryiro.com, where the first lesson is free with no signup. Neither is a summary app. For book summaries at no cost, Blinkist&rsquo;s free Basic plan gives you one hand-picked title a day.
+**Yes: Khan Academy is entirely free, with no paid tier.** Iro AI gives you one full lesson a day, free, with every path open, and it runs in any browser at app.tryiro.com, with no signup to start. Neither is a summary app. For book summaries at no cost, Blinkist&rsquo;s free Basic plan gives you one hand-picked title a day.
 
 ## Why people look for a Headway alternative
 
@@ -51,6 +51,8 @@ Three reasons, in roughly the order they come up.
 - **Narration.** Some reviewers find the audio delivery flat. That is a matter of taste rather than a defect, but it is a real reason people move, and it is worth sampling the audio before committing.
 - **Nothing stuck.** The important one. Summaries are excellent at coverage and poor at transfer, because knowing an argument and having a habit are different things.
 
+![Choose Blinkist for summaries, Khan Academy for free courses, Brilliant for maths and logic, or Iro for AI practice.](https://tryiro.com/assets/figures/headway-alternatives-by-goal.png)
+
 ## The alternatives, compared
 
 Grouped by job. The first row is a like-for-like swap; the rest are different products for a different goal.
@@ -58,25 +60,25 @@ Grouped by job. The first row is a like-for-like swap; the rest are different pr
 | App | Best for | What you get | Free tier | Platforms |
 | --- | --- | --- | --- | --- |
 | Headway _(for reference)_ | Book ideas in about 15 minutes | Book summaries in text and audio | Free trial, then Premium $12.99 to $89.99 (App Store) | iOS (rated 4.6 from 117K), Android |
-| Blinkist | The same job as Headway | 9,000+ book summaries in text and audio, about 15 minutes each | One hand-picked title a day free; Premium about $80 to $100 a year | iOS (rated 4.8 from 159K), Android, web |
-| Iro AI _(ours)_ | Using AI tools well | 34 curated paths, 522 lessons, 3,000+ exercises across 23 exercise types. Any lesson also plays as a 2&ndash;3 minute podcast (Pro) | Every path open, paced by a Battery that gives a lesson a day and recharges overnight | iOS, plus a web app where the first lesson is free with no signup. Android in development. |
+| Blinkist | The same job as Headway | 9,000+ book summaries in text and audio, about 15 minutes each | One hand-picked title a day free; Premium about $80 to $120 a year | iOS (rated 4.8 from 160K), Android, web |
+| Iro AI _(ours)_ | Using AI tools well | 34 curated paths, 522 lessons, 3,000+ exercises across 23 exercise types. Any lesson also plays as a 2&ndash;3 minute podcast (Pro) | Every path open, one full lesson a day, free | iOS, plus any browser with no signup to start. Android in development. |
 | Brilliant | Maths, logic, CS foundations | Curated interactive problem sets | Not verified by us | iOS, Android, web |
 | Khan Academy | Academic foundations on no budget | Curated courses and exercises, from a non-profit | Free, with no paid tier | iOS, Android, web |
 
 
 
-Blinkist and Headway figures are from their US App Store listings and Blinkist's own site, checked December 1, 2026; Headway's rating rechecked December 3, 2026. BeFreed, another summary app, is closing: see [BeFreed is shutting down](/blog/befreed-shutting-down). **About the blank cells.** Anything marked "not verified by us" is something we could not confirm from the company's own store listing or website at the time of writing. Most comparison pages fill those cells from affiliate sites, which is how a wrong price ends up repeated on twenty pages. We would rather leave a gap and send you to the listing. Check the renewal price and the cancel path before you enter a card, on any app here, including ours.
+Blinkist and Headway figures are from their US App Store listings and Blinkist's own site. Blinkist's price and rating rechecked December 12, 2026; Headway's rating rechecked December 3, 2026. BeFreed, another summary app, is closing: see [BeFreed is shutting down](/blog/befreed-shutting-down). **About the blank cells.** Anything marked "not verified by us" is something we could not confirm from the company's own store listing or website at the time of writing. Most comparison pages fill those cells from affiliate sites, which is how a wrong price ends up repeated on twenty pages. We would rather leave a gap and send you to the listing. Check the renewal price and the cancel path before you enter a card, on any app here, including ours.
 
 ## Where Iro AI fits, and where it does not
 
 **Iro is the alternative if the summaries you kept opening were about AI.** The daily commitment is the same five minutes. What changes is what happens inside it: you write a prompt and get told which part was weak, you spot the fabricated citation in an otherwise plausible answer, you pick between two tools and learn why one loses.
 
-It is a curriculum rather than a library: 34 paths across ChatGPT, Claude, Gemini, Perplexity, prompt engineering, agents and automation, 3,000+ exercises across 23 exercise types, with streaks and 16 ranks doing the same habit work that keeps people opening a summary app.
+It is a curriculum rather than a library: 34 paths across ChatGPT, Claude, Gemini, Perplexity, prompt engineering, agents and automation, 3,000+ exercises across 23 exercise types, with streaks and six ranks doing the same habit work that keeps people opening a summary app.
 
 - **Editorially produced range.** Thousands of professionally summarised titles against a curated AI library. Iro is not limited to AI &mdash; Custom Paths (a Pro feature) generate a path on any topic you name, from a typed subject, a link, a screenshot or a PDF &mdash; but a generated path is not the same as a book condensed by an editor.
 - **Hands-free.** Audio works while you drive or cook, and graded practice needs your hands. Iro closes part of this: lesson podcasts play any lesson as a two-to-three-minute episode with two hosts, so you can take the lesson on a commute and do the practice later. They are Pro, live on iOS and the web, and Headway's catalogue of narrated summaries is still bigger. If listening is the only slot you will ever have, that is a genuine argument for staying.
 
-Iro also runs in any browser at [app.tryiro.com](https://app.tryiro.com), where the first lesson is free with no signup, which is the quickest way to find out whether the format fits.
+Iro also runs in any browser at [app.tryiro.com](https://app.tryiro.com), with no signup to start, which is the quickest way to find out whether the format fits.
 
 ## How to choose
 
@@ -102,7 +104,7 @@ They do the same job, so the honest answer is that it comes down to library, int
 
 **Is there a free Headway alternative?**
 
-Khan Academy is entirely free. Iro AI is free to start on iOS with every path open, paced by a Battery that gives you a lesson a day and recharges overnight, and it runs in any browser at app.tryiro.com, where the first lesson is free with no signup. Compare what each free tier lets you actually do, since the word covers very different things in this category.
+Khan Academy is entirely free. Iro AI gives you one full lesson a day, free, with every path open, and it runs in any browser at app.tryiro.com, with no signup to start. Compare what each free tier lets you actually do, since the word covers very different things in this category.
 
 **Why do book summaries not seem to stick?**
 

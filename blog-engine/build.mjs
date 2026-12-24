@@ -236,8 +236,10 @@ const localScreen = (name, lang) =>
   fs.existsSync(path.join(ROOT, `assets/screens/${lang}/${name}.webp`)) ? `/assets/screens/${lang}/${name}.webp` : `/assets/screens/${name}.webp`;
 const og = (slug) => `${D}/assets/og/${slug}.png`;
 // Generated hero art (blog-engine/tools/gen-hero-images.mjs) sets post.hero = {slug, alt, widths, width, height, fallback}.
-// Rendered as a <picture> with a WebP srcset and a JPEG fallback; preloaded in <head> because it is the LCP element.
+// Rendered as a <picture> with a WebP srcset and a PNG or JPEG fallback; preloaded in <head> because it is the LCP element.
 const HERO_SIZES = '(max-width: 760px) calc(100vw - 40px), 720px';
+const socialCoverMeta = (post) => post.hero && post.ogImage?.endsWith('.png')
+  ? `\n<meta property="og:image:type" content="image/png"/>\n<meta name="twitter:image:alt" content="${esc(post.hero.alt)}"/>` : '';
 const heroSrcset = (h) => h.widths.map((w) => `/assets/hero/${h.slug}-${w}.webp ${w}w`).join(', ');
 const heroPicture = (h) => `<picture><source type="image/webp" srcset="${heroSrcset(h)}" sizes="${HERO_SIZES}"/><img class="hero-img" src="${h.fallback}" alt="${esc(h.alt)}" width="${h.width}" height="${h.height}" fetchpriority="high" decoding="async"/></picture>`;
 const heroPreload = (h) => `<link rel="preload" as="image" type="image/webp" imagesrcset="${heroSrcset(h)}" imagesizes="${HERO_SIZES}" fetchpriority="high"/>`;
@@ -482,25 +484,52 @@ function renderPost(post) {
       acceptedAnswer: { '@type': 'Answer', text: stripTags(f.a) },
     })),
   };
-  // Optional HowTo schema for step-by-step posts (built from the listed section ids).
-  const howToLd = post.howToStepIds
+  // Optional HowTo schema for step-by-step posts. Two ways to opt in, both built only
+  // from steps that are on the page:
+  //   howToStepIds: ["sec-a", "sec-b"]   each listed section is one step (heading = name)
+  //   howToListSection: "sec-id"         each <li> of the first <ol> in that section is one
+  //                                      step (its <strong> lead = name, the whole item = text)
+  // howToName names the task; howToTotalTime (ISO 8601, e.g. "PT10M") is added only when set,
+  // because reading time is not the time the task takes.
+  const stepText = (h) =>
+    stripTags(String(h).replace(/<\/(p|li|h[1-6]|div|figure|figcaption|ul|ol|blockquote|pre)>/gi, ' ').replace(/<br\s*\/?>/gi, ' '))
+      .replace(/&rsquo;|&lsquo;|&#39;|&#x27;/g, "'")
+      .replace(/&ldquo;|&rdquo;/g, '"')
+      .replace(/&ndash;/g, '\u2013')
+      .replace(/&mdash;/g, '\u2014')
+      .replace(/&nbsp;/g, ' ')
+      .replace(/\s+/g, ' ')
+      .trim();
+  let howToSteps = null;
+  if (post.howToStepIds) {
+    howToSteps = post.howToStepIds.map((sid, i) => {
+      const s = post.sections.find((x) => x.id === sid);
+      if (!s) throw new Error(`${post.slug}: howToStepIds names missing section "${sid}"`);
+      return { '@type': 'HowToStep', position: i + 1, name: stepText(s.heading), text: stepText(s.html), url: `${url}#${sid}` };
+    });
+  } else if (post.howToListSection) {
+    const sid = post.howToListSection;
+    const s = post.sections.find((x) => x.id === sid);
+    const ol = s && /<ol[^>]*>([\s\S]*?)<\/ol>/i.exec(s.html);
+    if (!ol) throw new Error(`${post.slug}: howToListSection "${sid}" has no <ol>`);
+    const items = [...ol[1].matchAll(/<li[^>]*>([\s\S]*?)<\/li>/gi)].map((m) => m[1]);
+    if (items.length < 2) throw new Error(`${post.slug}: howToListSection "${sid}" has fewer than 2 steps`);
+    howToSteps = items.map((li, i) => {
+      const lead = /<strong>([\s\S]*?)<\/strong>/i.exec(li);
+      const text = stepText(li);
+      const name = lead ? stepText(lead[1]).replace(/[.,:;]+$/, '') : text.split(/(?<=[.!?])\s/)[0];
+      return { '@type': 'HowToStep', position: i + 1, name, text, url: `${url}#${sid}` };
+    });
+  }
+  const howToLd = howToSteps
     ? {
         '@context': 'https://schema.org',
         '@type': 'HowTo',
         name: post.howToName || title,
         description: desc,
         image: ogImg,
-        totalTime: `PT${rt}M`,
-        step: post.howToStepIds.map((sid, i) => {
-          const s = post.sections.find((x) => x.id === sid);
-          return {
-            '@type': 'HowToStep',
-            position: i + 1,
-            name: s ? s.heading : sid,
-            text: s ? stripTags(s.html) : '',
-            url: `${url}#${sid}`,
-          };
-        }),
+        ...(post.howToTotalTime ? { totalTime: post.howToTotalTime } : {}),
+        step: howToSteps,
       }
     : null;
 
@@ -549,6 +578,10 @@ function renderPost(post) {
     ? `<aside class="key-takeaways fit" aria-label="${L.whoIroIsFor}"><h2>${L.whoIroIsFor}</h2><ul><li><strong>${L.fitFor}:</strong> ${tx(post.fit.forWho)}</li><li><strong>${L.fitFixes}:</strong> ${tx(post.fit.fixes)}</li><li><strong>${L.fitNotFit}:</strong> ${tx(post.fit.notFit)}</li></ul></aside>`
     : '';
 
+  // Short note under the TL;DR, e.g. a pointer to a newer post. English page only,
+  // since translations have no copy of it. Set `"notice": "<strong>..</strong> .. <a href>..</a>"`.
+  const notice = post.notice && !lang ? `<p class="disclosure">${post.notice}</p>` : '';
+
   // Editorial disclosure for posts that rank Iro against competitors. This used
   // to be hand-injected into the built HTML, which meant every rebuild silently
   // dropped it — set `"disclosure": true` on the post instead.
@@ -558,7 +591,7 @@ function renderPost(post) {
 
   // Content body: sections, with an inline CTA after the Nth section + a closing CTA.
   const after = (post.inlineCtaAfter || 2) - 1;
-  const lines = [takeaways, fit, disclosure, `<div class="toc"><strong>${L.inThisPost}</strong>${toc}</div>`].filter(Boolean);
+  const lines = [takeaways, notice, fit, disclosure, `<div class="toc"><strong>${L.inThisPost}</strong>${toc}</div>`].filter(Boolean);
   const ctaBase = T ? { ...cfg.cta, ...T.cta } : cfg.cta;
   post.sections.forEach((s, i) => {
     lines.push(`<h2 id="${s.id}">${s.heading}</h2>`);
@@ -691,7 +724,7 @@ ${T ? '' : `<link rel="alternate" type="text/markdown" title="Post in Markdown" 
 <meta name="twitter:site" content="${cfg.twitterSite}"/>
 <meta name="twitter:title" content="${esc(metaTitle)}"/>
 <meta name="twitter:description" content="${esc(desc)}"/>
-<meta name="twitter:image" content="${ogImg}"/>${post.hero ? `\n<meta property="og:image:alt" content="${esc(post.hero.alt)}"/>\n${heroPreload(post.hero)}` : ''}
+<meta name="twitter:image" content="${ogImg}"/>${socialCoverMeta(post)}${post.hero ? `\n<meta property="og:image:alt" content="${esc(post.hero.alt)}"/>\n${heroPreload(post.hero)}` : ''}
 ${HEAD_ICONS}
 <script type="application/ld+json">${jsonld(blogPosting)}</script>
 <script type="application/ld+json">${jsonld(breadcrumb)}</script>
@@ -699,8 +732,9 @@ ${HEAD_ICONS}
 ${FONTS_CSS}
 ${relatedLinks}
 <script type="application/ld+json">${jsonld(faqLd)}</script>${
-    howToLd ? `\n<script type="application/ld+json">${jsonld(howToLd)}</script>` : '',
-    itemListLd ? `\n<script type="application/ld+json">${jsonld(itemListLd)}</script>` : ''
+    // Concatenate: a comma here would keep only the last block and silently drop HowTo.
+    (howToLd ? `\n<script type="application/ld+json">${jsonld(howToLd)}</script>` : '') +
+    (itemListLd ? `\n<script type="application/ld+json">${jsonld(itemListLd)}</script>` : '')
   }
 ${ANALYTICS}
 </head>
@@ -871,7 +905,9 @@ function renderPillar(pillar) {
 <meta name="twitter:site" content="${cfg.twitterSite}"/>
 <meta name="twitter:title" content="${esc(pillar.title)}"/>
 <meta name="twitter:description" content="${esc(pillar.description)}"/>
-<meta name="twitter:image" content="${ogImg}"/>
+<meta name="twitter:image" content="${ogImg}"/>${socialCoverMeta(pillar)}${pillar.hero ? `
+<meta property="og:image:alt" content="${esc(pillar.hero.alt)}"/>
+${heroPreload(pillar.hero)}` : ''}
 ${HEAD_ICONS}
 <script type="application/ld+json">${jsonld(collection)}</script>
 <script type="application/ld+json">${jsonld(breadcrumb)}</script>
@@ -891,7 +927,7 @@ ${NAV}
 <h1>${pillar.title}</h1>
 <p class="lede">${pillar.lede || pillar.description}</p>
 <p class="meta"><span>By Iro AI</span><span>Updated ${dm}</span><span>${clusterPosts.length} posts</span></p>
-<img class="hero-img" src="${heroSrc}" alt="${esc(pillar.title)}" width="1200" height="630"/>
+${pillar.hero ? heroPicture(pillar.hero) : `<img class="hero-img" src="${heroSrc}" alt="${esc(pillar.title)}" width="1200" height="630"/>`}
 </article>
 <div class="content">
 ${(pillar.intro || []).map((h) => h).join('\n')}
@@ -926,6 +962,7 @@ function renderIndex() {
     '@id': D + '/blog#blog',
     name: 'Iro AI Blog',
     url: D + '/blog',
+    image: D + b.ogImage,
     description: b.description,
     inLanguage: 'en-US',
     publisher: { '@type': 'Organization', '@id': D + '/#organization', name: 'Iro AI', url: D },
@@ -944,6 +981,7 @@ function renderIndex() {
     '@type': 'WebPage',
     name: 'The Iro AI blog',
     url: D + '/blog',
+    image: D + b.ogImage,
     description: b.description,
     isPartOf: { '@id': D + '/#website' },
     speakable: { '@type': 'SpeakableSpecification', cssSelector: ['h1', 'h2'] },
@@ -963,7 +1001,7 @@ function renderIndex() {
     })),
   };
 
-  // ---- hub blocks (design: dark glass cards, cyan accent; every post link stays in the DOM) ----
+  // ---- hub blocks (design: flat indigo cards, mint accent; every post link stays in the DOM) ----
   const ICONS = {
     map: '<path d="M3 6l6-2 6 2 6-2v14l-6 2-6-2-6 2z"/><path d="M9 4v14M15 6v14"/>',
     target: '<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5"/>',
@@ -978,12 +1016,17 @@ function renderIndex() {
   const SECTION_ART = { 'AI fluency': ['section-ai-fluency', 'section-ai-fluency-2', 'section-ai-fluency-3'], 'AI tools': ['section-ai-tools', 'section-ai-tools-2', 'section-ai-tools-3'], 'AI agents': ['section-ai-agents'], 'Prompt engineering': ['section-prompt-engineering'], 'AI fundamentals': ['section-ai-fundamentals'] };
   const artCounter = {};
   const artFor = (p) => {
-    if (p.hero) return p.hero.slug;
     const list = SECTION_ART[p.articleSection] || ['blog-hub'];
     const n = artCounter[p.articleSection] = (artCounter[p.articleSection] || 0) + 1;
     return list[(n - 1) % list.length];
   };
-  const thumb = (p) => `<picture><source type="image/webp" srcset="/assets/hero/${artFor(p)}-640.webp"/><img src="/assets/hero/${artFor(p)}-1000.jpg" alt="" width="640" height="360" loading="lazy" decoding="async"/></picture>`;
+  const thumb = (p) => {
+    // Preserve the existing index rotation for other articles. A generic card
+    // has historically consumed two slots (its WebP and its JPEG fallback).
+    if (p.hero?.replacesSectionArt) artCounter[p.articleSection] = (artCounter[p.articleSection] || 0) + 2;
+    if (p.hero) return `<picture><source type="image/webp" srcset="/assets/hero/${p.hero.slug}-640.webp"/><img src="${p.hero.fallback}" alt="" width="640" height="${Math.round(640 * p.hero.height / p.hero.width)}" loading="lazy" decoding="async"/></picture>`;
+    return `<picture><source type="image/webp" srcset="/assets/hero/${artFor(p)}-640.webp"/><img src="/assets/hero/${artFor(p)}-1000.jpg" alt="" width="640" height="360" loading="lazy" decoding="async"/></picture>`;
+  };
   const fmtDate = (d) => new Date(`${d}T00:00:00Z`).toLocaleDateString('en-US', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' });
   const sectionKey = (name) => String(name || 'Other').toLowerCase().replace(/[^a-z0-9]+/g, '-');
 
@@ -997,10 +1040,10 @@ function renderIndex() {
   const lastUpdated = sorted.reduce((m, p) => ((p.dateModified || p.datePublished) > m ? p.dateModified || p.datePublished : m), '');
 
   const heroArt = b.hero
-    ? `<figure class="hub-hero-art"><picture><source type="image/webp" srcset="/assets/hero/${b.hero.slug}-640.webp 640w, /assets/hero/${b.hero.slug}-1000.webp 1000w, /assets/hero/${b.hero.slug}-1400.webp 1400w" sizes="(max-width: 900px) calc(100vw - 40px), 560px"/><img src="/assets/hero/${b.hero.slug}-1000.jpg" alt="${esc(b.hero.alt)}" width="1400" height="788" fetchpriority="high" decoding="async"/></picture></figure>`
+    ? `<figure class="hub-hero-art"><picture><source type="image/webp" srcset="${heroSrcset(b.hero)}" sizes="(max-width: 900px) calc(100vw - 40px), 560px"/><img src="${b.ogImage}" alt="${esc(b.hero.alt)}" width="1200" height="630" fetchpriority="high" decoding="async"/></picture></figure>`
     : '';
   const heroPreload = b.hero
-    ? `<link rel="preload" as="image" type="image/webp" imagesrcset="/assets/hero/${b.hero.slug}-640.webp 640w, /assets/hero/${b.hero.slug}-1000.webp 1000w, /assets/hero/${b.hero.slug}-1400.webp 1400w" imagesizes="(max-width: 900px) calc(100vw - 40px), 560px" fetchpriority="high"/>`
+    ? `<link rel="preload" as="image" type="image/webp" imagesrcset="${heroSrcset(b.hero)}" imagesizes="(max-width: 900px) calc(100vw - 40px), 560px" fetchpriority="high"/>`
     : '';
   const pillarCards = pillars
     .map((p) => `<a class="hub-pillar" href="/blog/${p.slug}"><b>${p.title}</b><span>${esc(p.tagline)}</span><i>${p.posts.length} posts</i></a>`)
@@ -1083,7 +1126,8 @@ ${heroPreload}
 <meta name="twitter:site" content="${cfg.twitterSite}"/>
 <meta name="twitter:title" content="The Iro AI Blog"/>
 <meta name="twitter:description" content="${esc(b.description)}"/>
-<meta name="twitter:image" content="${D}${b.ogImage}"/>
+<meta name="twitter:image" content="${D}${b.ogImage}"/>${socialCoverMeta(b)}
+<meta property="og:image:alt" content="${esc(b.hero.alt)}"/>
 ${HEAD_ICONS}
 <script type="application/ld+json">${jsonld(blogLd)}</script>
 <script type="application/ld+json">${jsonld(breadcrumb)}</script>
@@ -1320,6 +1364,7 @@ function renderPostMd(post) {
   const takeawaysMd = (post.keyTakeaways && post.keyTakeaways.length)
     ? `## TL;DR\n\n${post.keyTakeaways.map((t) => `- ${stripTags(t)}`).join('\n')}\n\n`
     : '';
+  const noticeMd = post.notice ? `${blocksToMd(`<p>${post.notice}</p>`)}\n\n` : '';
   const fitMd = post.fit
     ? `## Who Iro is for\n\n- **For:** ${stripTags(post.fit.forWho)}\n- **What it fixes:** ${stripTags(post.fit.fixes)}\n- **Not a fit if:** ${stripTags(post.fit.notFit)}\n\n`
     : '';
@@ -1350,7 +1395,7 @@ pillar: "${post.pillar || ''}"
 **Reading time:** ~${post.readingTime} min
 **Author:** ${cfg.blogAuthor.name} — ${cfg.blogAuthor.jobTitle}
 
-${takeawaysMd}${fitMd}${sections}
+${takeawaysMd}${noticeMd}${fitMd}${sections}
 
 ## FAQ
 

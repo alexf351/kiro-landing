@@ -61,7 +61,7 @@
     {
       "id": "across-tools",
       "heading": "Does prompting change between ChatGPT, Claude and Gemini?",
-      "html": "<p>Rarely in structure. The same context, role, task and format approach works across ChatGPT, Claude, Gemini and Perplexity, which is why the skill transfers. What changes is which tool you reach for: one with live search and citations is better for anything factual, and some are stronger with long documents. The tool-specific paths for <a href=\"/learn-chatgpt\">ChatGPT</a> and <a href=\"/learn-claude\">Claude</a> apply these patterns inside each app.</p><p>Whichever tool you use, prompting is one part of a bigger skill that also covers tool choice and judging output. The <a href=\"/blog/ai-fluency\">Learn AI hub</a> covers the rest. When you want ready-made starting points, the <a href=\"/ai-prompts\">AI prompt library</a> has prompts to adapt, the <a href=\"/paths\">path library</a> has guided practice by tool and job, and the free <a href=\"/quiz\">AI literacy test</a> shows where you stand in about two minutes.</p>"
+      "html": "<p>Rarely in structure. The same context, role, task and format approach works across ChatGPT, Claude, Gemini and Perplexity, which is why the skill transfers. What changes is which tool you reach for: one with live search and citations is better for anything factual, and some are stronger with long documents. The tool-specific paths for <a href=\"/learn-chatgpt\">ChatGPT</a> and <a href=\"/learn-claude\">Claude</a> apply these patterns inside each app.</p><p>Whichever tool you use, prompting is one part of a bigger skill that also covers tool choice and judging output. The <a href=\"/blog/ai-fluency\">Learn AI hub</a> covers the rest. When you want ready-made starting points, the <a href=\"/ai-prompts\">AI prompt library</a> has prompts to adapt, the <a href=\"/paths\">path library</a> has guided practice by tool and job, and the free <a href=\"/quiz\">AI literacy test</a> shows where you stand in about four minutes.</p>"
     }
   ],
   "faq": [
@@ -130,5 +130,17 @@
       "href": "/quiz",
       "label": "Free AI literacy test"
     }
-  ]
+  ],
+  "hero": {
+    "slug": "prompt-engineering-guide",
+    "alt": "Prompt engineering guide. Illustrated with two speech bubbles.",
+    "widths": [
+      640,
+      1200
+    ],
+    "width": 1200,
+    "height": 630,
+    "fallback": "/assets/og/prompt-engineering-guide.png"
+  },
+  "ogImage": "https://tryiro.com/assets/og/prompt-engineering-guide.png"
 }

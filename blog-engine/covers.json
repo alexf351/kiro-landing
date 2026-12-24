@@ -43,6 +43,15 @@
     }
   },
   "overrides": {
+    "move-chatgpt-memory-to-claude": {
+      "eyebrow": "Step-by-step",
+      "title": "Move your ChatGPT memory to Claude",
+      "sub": "And check what Claude kept",
+      "logos": [
+        "chatgpt",
+        "claude"
+      ]
+    },
     "cancel-nexera": {
       "eyebrow": "Cancel guide",
       "title": "How to cancel Nexera",
@@ -87,6 +96,20 @@
       "sub": "Formerly NotebookLM: a step-by-step guide",
       "logos": [
         "gemini"
+      ]
+    },
+    "ai-skills-to-learn-in-2027": {
+      "eyebrow": "New WEF data",
+      "title": "7 AI skills to learn in 2027",
+      "sub": "Ranked by the WEF's Future of Jobs Report 2027",
+      "logos": []
+    },
+    "how-to-use-claude-cowork": {
+      "eyebrow": "Step-by-step",
+      "title": "How to use Claude Cowork",
+      "sub": "With a brief you can copy",
+      "logos": [
+        "claude"
       ]
     }
   },

@@ -28,7 +28,7 @@ That means users do not need to block off a weekend to start. They can complete 
 ## What the game mechanics do
 
 - XP rewards consistent learning.
-- The battery paces the free tier.
+- The free plan gives you one full lesson a day, free.
 - Ranks make progress visible, and the Operator Build turns it into a skill profile: scores across prompting, tools, automation, creative AI, and work skills.
 - Chests and rewards along the lesson path make daily progress feel earned.
 - Duels create fast recall under time pressure.

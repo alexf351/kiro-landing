@@ -7,7 +7,7 @@ app_store: "https://apps.apple.com/app/id6759628066"
 language: en-US
 keywords: ["cancel Finestro", "Finestro cancel subscription", "Finestro refund", "how to cancel Finestro AI Tools Mastery", "Finestro charged me", "Finestro unsubscribe", "Finestro cancel subscription phone number", "Finestro app cancel subscription", "Finestro cost", "Finestro support email", "FINDMY LLC charge", "VELRIO LIMITED"]
 date_published: "2026-08-03"
-date_modified: "2026-11-21"
+date_modified: "2026-12-23"
 reading_time_minutes: 6
 author: "Alex Furukawa"
 license: "© 2026 Iro AI"
@@ -21,7 +21,7 @@ pillar: "ai-learning-apps"
 
 **Canonical:** https://tryiro.com/blog/cancel-finestro
 **Published:** 2026-08-03
-**Updated:** 2026-11-21
+**Updated:** 2026-12-23
 **Reading time:** ~6 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
@@ -43,6 +43,8 @@ Cancelling does not cut off your access. You keep it until the end of the period
 The one thing you need to know before you start: **where you subscribed determines who can cancel it.** If you subscribed inside the iPhone app, Apple holds that subscription, and emailing Finestro will not stop it. If you subscribed on their website with a card, Finestro holds it, and your phone settings will show nothing.
 
 Not sure which? Open Settings on your iPhone, tap your name, tap Subscriptions. If Finestro is listed there, it is an Apple subscription. If it is not, it is a web subscription.
+
+![Cancel Finestro in Apple Settings under your name and Subscriptions, or in Play Store under Payments and subscriptions. For web purchases use your account profile or email support@finestro.io. Keep confirmation and request a refund separately.](https://tryiro.com/assets/figures/finestro-cancel-by-platform.png)
 
 ## Cancel on iPhone or iPad
 
@@ -77,7 +79,7 @@ Two things to include, because they matter later:
 - **Ask for written confirmation** of the cancellation and its effective date.
 - **Keep the email.** A dated cancellation request is what turns a later charge into a disputable one.
 
-**A name on your statement you do not recognise?** Finestro's terms say the service is published by **VELRIO LIMITED**, a Cyprus company, and that **Findmy LLC** and **GSMT CORP** may act as its web sellers and merchants of record. The website footer gives FINDMY LLC's address in Middletown, Delaware. A web charge may show under one of those names rather than Finestro's.
+**A name on your statement you do not recognise?** Finestro's terms say the service is published by **VELRIO LIMITED**, a Cyprus company, and that **Findmy LLC** and **GSMT CORP** may act as its web sellers and merchants of record. The website footer gives FINDMY LLC's address in Fort Lauderdale, Florida. A web charge may show under one of those names rather than Finestro's.
 
 ## Getting the charge back
 
@@ -109,11 +111,11 @@ One thing not to do: leave the subscription active while you argue. Cancel first
 
 Iro AI is our app, so weigh this accordingly. If what you wanted from Finestro was to actually get good at using AI, Iro does it by practice rather than reading: you write real prompts and get them graded, spot AI mistakes, and build a daily habit with streaks and ranks.
 
-The billing, since that is what brought you here: free to start with a battery that gives you a full lesson every day and recharges overnight, Pro is **$49.99 a year or $9.99 a month**, the annual plan has a 7-day free trial, and it is billed by Apple, so cancelling is the same two taps described above. There is no cheap intro week that converts to a higher monthly rate.
+The billing, since that is what brought you here: one full lesson a day, free, and Pro is **$49.99 a year or $9.99 a month**, the annual plan has a 7-day free trial, and it is billed by Apple in the iPhone app, so cancelling is the same two taps described above. There is no cheap intro week that converts to a higher monthly rate.
 
-If you would rather spend nothing at all right now, the [AI rank quiz](/quiz) is ten questions and about two minutes, with no signup and no card. For the full field including the free options, see [the best Finestro alternatives](/blog/finestro-alternatives) and [how Coursiv, Finestro and Learnova compare](/blog/coursiv-vs-finestro-vs-learnova). If you are choosing from scratch, start with our guide to the [best app to learn AI](/best-ai-learning-app).
+If you would rather spend nothing at all right now, the [AI rank quiz](/quiz) is ten questions and about four minutes, with no signup and no card. For the full field including the free options, see [the best Finestro alternatives](/blog/finestro-alternatives) and [how Coursiv, Finestro and Learnova compare](/blog/coursiv-vs-finestro-vs-learnova). If you are choosing from scratch, start with our guide to the [best app to learn AI](/best-ai-learning-app).
 
-What you actually get, so you can compare like for like: **34 learning paths, 522 lessons and 3,000+ hands-on exercises across 23 exercise types**. The Prompt Lab sends your prompts to a live model and grades them, Ask Iro coaches by chat or voice, and duels, an Image Lab, Custom Paths and claimable certificates sit around it. Every path is [open on the free plan](/free-ai-learning-app), paced by a battery giving you a full lesson a day, so nothing here needs a card to evaluate.
+What you actually get, so you can compare like for like: **34 learning paths, 522 lessons and 3,000+ hands-on exercises across 23 exercise types**. The Prompt Lab sends your prompts to a live model and grades them, Ask Iro coaches by chat or voice, and duels, an Image Lab, Custom Paths and claimable certificates sit around it. Every path is [open on the free plan](/free-ai-learning-app), with one full lesson a day, free, so nothing here needs a card to evaluate.
 
 Finestro's terms, refund policy and contact details were re-checked in November 2026. Its prices are US figures last checked in August 2026 and change without notice.
 

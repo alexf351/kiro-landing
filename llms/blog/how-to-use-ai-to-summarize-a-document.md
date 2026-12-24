@@ -39,6 +39,8 @@ A good default is to ask for a shape, like: _"Summarize this document in 5 bulle
 
 Then spend thirty seconds spot-checking the summary against the sections that matter (the numbers, dates, and commitments), because that is exactly where AI summaries slip. Upload or paste, ask for a shape, spot-check. Everything below is detail on those three steps.
 
+![Ask for a useful summary. Paste or upload the document. Ask for the main points in 5 bullets. Request the 3 key decisions. List anything you need to act on.](https://tryiro.com/assets/figures/document-summary-prompt.png)
+
 ## Prompts that actually work
 
 The difference between summaries is the prompt. Four moves turn a generic recap into something you can act on.
@@ -63,7 +65,7 @@ Now the honest part. An AI summary is a confident-sounding draft, not a verified
 
 So spot-check the summary against the parts that carry consequences: figures, dates, names, obligations, and anything you plan to quote or forward. Open the document and confirm the AI's version matches the source for those specific points. This is the same muscle as catching a made-up citation. If you want to get sharper at it, see [how to spot AI hallucinations](/blog/spot-ai-hallucinations). Verifying AI output is a skill, and it is the one that separates people who use AI safely at work from people who get burned by it.
 
-That skill is exactly what [Iro AI](/) drills. Instead of reading about prompting and verification, you practice them in game-like 5-minute exercises with instant feedback, and the built-in **Ask Iro** coach explains anything you get stuck on. A [free AI IQ test](/quiz) shows you where your gaps are (no signup), and if you want the full picture of why active practice beats passive reading, here is [the best app to learn AI in 2026](/best-ai-learning-app). It is free to start on iOS or [in the browser](https://app.tryiro.com).
+That skill is exactly what [Iro AI](/) drills. Instead of reading about prompting and verification, you practice them in game-like 5-minute exercises with instant feedback, and the built-in **Ask Iro** coach explains anything you get stuck on. A [free AI IQ test](/quiz) shows you where your gaps are (no signup), and if you want the full picture of why active practice beats passive reading, here is [the best app to learn AI in 2026](/best-ai-learning-app). You get one full lesson a day, free, on iPhone or [in the browser](https://app.tryiro.com).
 
 ## FAQ
 

@@ -47,6 +47,8 @@ pillar: "ai-learning-apps"
 
 Facts checked December 9, 2026 against OpenAI's help center, Claude Academy's course list and FAQ, Google Skills and Google's AI Essentials enrollment page. Course lists change often, so check the course page before you enroll.
 
+![Which course fits your goal? OpenAI Academy — Use ChatGPT at work. Claude Academy — Learn how to work with Claude. Google AI Essentials — Earn a paid course certificate.](https://tryiro.com/assets/figures/academy-first-ai-course.png)
+
 ## OpenAI Academy: best if ChatGPT is your work tool
 
 OpenAI Academy's courses are free and self-paced; you sign in with your ChatGPT account to enroll and save progress. Its main pathways are Foundations, Codex and the API, and it also has standalone courses such as AI Leadership, AI for Educators and AI for College Students. For most people the right start is **AI Foundations** (60 to 75 minutes), then **Applied AI Foundations** and **Agents and Workflows** (75 to 90 minutes each). Finish every course in the pathway and pass each assessment with 80% or more and you get the Foundations pathway certificate.
@@ -90,7 +92,7 @@ A simple routine that works with any of the courses:
 - Compare the two answers and note which change helped.
 - Do this for 10 minutes a day for two weeks.
 
-If you'd rather have that practice set up for you, [Iro](/prompt-engineering-app) gives you 5-minute daily lessons and a Prompt Lab that scores your prompts and tells you what to fix. It's free to start on iPhone and the web, and it works alongside any of these courses. See [how to learn prompt engineering](/blog/how-to-learn-prompt-engineering) for a full plan, and [the best prompt engineering courses](/blog/best-prompt-engineering-courses) for paid options.
+If you'd rather have that practice set up for you, [Iro](/prompt-engineering-app) gives you 5-minute daily lessons and a Prompt Lab that scores your prompts and tells you what to fix. You get one full lesson a day, free, on iPhone and the web, and it works alongside any of these courses. See [how to learn prompt engineering](/blog/how-to-learn-prompt-engineering) for a full plan, and [the best prompt engineering courses](/blog/best-prompt-engineering-courses) for paid options.
 
 ## FAQ
 

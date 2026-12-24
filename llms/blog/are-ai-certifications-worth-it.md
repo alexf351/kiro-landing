@@ -90,7 +90,7 @@ Ask anyone who interviews for AI-adjacent roles what they check, and you get var
 
 **Fluency in the tools your team actually uses.** Not a survey of forty products. Deep, current, practical use of two or three.
 
-All three come from doing the work repeatedly, which is why we built **Iro AI** around practice rather than lectures. You write real prompts and get them graded, learn to spot AI mistakes, and build the habit with short daily sessions. It is free to start, Pro is $49.99 a year, and yes, you earn a certificate with its own credential ID for each path you finish — free to earn, and claimed with your name on Pro if you want to share it. That certificate is a nice artifact. The reps are the point.
+All three come from doing the work repeatedly, which is why we built **Iro AI** around practice rather than lectures. You write real prompts and get them graded, learn to spot AI mistakes, and build the habit with short daily sessions. You get one full lesson a day, free, and Pro is $49.99 a year, and yes, you earn a certificate with its own credential ID for each path you finish — free to earn, and claimed with your name on Pro if you want to share it. That certificate is a nice artifact. The reps are the point.
 
 ## How to decide in two minutes
 
@@ -98,7 +98,7 @@ All three come from doing the work repeatedly, which is why we built **Iro AI** 
 - **Does a specific job posting name a certificate?** Then get that one, cheaply, and treat it as a key rather than an education.
 - **Neither?** Spend the money on nothing and the time on building something. Then write up what you built. That write-up will outperform any certificate in the room.
 
-Not sure where your AI skills actually stand? The [AI rank quiz](/quiz) is ten questions, about two minutes, no signup and no card. The median score is 7 out of 10 and only 1 in 7 people get a perfect score, so it is a real test rather than a lead magnet.
+Not sure where your AI skills actually stand? The [AI rank quiz](/quiz) is ten questions, about four minutes, no signup and no card. The median score is 7 out of 10 and only 1 in 7 people get a perfect score, so it is a real test rather than a lead magnet.
 
 ## FAQ
 
@@ -116,7 +116,7 @@ Google AI Essentials is $49 a month through Coursera in the US and Canada, after
 
 **Can I get an AI certification for free?**
 
-You can get the learning for free and pay only for credentials that require an exam. Microsoft Learn's AI fundamentals path is free to complete. Iro AI, which is our app, is free to start and issues a certificate for each learning path you complete. Free certificates carry less weight with employers than proctored exams, so treat them as evidence of effort rather than as qualifications.
+You can get the learning for free and pay only for credentials that require an exam. Microsoft Learn's AI fundamentals path is free to complete. Iro AI, which is our app, gives you one full lesson a day, free, and issues a certificate for each learning path you complete. Free certificates carry less weight with employers than proctored exams, so treat them as evidence of effort rather than as qualifications.
 
 **Do employers actually check AI certificates?**
 
@@ -124,7 +124,7 @@ Large employers with automated screening may filter on the keyword, which is the
 
 ## Read next
 
-- [The AI skills worth learning in 2026](https://tryiro.com/blog/ai-skills-for-2026)
+- [The 7 AI skills to learn in 2027](https://tryiro.com/blog/ai-skills-to-learn-in-2027)
 - [Will AI take your job?](https://tryiro.com/blog/will-ai-take-your-job)
 - [AI student discounts worth having](https://tryiro.com/blog/ai-student-discounts)
 - [Google AI Essentials alternatives](https://tryiro.com/blog/google-ai-essentials-alternatives)

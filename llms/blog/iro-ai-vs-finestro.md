@@ -46,13 +46,13 @@ The short version. We make Iro, so weigh our view accordingly; every Finestro de
 | --- | --- | --- |
 | How you learn | Write and fix real prompts, graded against a live model | Guided video lessons, practical tasks and reading |
 | Content | 34 paths, 522 lessons, 3,000+ exercises | A personalised path plus an AI Tools section; lesson count not published |
-| Free option | Free to start, every path open, a full lesson a day | Limited free tier |
+| Free option | One full lesson a day, free, every path open | Limited free tier |
 | App Store price | $9.99 a month or $49.99 a year | $8.99 a month or $59.99 a year |
-| On the web | Web app with the first lesson free, no signup needed to start | Not published; customers report about $10 for a week, then about $49.99 a month |
+| On the web | Web app, no signup needed to start | Not published; customers report about $10 for a week, then about $49.99 a month |
 | Trials | 7-day free trial on the annual plan | One-week trial that converts automatically |
 | Cancelling | On iPhone, Settings > Subscriptions, anytime | Stores: phone settings. Web: profile button or email before the period ends |
 | Platforms | iPhone and the web | iPhone, Android, web, Mac and Vision Pro |
-| Ratings | 4.8 on the US App Store, 100+ ratings worldwide | 4.7 on the App Store (about 2,300 ratings) and Google Play; 4.5 on Trustpilot |
+| Ratings | 4.7 on the US App Store, 100+ ratings worldwide | 4.7 on the App Store (about 2,300 ratings) and Google Play; 4.5 on Trustpilot |
 
 
 
@@ -82,7 +82,7 @@ A fair test for either app: after your first week, can you get a better answer o
 
 **Finestro on the web** is where nearly all the complaints are. Finestro publishes no web prices; customers report a one-week trial of about $10, then about $49.99 a month. Its Subscription Terms say the trial converts automatically unless you cancel before it ends, and web cancellations must arrive before the billing period ends. The Better Business Bureau rates Finestro F for failing to respond to complaints, most of which describe charges after cancelling. Its refund policy, updated October 29, 2026, reviews requests case by case and treats a charge after a proper cancellation as a billing error.
 
-**Iro.** Iro is **free to start**, with every path open and a battery that gives you a full lesson every day and recharges overnight. Pro is **$9.99 a month or $49.99 a year**, one price with no intro rate that steps up later, and the annual plan includes a 7-day free trial. On iPhone it is billed by Apple, so you cancel anytime in Settings in two taps. Nothing converts to a higher rate.
+**Iro.** Iro gives you **one full lesson a day, free**, with every path open. Pro is **$9.99 a month or $49.99 a year**, one price with no intro rate that steps up later, and the annual plan includes a 7-day free trial. On iPhone it is billed by Apple, so you cancel anytime in Settings in two taps. Nothing converts to a higher rate.
 
 Neither app promises income. Finestro's terms say it guarantees no specific result and is not career advice, and Iro makes no income or job claims.
 
@@ -95,7 +95,7 @@ Prices are US figures as listed on November 21, 2026 and change without notice, 
 - **Choose Iro** if you learn by doing, want a five-minute daily practice habit, and want one price you can cancel in your phone settings.
 - **Choose Finestro** if you prefer guided video lessons, need a native Android or Mac app, or want the cheapest monthly plan. Buy it in the App Store or Google Play rather than on the web.
 
-Iro is free to start, so you can try it before paying anything, and the [free AI rank quiz](/quiz) shows where your skills stand in two minutes. For more options, see [the best Finestro alternatives](/blog/finestro-alternatives), or compare [Iro vs Jobescape](/blog/iro-ai-vs-jobescape).
+Iro gives you one full lesson a day, free, so you can try it before paying anything, and the [free AI rank quiz](/quiz) shows where your skills stand in about four minutes. For more options, see [the best Finestro alternatives](/blog/finestro-alternatives), or compare [Iro vs Jobescape](/blog/iro-ai-vs-jobescape).
 
 ## Sources
 

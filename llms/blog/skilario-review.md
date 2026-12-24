@@ -41,7 +41,7 @@ If you have not paid yet, the safest way to try it is through the App Store, for
 
 We make Iro AI, a competing app, so read this as an interested party. Every claim about Skilario below comes from its App Store listing, its published terms or a public company registry. Prices are US figures at the time of writing and change without notice. Last reviewed December 1, 2026.
 
-![Skilario fact sheet: run by Cherry Entertainment Ltd in Cyprus; App Store price $19.99 a month or $79.99 a year; rated 4.5 on the App Store, 4.6 on Google Play and 4.2 on Trustpilot; no refunds for a change of mind or an unused plan.](https://tryiro.com/assets/figures/skilario-facts.png)
+![Skilario is run by Cherry Entertainment Ltd. JSPARK STUDIOS INC. may appear on a card statement. US App Store pricing is $19.99 monthly or $79.99 yearly. Web promos cover the first payment only. Refunds generally require a confirmed fault, subject to local rights.](https://tryiro.com/assets/figures/skilario-facts.png)
 
 *Skilario at a glance, from its terms and store listings, checked December 1, 2026.*
 
@@ -140,9 +140,9 @@ It is a poor fit in three cases:
 
 Iro AI is our app, so weigh this accordingly. If what drew you to Skilario was learning to use AI in a few minutes a day, Iro does it by practice rather than reading: you write real prompts in the Prompt Lab and get them scored, learn to spot AI mistakes, and keep the habit going with streaks, ranks and timed duels against a skill-matched opponent.
 
-On price, since that is what brings most people to a review like this: Iro is **free to start**, with a battery that gives you a full lesson every day and recharges overnight. Pro is **$9.99 a month or $49.99 a year**, the annual plan includes a 7-day free trial, and it is billed by Apple, so cancelling is the same two taps in Settings. That is about half Skilario's App Store monthly price, and $30 a year less on the annual plan. There is no intro rate that converts to a higher one.
+On price, since that is what brings most people to a review like this: Iro gives you **one full lesson a day, free**. Pro is **$9.99 a month or $49.99 a year**, the annual plan includes a 7-day free trial, and it is billed by Apple in the iPhone app, so cancelling is the same two taps in Settings. That is about half Skilario's App Store monthly price, and $30 a year less on the annual plan. There is no intro rate that converts to a higher one.
 
-For scale: **34 learning paths, 522 lessons and 3,000+ exercises across 23 exercise types**, covering ChatGPT, Claude, Gemini, Perplexity, prompting, agents and automation, with every path open on the free tier. See [exactly what the free tier includes](/free-ai-learning-app), or take the [two-minute AI rank quiz](/quiz) first. For the wider field, see [the best Skilario alternatives](/blog/skilario-alternatives).
+For scale: **34 learning paths, 522 lessons and 3,000+ exercises across 23 exercise types**, covering ChatGPT, Claude, Gemini, Perplexity, prompting, agents and automation, with every path open on the free tier. See [exactly what the free tier includes](/free-ai-learning-app), or take the [four-minute AI rank quiz](/quiz) first. For the wider field, see [the best Skilario alternatives](/blog/skilario-alternatives).
 
 ## FAQ
 

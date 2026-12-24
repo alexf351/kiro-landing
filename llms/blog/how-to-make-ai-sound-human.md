@@ -49,6 +49,8 @@ Once you can name the tells, you can tell the AI to avoid them.
 
 &ldquo;Write an email&rdquo; gets a generic email. &ldquo;Write a two-line Slack message to my manager, who's busy and hates fluff&rdquo; gets something a person would send. Name the reader, the channel and the length. [How to write a good AI prompt](/blog/how-to-write-a-prompt) covers the rest of a prompt's structure.
 
+![Give the AI a reader. Who will read it? My manager. Where will they see it? Slack. How long? Two lines. Ask for a short Slack message to a busy manager.](https://tryiro.com/assets/figures/write-for-a-specific-reader.png)
+
 ## Fix 2: Paste a sample of your own writing
 
 The fastest way to sound like you is to show the AI how you sound. Paste two or three messages you wrote yourself and add: &ldquo;Match the tone, sentence length and word choice of these samples. Don't copy their content.&rdquo; In ChatGPT you can save this once in custom instructions; in Claude you can save it in a Project or as a style.
@@ -105,7 +107,7 @@ By default, Claude tends to write in a plainer, less salesy voice, and ChatGPT l
 
 ## Practice it
 
-Knowing the fixes is the easy part; using them without thinking takes practice. [Iro](/prompt-engineering-app) teaches AI skills in five-minute daily lessons where you write real prompts, get a score and see how to improve them. It's free to start on iPhone and the web.
+Knowing the fixes is the easy part; using them without thinking takes practice. [Iro](/prompt-engineering-app) teaches AI skills in five-minute daily lessons where you write real prompts, get a score and see how to improve them. You get one full lesson a day, free, on iPhone and the web.
 
 For a narrower version of this guide, see [how to write an AI cold email that doesn't sound like AI](/blog/ai-cold-email-that-doesnt-sound-like-ai). If your drafts are vague rather than robotic, [why your AI prompts aren't working](/blog/why-your-ai-prompts-arent-working) is the next place to look.
 

@@ -61,6 +61,8 @@ The same recipe that works everywhere works with Claude: give **context**, assig
 
 Use Claude when text quality matters most — long writing, careful reasoning, code. Use ChatGPT as the more versatile all-rounder with the biggest ecosystem. Many people keep both. The full breakdown is in [ChatGPT vs Claude](/blog/chatgpt-vs-claude). Whichever you pick, the skill of directing it ([AI fluency](/blog/what-is-ai-fluency)) matters more than the choice. Check yours with the free [AI IQ test](/quiz).
 
+Coming from ChatGPT? Here's [how to move your ChatGPT memory to Claude](/blog/move-chatgpt-memory-to-claude).
+
 ## FAQ
 
 **How do I start using Claude?**
@@ -82,6 +84,10 @@ Claude is often preferred for writing and code; ChatGPT is the more versatile al
 **How do I get good at Claude quickly?**
 
 Use it daily on real work and practice writing clear, constrained prompts. A few minutes a day compounds fast. Here is how to learn AI in 5 minutes a day and build overall AI fluency, not just one tool.
+
+**Can Claude remember how I like things done?**
+
+Yes. A Claude skill saves a set of instructions that Claude uses by itself whenever a task matches, in any chat. See our step-by-step guide to making a Claude skill.
 
 ## Read next
 

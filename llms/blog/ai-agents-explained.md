@@ -52,6 +52,8 @@ Three things often get conflated. Distinguishing them helps you decide what to b
 
 Workflows are easier to debug. Agents are more flexible. Most production systems are workflows pretending to be agents — and that's usually correct.
 
+![Who picks the next step? Assistant — You send a prompt and get a response.. Workflow — You set the sequence in advance.. Agent — The model chooses how to proceed using tools..](https://tryiro.com/assets/figures/assistant-workflow-agent.png)
+
 ## When agents are worth it
 
 Agents make sense when three things are true:

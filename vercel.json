@@ -83,6 +83,11 @@
       "permanent": true
     },
     {
+      "source": "/blog/ai-skills-for-2026",
+      "destination": "/blog/ai-skills-to-learn-in-2027",
+      "permanent": true
+    },
+    {
       "source": "/index.html",
       "destination": "/",
       "permanent": true
@@ -796,6 +801,10 @@
       "destination": "/ai-info.html"
     },
     {
+      "source": "/quiz/share/:score(10|[0-9])",
+      "destination": "/quiz/share/:score.html"
+    },
+    {
       "source": "/quiz",
       "destination": "/quiz.html"
     },
@@ -1030,10 +1039,6 @@
     {
       "source": "/blog/how-long-to-learn-ai",
       "destination": "/blog/how-long-to-learn-ai.html"
-    },
-    {
-      "source": "/blog/ai-skills-for-2026",
-      "destination": "/blog/ai-skills-for-2026.html"
     },
     {
       "source": "/blog/chatgpt-prompts-for-beginners",
@@ -1818,6 +1823,26 @@
     {
       "source": "/blog/how-to-use-gemini-notebook-to-study",
       "destination": "/blog/how-to-use-gemini-notebook-to-study.html"
+    },
+    {
+      "source": "/blog/ai-skills-to-learn-in-2027",
+      "destination": "/blog/ai-skills-to-learn-in-2027.html"
+    },
+    {
+      "source": "/blog/move-chatgpt-memory-to-claude",
+      "destination": "/blog/move-chatgpt-memory-to-claude.html"
+    },
+    {
+      "source": "/blog/how-to-make-a-claude-skill",
+      "destination": "/blog/how-to-make-a-claude-skill.html"
+    },
+    {
+      "source": "/blog/how-to-use-claude-cowork",
+      "destination": "/blog/how-to-use-claude-cowork.html"
+    },
+    {
+      "source": "/blog/what-replaced-custom-gpts",
+      "destination": "/blog/what-replaced-custom-gpts.html"
     }
   ]
 }

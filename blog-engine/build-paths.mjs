@@ -27,6 +27,7 @@ const ROOT = path.resolve(__dirname, '..');
 const CONTENT = path.join(__dirname, 'content');
 const cfg = JSON.parse(fs.readFileSync(path.join(__dirname, 'lib/site.config.json'), 'utf8'));
 const D = cfg.domain; // https://tryiro.com
+const DEFAULT_OG = `${D}/assets/og-card.png`;
 const APP = cfg.appStoreUrl;
 const APPID = cfg.appStoreId;
 
@@ -181,8 +182,8 @@ const CSS = `*{box-sizing:border-box}body{margin:0;font-family:Inter,ui-sans-ser
 @media(prefers-reduced-motion:reduce){.hub-card,.hub-card .f i,.lib-jump a{transition:none}}
 `;
 
-function head({ title, description, canonical, ogImage, keywords, prev, next, jsonBlocks, mdHref }) {
-  const og = ogImage || `${D}/assets/og-card.png`;
+function head({ title, description, canonical, ogImage, imageAlt, keywords, prev, next, jsonBlocks, mdHref }) {
+  const og = ogImage || DEFAULT_OG;
   const metas = [
     `<meta charset="utf-8"/>`,
     `<meta name="viewport" content="width=device-width, initial-scale=1"/>`,
@@ -213,6 +214,16 @@ function head({ title, description, canonical, ogImage, keywords, prev, next, js
     `<meta property="og:title" content="${esc(title)}"/>`,
     `<meta property="og:description" content="${esc(description)}"/>`,
     `<meta property="og:image" content="${og}"/>`,
+    ...(imageAlt ? [
+      '<meta property="og:image:type" content="image/png"/>',
+      `<meta property="og:image:alt" content="${esc(imageAlt)}"/>`,
+      `<meta name="twitter:image:alt" content="${esc(imageAlt)}"/>`,
+    ] : []),
+    ...(og === DEFAULT_OG ? [
+      '<meta property="og:image:type" content="image/png"/>',
+      '<meta property="og:image:alt" content="Learn AI like a game with Iro, the waving violet penguin."/>',
+      '<meta name="twitter:image:alt" content="Learn AI like a game with Iro, the waving violet penguin."/>',
+    ] : []),
     `<meta property="og:image:width" content="1200"/>`,
     `<meta property="og:image:height" content="630"/>`,
     `<meta property="og:url" content="${canonical}"/>`,
@@ -269,8 +280,8 @@ const h2id = (on, id) => (on ? ` id="${id}"` : '');
 
 function buildPage(p, allBySlug, siblings = []) {
   const canonical = url(p.slug);
-  const og = `${D}/assets/og/${p.slug}.png`;
-  const ogExists = fs.existsSync(path.join(ROOT, 'assets/og', `${p.slug}.png`));
+  const og = p.ogImage || (fs.existsSync(path.join(ROOT, 'assets/og', `${p.slug}.png`))
+    ? `${D}/assets/og/${p.slug}.png` : DEFAULT_OG);
   const teaches = p.teaches || p.pills || [];
   const dateP = p.datePublished || cfg.firstDate;
   const dateM = p.dateModified || dateP;
@@ -293,7 +304,8 @@ function buildPage(p, allBySlug, siblings = []) {
     title: p.title,
     description: p.metaDescription,
     canonical,
-    ogImage: ogExists ? og : `${D}/assets/og-card.png`,
+    ogImage: og,
+    imageAlt: p.hero?.alt,
     keywords: (p.keywords || []).join(', '),
     prev: p.prev ? abs(p.prev) : '',
     next: p.next ? abs(p.next) : '',
@@ -304,7 +316,10 @@ function buildPage(p, allBySlug, siblings = []) {
   // ---- body ----
   const pills = (p.pills || []).map((x) => `<span class="pill">${esc(x)}</span>`).join('');
   const crumb = `<nav class="crumb" aria-label="Breadcrumb"><a href="/">Home</a><span>›</span><a href="/paths">Path library</a><span>›</span>${esc(p.eyebrow)}</nav>`;
-  const hero = `<section class="hero"><p class="eyebrow">${esc(p.eyebrow)}</p><h1>${esc(p.h1)}</h1><p>${esc(p.lede)}</p><p class="byline-top">By <a href="${AU.url}" rel="author">${esc(AU.name)}</a>, ${esc(AU.jobTitle)} · Last updated <time datetime="${dateM}">${enDate(dateM)}</time></p>${pills ? `<div class="pill-list">${pills}</div>` : ''}<div class="cta-row"><a class="btn" href="${CTA_UTM(p.slug, 'hero')}" data-cta="app_store">Download Iro free</a><a class="btn secondary" href="/quiz">Take the AI IQ test</a></div><p class="note">iOS now. Android is in development. Join the waitlist on the home page. Free to start; optional Pro upgrade is managed through Apple. Prefer your desktop? Iro also runs in your browser at <a href="https://app.tryiro.com">app.tryiro.com</a>.</p></section>`;
+  const cover = p.hero
+    ? `<picture class="hero-art"><source type="image/webp" srcset="${p.hero.widths.map(w => `/assets/hero/${p.hero.slug}-${w}.webp ${w}w`).join(', ')}" sizes="(max-width: 900px) calc(100vw - 40px), 480px"/><img src="${p.hero.fallback}" width="${p.hero.width}" height="${p.hero.height}" alt="${esc(p.hero.alt)}" fetchpriority="high" decoding="async"/></picture>`
+    : '';
+  const hero = `${cover ? '<section class="hero hero-split"><div class="hero-copy">' : '<section class="hero">'}<p class="eyebrow">${esc(p.eyebrow)}</p><h1>${esc(p.h1)}</h1><p>${esc(p.lede)}</p><p class="byline-top">By <a href="${AU.url}" rel="author">${esc(AU.name)}</a>, ${esc(AU.jobTitle)} · Last updated <time datetime="${dateM}">${enDate(dateM)}</time></p>${pills ? `<div class="pill-list">${pills}</div>` : ''}<div class="cta-row"><a class="btn" href="${CTA_UTM(p.slug, 'hero')}" data-cta="app_store">Download Iro free</a><a class="btn secondary" href="/quiz">Take the AI IQ test</a></div><p class="note">On iPhone and the web now. Android is in development. Join the waitlist on the home page. One full lesson a day, free; on iPhone, the optional Pro upgrade is managed through Apple. Prefer your desktop? Iro also runs in your browser at <a href="https://app.tryiro.com">app.tryiro.com</a>.</p>${cover ? '</div>' + cover : ''}</section>`;
 
   const answer = `<div class="answer"><div class="box"><p class="lbl">The short version</p><p>${esc(p.tldr.answer)}</p><ul>${p.tldr.bullets.map((b) => `<li>${esc(b)}</li>`).join('')}</ul></div></div>`;
 
@@ -407,7 +422,7 @@ function buildHub(hub, pages) {
   const breadcrumb = { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [ { '@type': 'ListItem', position: 1, name: 'Iro AI', item: D + '/' }, { '@type': 'ListItem', position: 2, name: 'Path library', item: canonical } ] };
   const faqSchema = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: hub.faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) };
 
-  const H = head({ title: hub.title, description: hub.metaDescription, canonical, ogImage: fs.existsSync(path.join(ROOT, 'assets/og/paths.png')) ? `${D}/assets/og/paths.png` : `${D}/assets/og-card.png`, keywords: (hub.keywords || []).join(', '), jsonBlocks: [collection, breadcrumb, itemList, faqSchema] });
+  const H = head({ title: hub.title, description: hub.metaDescription, canonical, ogImage: fs.existsSync(path.join(ROOT, 'assets/og/paths.png')) ? `${D}/assets/og/paths.png` : DEFAULT_OG, keywords: (hub.keywords || []).join(', '), jsonBlocks: [collection, breadcrumb, itemList, faqSchema] });
 
   const CAT_ICON = {
     tools: '<path d="M14.5 4.5a4 4 0 0 0-4.9 5.1L3 16.2V21h4.8l6.6-6.6a4 4 0 0 0 5.1-4.9l-2.6 2.6-2.3-.6-.6-2.3z"/>',
@@ -587,7 +602,7 @@ ${readNext}
 
 ---
 
-Iro AI is a gamified app for building real AI skills, five minutes a day: 34 learning paths, 522 lessons, 3,000+ exercises, and active practice with instant feedback. Free to start on iOS; also runs in any browser at https://app.tryiro.com. Full reference: ${D}/llms-full.txt
+Iro AI is a gamified app for building real AI skills, five minutes a day: 34 learning paths, 522 lessons, 3,000+ exercises, and active practice with instant feedback. One full lesson a day, free; also runs in any browser at https://app.tryiro.com. Full reference: ${D}/llms-full.txt
 `;
 }
 

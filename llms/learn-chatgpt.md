@@ -16,7 +16,7 @@ canonical_llm_reference: "https://tryiro.com/llms-full.txt"
 
 > Learn ChatGPT by practicing, not watching. Iro AI turns ChatGPT learning into short daily reps: write better prompts, evaluate outputs, spot hallucinations, and build workflows you can use at school, work, or while creating.
 
-**TL;DR:** You can learn ChatGPT in 5 minutes a day. Each day: recap one thing from yesterday (1 minute), do two short prompt exercises (2 minutes), check one claim in ChatGPT's answer (1 minute), and pick tomorrow's focus (1 minute). Iro gives you the daily lesson and prompt exercises, with instant feedback, streaks and XP. It's free to start on iPhone and the web.
+**TL;DR:** You can learn ChatGPT in 5 minutes a day. Each day: recap one thing from yesterday (1 minute), do two short prompt exercises (2 minutes), check one claim in ChatGPT's answer (1 minute), and pick tomorrow's focus (1 minute). Iro gives you the daily lesson and prompt exercises, with instant feedback, streaks and XP. You get one full lesson a day, free, on iPhone and the web.
 
 **Canonical page:** https://tryiro.com/learn-chatgpt
 **App Store:** https://apps.apple.com/app/id6759628066
@@ -65,7 +65,7 @@ Iro's daily lesson covers the practice minutes for you: a short lesson with hand
 
 - Platform: iPhone and the web (Android in development)
 - Session length: ~5 minutes
-- Pricing: Free to start; Pro from $4.17 a month ($49.99 a year with 7-day free trial, or Monthly $9.99 a month)
+- Pricing: One full lesson a day, free; Pro from $4.17 a month ($49.99 a year with 7-day free trial, or Monthly $9.99 a month)
 - Related paths: Prompt engineering, AI agents, AI foundations, Vibe coding
 
 ## FAQ
