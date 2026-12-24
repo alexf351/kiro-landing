@@ -72,6 +72,8 @@ These prices were on Outskill's own pages for the [bootcamp](https://www.outskil
 
 **Are the paid programs live?** Partly. The Claude workshop page says every paid program is taught completely live. The transparency policy says paid programs include live sessions as well as recorded courses, and the Orchestrator page lists its format as "Online + self-paced". Ask which parts are live before you pay.
 
+![Outskill listed prices on December 24, 2026: Claude Workshop free; 3-Day Generative AI Bootcamp $999 outside India or ₹9,999 in India; AI Orchestrator Program $5,999; AI Generalist Fellowship $9,995. Workshop offers may differ.](https://tryiro.com/assets/figures/outskill-listed-prices.png)
+
 ## Can you get a refund from Outskill?
 
 **Yes, but only in a narrow window.** The [refund policy](https://www.outskill.com/refund-policy), last updated April 10, 2026, sets these rules for live programs:
@@ -91,6 +93,8 @@ Four more rules catch people out:
 If Outskill cancels a whole program and doesn't reschedule it, the policy promises a full refund. Outskill also says its policies don't remove your legal rights, so check what your local consumer law gives you.
 
 To ask for a refund, email **refunds@outskill.com** with your name, course, purchase date and payment reference. Outskill says it answers within 3 business days.
+
+![Outskill live-program refund checks: request within 7 calendar days of payment or enrollment, whichever comes first; before attending a live session (excluding onboarding calls), opening content or redeeming tools or vouchers. Up to 5% fee; coupon and flash-sale sales are final unless stated otherwise, bootcamps may have separate rules and local consumer rights may apply.](https://tryiro.com/assets/figures/outskill-live-program-refund-checks.png)
 
 ## What do Outskill reviews say?
 
