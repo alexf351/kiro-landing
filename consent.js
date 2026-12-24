@@ -30,6 +30,9 @@
  *   data-convex-analytics="on"   also load the convex.site tracker after Accept
  *                                (only the pages that already carried it)
  *
+ * It also points buttons at something the device can open: see the two device
+ * blocks below ("Banner button order" and "Android cannot install").
+ *
  * Re-open the banner from anywhere with a link to #cookie-settings (every page
  * footer has one, labelled "Cookie settings"), an element with
  * data-cookie-settings, or window.iroConsent.open(). Switching from Accept to
@@ -220,6 +223,33 @@
       var web = row.querySelector('a[href*="app.tryiro.com"]');
       if (web) row.insertBefore(web, row.firstChild);
     });
+  });
+
+  // Android cannot install the iPhone app, so there a "download" button opens the
+  // web app instead, with the same utm values. The click then reports itself as
+  // cta "web_app" under the placement it always had. Only buttons change: a text
+  // link that says "App Store" still goes there. The homepages and /get
+  // (data-cta="off") handle Android themselves. The quiz draws its own buttons,
+  // so it is not covered here.
+  function toWebApp(a) {
+    // Next to a web app button there is nothing to swap: that one leads instead.
+    var web = a.parentNode.querySelector('a.btn[href*="app.tryiro.com"]');
+    if (web) {
+      if (!web.search) web.search = a.search;
+      web.classList.remove('secondary');
+      a.style.display = 'none';
+      return;
+    }
+    a.href = 'https://app.tryiro.com/' + a.search;
+    // A label like "Practice prompting in Iro AI" is right for both places. One
+    // that names the download is not: its new words come from the page's own
+    // bottom banner, so a translated post keeps its language.
+    if (!/download|app store|get iro|laden|descarga|descárga|scarica/i.test(a.textContent)) return;
+    var own = document.querySelector('.iro-banner a[href*="app.tryiro.com"]');
+    a.textContent = own ? own.textContent : 'Start free in your browser';
+  }
+  if (/Android/i.test(navigator.userAgent) && opt('cta') !== 'off') whenReady(function () {
+    document.querySelectorAll('a.btn[href*="id6759628066"],.card .links a[href*="id6759628066"]').forEach(toWebApp);
   });
 
   // Set by middleware.ts only for visitors outside the consent-required list.
