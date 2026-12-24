@@ -123,7 +123,7 @@
     '.iro-consent{position:fixed;right:16px;bottom:16px;z-index:9500;box-sizing:border-box;' +
     'width:min(420px,calc(100vw - 32px));display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;' +
     'padding:14px 16px;border-radius:16px;border:1px solid var(--line-strong,rgba(255,255,255,.14));' +
-    'background:rgba(11,9,32,.92);backdrop-filter:blur(16px) saturate(1.3);-webkit-backdrop-filter:blur(16px) saturate(1.3);' +
+    'background:#181444;' +
     'box-shadow:0 18px 50px rgba(0,0,0,.55);color:var(--ink,#F6F3FF);' +
     "font-family:'Outfit',system-ui,-apple-system,'Segoe UI',sans-serif;font-size:14px;line-height:1.4;" +
     'transition:bottom .2s ease}' +
