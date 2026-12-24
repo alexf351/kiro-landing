@@ -38,8 +38,10 @@ except `/consent.js`, `/iro.css` and the mascot player `/assets/iro/motion/iro-m
 - **Every other page** (quiz, blog, path pages, landing pages, legal) carries the same 4.0 palette: `/iro.css` holds
   the tokens, and the hard-coded colours in those pages and in the generator templates (`blog-engine/build.mjs`,
   `build-paths.mjs`) were remapped from the earlier navy (#0A0E1A) + cyan (#00E5FF) theme. They keep their old
-  layouts; only the homepage has the world art. Never reintroduce the navy/cyan literals. Rank colours (bronze,
-  silver, gold, platinum, Diamond `#9FD8FF`) are not brand tokens and stay as they are.
+  layouts; only the homepage has the world art. Their cards are flat, like the homepage's: the block marked
+  `flat cards` in `/iro.css` paints every box one solid colour, so a new box needs its class added there, not its own
+  glass. Never reintroduce the navy/cyan literals. Rank colours (bronze, silver, gold, platinum, Diamond `#9FD8FF`)
+  are not brand tokens and stay as they are.
 - **Homepage hero:** on desktop the painted plate sits behind the whole first screen. On phones (≤640px) the plate
   hangs from the top behind the nav and Iro stands in it above the headline, so the world is the first thing seen;
   the phone mock follows the CTAs. The plate has a dormant slot for an ambient video loop: set `data-loop` (and
@@ -162,15 +164,17 @@ Bold, playful, smart, sleek, ambitious, futuristic. High energy and game-like wi
 - Dark mode only. Iro 4.0 is a night-time academy world: deep indigo (#0B0920), mint (#34E8AE) accent, gold rewards,
   violet magic, lit by the app's own painted art (the academy, Iro, path covers)
 - The mascot is Iro, a purple penguin whose crown changes with rank. Show Iro, the world and the app together
-- Glassy dark surfaces over the art, chunky game buttons, ambient motion that is cheap and stops under
-  `prefers-reduced-motion` (sparkles, torch flicker, pointer parallax), and Iro himself acting with the app's own
-  animation: one figure at a time, a moment when he is first seen and then a quiet idle, never constant showing off
+- Flat, solid indigo cards with a thin line (no glass, no glow), chunky game buttons, ambient motion that is cheap
+  and stops under `prefers-reduced-motion` (sparkles, torch flicker, pointer parallax), and Iro himself acting with
+  the app's own animation: one figure at a time, a moment when he is first seen and then a quiet idle, never constant
+  showing off
 - Anti-reference: NOT generic edtech and NOT "AI SaaS blue gradient"
 - Reference vibe: a premium cozy game you step into, with Duolingo's clarity
 
 ### Design Principles
 1. **Game, not classroom** — lean into competitive gamification
-2. **Premium darkness** — depth through layered surfaces and subtle glows
+2. **Premium darkness** — depth through layered flat surfaces; glow belongs to the art and the rewards, not to a card
+   (the homepage's gold Pro plan is the one exception)
 3. **Motion with purpose** — animations reinforce feedback loops
 4. **Bold simplicity** — large type, clear hierarchy, one focal point per screen
 5. **Accessible energy** — WCAG AA contrast, keyboard nav, reduced-motion support
