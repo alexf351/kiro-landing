@@ -22,7 +22,7 @@
     "SKILL.md"
   ],
   "datePublished": "2026-12-19",
-  "dateModified": "2026-12-19",
+  "dateModified": "2026-12-23",
   "updatedNote": "Last updated: December 2026. Steps checked against Anthropic's own help pages on December 19, 2026. Claude's settings menus change often.",
   "readingTime": 6,
   "articleSection": "AI tools",
@@ -67,7 +67,7 @@
     {
       "id": "skills-vs-projects",
       "heading": "Skills vs Projects vs custom GPTs vs prompts",
-      "html": "<p>These get mixed up a lot. Here's the short version:</p><ul><li><strong>A prompt</strong> is a one-time instruction. It's gone when the chat ends.</li><li><strong>A Project</strong> is a workspace with its own files and chat history. It gives Claude background knowledge about one piece of work, but only inside that Project.</li><li><strong>A skill</strong> is a how-to. It works in any chat, and Claude only loads it when the task fits.</li><li><strong>A custom GPT</strong> is ChatGPT's version of a packaged assistant. You open it on purpose, and it acts as one bot. A Claude skill is closer to a habit Claude picks up when it's needed.</li><li><strong>MCP</strong> connects Claude to outside apps like Google Drive or GitHub. It gives Claude access. A skill tells Claude what to do with that access. (More on that in our <a href=\"/blog/what-is-mcp\">guide to MCP</a>.)</li></ul><p>A simple rule: use a Project for what Claude should know, and a skill for how Claude should work.</p>"
+      "html": "<p>These get mixed up a lot. Here's the short version:</p><ul><li><strong>A prompt</strong> is a one-time instruction. It's gone when the chat ends.</li><li><strong>A Project</strong> is a workspace with its own files and chat history. It gives Claude background knowledge about one piece of work, but only inside that Project.</li><li><strong>A skill</strong> is a how-to. It works in any chat, and Claude only loads it when the task fits.</li><li><strong>A custom GPT</strong> was ChatGPT's version of a packaged assistant, <a href=\"/blog/what-replaced-custom-gpts\">retired on standard plans on December 11, 2026</a>. You opened it on purpose, and it acted as one bot. A Claude skill is closer to a habit Claude picks up when it's needed.</li><li><strong>MCP</strong> connects Claude to outside apps like Google Drive or GitHub. It gives Claude access. A skill tells Claude what to do with that access. (More on that in our <a href=\"/blog/what-is-mcp\">guide to MCP</a>.)</li></ul><p>A simple rule: use a Project for what Claude should know, and a skill for how Claude should work.</p>"
     },
     {
       "id": "before-you-start",
@@ -110,7 +110,7 @@
     },
     {
       "q": "Are Claude skills like custom GPTs?",
-      "a": "They're similar in that both package instructions you reuse. The difference is that you open a custom GPT on purpose, while Claude picks up a skill by itself when the task fits."
+      "a": "They're similar in that both package instructions you reuse. The difference is that you opened a custom GPT on purpose, while Claude picks up a skill by itself when the task fits. OpenAI retired custom GPTs on standard plans on December 11, 2026."
     },
     {
       "q": "Why isn't Claude using my skill?",

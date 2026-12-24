@@ -7,7 +7,7 @@ app_store: "https://apps.apple.com/app/id6759628066"
 language: en-US
 keywords: ["Finestro review", "is Finestro legit", "Finestro legit", "Finestro scam", "Finestro AI Tools Mastery review", "Finestro price", "Finestro reviews", "Finestro BBB"]
 date_published: "2026-11-21"
-date_modified: "2026-11-21"
+date_modified: "2026-12-23"
 reading_time_minutes: 7
 author: "Alex Furukawa"
 license: "© 2026 Iro AI"
@@ -21,6 +21,7 @@ pillar: "ai-learning-apps"
 
 **Canonical:** https://tryiro.com/blog/finestro-review
 **Published:** 2026-11-21
+**Updated:** 2026-12-23
 **Reading time:** ~7 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
@@ -29,14 +30,14 @@ pillar: "ai-learning-apps"
 - Finestro is legit in the sense that matters: a real, working app with published terms, rated 4.7 on both the App Store and Google Play and 4.5 on Trustpilot.
 - Where you buy changes the price. The US App Store lists $8.99 a month or $59.99 a year. Users who bought on the website report a one-week trial of about $10, then about $49.99 a month.
 - Finestro's terms say the trial converts to a paid subscription automatically, and web plans must be cancelled before the billing period ends. Deleting the app does not cancel.
-- The Better Business Bureau rates Finestro F, citing failure to respond to complaints: 23 in the past year, 22 unanswered when we checked. Most describe charges after cancelling.
+- The Better Business Bureau rates Finestro F, citing failure to respond to complaints: 24 in the past year, 23 unanswered when we checked on December 23, 2026. Most describe charges after cancelling.
 - If you want it, buy through the App Store or Google Play: it is cheaper there, and you cancel in your phone settings.
 
 ## The short verdict: is Finestro legit?
 
 **Yes, Finestro is a legitimate app, with a billing problem worth knowing about.** It teaches beginners to use AI tools such as ChatGPT and Gemini in short lessons, it is well rated by most people who use it, and it publishes full terms. The risk is on the web checkout: a cheap trial that converts to a much higher monthly charge, and a pattern of complaints from people who say they were charged after cancelling.
 
-Everything here comes from Finestro's App Store and Google Play listings, its Terms of Use, Subscription Terms and Refund Policy (the last two dated October 29, 2026), Trustpilot and the Better Business Bureau, all checked November 21, 2026. We make a competing app, so weigh our view accordingly.
+Everything here comes from Finestro's App Store and Google Play listings, its Terms of Use, Subscription Terms and Refund Policy (the last two dated October 29, 2026), Trustpilot and the Better Business Bureau, all checked November 21, 2026. The BBB profile and App Store listing were rechecked December 23, 2026. We make a competing app, so weigh our view accordingly.
 
 ## Who makes Finestro
 
@@ -90,9 +91,9 @@ One inconsistency: a later section points customers outside the EU to a no-refun
 
 ## What the reviews and complaints say
 
-**The ratings are high.** Finestro has 4.7 stars on the US App Store from about 2,300 ratings, 4.7 on Google Play from about 1,900 reviews, and 4.5 on Trustpilot from 3,026 reviews. Positive reviews say it is clear, easy to follow and not overwhelming, and that it builds confidence with AI tools. Finestro replies to almost all negative Trustpilot reviews.
+**The ratings are high.** Finestro has 4.7 stars on the US App Store from about 2,400 ratings, 4.7 on Google Play from about 1,900 reviews, and 4.5 on Trustpilot from 3,026 reviews. Positive reviews say it is clear, easy to follow and not overwhelming, and that it builds confidence with AI tools. Finestro replies to almost all negative Trustpilot reviews.
 
-**The complaints are consistent.** The Better Business Bureau rates Finestro **F** and lists it as not accredited, citing failure to respond to complaints: 23 complaints in the past 12 months, 22 of them unanswered when we checked. Across the BBB, Google Play and Trustpilot, the negative reviews describe:
+**The complaints are consistent.** The Better Business Bureau rates Finestro **F** and lists it as not accredited, citing failure to respond to complaints: 24 complaints in the past 12 months, 23 of them unanswered when we checked on December 23, 2026. Across the BBB, Google Play and Trustpilot, the negative reviews describe:
 
 - charges continuing after cancelling, including by email
 - duplicate charges
@@ -117,7 +118,7 @@ Iro is **free to start**, with every path open and a battery that gives you a fu
 
 ## Sources
 
-Finestro's US App Store and Google Play listings, its homepage, Terms of Use, Subscription Terms and Refund Policy (October 29, 2026), its Trustpilot page and its Better Business Bureau profile, all read November 21, 2026. Web trial pricing is from customer reports on review sites, not from Finestro. Policies and prices change, so check the current version before you rely on a detail here.
+Finestro's US App Store and Google Play listings, its homepage, Terms of Use, Subscription Terms and Refund Policy (October 29, 2026), its Trustpilot page and its Better Business Bureau profile, all read November 21, 2026, with the App Store listing and Better Business Bureau profile read again December 23, 2026. Web trial pricing is from customer reports on review sites, not from Finestro. Policies and prices change, so check the current version before you rely on a detail here.
 
 ## FAQ
 
@@ -143,7 +144,7 @@ Possibly. Its refund policy, updated October 29, 2026, reviews requests case by 
 
 **Why does the BBB rate Finestro F?**
 
-The BBB cites failure to respond to complaints. When we checked, it listed 23 complaints in the past 12 months, 22 of them unanswered, mostly about charges after cancelling.
+The BBB cites failure to respond to complaints. When we checked on December 23, 2026, it listed 24 complaints in the past 12 months, 23 of them unanswered, mostly about charges after cancelling.
 
 ## Read next
 

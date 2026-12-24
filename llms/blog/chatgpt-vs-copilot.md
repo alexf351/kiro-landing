@@ -7,7 +7,7 @@ app_store: "https://apps.apple.com/app/id6759628066"
 language: en-US
 keywords: ["ChatGPT vs Copilot", "Microsoft Copilot vs ChatGPT", "ChatGPT or Copilot", "is Copilot better than ChatGPT", "Copilot vs ChatGPT for work"]
 date_published: "2026-06-11"
-date_modified: "2026-06-20"
+date_modified: "2026-12-23"
 reading_time_minutes: 6
 author: "Alex Furukawa"
 license: "© 2026 Iro AI"
@@ -21,7 +21,7 @@ pillar: "ai-comparisons"
 
 **Canonical:** https://tryiro.com/blog/chatgpt-vs-copilot
 **Published:** 2026-06-11
-**Updated:** 2026-06-20
+**Updated:** 2026-12-23
 **Reading time:** ~6 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
@@ -43,7 +43,7 @@ pillar: "ai-comparisons"
 | Maker | OpenAI | Microsoft |
 | Best for | Versatile, all-purpose use | Working inside Microsoft 365 |
 | Lives in | Its own app and web | Word, Excel, Outlook, Teams, Windows |
-| Ecosystem | Largest: voice, image gen, custom GPTs | Deep Office and Windows integration |
+| Ecosystem | Largest: voice, image gen, plugins | Deep Office and Windows integration |
 | Free tier | Generous | Yes (paid for full Office integration) |
 
 
@@ -53,7 +53,7 @@ Plans and features change often. Check each tool. Last reviewed June 2026.
 ## Where ChatGPT wins
 
 - **Versatility**: one assistant for writing, coding, brainstorming, and more.
-- **Ecosystem**: voice, image generation, custom GPTs, and the most integrations.
+- **Ecosystem**: voice, image generation, [Projects and plugins](/blog/what-replaced-custom-gpts), and the most integrations.
 - **Open-ended work** not tied to any one suite of apps.
 
 It's the safest default if you want a single general-purpose assistant. Learn it at [learn ChatGPT](/learn-chatgpt).

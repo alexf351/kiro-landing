@@ -7,7 +7,7 @@ app_store: "https://apps.apple.com/app/id6759628066"
 language: en-US
 keywords: ["best AI apps", "best AI apps 2026", "top AI apps", "best AI app for iPhone", "best AI chatbot app", "most useful AI apps"]
 date_published: "2026-06-05"
-date_modified: "2026-06-20"
+date_modified: "2026-12-23"
 reading_time_minutes: 7
 author: "Alex Furukawa"
 license: "© 2026 Iro AI"
@@ -21,7 +21,7 @@ pillar: "ai-comparisons"
 
 **Canonical:** https://tryiro.com/blog/best-ai-apps
 **Published:** 2026-06-05
-**Updated:** 2026-06-20
+**Updated:** 2026-12-23
 **Reading time:** ~7 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
@@ -53,7 +53,7 @@ Plans and features change often. Check each app for current details. Last review
 
 ## The best AI apps, one by one
 
-- **[ChatGPT](/learn-chatgpt) (OpenAI): best all-rounder.** Voice, image generation, custom GPTs, and the biggest ecosystem. The safest default if you want one app for everything.
+- **[ChatGPT](/learn-chatgpt) (OpenAI): best all-rounder.** Voice, image generation, [Projects and plugins](/blog/what-replaced-custom-gpts), and the biggest ecosystem. The safest default if you want one app for everything.
 - **[Claude](/learn-claude) (Anthropic): best for writing and code.** Natural prose, careful reasoning, and strong handling of long documents.
 - **[Gemini](/learn-gemini) (Google): best inside Google.** Built into Docs, Gmail, and Sheets, with a generous free tier.
 - **[Perplexity](/learn-perplexity): best for research.** An answer engine that returns live results with citations you can verify.

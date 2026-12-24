@@ -105,7 +105,7 @@ If you paid on the website, the charge may not say Nexera. Its terms name **DMOR
 
 Iro AI is our app, so read this as an interested party. If what you wanted from Nexera was to actually get better at using AI, Iro does it by practice rather than reading: you write real prompts in the Prompt Lab and get them scored, learn to spot AI mistakes, and build the habit with streaks, ranks and timed duels.
 
-On billing, since that is what brought you here: Iro is **free to start**, with a battery that gives you a full lesson every day and recharges overnight. Pro is **$9.99 a month or $49.99 a year**, one price with no intro rate that converts to a higher one, and the annual plan includes a 7-day free trial. It is billed by Apple, so you can cancel anytime in two taps in Settings. No trial that quietly turns into a bigger plan, no account page to hunt for, and no income promises.
+On billing, since that is what brought you here: Iro is **free to start**, with a battery that gives you a full lesson every day and recharges overnight. Pro is **$9.99 a month or $49.99 a year**, one price with no intro rate that converts to a higher one, and the annual plan includes a 7-day free trial. It is billed by Apple in the iPhone app, so you can cancel anytime in two taps in Settings. No trial that quietly turns into a bigger plan, no account page to hunt for, and no income promises.
 
 If you would rather spend nothing right now, the [AI rank quiz](/quiz) is ten questions and about two minutes, no signup and no card. For the full picture on Nexera, see [our Nexera review](/blog/nexera-review), and for other options, [the best Nexera alternatives](/blog/nexera-alternatives).
 
@@ -147,7 +147,7 @@ Nexera's terms name Paddle and DMORE Merchant of Record Ltd as merchants of reco
 
 **Is there an AI learning app that is easier to cancel?**
 
-Iro AI is billed by Apple, so you can cancel anytime in two taps in Settings, and it is one price: $9.99 a month or $49.99 a year, with a free tier that gives a full lesson every day. We make Iro, so weigh that accordingly.
+Iro AI is billed by Apple in the iPhone app, so you can cancel anytime in two taps in Settings, and it is one price: $9.99 a month or $49.99 a year, with a free tier that gives a full lesson every day. We make Iro, so weigh that accordingly.
 
 ## Read next
 

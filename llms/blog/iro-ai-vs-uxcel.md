@@ -64,7 +64,7 @@ Our [Uxcel review](/blog/uxcel-review) goes through its prices and refund terms.
 
 Iro AI is our app. It does one job: making you good at using AI tools for real work, whatever your work is. It is built as a practice loop. You write a prompt, the Prompt Lab sends it to a live model and grades it, and you see what made it weak. Other lessons have you catch a fabricated citation, compare two tools on the same task, or fix an output that sounds right and isn't.
 
-The scale is **34 learning paths, 522 lessons and 3,000+ exercises across 23 exercise types** on ChatGPT, Claude, Gemini, Perplexity, prompting, agents and automation. Streaks, ranks and timed duels against a skill-matched opponent keep the habit going. It is rated 4.8 on the US App Store, with 100+ ratings worldwide.
+The scale is **34 learning paths, 522 lessons and 3,000+ exercises across 23 exercise types** on ChatGPT, Claude, Gemini, Perplexity, prompting, agents and automation. Streaks, ranks and timed duels against a skill-matched opponent keep the habit going. It is rated 4.7 on the US App Store, with 100+ ratings worldwide.
 
 If you want AI skills for writing, research, analysis or day-to-day admin, Iro goes deeper on that than a design school can. If you want UX skills as well, Uxcel covers more.
 
@@ -74,7 +74,7 @@ Both start free, but the free tiers differ. Uxcel's Starter plan opens the first
 
 **Uxcel Pro** is listed on the US App Store at **$24.99 and $38.99 a month** and **$71.99 to $284.99 a year**, without naming which you get. Its website also sells Lifetime Pro and runs rotating discounts, and shows a 14-day money-back guarantee.
 
-**Iro AI Pro** is one price: **$9.99 a month or $49.99 a year**, with a 7-day free trial on the annual plan. Apple bills it, so you can cancel any time in Settings, then your name, then Subscriptions.
+**Iro AI Pro** is one price: **$9.99 a month or $49.99 a year**, with a 7-day free trial on the annual plan. Apple bills it in the iPhone app, so you can cancel any time in Settings, then your name, then Subscriptions.
 
 ## Should you choose Iro AI or Uxcel?
 
