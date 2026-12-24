@@ -117,7 +117,7 @@ Feedback is what speeds this up. Iro's [Prompt Lab](/prompt-engineering-app) sco
 
 Rarely in structure. The same context, role, task and format approach works across ChatGPT, Claude, Gemini and Perplexity, which is why the skill transfers. What changes is which tool you reach for: one with live search and citations is better for anything factual, and some are stronger with long documents. The tool-specific paths for [ChatGPT](/learn-chatgpt) and [Claude](/learn-claude) apply these patterns inside each app.
 
-Whichever tool you use, prompting is one part of a bigger skill that also covers tool choice and judging output. The [Learn AI hub](/blog/ai-fluency) covers the rest. When you want ready-made starting points, the [AI prompt library](/ai-prompts) has prompts to adapt, the [path library](/paths) has guided practice by tool and job, and the free [AI literacy test](/quiz) shows where you stand in about two minutes.
+Whichever tool you use, prompting is one part of a bigger skill that also covers tool choice and judging output. The [Learn AI hub](/blog/ai-fluency) covers the rest. When you want ready-made starting points, the [AI prompt library](/ai-prompts) has prompts to adapt, the [path library](/paths) has guided practice by tool and job, and the free [AI literacy test](/quiz) shows where you stand in about four minutes.
 
 ## Posts in this pillar
 

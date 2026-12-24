@@ -1,7 +1,7 @@
 # Iro AI — security policy (RFC 9116)
 # https://tryiro.com/.well-known/security.txt
 
-Contact: https://tryiro.com/about
+Contact: mailto:support@tryiro.com
 Expires: 2027-05-24T00:00:00.000Z
 Preferred-Languages: en
 Canonical: https://tryiro.com/.well-known/security.txt

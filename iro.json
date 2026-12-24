@@ -72,7 +72,7 @@
       "publisher": {
         "@id": "https://tryiro.com/#organization"
       },
-      "description": "Iro AI is an iOS app (with a web app at app.tryiro.com) that teaches practical AI fluency through 5-minute gamified lessons, hands-on prompt practice, timed AI duels, weekly AI news, XP, streaks, and 16 competitive ranks. Custom Paths generate a complete learning path on any topic the user names, and Ask Iro — the built-in AI coach — works by chat or voice.",
+      "description": "Iro AI is an iOS app (with a web app at app.tryiro.com) that teaches practical AI fluency through 5-minute gamified lessons, hands-on prompt practice, timed AI duels, weekly AI news, XP, streaks, and six competitive ranks. Custom Paths generate a complete learning path on any topic the user names, and Ask Iro — the built-in AI coach — works by chat or voice.",
       "featureList": [
         "34 learning paths across ChatGPT, Claude, Gemini, Perplexity, prompt engineering, AI agents, automation, image/video generation, vibe coding, work, marketing, finance, and more",
         "522 lessons and 3,000+ exercises across 23 exercise types",
@@ -82,9 +82,9 @@
         "Timed AI duels against a skill-matched opponent from a curated pool",
         "Weekly AI news briefings",
         "Daily challenges with streak tracking",
-        "XP and 16 ranks across six tiers (Bronze III → Diamond I → Iridescent)",
+        "XP and six ranks (Bronze, Silver, Gold, Platinum, Diamond, Iridescent)",
         "Operator Build: a visible AI skill profile scored across prompting, tools, automation, creative AI, and work skills",
-        "Free on iPhone: every path open, one full lesson a day on a battery that recharges overnight (in the web app, the first lesson is free). Pro is unlimited lessons, Prompt Lab, Image Lab, duels, Custom and Community Paths, lesson podcasts and certificate claiming",
+        "One full lesson a day, free, with every path open, on iPhone and on the web. Pro is unlimited lessons, Prompt Lab, Image Lab, duels, Custom and Community Paths, lesson podcasts and certificate claiming",
         "A Certificate of Completion for each of the 34 paths, each with its own credential ID: earned free, claimed with your name on Pro",
         "Community Paths (Pro): a library of learning paths built by other learners; browsing and liking are free",
         "Lesson podcasts (Pro): any lesson as a 2-3 minute episode with two hosts, Sam and Ava. Live on iOS and the web",
@@ -106,21 +106,21 @@
           "name": "Free",
           "price": "0",
           "priceCurrency": "USD",
-          "description": "Every lesson in all 34 paths is free, with a battery that gives you a full lesson every day and recharges overnight. Includes XP, streaks, ranks, and daily challenges. No credit card required. This is the iPhone app’s free plan; in the web app at app.tryiro.com the first lesson is free, and a new web account may then need Pro."
+          "description": "One full lesson a day, free, with all 34 paths open. Includes XP, streaks, ranks, and daily challenges. No credit card required."
         },
         {
           "@type": "Offer",
           "name": "Pro Annual",
           "price": "49.99",
           "priceCurrency": "USD",
-          "description": "$49.99 a year (about $4.17 a month). Includes 7-day free trial. Saves 58% versus paying monthly ($49.99 vs $119.88 a year). Billed via Apple App Store."
+          "description": "$49.99 a year (about $4.17 a month). Includes 7-day free trial. Saves 58% versus paying monthly ($49.99 vs $119.88 a year). Billed by Apple in the iPhone app and by our payment provider on the web."
         },
         {
           "@type": "Offer",
           "name": "Pro Monthly",
           "price": "9.99",
           "priceCurrency": "USD",
-          "description": "$9.99 a month. No trial. Cancel anytime. Billed via Apple App Store."
+          "description": "$9.99 a month. No trial. Cancel anytime. Billed by Apple in the iPhone app and by our payment provider on the web."
         }
       ],
       "availableLanguage": ["en","es","fr","de","pt-BR","it","zh-Hans"]
@@ -459,15 +459,19 @@
       },
       {
         "q": "Is Iro AI free?",
-        "a": "Yes. On iPhone, you can use Iro for free with a battery that gives you a full lesson every day and recharges overnight, plus extra charges from the Daily Challenge, inviting a friend, or gems. Every learning path is open on the free tier, across all 23 exercise types. Iro Pro adds unlimited lessons and practice, the Prompt Lab, the Image Lab, AI Duels, unlimited Custom Paths and Community Paths, and unlimited Ask Iro guidance. You can start with a 7-day free trial and upgrade only if you want the unlimited experience. The daily free lesson is the iPhone app's free plan. In the web app at app.tryiro.com your first lesson is free, and after that you may need Pro to keep going there."
+        "a": "Yes. You get one full lesson a day, free, on iPhone and on the web, and you can earn an extra one by inviting a friend or with gems. Every learning path is open, across all 23 exercise types. Iro Pro adds unlimited lessons and practice, the Prompt Lab, the Image Lab, AI Duels, unlimited Custom Paths and Community Paths, and unlimited Ask Iro guidance. You can start with a 7-day free trial and upgrade only if you want the unlimited experience."
       },
       {
         "q": "What does Iro AI cost?",
-        "a": "Pro Annual is $49.99 a year (about $4.17 a month) and includes a 7-day free trial. Pro Monthly is $9.99 a month with no trial. Both are billed via the Apple App Store. The annual plan saves 58% versus paying monthly ($49.99 vs $119.88 a year). Cancel anytime."
+        "a": "Pro Annual is $49.99 a year (about $4.17 a month) and includes a 7-day free trial. Pro Monthly is $9.99 a month with no trial. The annual plan saves 58% versus paying monthly ($49.99 vs $119.88 a year). Web prices are in US dollars, and only App Store prices vary by country. In the iPhone app, Apple bills you. On the web, our payment provider does. You can cancel either one anytime."
       },
       {
         "q": "Can I cancel anytime?",
-        "a": "Yes. Subscriptions are managed through Apple subscription settings on iOS."
+        "a": "Yes. If you subscribed in the iPhone app, cancel in your Apple subscription settings. If you subscribed on the web, use the manage link in your confirmation email, or write to support@tryiro.com, any time before your trial or billing period ends. Do it at least a day ahead, because the renewal can be charged up to an hour before the end. You keep Pro until the period ends. Web plans renew until you cancel, and a web trial becomes a paid plan unless you cancel it first."
+      },
+      {
+        "q": "Can I get a refund?",
+        "a": "If you paid on the web, email support@tryiro.com within 14 days of a charge for a full refund. After that, we decide case by case. This does not limit any rights you have by law. If you paid in the iPhone app, Apple handles refunds at reportaproblem.apple.com."
       },
       {
         "q": "What devices does Iro AI run on?",
@@ -482,7 +486,7 @@
         "a": "522 lessons and 3,000+ exercises across 34 learning paths and 23 exercise types."
       },
       {
-        "q": "What are the rank tiers?",
+        "q": "What are the ranks?",
         "a": "Bronze, Silver, Gold, Platinum, Diamond, Iridescent."
       },
       {
@@ -499,7 +503,7 @@
       },
       {
         "q": "Does Iro have an AI coach with voice?",
-        "a": "Yes. Ask Iro explains graded answers, breaks down concepts, and runs adaptive pop quizzes — by chat or voice. Free taste included; unlimited with Pro."
+        "a": "Yes. Ask Iro explains graded answers, breaks down concepts, and runs adaptive pop quizzes — by chat or voice. You get 10 free Ask Iro questions; unlimited with Pro."
       },
       {
         "q": "How is Iro different from a video course?",
@@ -507,7 +511,7 @@
       },
       {
         "q": "What is the AI IQ test?",
-        "a": "A free 10-question quiz at /quiz that takes about 2 minutes, ranks Bronze-to-Diamond, and recommends a learning path."
+        "a": "A free 10-question quiz at /quiz that takes about four minutes, ranks Bronze-to-Diamond, and recommends a learning path."
       },
       {
         "q": "How do I delete my account?",
@@ -529,7 +533,7 @@
       },
       {
         "term": "Battery",
-        "definition": "Iro's free-tier practice mechanic. You get a full lesson every day, the battery recharges overnight, and you can earn extra charges from the Daily Challenge or by inviting a friend. Iro Pro removes the limit with unlimited lessons."
+        "definition": "Iro's free-tier practice mechanic. It holds your one full lesson a day, free, and recharges overnight. You can earn an extra charge by inviting a friend or with gems. Iro Pro removes the limit with unlimited lessons."
       },
       {
         "term": "AI fluency",

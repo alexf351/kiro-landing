@@ -100,7 +100,7 @@ Every app above is a tool, and the same tool gives very different results to dif
 
 **Iro AI** is our app, built for exactly that job: an iPhone app of five-minute lessons that make you practice rather than watch. In the Prompt Lab (Pro) you write real prompts and get them scored on clarity, specificity, constraints and context, and drills train you to [spot a confident wrong answer](/blog/spot-ai-hallucinations). Tool courses cover ChatGPT, Claude, Gemini, Grok, Copilot, Perplexity and ElevenLabs, so the lessons line up with the apps on this list.
 
-The free tier opens all 34 curated paths, paced by a daily battery. To be clear about what Iro isn't: it won't draft your email or answer a research question. It makes you better at getting those from the assistant you already use, and there's more on how it works on iOS in [learning AI on your iPhone](/learn-ai-on-iphone).
+All 34 curated paths are open, and you get one full lesson a day, free. To be clear about what Iro isn't: it won't draft your email or answer a research question. It makes you better at getting those from the assistant you already use, and there's more on how it works on iOS in [learning AI on your iPhone](/learn-ai-on-iphone).
 
 ## FAQ
 
@@ -122,7 +122,7 @@ Open Settings, tap Action Button, swipe to Shortcut, then tap the option below i
 
 **What is the best app to learn AI on iPhone?**
 
-Iro AI is built for it: five-minute lessons where you practice prompting, check AI answers for mistakes, and work through courses on ChatGPT, Claude, Gemini, Perplexity and other tools. It's free to start, with every curated path open on the free tier. Assistant apps do the task; Iro trains the skill of using them.
+Iro AI is built for it: five-minute lessons where you practice prompting, check AI answers for mistakes, and work through courses on ChatGPT, Claude, Gemini, Perplexity and other tools. You get one full lesson a day, free, with every curated path open on the free tier. Assistant apps do the task; Iro trains the skill of using them.
 
 **Are AI apps for iPhone free?**
 

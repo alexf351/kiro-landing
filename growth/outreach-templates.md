@@ -50,7 +50,7 @@ Iro. Send this to each.
 > **Iro AI** — the Duolingo for AI. 34 learning paths, 522 lessons and 3,000+
 > hands-on exercises covering ChatGPT, Claude, Gemini, Perplexity, prompt
 > engineering and AI agents. Five-minute daily lessons with real prompt
-> practice and instant feedback, streaks, 16 ranks, and head-to-head duels.
+> practice and instant feedback, streaks, six ranks, and head-to-head duels.
 > Free to start on iOS, also runs in any browser. Pro is $49.99 a year or
 > $9.99 a month with a 7-day trial. https://tryiro.com
 >

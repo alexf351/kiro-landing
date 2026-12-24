@@ -27,7 +27,7 @@ pillar: "ai-learning-apps"
 ## TL;DR
 
 - DataCamp is strongest at coding and data: Python, SQL, R, machine learning and building AI apps. It also has a nine-hour, no-code AI Fundamentals track for beginners.
-- If you want to use AI tools rather than build them, a practice app or a free course fits better. Iro AI (ours) is free to start, then $9.99 a month or $49.99 a year.
+- If you want to use AI tools rather than build them, a practice app or a free course fits better. Iro AI (ours) gives you one full lesson a day, free, then $9.99 a month or $49.99 a year.
 - Free options: OpenAI Academy, Anthropic's AI Fluency course and Elements of AI. For a certificate: Google AI Essentials.
 - DataCamp Premium is listed at $35 a month, or $330 a year with a Black Friday price of $132 until November 29, 2026.
 
@@ -44,7 +44,7 @@ If you want to _use_ AI rather than build it, you probably don't need a data sci
 
 | Option | Best for | Cost (US) | Coding? |
 | --- | --- | --- | --- |
-| [Iro AI](/best-ai-learning-app) (ours) | Daily practice using AI tools | Free to start; Pro $9.99/mo or $49.99/yr | None |
+| [Iro AI](/best-ai-learning-app) (ours) | Daily practice using AI tools | One full lesson a day, free; Pro $9.99/mo or $49.99/yr | None |
 | OpenAI Academy | Short courses on ChatGPT | Free with a ChatGPT account | None |
 | Anthropic AI Fluency | A framework for working with AI | Free | None |
 | Elements of AI | What AI is and isn't | Free | None |
@@ -78,7 +78,7 @@ DataCamp's pricing page says you can cancel at any time, and that monthly plans 
 
 Iro AI is our app, so weigh this accordingly. It teaches one thing: using AI tools well, with no code. Lessons take about five minutes. You write real prompts in the Prompt Lab and get them scored, learn to catch hallucinations and made-up sources, and practise with ChatGPT, Claude, Gemini and Perplexity on everyday work tasks.
 
-It is **34 learning paths, 522 lessons and 3,000+ exercises across 23 exercise types**. Every path is open on the free tier, paced by a battery that gives you a full lesson a day. Pro is one price, **$9.99 a month or $49.99 a year**, with a 7-day free trial on the annual plan, billed by Apple so you can cancel any time in Settings. It runs on iPhone and the web (Android is in development), makes no job or income promises, and is rated 4.8 on the US App Store, with 100+ ratings worldwide.
+It is **34 learning paths, 522 lessons and 3,000+ exercises across 23 exercise types**. Every path is open, and you get one full lesson a day, free. Pro is one price, **$9.99 a month or $49.99 a year**, with a 7-day free trial on the annual plan, billed by Apple in the iPhone app so you can cancel any time in Settings. It runs on iPhone and the web (Android is in development), makes no job or income promises, and is rated 4.7 on the US App Store, with 100+ ratings worldwide.
 
 **Pick it if** you want to be better at using AI at work this month. **Skip it if** you want to code, analyse data or build AI apps: that is DataCamp's job. Head-to-head: [Iro AI vs DataCamp](/blog/iro-ai-vs-datacamp).
 
@@ -125,7 +125,7 @@ No, not to use AI tools well. Prompting, checking answers and choosing the right
 
 **What is a free alternative to DataCamp for AI?**
 
-OpenAI Academy, Anthropic's AI Fluency course and Elements of AI are free. Iro AI is free to start, with every path open and a battery that gives you a full lesson a day. DataCamp's own free tier includes the first chapter of every course.
+OpenAI Academy, Anthropic's AI Fluency course and Elements of AI are free. Iro AI gives you one full lesson a day, free, with every path open. DataCamp's own free tier includes the first chapter of every course.
 
 **How much does DataCamp cost?**
 

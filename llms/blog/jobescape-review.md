@@ -7,7 +7,7 @@ app_store: "https://apps.apple.com/app/id6759628066"
 language: en-US
 keywords: ["Jobescape review", "Jobescape reviews", "is Jobescape legit", "Jobescape scam", "Jobescape price", "Jobescape refund", "cancel Jobescape", "Jobescape app"]
 date_published: "2026-11-04"
-date_modified: "2026-11-21"
+date_modified: "2026-12-23"
 reading_time_minutes: 7
 author: "Alex Furukawa"
 license: "© 2026 Iro AI"
@@ -21,13 +21,13 @@ pillar: "ai-learning-apps"
 
 **Canonical:** https://tryiro.com/blog/jobescape-review
 **Published:** 2026-11-04
-**Updated:** 2026-11-21
+**Updated:** 2026-12-23
 **Reading time:** ~7 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
 ## TL;DR
 
-- Jobescape's terms name DataDreamer AI Inc., a Delaware corporation, as the company you contract with. The App Store lists the seller as Nomad Venture Studio (FZC), and 2024 press coverage described Jobescape as a Kazakh start-up.
+- Jobescape's terms name Nomad Venture Studio FZE, a company registered in Sharjah, UAE, as the company you contract with. The App Store lists the seller as Nomad Venture Studio (FZC), and 2024 press coverage described Jobescape as a Kazakh start-up.
 - It is a real company selling a real course app. Nothing we found suggests a scam; what deserves your attention is the purchase terms, not the lessons.
 - On the App Store, Premium is $29.99 a month, $59.99 for three months or $117.99 a year. Website plans are sold after an onboarding quiz, and an introductory offer renews automatically at the full plan price.
 - The money-back guarantee only applies if you follow the plan for 28 days in a row in your first month and can prove it. Jobescape's help center adds finishing every course and three months of documented job-seeking.
@@ -37,11 +37,11 @@ pillar: "ai-learning-apps"
 
 Jobescape is a legitimate company with a working product and a large review base. Its weak spot is the purchase terms: a low entry price that renews automatically, a 24-hour cancellation cutoff, and a money-back guarantee with conditions most buyers will not meet. If you go in knowing that, it can be a reasonable way to get a structured start with AI tools at work.
 
-Every claim here comes from Jobescape's App Store listing, its Terms and Conditions and Subscription Terms (both dated October 2025), its help center, Trustpilot and published press coverage. We make a competing app, so weigh our view accordingly. Last reviewed November 2026.
+Every claim here comes from Jobescape's App Store listing, its Terms and Conditions and Subscription Terms (both dated October 2025), its help center, Trustpilot and published press coverage. We make a competing app, so weigh our view accordingly. Last reviewed November 2026; the company name, governing law and arbitration terms were rechecked on December 23, 2026.
 
 ## Who makes Jobescape
 
-Jobescape's Terms and Conditions and Subscription Terms name **DataDreamer AI Inc.**, a Delaware corporation with a registered address in Dover, Delaware, as the company you are contracting with. The App Store lists a different name as the developer and seller: **Nomad Venture Studio (FZC)**. Two names is common for app companies that use a separate entity for each store or market, but it is worth knowing who your agreement is with if you ever need to complain.
+On December 23, 2026 the [terms](https://jobescape.me/terms-and-conditions) name **Nomad Venture Studio FZE** (Sharjah, UAE) as the company you are contracting with. An earlier version of this page named DataDreamer AI Inc.; the current terms do not mention it. The App Store lists the developer and seller as **Nomad Venture Studio (FZC)**, the same studio name with a different company ending. If you ever need to complain, use the name printed in the terms, because that is who your agreement is with.
 
 The Times of Central Asia reported in June 2024 that Jobescape was a Kazakh start-up, quoting co-founder and CEO Miras Sovetov, and that it had raised $450,000 at that point. The current iPhone app was released in October 2025, according to third-party app trackers. Support is by email at the address in its terms, or through the help center's live chat.
 
@@ -84,9 +84,11 @@ EU and EEA residents normally have 14 days to withdraw from a digital purchase. 
 
 ## If you have a dispute
 
-The Terms and Conditions send disputes to **binding individual arbitration** run by National Arbitration & Mediation, and you waive the right to a jury trial or a class action. Small-claims court and intellectual property matters are the exceptions.
+If you live in the US, the Terms and Conditions send disputes to **binding individual arbitration** run by National Arbitration & Mediation, and you waive the right to a jury trial or a class action. Small-claims court and intellectual property matters are the exceptions.
 
-Before you can file, you must send a signed written notice to Jobescape's support address, then negotiate in good faith for 60 days, including at least one video call that you attend personally, even if you have a lawyer. For US users the terms are governed by Delaware law, though the arbitration section tells the arbitrator to apply Florida law. Outside the US, the law of England and Wales applies. The terms mention a right to opt out of arbitration, but we did not find the steps for doing so in the text.
+Before you can file, you must send a signed written notice to Jobescape's support address, then negotiate in good faith for 60 days, including at least one video call that you attend personally, even if you have a lawyer. The terms are governed by the laws of England and Wales, except where other law prohibits that, and the arbitration section tells the arbitrator to apply Florida law.
+
+**You can opt out of arbitration.** Send written notice to support@jobescape.me within 30 days of the date you first accepted the terms. Give your full name and account email address, and say that you opt out.
 
 For a charge you did not expect, a refund request to Apple (for App Store purchases) or a dispute through PayPal or your card issuer is usually faster than any of this.
 
@@ -121,9 +123,9 @@ The negative reviews cluster around the same few things: being charged more than
 
 Iro AI is our app, so weigh this accordingly. If what drew you to Jobescape was getting genuinely useful with AI at work in a few minutes a day, Iro does it by practice rather than reading: you write real prompts in the Prompt Lab and get them scored, learn to spot AI mistakes, and keep the habit going with streaks, ranks and timed duels against a skill-matched opponent.
 
-On price, since that is what brings most people to a review like this: Iro is **free to start**, with a battery that gives you a full lesson every day and recharges overnight. Pro is **$9.99 a month or $49.99 a year**, the annual plan includes a 7-day free trial, and it is billed by Apple, so cancelling is the same two taps in Settings. That is a third of Jobescape's App Store monthly price, and less than half its yearly one. There is no intro rate that converts to a higher one.
+On price, since that is what brings most people to a review like this: Iro gives you **one full lesson a day, free**. Pro is **$9.99 a month or $49.99 a year**, the annual plan includes a 7-day free trial, and it is billed by Apple in the iPhone app, so cancelling is the same two taps in Settings. That is a third of Jobescape's App Store monthly price, and less than half its yearly one. There is no intro rate that converts to a higher one.
 
-For scale: **34 learning paths, 522 lessons and 3,000+ exercises across 23 exercise types**, covering ChatGPT, Claude, Gemini, Perplexity, prompting, agents and automation, with every path open on the free tier. See [exactly what the free tier includes](/free-ai-learning-app), or take the [two-minute AI rank quiz](/quiz) first. If you are weighing a course against an app, see [AI learning app vs AI bootcamp](/blog/ai-app-vs-ai-bootcamp).
+For scale: **34 learning paths, 522 lessons and 3,000+ exercises across 23 exercise types**, covering ChatGPT, Claude, Gemini, Perplexity, prompting, agents and automation, with every path open on the free tier. See [exactly what the free tier includes](/free-ai-learning-app), or take the [four-minute AI rank quiz](/quiz) first. If you are weighing a course against an app, see [AI learning app vs AI bootcamp](/blog/ai-app-vs-ai-bootcamp).
 
 For a full side-by-side, see [Iro vs Jobescape](/blog/iro-ai-vs-jobescape), or more options in [the best Jobescape alternatives](/blog/jobescape-alternatives).
 
@@ -131,7 +133,7 @@ For a full side-by-side, see [Iro vs Jobescape](/blog/iro-ai-vs-jobescape), or m
 
 **Is Jobescape legit?**
 
-Yes. Jobescape is an established AI course app with a large review base, sold on the App Store and its website. Its terms name DataDreamer AI Inc., a Delaware corporation, as the operator. The part to check carefully is the purchase terms, especially automatic renewals and the conditions on its money-back guarantee.
+Yes. Jobescape is an established AI course app with a large review base, sold on the App Store and its website. Its terms name Nomad Venture Studio FZE, a company registered in Sharjah, UAE, as the operator. The part to check carefully is the purchase terms, especially automatic renewals and the conditions on its money-back guarantee.
 
 **Is Jobescape a scam?**
 
@@ -147,7 +149,7 @@ Only in limited cases. Its Subscription Terms offer a full refund if you contact
 
 **Who owns Jobescape?**
 
-Its terms name DataDreamer AI Inc., a Delaware corporation. The App Store lists Nomad Venture Studio (FZC) as the seller, and 2024 press coverage described Jobescape as a Kazakh start-up led by co-founder and CEO Miras Sovetov.
+Its terms name Nomad Venture Studio FZE, a company registered in Sharjah, UAE (checked December 23, 2026). The App Store lists Nomad Venture Studio (FZC) as the seller, and 2024 press coverage described Jobescape as a Kazakh start-up led by co-founder and CEO Miras Sovetov.
 
 **How do I cancel Jobescape?**
 

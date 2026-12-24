@@ -108,7 +108,7 @@ Leave it for quick questions, short drafts and everyday rewriting. You won't see
 
 If you're on Pro, the launch week is a free trial worth using on purpose: save one genuinely hard task, give it a clear brief with the context, the goal and what a good result looks like, and compare the result with what your usual model gives you. That briefing habit is the skill that makes a stronger model pay off, and it carries over to every release after this one.
 
-Iro's [Claude path](/learn-claude) builds it in 5-minute lessons: writing briefs for long tasks, choosing the right model for the job, and checking answers before you rely on them. If you want to see where you stand first, the [AI rank quiz](/quiz) takes about two minutes.
+Iro's [Claude path](/learn-claude) builds it in 5-minute lessons: writing briefs for long tasks, choosing the right model for the job, and checking answers before you rely on them. If you want to see where you stand first, the [AI rank quiz](/quiz) takes about four minutes.
 
 ## FAQ
 

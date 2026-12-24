@@ -19,7 +19,7 @@
     "ChatGPT vs Google Gemini"
   ],
   "datePublished": "2026-06-05",
-  "dateModified": "2026-06-20",
+  "dateModified": "2026-12-23",
   "readingTime": 7,
   "articleSection": "AI tools",
   "feedCategory": "AI tools",
@@ -59,17 +59,17 @@
     {
       "id": "answer",
       "heading": "ChatGPT vs Gemini: the short answer",
-      "html": "<p><strong>Use ChatGPT if you want the most versatile, polished all-rounder; use Gemini if your work already lives inside Google.</strong> ChatGPT (OpenAI) has the biggest ecosystem: voice, image generation, custom GPTs, and a huge library of integrations. Gemini (Google) is built into Docs, Gmail, and Sheets and is the natural choice when you want AI right where you already work. Both have generous free tiers, so for most people either one is genuinely good enough.</p>"
+      "html": "<p><strong>Use ChatGPT if you want the most versatile, polished all-rounder; use Gemini if your work already lives inside Google.</strong> ChatGPT (OpenAI) has the biggest ecosystem: voice, image generation, Projects, plugins, and a huge library of integrations. Gemini (Google) is built into Docs, Gmail, and Sheets and is the natural choice when you want AI right where you already work. Both have generous free tiers, so for most people either one is genuinely good enough.</p>"
     },
     {
       "id": "table",
       "heading": "ChatGPT vs Gemini, side by side",
-      "html": "<div class=\"cmp-wrap\"><table class=\"cmp-table\"><thead><tr><th></th><th>ChatGPT</th><th>Gemini</th></tr></thead><tbody><tr><th>Maker</th><td>OpenAI</td><td>Google</td></tr><tr><th>Best for</th><td>Versatile, everyday all-round use</td><td>Working inside Google apps</td></tr><tr><th>Ecosystem</th><td>Largest: voice, image gen, custom GPTs, integrations</td><td>Deep Google integration (Docs, Gmail, Sheets, Android)</td></tr><tr><th>Free tier</th><td>Generous</td><td>Generous, especially in Google apps</td></tr><tr><th>Multimodal</th><td>Strong (text, image, voice, data)</td><td>Strong (text, image, long context, media)</td></tr><tr><th>Cites sources</th><td>Limited</td><td>Some, when it searches the web</td></tr></tbody></table></div><p class=\"meta-note\">Features and plans change often. Check each tool for current details. Last reviewed June 2026.</p>"
+      "html": "<div class=\"cmp-wrap\"><table class=\"cmp-table\"><thead><tr><th></th><th>ChatGPT</th><th>Gemini</th></tr></thead><tbody><tr><th>Maker</th><td>OpenAI</td><td>Google</td></tr><tr><th>Best for</th><td>Versatile, everyday all-round use</td><td>Working inside Google apps</td></tr><tr><th>Ecosystem</th><td>Largest: voice, image gen, Projects, plugins, integrations</td><td>Deep Google integration (Docs, Gmail, Sheets, Android)</td></tr><tr><th>Free tier</th><td>Generous</td><td>Generous, especially in Google apps</td></tr><tr><th>Multimodal</th><td>Strong (text, image, voice, data)</td><td>Strong (text, image, long context, media)</td></tr><tr><th>Cites sources</th><td>Limited</td><td>Some, when it searches the web</td></tr></tbody></table></div><p class=\"meta-note\">Features and plans change often. Check each tool for current details. Last reviewed June 2026.</p>"
     },
     {
       "id": "chatgpt",
       "heading": "Where ChatGPT wins",
-      "html": "<p>ChatGPT is the safest default if you want one assistant for everything. Its strengths:</p><ul><li><strong>Breadth.</strong> Voice mode, image generation, data analysis, and custom GPTs in one place.</li><li><strong>Ecosystem.</strong> The largest set of third-party integrations and community know-how.</li><li><strong>Polish.</strong> It tends to feel the most refined for general writing and everyday questions.</li></ul><p>If you're not embedded in Google's apps, ChatGPT is the easier first pick. New to it? Start with <a href=\"/learn-chatgpt\">learning ChatGPT</a>.</p>"
+      "html": "<p>ChatGPT is the safest default if you want one assistant for everything. Its strengths:</p><ul><li><strong>Breadth.</strong> Voice mode, image generation, data analysis, and <a href=\"/blog/what-replaced-custom-gpts\">Projects and plugins</a> in one place.</li><li><strong>Ecosystem.</strong> The largest set of third-party integrations and community know-how.</li><li><strong>Polish.</strong> It tends to feel the most refined for general writing and everyday questions.</li></ul><p>If you're not embedded in Google's apps, ChatGPT is the easier first pick. New to it? Start with <a href=\"/learn-chatgpt\">learning ChatGPT</a>.</p>"
     },
     {
       "id": "gemini",

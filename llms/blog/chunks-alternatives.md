@@ -68,7 +68,7 @@ Per tell three: everything below is either published by the company or observabl
 | App | Best for | What you get | Free tier | Platforms |
 | --- | --- | --- | --- | --- |
 | Chunks | General microlearning | Short daily microlearning sessions | Not verified by us | Not verified by us |
-| Iro AI _(ours)_ | Using AI tools well | 34 curated paths, 522 lessons, 3,000+ exercises across 23 exercise types | Every path open, paced by a Battery that gives a lesson a day and recharges overnight | iOS, plus a web app where the first lesson is free with no signup. Android in development. |
+| Iro AI _(ours)_ | Using AI tools well | 34 curated paths, 522 lessons, 3,000+ exercises across 23 exercise types | Every path open, one full lesson a day, free | iOS, plus any browser with no signup to start. Android in development. |
 | Brilliant | Maths, logic, CS foundations | Curated interactive problem sets | Not verified by us | iOS, Android, web |
 | Khan Academy | Academic foundations | Curated courses and exercises, from a non-profit | Free, with no paid tier | iOS, Android, web |
 
@@ -80,13 +80,13 @@ Per tell three: everything below is either published by the company or observabl
 
 **One slot, and we will not argue for more than that.** If you want to get good at using AI tools, Iro is a curriculum rather than a library: 34 paths across ChatGPT, Claude, Gemini, Perplexity, prompt engineering, agents and automation, with 522 lessons and 3,000+ exercises across 23 exercise types.
 
-The sessions are doing-shaped. The Prompt Lab has you write a prompt and then scores it on clarity, specificity, constraints and context, telling you which part was weak. Others have you catch a fabricated citation in a plausible answer, or pick between two tools and find out why one loses. Duels match you against a skill-matched opponent. Streaks, XP and 16 ranks handle the habit; the Battery paces new lessons at one a day and recharges overnight.
+The sessions are doing-shaped. The Prompt Lab has you write a prompt and then scores it on clarity, specificity, constraints and context, telling you which part was weak. Others have you catch a fabricated citation in a plausible answer, or pick between two tools and find out why one loses. Duels match you against a skill-matched opponent. Streaks, XP and six ranks handle the habit; the free plan gives you one full lesson a day.
 
 - **Breadth.** If you want to learn a bit about many things, a general microlearning app is a better product than ours and no amount of writing on our own blog changes that.
-- **Android.** Iro is iOS plus a web app where the first lesson is free with no signup. Android is in development with a waitlist on the home page. If you want a native Android app today, that settles it against us.
+- **Android.** Iro is iOS plus a web app with no signup to start. Android is in development with a waitlist on the home page. If you want a native Android app today, that settles it against us.
 - **Credentials.** Iro issues certificates for completed paths. It is not aligned to any professional exam and should not be chosen as if it were.
 
-The honest test is not reading this page. It is opening [app.tryiro.com](https://app.tryiro.com), which is free and needs no signup, and doing one exercise.
+The honest test is not reading this page. It is opening [app.tryiro.com](https://app.tryiro.com), with no signup to start, and doing one exercise.
 
 ## FAQ
 
@@ -108,7 +108,7 @@ Iro AI did, and Iro is one of the apps recommended on it. That is the same confl
 
 **What makes Iro AI different from general microlearning apps?**
 
-Scope and session shape. Iro's curated library is AI-focused &mdash; 34 paths and 3,000+ exercises on using AI tools well &mdash; and Custom Paths (a Pro feature) generate a path on any topic you name, from a typed subject, a link, a screenshot or a PDF, so it is not limited to that subject. And its sessions ask you to produce something and then tell you what was weak about it, including a Prompt Lab that scores prompts you write on clarity, specificity, constraints and context, and head-to-head duels matched by rating. It runs on iOS and in any browser at app.tryiro.com, where the first lesson is free with no signup.
+Scope and session shape. Iro's curated library is AI-focused &mdash; 34 paths and 3,000+ exercises on using AI tools well &mdash; and Custom Paths (a Pro feature) generate a path on any topic you name, from a typed subject, a link, a screenshot or a PDF, so it is not limited to that subject. And its sessions ask you to produce something and then tell you what was weak about it, including a Prompt Lab that scores prompts you write on clarity, specificity, constraints and context, and head-to-head duels matched by rating. It runs on iOS and in any browser at app.tryiro.com, with no signup to start.
 
 ## Read next
 

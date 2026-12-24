@@ -94,7 +94,7 @@ Both apps gamify, and it is worth being precise about how, because the marketing
 
 **Wondering has streaks**, personal ones plus **Friend Streaks** with up to three mutual friends, where you see each other's daily progress and can send a nudge. That is a genuinely good social hook and **Iro does not have an equivalent**. It also tracks accuracy and activity history and saves Knowledge Cards of key ideas.
 
-Where they diverge is the **progression and competition layer**. Iro adds XP, 16 competitive ranks, timed duels against a skill-matched opponent, daily challenges, chests along the path map, a mascot that evolves as you rank up, and an Operator Build profile that scores six skill areas and names your weakest.
+Where they diverge is the **progression and competition layer**. Iro adds XP, six competitive ranks, timed duels against a skill-matched opponent, daily challenges, chests along the path map, a mascot that evolves as you rank up, and an Operator Build profile that scores six skill areas and names your weakest.
 
 So the honest summary is not that one is gamified and the other is not. **Wondering's game layer is built around consistency; Iro's is built around competition and visible progression.** If a streak is enough to keep you coming back, Wondering's is a good one, and its friend version is better than anything we ship. If you need a ladder to climb and someone to beat, that is the deeper of the two systems.
 
@@ -106,7 +106,7 @@ Both are free to start. The paid tiers are where they separate.
 
 Annual against annual, that is **$40 a year more for Wondering, or about 80% more per month**.
 
-Two things make the gap wider than the headline. The $7.50 is an **early-supporter founding rate** rather than the standing price, so new subscribers should check what they are actually quoted. And the free tiers differ in kind: Iro opens **every one of its 34 paths** on the free tier, paced by a battery that gives you a full lesson a day, so the paid upgrade buys speed rather than access.
+Two things make the gap wider than the headline. The $7.50 is an **early-supporter founding rate** rather than the standing price, so new subscribers should check what they are actually quoted. And the free tiers differ in kind: Iro opens **every one of its 34 paths** and gives you one full lesson a day, free, so the paid upgrade buys speed rather than access.
 
 Cheaper is not automatically better. But if you are weighing two apps and one costs nearly twice as much for a broader, shallower treatment of your actual subject, that belongs in the decision.
 
@@ -118,7 +118,7 @@ Cheaper is not automatically better. But if you are weighing two apps and one co
 
 **Choose both if** you can justify two subscriptions. They are not really competing for the same hour.
 
-If you want a read on where you stand before spending anything, the [AI rank quiz](/quiz) is ten questions and about two minutes, with no signup and no card.
+If you want a read on where you stand before spending anything, the [AI rank quiz](/quiz) is ten questions and about four minutes, with no signup and no card.
 
 ## FAQ
 
@@ -148,7 +148,7 @@ Iro AI, by design. It is a single-subject app with 34 paths, 522 lessons and 3,0
 
 **Which app is more gamified, Wondering or Iro AI?**
 
-Both are, in different ways. Wondering has personal streaks and Friend Streaks with up to three mutual friends, plus accuracy and activity tracking. Iro adds XP, 16 competitive ranks, timed duels against a skill-matched opponent, daily challenges, chests and an evolving mascot. Wondering's system rewards consistency; Iro's rewards competition and visible progression.
+Both are, in different ways. Wondering has personal streaks and Friend Streaks with up to three mutual friends, plus accuracy and activity tracking. Iro adds XP, six competitive ranks, timed duels against a skill-matched opponent, daily challenges, chests and an evolving mascot. Wondering's system rewards consistency; Iro's rewards competition and visible progression.
 
 ## Read next
 

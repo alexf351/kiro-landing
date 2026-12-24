@@ -26,7 +26,7 @@ canonical_llm_reference: "https://tryiro.com/llms-full.txt"
 
 Lessons include: What AI Search Is Best For, Perplexity vs Chatbots vs Google, Asking Searchable Questions, Reading Citations Critically, Modes and Models in Perplexity, Checking Source Quality, Finding Recent Information, Researching a Market, Summarizing Multiple Sources, Avoiding Research Traps and Hallucinations.
 
-Iro builds research habits in short daily reps. Free to start.
+Iro builds research habits in short daily reps. One full lesson a day, free.
 
 ## Why AI research needs judgment
 
@@ -41,7 +41,7 @@ AI search can speed up research, but it does not remove the need to evaluate sou
 ## FAQ
 
 **Is there an app to learn Perplexity AI for research?**  
-Yes. Iro has a Perplexity path of 16 lessons, each about five minutes, on iPhone and the web. It covers asking searchable questions, reading citations critically, checking source quality, finding recent information, summarizing multiple sources and avoiding research traps, and every lesson ends in a hands-on exercise with feedback. Iro is free to start.
+Yes. Iro has a Perplexity path of 16 lessons, each about five minutes, on iPhone and the web. It covers asking searchable questions, reading citations critically, checking source quality, finding recent information, summarizing multiple sources and avoiding research traps, and every lesson ends in a hands-on exercise with feedback. Iro gives you one full lesson a day, free.
 
 **How long does it take to learn Perplexity?**  
 At one five-minute lesson a day, Iro's 16-lesson Perplexity path takes a little over two weeks. The lessons on searchable questions and reading citations pay off from the first few days.

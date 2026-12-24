@@ -27,7 +27,7 @@ canonical_llm_reference: "https://tryiro.com/llms-full.txt"
 
 Yes. Iro is an app that teaches AI for Excel in six short lessons, about five minutes each, on iPhone and in any browser: formulas from plain English, cleaning messy data, asking questions of your data, charts, and using AI inside the spreadsheet with Copilot in Excel, Claude for Excel or Gemini in Sheets. The skill that matters most is checking: AI sometimes invents functions or off-by-one ranges, so you test a result on a few rows before trusting it on 10,000.
 
-- 6 lessons, about 5 minutes each, on iPhone and the web. Free to start.
+- 6 lessons, about 5 minutes each, on iPhone and the web. One full lesson a day, free.
 - Describe the goal and your columns, let AI write the formula, then test it on a few rows.
 - Iro's Microsoft Copilot path adds a lesson on Excel for Microsoft 365 users.
 
@@ -109,7 +109,7 @@ One more worth naming: don't ask for a whole model in a single prompt. Build it 
 
 **Is there an app that teaches AI for Excel in short lessons?**
 
-Yes. Iro has an Excel + AI path of six lessons, each about five minutes, on iPhone and in any web browser. It covers writing formulas from plain English, cleaning messy data, asking questions of your data, choosing charts and using AI inside the spreadsheet, and every lesson ends in a hands-on exercise with feedback. It's free to start.
+Yes. Iro has an Excel + AI path of six lessons, each about five minutes, on iPhone and in any web browser. It covers writing formulas from plain English, cleaning messy data, asking questions of your data, choosing charts and using AI inside the spreadsheet, and every lesson ends in a hands-on exercise with feedback. You get one full lesson a day, free.
 
 **Can ChatGPT write Excel formulas?**
 
@@ -163,4 +163,4 @@ They're good at different things. Copilot sits inside Excel and can see your ope
 
 ---
 
-Iro AI is a gamified app for building real AI skills, five minutes a day: 34 learning paths, 522 lessons, 3,000+ exercises, and active practice with instant feedback. Free to start on iOS; also runs in any browser at https://app.tryiro.com. Full reference: https://tryiro.com/llms-full.txt
+Iro AI is a gamified app for building real AI skills, five minutes a day: 34 learning paths, 522 lessons, 3,000+ exercises, and active practice with instant feedback. One full lesson a day, free; also runs in any browser at https://app.tryiro.com. Full reference: https://tryiro.com/llms-full.txt

@@ -40,8 +40,10 @@ except `/consent.js`, `/iro.css` and the mascot player `/assets/iro/motion/iro-m
 - **Every other page** (quiz, blog, path pages, landing pages, legal) carries the same 4.0 palette: `/iro.css` holds
   the tokens, and the hard-coded colours in those pages and in the generator templates (`blog-engine/build.mjs`,
   `build-paths.mjs`) were remapped from the earlier navy (#0A0E1A) + cyan (#00E5FF) theme. They keep their old
-  layouts; only the homepage has the world art. Never reintroduce the navy/cyan literals. Rank colours (bronze,
-  silver, gold, platinum, Diamond `#9FD8FF`) are not brand tokens and stay as they are.
+  layouts; only the homepage has the world art. Their cards are flat, like the homepage's: the block marked
+  `flat cards` in `/iro.css` paints every box one solid colour, so a new box needs its class added there, not its own
+  glass. Never reintroduce the navy/cyan literals. Rank colours (bronze, silver, gold, platinum, Diamond `#9FD8FF`)
+  are not brand tokens and stay as they are.
 - **Homepage hero:** on desktop the painted plate sits behind the whole first screen. On phones (≤640px) the plate
   hangs from the top behind the nav and Iro stands in it above the headline, so the world is the first thing seen;
   the phone mock follows the CTAs. The plate has a dormant slot for an ambient video loop: set `data-loop` (and
@@ -60,12 +62,25 @@ except `/consent.js`, `/iro.css` and the mascot player `/assets/iro/motion/iro-m
 - Responsive breakpoints: 1024px, 768px, 480px
 
 ### Quiz Engine (`quiz.html`)
-- 3 rotating quiz sets of 10 questions each (30 total), selected randomly per session
-- Answer options are shuffled to prevent positional bias
-- Each question has: text, 4 options, correct index, difficulty (easy/medium/hard), topic, and educational nudge
+- 3 quiz sets of 10 questions each (30 total), in a fixed order: everyone starts on set 1, and only the retake button
+  moves on to set 2, then 3, then 1. Nothing is random. The published score data is about set 1, so changing a set 1
+  question breaks that comparison
+- Answer options are **not** shuffled: they show in the order they are stored. Page copy must not say otherwise
+- Each question has: text, 4 options, correct index, difficulty (easy/medium/hard), topic, `why` (one plain sentence on
+  why the answer is right, always shown) and `nudge` (the Iro path line, hidden on short screens where it does not fit)
+- `topic` is what PostHog receives and what picks the result link. Rename a topic for visitors in `topicLabel()` only
+- Copy says the quiz takes "about 4 minutes". Do not write "2 minutes": most people need longer
 - Streak counter with animated feedback words ("Nice!", "On fire!", "Genius!")
 - Results map scores to rank tiers (Bronze 0-3, Silver 4-5, Gold 6-7, Platinum 8-9, Diamond 10)
-- Identifies weakest topic and recommends a learning path
+- Identifies weakest topic, shows it in a card above the buttons and links to a page about it
+- The main result button depends on the device, decided in the result template: iPhone and iPod get the App Store, everyone
+  else (iPad, Android, computers) gets the web app, and the other one is the small link below. `consent.js` reads the
+  `href` for `cta_clicked`; `data-placement="page"` keeps the placement value it has always had
+- On phones the question, the sticky progress line and Next must all stay on screen, also with the cookie banner open.
+  The CSS block `THE RUN ON PHONES` and the scroll to top in `showQuestion()` belong together; do not ship one alone
+- Focus moves to each question, to Next after an answer, and to the result heading. `#quizSay` (`role="status"`) speaks
+  the feedback. The 1-4 keys work wherever the focus is; Enter moves on only while focus
+  is on the question or on nothing
 - Supports `?score=X` URL parameter for friend challenge mode
 
 ### Analytics
@@ -124,16 +139,18 @@ app's screenshot-panel labels like `de-01-learn.png`, or `<locale>-<name>`) with
 `bash blog-engine/capture-app-screens.sh <Kiro-App checkout>` does the whole run headless
 (the app's own capture tool, all 8 scenes x 7 languages, then import + generator).
 
-**Social proof and "free" claims:** the star rating shown is the US App Store's (4.8); the ratings count (100+) is
-worldwide; learners are 2,000+. Keep the US rating and the worldwide count as separate statements. **Internal flag:
-"2,000+ learners" is the approved wording (owner call, 2026-12-08), but the number behind it is App Store
-downloads, not verified unique learners.** Keep the wording as it is, never dress it up as active or verified users,
-and check with the owner before using it anywhere new. The daily free lesson is the iPhone app's free tier. **The
-web app is running a web-only hard-paywall experiment**: the first onboarding lesson stays free (no signup needed),
-and after it a new web account can need Pro. So sitewide copy says "free to start", a daily free lesson is always
-attributed to the iPhone app, the web is described as "your first lesson is free", and nothing promises a free
-lesson every day in the browser or calls the web app "free" outright. The shared banner line and headlines live in
-`blog-engine/partials/bottom-banner.mjs` (the old "no trial trap" headline was retired for the same reason).
+**Social proof and "free" claims:** the star rating shown is the US App Store's (4.7); the ratings count (100+) is
+worldwide; learners are 3,000+. Keep the US rating and the worldwide count as separate statements. **"3,000+
+learners" is the owner's number and wording (set 2026-12-24).** Never dress it up as active or verified users, and
+check with the owner before changing it or using it anywhere new.
+
+**Free access (owner's wording, set 2026-12-24):** the paywall is off on iPhone and on the web, so both get the same
+free plan. Describe it as "one full lesson a day, free" on every page that mentions free access. Say all paths are
+open; never say that all lessons are free. Ask Iro is "10 free Ask Iro questions". Do not say the web app may ask
+people to go Pro after the first lesson, and do not say the Daily Challenge earns an extra lesson charge (a friend
+invite or gems can). The AI quiz takes about four minutes. The shared banner line and headlines live in
+`blog-engine/partials/bottom-banner.mjs`, and the translated ones in `blog-engine/i18n/blog-ui.json`. If the paywall
+comes back, every one of these lines has to change again.
 
 OG/Twitter meta images use the absolute URL `https://www.tryiro.com/assets/...` for social preview cards.
 
@@ -151,15 +168,17 @@ Bold, playful, smart, sleek, ambitious, futuristic. High energy and game-like wi
 - Dark mode only. Iro 4.0 is a night-time academy world: deep indigo (#0B0920), mint (#34E8AE) accent, gold rewards,
   violet magic, lit by the app's own painted art (the academy, Iro, path covers)
 - The mascot is Iro, a purple penguin whose crown changes with rank. Show Iro, the world and the app together
-- Glassy dark surfaces over the art, chunky game buttons, ambient motion that is cheap and stops under
-  `prefers-reduced-motion` (sparkles, torch flicker, pointer parallax), and Iro himself acting with the app's own
-  animation: one figure at a time, a moment when he is first seen and then a quiet idle, never constant showing off
+- Flat, solid indigo cards with a thin line (no glass, no glow), chunky game buttons, ambient motion that is cheap
+  and stops under `prefers-reduced-motion` (sparkles, torch flicker, pointer parallax), and Iro himself acting with
+  the app's own animation: one figure at a time, a moment when he is first seen and then a quiet idle, never constant
+  showing off
 - Anti-reference: NOT generic edtech and NOT "AI SaaS blue gradient"
 - Reference vibe: a premium cozy game you step into, with Duolingo's clarity
 
 ### Design Principles
 1. **Game, not classroom** — lean into competitive gamification
-2. **Premium darkness** — depth through layered surfaces and subtle glows
+2. **Premium darkness** — depth through layered flat surfaces; glow belongs to the art and the rewards, not to a card
+   (the homepage's gold Pro plan is the one exception)
 3. **Motion with purpose** — animations reinforce feedback loops
 4. **Bold simplicity** — large type, clear hierarchy, one focal point per screen
 5. **Accessible energy** — WCAG AA contrast, keyboard nav, reduced-motion support

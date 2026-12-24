@@ -107,7 +107,7 @@ Skills stick through repeated active recall, not passive reading. Iro AI is desi
 
 **Is there a free alternative to Learnova for learning AI?**
 
-Yes. Iro AI is free to start, so you can build a daily habit before deciding to pay. See the best free ways to learn AI and how the leading AI learning apps compare.
+Yes. Iro AI gives you one full lesson a day, free, so you can build a daily habit before deciding to pay. See the best free ways to learn AI and how the leading AI learning apps compare.
 
 ## Read next
 

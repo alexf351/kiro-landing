@@ -105,7 +105,7 @@ WHY IRO WORKS
 • Active practice, not passive video — so it actually sticks
 • Prompt Lab: write real prompts and get AI feedback
 • Timed duels with skill-based matchmaking — learning that feels like a game
-• XP, daily streaks, and 16 ranks to keep you coming back
+• XP, daily streaks, and six ranks to keep you coming back
 • Weekly AI news so you never fall behind
 
 34 learning paths · 522 lessons · 3,000+ hands-on exercises · for total beginners and power users alike.

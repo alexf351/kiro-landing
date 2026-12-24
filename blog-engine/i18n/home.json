@@ -132,22 +132,22 @@
     "zh-hans": "Iro AI — 像玩游戏一样学 AI | AI 界的多邻国"
    },
    "description": {
-    "en": "Iro AI (tryiro.com) is a game that teaches you to use ChatGPT, Claude, Gemini and other AI tools in 5-minute lessons, on iPhone and the web. Free to start.",
-    "es": "Iro AI (tryiro.com) es un juego para aprender a usar ChatGPT, Claude, Gemini y otras IA en lecciones de 5 minutos, en iPhone y web. Gratis para empezar.",
-    "fr": "Iro AI (tryiro.com) est un jeu pour apprendre ChatGPT, Claude, Gemini et d’autres IA en leçons de 5 minutes, sur iPhone et le web. Gratuit pour commencer.",
-    "de": "Iro AI (tryiro.com) ist ein Spiel, mit dem du ChatGPT, Claude, Gemini und andere KI-Tools in 5-Minuten-Lektionen lernst, auf iPhone und Web. Kostenlos starten.",
-    "pt-br": "O Iro AI (tryiro.com) é um jogo para aprender a usar ChatGPT, Claude, Gemini e outras IAs em lições de 5 minutos, no iPhone e na web. Grátis para começar.",
-    "it": "Iro AI (tryiro.com) è un gioco per imparare a usare ChatGPT, Claude, Gemini e altre IA con lezioni da 5 minuti, su iPhone e web. Gratis per iniziare.",
-    "zh-hans": "Iro AI（tryiro.com）是一款游戏，用 5 分钟一节的课程教你使用 ChatGPT、Claude、Gemini 等 AI 工具，支持 iPhone 和网页版。免费开始。"
+    "en": "Iro AI (tryiro.com) is a game that teaches you to use ChatGPT, Claude and Gemini in 5-minute lessons, on iPhone and the web. One full lesson a day, free.",
+    "es": "Iro AI (tryiro.com) es un juego para aprender a usar ChatGPT, Claude y Gemini en lecciones de 5 minutos, en iPhone y web. Una lección completa al día, gratis.",
+    "fr": "Iro AI (tryiro.com) est un jeu pour apprendre ChatGPT, Claude et Gemini en leçons de 5 minutes, sur iPhone et le web. Une leçon complète par jour, gratuite.",
+    "de": "Iro AI (tryiro.com): Lerne ChatGPT, Claude und Gemini wie ein Spiel, in 5-Minuten-Lektionen auf iPhone und Web. Eine komplette Lektion pro Tag, kostenlos.",
+    "pt-br": "O Iro AI (tryiro.com) é um jogo para aprender a usar ChatGPT, Claude e Gemini em lições de 5 minutos, no iPhone e na web. Uma lição completa por dia, grátis.",
+    "it": "Iro AI (tryiro.com) è un gioco per imparare a usare ChatGPT, Claude e Gemini con lezioni da 5 minuti, su iPhone e web. Una lezione completa al giorno, gratis.",
+    "zh-hans": "Iro AI（tryiro.com）是一款游戏，用 5 分钟一节的课程教你使用 ChatGPT、Claude、Gemini 等 AI 工具，支持 iPhone 和网页版。每天免费上一节完整的课。"
    },
    "socialDescription": {
-    "en": "A game that teaches you to use ChatGPT, Claude, Gemini and other AI tools in 5-minute lessons, on iPhone and the web. Free to start.",
-    "es": "Un juego que te enseña a usar ChatGPT, Claude, Gemini y otras herramientas de IA en lecciones de 5 minutos, en iPhone y en la web. Gratis para empezar.",
-    "fr": "Un jeu qui vous apprend à utiliser ChatGPT, Claude, Gemini et d’autres outils d’IA en leçons de 5 minutes, sur iPhone et sur le web. Gratuit pour commencer.",
-    "de": "Ein Spiel, mit dem du ChatGPT, Claude, Gemini und andere KI-Tools in 5-Minuten-Lektionen nutzen lernst, auf dem iPhone und im Web. Kostenlos starten.",
-    "pt-br": "Um jogo que ensina você a usar ChatGPT, Claude, Gemini e outras ferramentas de IA em lições de 5 minutos, no iPhone e na web. Grátis para começar.",
-    "it": "Un gioco che ti insegna a usare ChatGPT, Claude, Gemini e altri strumenti di IA con lezioni da 5 minuti, su iPhone e sul web. Gratis per iniziare.",
-    "zh-hans": "一款游戏，用 5 分钟一节的课程教你使用 ChatGPT、Claude、Gemini 等 AI 工具，支持 iPhone 和网页版。免费开始。"
+    "en": "A game that teaches you to use ChatGPT, Claude, Gemini and other AI tools in 5-minute lessons, on iPhone and the web. One full lesson a day, free.",
+    "es": "Un juego que te enseña a usar ChatGPT, Claude, Gemini y otras herramientas de IA en lecciones de 5 minutos, en iPhone y en la web. Una lección completa al día, gratis.",
+    "fr": "Un jeu qui vous apprend à utiliser ChatGPT, Claude, Gemini et d’autres outils d’IA en leçons de 5 minutes, sur iPhone et sur le web. Une leçon complète par jour, gratuite.",
+    "de": "Ein Spiel, mit dem du ChatGPT, Claude, Gemini und andere KI-Tools in 5-Minuten-Lektionen nutzen lernst, auf dem iPhone und im Web. Eine komplette Lektion pro Tag, kostenlos.",
+    "pt-br": "Um jogo que ensina você a usar ChatGPT, Claude, Gemini e outras ferramentas de IA em lições de 5 minutos, no iPhone e na web. Uma lição completa por dia, grátis.",
+    "it": "Un gioco che ti insegna a usare ChatGPT, Claude, Gemini e altri strumenti di IA con lezioni da 5 minuti, su iPhone e sul web. Una lezione completa al giorno, gratis.",
+    "zh-hans": "一款游戏，用 5 分钟一节的课程教你使用 ChatGPT、Claude、Gemini 等 AI 工具，支持 iPhone 和网页版。每天免费上一节完整的课。"
    },
    "ogImageAlt": {
     "en": "Learn AI in 5 minutes a day with Iro. Match each AI tool to its strengths.",
@@ -370,13 +370,13 @@
     "zh-hans": "语言"
    },
    "langButton": {
-    "en": "Language: English",
-    "es": "Idioma: español",
-    "fr": "Langue : français",
-    "de": "Sprache: Deutsch",
-    "pt-br": "Idioma: português (Brasil)",
-    "it": "Lingua: italiano",
-    "zh-hans": "语言：简体中文"
+    "en": "EN – Language: English",
+    "es": "ES – Idioma: español",
+    "fr": "FR – Langue : français",
+    "de": "DE – Sprache: Deutsch",
+    "pt-br": "PT – Idioma: português (Brasil)",
+    "it": "IT – Lingua: italiano",
+    "zh-hans": "中文 – 语言：简体中文"
    },
    "langCode": {
     "en": "EN",
@@ -440,6 +440,15 @@
     "pt-br": "Preços",
     "it": "Prezzi",
     "zh-hans": "价格"
+   },
+   "startWeb": {
+    "en": "Start in browser",
+    "es": "Empieza online",
+    "fr": "Essayer en ligne",
+    "de": "Im Browser starten",
+    "pt-br": "Comece na web",
+    "it": "Inizia nel browser",
+    "zh-hans": "在浏览器中开始"
    }
   },
   "hero": {
@@ -453,22 +462,22 @@
     "zh-hans": "学 AI，<br/><span class=\"accent\">像玩游戏一样。</span>"
    },
    "sub": {
-    "en": "Master ChatGPT, Claude and the world's best AI tools through interactive 5-minute lessons. Build real skills, earn rewards and level up.",
-    "es": "Domina ChatGPT, Claude y las mejores herramientas de IA del mundo con lecciones interactivas de 5 minutos. Desarrolla habilidades reales, gana recompensas y sube de nivel.",
-    "fr": "Maîtrisez ChatGPT, Claude et les meilleurs outils d’IA au monde grâce à des leçons interactives de 5 minutes. Développez de vraies compétences, gagnez des récompenses et montez de niveau.",
-    "de": "Meistere ChatGPT, Claude und die besten KI-Tools der Welt in interaktiven 5-Minuten-Lektionen. Bau echte Skills auf, sammle Belohnungen und steig im Level auf.",
-    "pt-br": "Domine o ChatGPT, o Claude e as melhores ferramentas de IA do mundo com lições interativas de 5 minutos. Desenvolva habilidades reais, ganhe recompensas e suba de nível.",
-    "it": "Padroneggia ChatGPT, Claude e i migliori strumenti di IA al mondo con lezioni interattive da 5 minuti. Sviluppa competenze reali, guadagna ricompense e sali di livello.",
-    "zh-hans": "通过 5 分钟的互动课程，掌握 ChatGPT、Claude 等全球顶尖的 AI 工具。练就真本领，赢取奖励，一路升级。"
+    "en": "Get better answers from ChatGPT, Claude and Gemini. Short lessons, five minutes a day, and you practice instead of watching videos.",
+    "es": "Consigue mejores respuestas de ChatGPT, Claude y Gemini. Lecciones cortas, cinco minutos al día, y practicas en lugar de ver videos.",
+    "fr": "Obtenez de meilleures réponses de ChatGPT, Claude et Gemini. Des leçons courtes, cinq minutes par jour, et vous pratiquez au lieu de regarder des vidéos.",
+    "de": "Hol bessere Antworten aus ChatGPT, Claude und Gemini heraus. Kurze Lektionen, fünf Minuten am Tag, und du übst, statt Videos zu schauen.",
+    "pt-br": "Receba respostas melhores do ChatGPT, do Claude e do Gemini. Lições curtas, cinco minutos por dia, e você pratica em vez de assistir a vídeos.",
+    "it": "Ottieni risposte migliori da ChatGPT, Claude e Gemini. Lezioni brevi, cinque minuti al giorno, e fai pratica invece di guardare video.",
+    "zh-hans": "让 ChatGPT、Claude 和 Gemini 给你更好的回答。课程简短，每天五分钟，动手练习，而不是看视频。"
    },
    "android": {
-    "en": "<b>On Android?</b> The app is iOS-only for now, but Iro runs in any Android browser at <a href=\"https://app.tryiro.com\" data-cta=\"hero-android\">app.tryiro.com</a> &mdash; start today, free. Get notified when the app drops:",
-    "es": "<b>¿Tienes Android?</b> Por ahora la app es solo para iOS, pero Iro funciona en cualquier navegador de Android en <a href=\"https://app.tryiro.com\" data-cta=\"hero-android\">app.tryiro.com</a>: empieza hoy, gratis. Te avisamos cuando salga la app:",
-    "fr": "<b>Sur Android ?</b> L’app n’existe pour l’instant que sur iOS, mais Iro fonctionne dans n’importe quel navigateur Android sur <a href=\"https://app.tryiro.com\" data-cta=\"hero-android\">app.tryiro.com</a> : commencez dès aujourd’hui, gratuitement. Soyez prévenu à la sortie de l’app :",
-    "de": "<b>Android?</b> Die App gibt es vorerst nur für iOS, aber Iro läuft in jedem Android-Browser unter <a href=\"https://app.tryiro.com\" data-cta=\"hero-android\">app.tryiro.com</a> – starte heute, kostenlos. Lass dich benachrichtigen, sobald die App erscheint:",
-    "pt-br": "<b>Usa Android?</b> Por enquanto o app é só para iOS, mas o Iro funciona em qualquer navegador Android em <a href=\"https://app.tryiro.com\" data-cta=\"hero-android\">app.tryiro.com</a>: comece hoje, de graça. A gente avisa quando o app chegar:",
-    "it": "<b>Hai Android?</b> Per ora l’app è solo per iOS, ma Iro funziona in qualsiasi browser Android su <a href=\"https://app.tryiro.com\" data-cta=\"hero-android\">app.tryiro.com</a>: inizia oggi, gratis. Ti avvisiamo quando esce l’app:",
-    "zh-hans": "<b>用安卓手机？</b>App 目前仅支持 iOS，但你可以在任何安卓浏览器中访问 <a href=\"https://app.tryiro.com\" data-cta=\"hero-android\">app.tryiro.com</a> 使用 Iro，今天就能免费开始。App 上线时通知我："
+    "en": "<b>On Android?</b> The app is iOS-only for now, but Iro runs in any Android browser at <a href=\"https://app.tryiro.com\" data-cta=\"hero-android\">app.tryiro.com</a>.",
+    "es": "<b>¿Tienes Android?</b> Por ahora la app es solo para iOS, pero Iro funciona en cualquier navegador de Android en <a href=\"https://app.tryiro.com\" data-cta=\"hero-android\">app.tryiro.com</a>.",
+    "fr": "<b>Sur Android ?</b> L’app n’existe pour l’instant que sur iOS, mais Iro fonctionne dans n’importe quel navigateur Android sur <a href=\"https://app.tryiro.com\" data-cta=\"hero-android\">app.tryiro.com</a>.",
+    "de": "<b>Android?</b> Die App gibt es vorerst nur für iOS, aber Iro läuft in jedem Android-Browser unter <a href=\"https://app.tryiro.com\" data-cta=\"hero-android\">app.tryiro.com</a>.",
+    "pt-br": "<b>Usa Android?</b> Por enquanto o app é só para iOS, mas o Iro funciona em qualquer navegador Android em <a href=\"https://app.tryiro.com\" data-cta=\"hero-android\">app.tryiro.com</a>.",
+    "it": "<b>Hai Android?</b> Per ora l’app è solo per iOS, ma Iro funziona in qualsiasi browser Android su <a href=\"https://app.tryiro.com\" data-cta=\"hero-android\">app.tryiro.com</a>.",
+    "zh-hans": "<b>用安卓手机？</b>App 目前仅支持 iOS，但你可以在任何安卓浏览器中访问 <a href=\"https://app.tryiro.com\" data-cta=\"hero-android\">app.tryiro.com</a> 使用 Iro。"
    },
    "email": {
     "en": "Your email",
@@ -515,6 +524,15 @@
     "it": "Sei in lista. Ti scriveremo quando arriva Android.",
     "zh-hans": "已加入名单。安卓版上线时我们会发邮件通知你。"
    },
+   "fail": {
+    "en": "That did not go through. Please try again, or write to <a href=\"mailto:support@tryiro.com\">support@tryiro.com</a>.",
+    "es": "No se ha podido enviar. Inténtalo de nuevo o escribe a <a href=\"mailto:support@tryiro.com\">support@tryiro.com</a>.",
+    "fr": "L’envoi n’a pas abouti. Réessayez ou écrivez à <a href=\"mailto:support@tryiro.com\">support@tryiro.com</a>.",
+    "de": "Das hat nicht geklappt. Versuch es noch einmal oder schreib an <a href=\"mailto:support@tryiro.com\">support@tryiro.com</a>.",
+    "pt-br": "Não foi possível enviar. Tente de novo ou escreva para <a href=\"mailto:support@tryiro.com\">support@tryiro.com</a>.",
+    "it": "Invio non riuscito. Riprova o scrivi a <a href=\"mailto:support@tryiro.com\">support@tryiro.com</a>.",
+    "zh-hans": "提交没有成功。请重试，或发邮件至 <a href=\"mailto:support@tryiro.com\">support@tryiro.com</a>。"
+   },
    "downloadOn": {
     "en": "Download on the",
     "es": "Descárgalo en el",
@@ -525,58 +543,40 @@
     "zh-hans": "立即下载"
    },
    "quiz": {
-    "en": "Take the AI rank quiz",
-    "es": "Haz el test de rango IA",
-    "fr": "Faites le quiz de rang IA",
-    "de": "Mach das KI-Rang-Quiz",
-    "pt-br": "Faça o teste de rank de IA",
-    "it": "Fai il test del grado IA",
+    "en": "Take the AI <span class=\"quiz-rank\">rank </span>quiz",
+    "es": "Haz el test de <span class=\"quiz-rank\">rango </span>IA",
+    "fr": "Faites le quiz <span class=\"quiz-rank\">de rang </span>IA",
+    "de": "Mach das KI-<span class=\"quiz-rank\">Rang-</span>Quiz",
+    "pt-br": "Faça o teste <span class=\"quiz-rank\">de rank </span>de IA",
+    "it": "Fai il test <span class=\"quiz-rank\">del grado </span>IA",
     "zh-hans": "测测你的 AI 段位"
    },
    "rating": {
-    "en": "<b>4.8</b> on the US App Store",
-    "es": "<b>4,8</b> en la App Store de EE. UU.",
-    "fr": "<b>4,8</b> sur l’App Store américain",
-    "de": "<b>4,8</b> im US-App-Store",
-    "pt-br": "<b>4,8</b> na App Store dos EUA",
-    "it": "<b>4,8</b> sull’App Store USA",
-    "zh-hans": "美国 App Store 评分 <b>4.8</b>"
-   },
-   "ratings": {
-    "en": "<b>100+</b> ratings worldwide",
-    "es": "<b>+100</b> valoraciones en todo el mundo",
-    "fr": "<b>100+</b> notes dans le monde",
-    "de": "<b>100+</b> Bewertungen weltweit",
-    "pt-br": "<b>+100</b> avaliações no mundo todo",
-    "it": "<b>Oltre 100</b> valutazioni nel mondo",
-    "zh-hans": "全球 <b>100+</b> 个评分"
+    "en": "<b>4.7</b> <span class=\"rating-prefix\">on the </span>US App Store",
+    "es": "<b>4,7</b> <span class=\"rating-prefix\">en el </span>App Store de EE. UU.",
+    "fr": "<b>4,7</b> <span class=\"rating-prefix\">sur l’</span>App Store américain",
+    "de": "<b>4,7</b> <span class=\"rating-prefix\">im </span>US-App-Store",
+    "pt-br": "<b>4,7</b> <span class=\"rating-prefix\">na </span>App Store dos EUA",
+    "it": "<b>4,7</b> <span class=\"rating-prefix\">sull’</span>App Store USA",
+    "zh-hans": "美国 App Store <b>4.7</b> 分"
    },
    "learners": {
-    "en": "<b>2,000+</b> learners",
-    "es": "<b>+2.000</b> estudiantes",
-    "fr": "<b>2 000+</b> apprenants",
-    "de": "<b>2.000+</b> Lernende",
-    "pt-br": "<b>+2.000</b> alunos",
-    "it": "<b>Oltre 2.000</b> studenti",
-    "zh-hans": "<b>2,000+</b> 位学习者"
-   },
-   "webLink": {
-    "en": "Try Iro in your browser. Your streak and progress sync to the app →",
-    "es": "Prueba Iro en tu navegador. Tu racha y tu progreso se sincronizan con la app →",
-    "fr": "Essayez Iro dans votre navigateur. Votre série et votre progression se synchronisent avec l’app →",
-    "de": "Teste Iro im Browser. Streak und Fortschritt synchronisieren sich mit der App →",
-    "pt-br": "Experimente o Iro no navegador. Sua ofensiva e seu progresso sincronizam com o app →",
-    "it": "Prova Iro nel browser. La tua serie e i tuoi progressi si sincronizzano con l’app →",
-    "zh-hans": "在浏览器中试用 Iro。你的连胜和进度会同步到 App →"
+    "en": "<b>3,000+</b> learners",
+    "es": "<b>+3.000</b> estudiantes",
+    "fr": "<b>3 000+</b> apprenants",
+    "de": "<b>3.000+</b> Lernende",
+    "pt-br": "<b>+3.000</b> alunos",
+    "it": "<b>Oltre 3.000</b> studenti",
+    "zh-hans": "<b>3,000+</b> 位学习者"
    },
    "freeStart": {
-    "en": "Free to start",
-    "es": "Gratis para empezar",
-    "fr": "Gratuit pour commencer",
-    "de": "Kostenlos starten",
-    "pt-br": "Grátis para começar",
-    "it": "Gratis per iniziare",
-    "zh-hans": "免费开始"
+    "en": "One full lesson a day, free",
+    "es": "Una lección completa al día, gratis",
+    "fr": "Une leçon complète par jour, gratuite",
+    "de": "Eine komplette Lektion pro Tag, kostenlos",
+    "pt-br": "Uma lição completa por dia, grátis",
+    "it": "Una lezione completa al giorno, gratis",
+    "zh-hans": "每天免费上一节完整的课"
    },
    "shotAlt": {
     "en": "The Learn map in Iro: a winding path of lessons with a streak and XP counter",
@@ -596,60 +596,6 @@
     "it": "Codice QR: inquadralo con la fotocamera dell’iPhone per scaricare Iro dall’App Store",
     "zh-hans": "二维码：用 iPhone 相机扫描，在 App Store 获取 Iro"
    },
-   "qrText": {
-    "en": "Scan to get Iro on your iPhone",
-    "es": "Escanea para tener Iro en tu iPhone",
-    "fr": "Scannez pour avoir Iro sur votre iPhone",
-    "de": "Scannen und Iro aufs iPhone holen",
-    "pt-br": "Escaneie para ter o Iro no seu iPhone",
-    "it": "Inquadra per avere Iro sul tuo iPhone",
-    "zh-hans": "扫码在 iPhone 上获取 Iro"
-   },
-   "badgeNew": {
-    "en": "New",
-    "es": "Nuevo",
-    "fr": "Nouveau",
-    "de": "Neu",
-    "pt-br": "Novo",
-    "it": "Novità",
-    "zh-hans": "新"
-   },
-   "badge": {
-    "en": "Iro 4.0 is here, with a whole world to train in",
-    "es": "Ya está aquí Iro 4.0, con todo un mundo para entrenar",
-    "fr": "Iro 4.0 est là, avec tout un monde pour s’entraîner",
-    "de": "Iro 4.0 ist da – mit einer ganzen Welt zum Trainieren",
-    "pt-br": "O Iro 4.0 chegou, com um mundo inteiro para treinar",
-    "it": "Iro 4.0 è arrivato, con un intero mondo in cui allenarti",
-    "zh-hans": "Iro 4.0 来了，一整个世界等你来练"
-   },
-   "loop1": {
-    "en": "<b>5-minute lessons</b>Real tasks, not party tricks",
-    "es": "<b>Lecciones de 5 minutos</b>Tareas reales, sin trucos de feria",
-    "fr": "<b>Leçons de 5 minutes</b>De vraies tâches, pas des gadgets",
-    "de": "<b>5-Minuten-Lektionen</b>Echte Aufgaben statt Partytricks",
-    "pt-br": "<b>Lições de 5 minutos</b>Tarefas reais, não truques de salão",
-    "it": "<b>Lezioni da 5 minuti</b>Compiti reali, non giochi di prestigio",
-    "zh-hans": "<b>5 分钟一节课</b>做真实任务，拒绝花架子"
-   },
-   "loop2": {
-    "en": "<b>Streaks, XP and ranks</b>Progress you can see",
-    "es": "<b>Rachas, XP y rangos</b>Un progreso que se ve",
-    "fr": "<b>Séries, XP et rangs</b>Des progrès visibles",
-    "de": "<b>Streaks, XP und Ränge</b>Fortschritt, den du siehst",
-    "pt-br": "<b>Ofensivas, XP e ranks</b>Progresso que você vê",
-    "it": "<b>Serie, XP e gradi</b>Progressi che si vedono",
-    "zh-hans": "<b>连胜、XP 和段位</b>进步看得见"
-   },
-   "loop3": {
-    "en": "<b>Coached by Iro</b>Knows what to train next",
-    "es": "<b>Con Iro de coach</b>Sabe qué te toca entrenar",
-    "fr": "<b>Coaché par Iro</b>Il sait quoi travailler ensuite",
-    "de": "<b>Von Iro gecoacht</b>Weiß, was du als Nächstes übst",
-    "pt-br": "<b>Iro é seu coach</b>Sabe o que treinar a seguir",
-    "it": "<b>Iro è il tuo coach</b>Sa cosa allenare dopo",
-    "zh-hans": "<b>Iro 当你的教练</b>知道你下一步该练什么"
-   },
    "iroAlt": {
     "en": "Iro, the purple penguin who coaches you, waving hello",
     "es": "Iro, el pingüino morado que te entrena, saludando",
@@ -659,33 +605,6 @@
     "it": "Iro, il pinguino viola che ti allena, mentre saluta",
     "zh-hans": "Iro，陪你训练的紫色企鹅，正在挥手打招呼"
    },
-   "hudStreak": {
-    "en": "day streak",
-    "es": "días de racha",
-    "fr": "jours de série",
-    "de": "Tage Streak",
-    "pt-br": "dias de ofensiva",
-    "it": "giorni di serie",
-    "zh-hans": "天连胜"
-   },
-   "hudRankUp": {
-    "en": "Rank up",
-    "es": "Subes de rango",
-    "fr": "Nouveau rang",
-    "de": "Aufstieg",
-    "pt-br": "Subiu de rank",
-    "it": "Nuovo grado",
-    "zh-hans": "升段"
-   },
-   "hudGold": {
-    "en": "Gold",
-    "es": "Oro",
-    "fr": "Or",
-    "de": "Gold",
-    "pt-br": "Ouro",
-    "it": "Oro",
-    "zh-hans": "黄金"
-   },
    "timeBadge": {
     "en": "5 min a day",
     "es": "5 min al día",
@@ -694,6 +613,87 @@
     "pt-br": "5 min por dia",
     "it": "5 min al giorno",
     "zh-hans": "每天 5 分钟"
+   },
+   "startWeb": {
+    "en": "Start on web",
+    "es": "Empieza en la web",
+    "fr": "Commencer sur le web",
+    "de": "Im Web starten",
+    "pt-br": "Comece na web",
+    "it": "Inizia sul web",
+    "zh-hans": "在网页上开始"
+   },
+   "startBrowser": {
+    "en": "Start in your browser",
+    "es": "Empieza en tu navegador",
+    "fr": "Commencer dans le navigateur",
+    "de": "Im Browser starten",
+    "pt-br": "Comece no seu navegador",
+    "it": "Inizia nel tuo browser",
+    "zh-hans": "在浏览器中开始"
+   },
+   "getIphone": {
+    "en": "Get it on iPhone",
+    "es": "Consíguelo en iPhone",
+    "fr": "Télécharger sur iPhone",
+    "de": "Fürs iPhone holen",
+    "pt-br": "Baixe no iPhone",
+    "it": "Scaricalo su iPhone",
+    "zh-hans": "在 iPhone 上获取"
+   },
+   "qrLabel": {
+    "en": "Get it on iPhone: show QR code",
+    "es": "Consíguelo en iPhone: mostrar código QR",
+    "fr": "Télécharger sur iPhone : afficher le code QR",
+    "de": "Fürs iPhone holen: QR-Code anzeigen",
+    "pt-br": "Baixe no iPhone: mostrar código QR",
+    "it": "Scaricalo su iPhone: mostra il codice QR",
+    "zh-hans": "在 iPhone 上获取：显示二维码"
+   },
+   "qrTitle": {
+    "en": "Scan with your iPhone",
+    "es": "Escanea con tu iPhone",
+    "fr": "Scannez avec votre iPhone",
+    "de": "Mit dem iPhone scannen",
+    "pt-br": "Escaneie com seu iPhone",
+    "it": "Inquadra con il tuo iPhone",
+    "zh-hans": "用 iPhone 扫描"
+   },
+   "waitlist": {
+    "en": "Join the Android waitlist",
+    "es": "Únete a la lista de espera de Android",
+    "fr": "Rejoindre la liste d’attente Android",
+    "de": "Auf die Android-Warteliste",
+    "pt-br": "Entre na lista de espera do Android",
+    "it": "Iscriviti alla lista d’attesa per Android",
+    "zh-hans": "加入安卓版候补名单"
+   },
+   "qrHead": {
+    "en": "Get Iro on your iPhone",
+    "es": "Consigue Iro en tu iPhone",
+    "fr": "Obtenez Iro sur votre iPhone",
+    "de": "Hol dir Iro aufs iPhone",
+    "pt-br": "Baixe o Iro no seu iPhone",
+    "it": "Scarica Iro sul tuo iPhone",
+    "zh-hans": "在 iPhone 上获取 Iro"
+   },
+   "qrBody": {
+    "en": "Scan with your iPhone camera to open the App Store.",
+    "es": "Escanea con la cámara del iPhone para abrir el App Store.",
+    "fr": "Scannez avec l’appareil photo de votre iPhone pour ouvrir l’App Store.",
+    "de": "Mit der iPhone-Kamera scannen, um den App Store zu öffnen.",
+    "pt-br": "Escaneie com a câmera do iPhone para abrir a App Store.",
+    "it": "Inquadra con la fotocamera dell’iPhone per aprire l’App Store.",
+    "zh-hans": "用 iPhone 相机扫描，打开 App Store。"
+   },
+   "close": {
+    "en": "Close",
+    "es": "Cerrar",
+    "fr": "Fermer",
+    "de": "Schließen",
+    "pt-br": "Fechar",
+    "it": "Chiudi",
+    "zh-hans": "关闭"
    }
   },
   "proof": {
@@ -777,6 +777,15 @@
     "pt-br": "“As lições são fáceis de acompanhar e dá para aprender muito com elas. Se você tem curiosidade sobre IA, vale muito a pena conferir!”",
     "it": "“Le lezioni sono facili da seguire e si impara molto. Se l’IA ti incuriosisce, vale davvero la pena provarla!”",
     "zh-hans": "“课程很容易跟上，能学到很多东西。如果你对 AI 感到好奇，绝对值得一试！”"
+   },
+   "scroll": {
+    "en": "Scroll App Store reviews",
+    "es": "Desplázate por las reseñas del App Store",
+    "fr": "Faire défiler les avis de l’App Store",
+    "de": "Durch die App-Store-Bewertungen scrollen",
+    "pt-br": "Role pelas avaliações da App Store",
+    "it": "Scorri le recensioni dell’App Store",
+    "zh-hans": "滑动查看 App Store 评价"
    }
   },
   "how": {
@@ -1475,13 +1484,13 @@
     "zh-hans": "还不想下载？先测测你的 AI 段位。"
    },
    "sub": {
-    "en": "Ten questions, two minutes, no signup. The median score is 7 and about 1 in 7 people get a perfect 10.",
-    "es": "Diez preguntas, dos minutos, sin registro. La puntuación mediana es 7 y alrededor de 1 de cada 7 personas saca un 10 perfecto.",
-    "fr": "Dix questions, deux minutes, sans inscription. Le score médian est de 7 et environ 1 personne sur 7 obtient un 10 parfait.",
-    "de": "Zehn Fragen, zwei Minuten, ohne Anmeldung. Der Median liegt bei 7, und etwa jede siebte Person schafft die volle Punktzahl.",
-    "pt-br": "Dez perguntas, dois minutos, sem cadastro. A pontuação mediana é 7 e cerca de 1 em cada 7 pessoas tira nota 10.",
-    "it": "Dieci domande, due minuti, senza registrazione. Il punteggio mediano è 7 e circa 1 persona su 7 ottiene un 10 pieno.",
-    "zh-hans": "十道题，两分钟，无需注册。分数中位数是 7 分，约七分之一的人拿到满分 10 分。"
+    "en": "Ten questions, about four minutes, no signup. The median score is 7 and about 1 in 7 people get a perfect 10.",
+    "es": "Diez preguntas, unos cuatro minutos, sin registro. La puntuación mediana es 7 y alrededor de 1 de cada 7 personas saca un 10 perfecto.",
+    "fr": "Dix questions, environ quatre minutes, sans inscription. Le score médian est de 7 et environ 1 personne sur 7 obtient un 10 parfait.",
+    "de": "Zehn Fragen, etwa vier Minuten, ohne Anmeldung. Der Median liegt bei 7, und etwa jede siebte Person schafft die volle Punktzahl.",
+    "pt-br": "Dez perguntas, cerca de quatro minutos, sem cadastro. A pontuação mediana é 7 e cerca de 1 em cada 7 pessoas tira nota 10.",
+    "it": "Dieci domande, circa quattro minuti, senza registrazione. Il punteggio mediano è 7 e circa 1 persona su 7 ottiene un 10 pieno.",
+    "zh-hans": "十道题，约四分钟，无需注册。分数中位数是 7 分，约七分之一的人拿到满分 10 分。"
    },
    "cta": {
     "en": "Take the quiz",
@@ -1522,13 +1531,13 @@
     "zh-hans": "免费试用 7 天"
    },
    "price": {
-    "en": "Prices for the iPhone app: $49.99 a year after a 7-day free trial (about $4.17 a month), or $9.99 a month. Billed by Apple, cancel anytime. In the web app, your first lesson is free; going further there can need Pro, and prices can differ.",
-    "es": "Precios de la app para iPhone: 49,99 US$ al año tras una prueba gratis de 7 días (unos 4,17 US$ al mes), o 9,99 US$ al mes. Lo cobra Apple y puedes cancelar cuando quieras. En la app web, tu primera lección es gratis; para seguir allí puede hacer falta Pro, y los precios pueden variar.",
-    "fr": "Tarifs de l’app iPhone : 49,99 $ US par an après un essai gratuit de 7 jours (environ 4,17 $ US par mois), ou 9,99 $ US par mois. Facturé par Apple, résiliable à tout moment. Sur l’app web, votre première leçon est gratuite ; pour continuer, Pro peut être nécessaire, et les tarifs peuvent différer.",
-    "de": "Preise für die iPhone-App: 49,99 US-$ pro Jahr nach einer 7-tägigen Gratis-Testphase (etwa 4,17 US-$ im Monat) oder 9,99 US-$ im Monat. Abgerechnet über Apple, jederzeit kündbar. In der Web-App ist deine erste Lektion kostenlos; zum Weiterlernen kann dort Pro nötig sein, und die Preise können abweichen.",
-    "pt-br": "Preços do app para iPhone: US$ 49,99 por ano após um teste grátis de 7 dias (cerca de US$ 4,17 por mês), ou US$ 9,99 por mês. Cobrado pela Apple, cancele quando quiser. No app web, sua primeira lição é grátis; para continuar por lá pode ser preciso o Pro, e os preços podem variar.",
-    "it": "Prezzi dell’app per iPhone: 49,99 USD all’anno dopo una prova gratuita di 7 giorni (circa 4,17 USD al mese), oppure 9,99 USD al mese. Addebitato da Apple, disdici quando vuoi. Nell’app web la prima lezione è gratis; per continuare lì può servire Pro, e i prezzi possono variare.",
-    "zh-hans": "iPhone App 价格：7 天免费试用后每年 49.99 美元（约合每月 4.17 美元），或每月 9.99 美元。由 Apple 收费，可随时取消。在网页版中，第一节课免费；之后继续学习可能需要 Pro，价格也可能不同。"
+    "en": "On iPhone and on the web: $49.99 a year after a 7-day free trial (about $4.17 a month), or $9.99 a month. Only App Store prices vary by country. Billed by Apple on iPhone and by our payment provider on the web. Cancel anytime. Without Pro, you get one full lesson a day, free, with every path open.",
+    "es": "En iPhone y en la web: 49,99 US$ al año tras una prueba gratis de 7 días (unos 4,17 US$ al mes), o 9,99 US$ al mes. Solo los precios del App Store varían según el país. En iPhone lo cobra Apple y, en la web, nuestro proveedor de pagos. Cancela cuando quieras. Sin Pro, tienes una lección completa al día, gratis, con todas las rutas abiertas.",
+    "fr": "Sur iPhone et sur le web : 49,99 $ US par an après un essai gratuit de 7 jours (environ 4,17 $ US par mois), ou 9,99 $ US par mois. Seuls les prix de l’App Store varient selon le pays. Facturé par Apple sur iPhone et par notre prestataire de paiement sur le web. Résiliable à tout moment. Sans Pro, vous avez une leçon complète par jour, gratuite, avec tous les parcours ouverts.",
+    "de": "Auf dem iPhone und im Web: 49,99 US-$ pro Jahr nach einer 7-tägigen Gratis-Testphase (etwa 4,17 US-$ im Monat) oder 9,99 US-$ im Monat. Nur die Preise im App Store unterscheiden sich je nach Land. Abgerechnet wird auf dem iPhone über Apple und im Web über unseren Zahlungsanbieter. Jederzeit kündbar. Ohne Pro bekommst du eine komplette Lektion pro Tag, kostenlos, und alle Lernpfade sind offen.",
+    "pt-br": "No iPhone e na web: US$ 49,99 por ano após um teste grátis de 7 dias (cerca de US$ 4,17 por mês), ou US$ 9,99 por mês. Só os preços da App Store variam de acordo com o país. No iPhone, a cobrança é da Apple; na web, do nosso provedor de pagamentos. Cancele quando quiser. Sem o Pro, você tem uma lição completa por dia, grátis, com todas as trilhas abertas.",
+    "it": "Su iPhone e sul web: 49,99 USD all’anno dopo una prova gratuita di 7 giorni (circa 4,17 USD al mese), oppure 9,99 USD al mese. Solo i prezzi dell’App Store variano in base al paese. Su iPhone l’addebito è di Apple, sul web del nostro fornitore di pagamenti. Disdici quando vuoi. Senza Pro hai una lezione completa al giorno, gratis, con tutti i percorsi aperti.",
+    "zh-hans": "iPhone 和网页版：7 天免费试用后每年 49.99 美元（约合每月 4.17 美元），或每月 9.99 美元。只有 App Store 的价格会因国家/地区而异。iPhone 上由 Apple 收费，网页版由我们的支付服务商收费。可随时取消。不订阅 Pro，也能每天免费上一节完整的课，所有路径都开放。"
    },
    "h2": {
     "en": "Start free. <span class=\"gold-accent\">Go Pro to go faster.</span>",
@@ -1558,22 +1567,22 @@
     "zh-hans": "每天一节课"
    },
    "f1": {
-    "en": "A full lesson every day",
-    "es": "Una lección completa cada día",
-    "fr": "Une leçon complète chaque jour",
-    "de": "Jeden Tag eine komplette Lektion",
-    "pt-br": "Uma lição completa por dia",
-    "it": "Una lezione completa ogni giorno",
-    "zh-hans": "每天一节完整的课"
+    "en": "One full lesson a day, free",
+    "es": "Una lección completa al día, gratis",
+    "fr": "Une leçon complète par jour, gratuite",
+    "de": "Eine komplette Lektion pro Tag, kostenlos",
+    "pt-br": "Uma lição completa por dia, grátis",
+    "it": "Una lezione completa al giorno, gratis",
+    "zh-hans": "每天免费上一节完整的课"
    },
    "f2": {
-    "en": "All 34 paths and 23 exercise types",
-    "es": "Las 34 rutas y los 23 tipos de ejercicio",
-    "fr": "Les 34 parcours et les 23 types d’exercices",
-    "de": "Alle 34 Lernpfade und 23 Übungsarten",
-    "pt-br": "As 34 trilhas e os 23 tipos de exercício",
-    "it": "Tutti i 34 percorsi e i 23 tipi di esercizio",
-    "zh-hans": "全部 34 条路径和 23 种练习类型"
+    "en": "All 34 paths open, with 23 exercise types",
+    "es": "Las 34 rutas abiertas, con 23 tipos de ejercicio",
+    "fr": "Les 34 parcours ouverts, avec 23 types d’exercices",
+    "de": "Alle 34 Lernpfade offen, mit 23 Übungsarten",
+    "pt-br": "As 34 trilhas abertas, com 23 tipos de exercício",
+    "it": "Tutti i 34 percorsi aperti, con 23 tipi di esercizio",
+    "zh-hans": "全部 34 条路径都开放，包含 23 种练习类型"
    },
    "f3": {
     "en": "Streaks, XP, ranks and the weekly league",
@@ -1655,6 +1664,15 @@
     "pt-br": "Certificados com seu nome para compartilhar",
     "it": "Certificati da condividere con il tuo nome",
     "zh-hans": "印有你名字的可分享证书"
+   },
+   "startBrowser": {
+    "en": "Start in your browser",
+    "es": "Empieza en tu navegador",
+    "fr": "Commencer dans le navigateur",
+    "de": "Im Browser starten",
+    "pt-br": "Comece no seu navegador",
+    "it": "Inizia nel tuo browser",
+    "zh-hans": "在浏览器中开始"
    }
   },
   "faq": {
@@ -1677,13 +1695,13 @@
     "zh-hans": "Iro 免费吗？"
    },
    "a1": {
-    "en": "Yes. On iPhone, you can use Iro for free with a battery that gives you a full lesson every day and recharges overnight, plus extra charges from the Daily Challenge, inviting a friend, or gems.<br/><br/>All 34 paths and 23 exercise types are free, and so are your avatar and its gear, the feed, friends, the weekly league, weekly AI news, streaks, XP and ranks. Iro Pro adds unlimited lessons and practice, podcast mode, the Prompt Lab, the Image Lab, AI Duels, the prompt library, unlimited Ask Iro, unlimited Custom Paths and Community Paths, and certificate claiming.<br/><br/>You can also start in your browser at app.tryiro.com, where your first lesson is free. To keep going there you may need Iro Pro: the daily free lesson is part of the iPhone app, and the price of Pro can differ on the web.<br/><br/>You can start with a 7-day free trial and upgrade only if you want the unlimited experience. Comparing free options? See how Iro stacks up in our guide to the best <a href=\"/free-ai-learning-app\">free AI learning app</a>.",
-    "es": "Sí. En iPhone puedes usar Iro gratis con una batería que te da una lección completa cada día y se recarga por la noche, más cargas extra con el Reto diario, invitando a un amigo o con gemas.<br/><br/>Las 34 rutas y los 23 tipos de ejercicio son gratis, igual que tu avatar y su equipamiento, el feed, los amigos, la liga semanal, las noticias semanales de IA, las rachas, los XP y los rangos. Iro Pro añade lecciones y práctica ilimitadas, el modo pódcast, el Prompt Lab, el Image Lab, los Duelos de IA, la biblioteca de prompts, Ask Iro ilimitado, rutas personalizadas y de la comunidad ilimitadas, y la posibilidad de reclamar certificados con tu nombre.<br/><br/>También puedes empezar en tu navegador, en app.tryiro.com, donde tu primera lección es gratis. Para seguir allí puede hacer falta Iro Pro: la lección diaria gratis forma parte de la app para iPhone, y el precio de Pro puede variar en la web.<br/><br/>Puedes empezar con una prueba gratis de 7 días y pasarte a Pro solo si quieres la experiencia ilimitada.",
-    "fr": "Oui. Sur iPhone, vous pouvez utiliser Iro gratuitement grâce à une batterie qui vous donne une leçon complète chaque jour et se recharge pendant la nuit, avec des recharges en plus via le Défi du jour, en invitant un ami ou avec des gemmes.<br/><br/>Les 34 parcours et les 23 types d’exercices sont gratuits, tout comme votre avatar et son équipement, le fil d’actualité, les amis, la ligue hebdomadaire, l’actu IA de la semaine, les séries, l’XP et les rangs. Iro Pro ajoute les leçons et l’entraînement illimités, le mode podcast, le Prompt Lab, l’Image Lab, les Duels IA, la bibliothèque de prompts, Ask Iro en illimité, les parcours personnalisés et de la communauté en illimité, ainsi que les certificats à votre nom.<br/><br/>Vous pouvez aussi commencer dans votre navigateur, sur app.tryiro.com, où votre première leçon est gratuite. Pour continuer, Iro Pro peut être nécessaire : la leçon gratuite quotidienne fait partie de l’app iPhone, et le prix de Pro peut différer sur le web.<br/><br/>Vous pouvez commencer par un essai gratuit de 7 jours et ne passer à Pro que si vous voulez l’expérience illimitée.",
-    "de": "Ja. Auf dem iPhone kannst du Iro kostenlos nutzen – mit einem Akku, der dir jeden Tag eine komplette Lektion gibt und sich über Nacht wieder auflädt, plus Extra-Ladungen über die Tägliche Challenge, Freunde-Einladungen oder Edelsteine.<br/><br/>Alle 34 Lernpfade und 23 Übungsarten sind kostenlos, ebenso dein Avatar und seine Ausrüstung, der Feed, Freunde, die Wochenliga, die wöchentlichen KI-News, Streaks, XP und Ränge. Iro Pro bietet unbegrenzte Lektionen und Übungen, den Podcast-Modus, das Prompt Lab, das Image Lab, KI-Duelle, die Prompt-Bibliothek, unbegrenztes Ask Iro, unbegrenzte eigene und Community-Lernpfade sowie Zertifikate auf deinen Namen.<br/><br/>Du kannst auch im Browser starten, auf app.tryiro.com: Deine erste Lektion ist dort kostenlos. Zum Weiterlernen kann dort Iro Pro nötig sein: Die tägliche Gratis-Lektion gehört zur iPhone-App, und der Preis von Pro kann im Web abweichen.<br/><br/>Du kannst mit einer 7-tägigen Gratis-Testphase starten und nur upgraden, wenn du das unbegrenzte Erlebnis willst.",
-    "pt-br": "Sim. No iPhone, você pode usar o Iro de graça com uma bateria que dá uma lição completa por dia e recarrega durante a noite, além de cargas extras com o Desafio diário, convidando um amigo ou com gemas.<br/><br/>As 34 trilhas e os 23 tipos de exercício são grátis, assim como seu avatar e os itens dele, o feed, os amigos, a liga semanal, as notícias semanais de IA, as ofensivas, o XP e os ranks. O Iro Pro adiciona lições e prática ilimitadas, o modo podcast, o Prompt Lab, o Image Lab, os Duelos de IA, a biblioteca de prompts, Ask Iro ilimitado, trilhas personalizadas e da comunidade ilimitadas e o resgate de certificados com seu nome.<br/><br/>Você também pode começar no navegador, em app.tryiro.com, onde sua primeira lição é grátis. Para continuar por lá pode ser preciso o Iro Pro: a lição grátis diária faz parte do app para iPhone, e o preço do Pro pode variar na web.<br/><br/>Você pode começar com um teste grátis de 7 dias e só assinar se quiser a experiência ilimitada.",
-    "it": "Sì. Su iPhone puoi usare Iro gratis con una batteria che ti dà una lezione completa ogni giorno e si ricarica durante la notte, più cariche extra con la Sfida quotidiana, invitando un amico o con le gemme.<br/><br/>Tutti i 34 percorsi e i 23 tipi di esercizio sono gratuiti, così come il tuo avatar e il suo equipaggiamento, il feed, gli amici, la lega settimanale, le notizie settimanali sull’IA, le serie, gli XP e i gradi. Iro Pro aggiunge lezioni e pratica illimitate, la modalità podcast, il Prompt Lab, l’Image Lab, i Duelli di IA, la libreria di prompt, Ask Iro illimitato, percorsi personalizzati e della community illimitati e la possibilità di riscattare i certificati con il tuo nome.<br/><br/>Puoi iniziare anche nel browser, su app.tryiro.com, dove la prima lezione è gratis. Per continuare lì può servire Iro Pro: la lezione gratuita quotidiana fa parte dell’app per iPhone, e il prezzo di Pro sul web può essere diverso.<br/><br/>Puoi iniziare con una prova gratuita di 7 giorni e passare a Pro solo se vuoi l’esperienza illimitata.",
-    "zh-hans": "免费。在 iPhone 上，你可以免费使用 Iro：电量每天够你上一节完整的课，并在夜间自动充满；你还可以通过每日挑战、邀请好友或宝石获得额外电量。<br/><br/>全部 34 条路径和 23 种练习类型都是免费的，你的头像及其装备、动态、好友、每周联赛、每周 AI 新闻、连胜、XP 和段位也都免费。Iro Pro 额外提供无限课程和练习、播客模式、Prompt Lab、Image Lab、AI 对战、提示词库、无限次 Ask Iro、无限自定义路径和社区路径，以及证书认领。<br/><br/>你也可以在浏览器中访问 app.tryiro.com 开始学习，第一节课免费。之后在网页版继续学习可能需要 Iro Pro：每日免费课程属于 iPhone App，网页版的 Pro 价格也可能不同。<br/><br/>你可以先免费试用 7 天，只有想要无限体验时再升级。在比较免费选项？看看 Iro 在我们的 <a href=\"/free-ai-learning-app\">免费 AI 学习 App</a> 指南（英文）中表现如何。"
+    "en": "Yes. You get one full lesson a day, free, on iPhone and in your browser at app.tryiro.com. You can earn an extra one by inviting a friend or with gems.<br/><br/>All 34 paths are open, with all 23 exercise types and 10 free Ask Iro questions. Also free are your avatar and its gear, the feed, friends, the weekly league, weekly AI news, streaks, XP and ranks. Iro Pro adds unlimited lessons and practice, podcast mode, the Prompt Lab, the Image Lab, AI Duels, the prompt library, unlimited Ask Iro, unlimited Custom Paths and Community Paths, and certificate claiming.<br/><br/>You can start with a 7-day free trial and upgrade only if you want the unlimited experience. Comparing free options? See how Iro stacks up in our guide to the best <a href=\"/free-ai-learning-app\">free AI learning app</a>.",
+    "es": "Sí. Tienes una lección completa al día, gratis, en iPhone y en tu navegador, en app.tryiro.com. Puedes ganar una más invitando a un amigo o con gemas.<br/><br/>Las 34 rutas están abiertas, con los 23 tipos de ejercicio y 10 preguntas gratis a Ask Iro. También son gratis tu avatar y su equipamiento, el feed, los amigos, la liga semanal, las noticias semanales de IA, las rachas, los XP y los rangos. Iro Pro añade lecciones y práctica ilimitadas, el modo pódcast, el Prompt Lab, el Image Lab, los Duelos de IA, la biblioteca de prompts, Ask Iro ilimitado, rutas personalizadas y de la comunidad ilimitadas, y la posibilidad de reclamar certificados con tu nombre.<br/><br/>Puedes empezar con una prueba gratis de 7 días y pasarte a Pro solo si quieres la experiencia ilimitada.",
+    "fr": "Oui. Vous avez une leçon complète par jour, gratuite, sur iPhone et dans votre navigateur, sur app.tryiro.com. Vous pouvez en gagner une de plus en invitant un ami ou avec des gemmes.<br/><br/>Les 34 parcours sont ouverts, avec les 23 types d’exercices et 10 questions gratuites à Ask Iro. Sont aussi gratuits votre avatar et son équipement, le fil d’actualité, les amis, la ligue hebdomadaire, l’actu IA de la semaine, les séries, l’XP et les rangs. Iro Pro ajoute les leçons et l’entraînement illimités, le mode podcast, le Prompt Lab, l’Image Lab, les Duels IA, la bibliothèque de prompts, Ask Iro en illimité, les parcours personnalisés et de la communauté en illimité, ainsi que les certificats à votre nom.<br/><br/>Vous pouvez commencer par un essai gratuit de 7 jours et ne passer à Pro que si vous voulez l’expérience illimitée.",
+    "de": "Ja. Du bekommst eine komplette Lektion pro Tag, kostenlos, auf dem iPhone und im Browser auf app.tryiro.com. Eine weitere kannst du dir mit einer Freunde-Einladung oder Edelsteinen verdienen.<br/><br/>Alle 34 Lernpfade sind offen, mit allen 23 Übungsarten und 10 kostenlosen Fragen an Ask Iro. Ebenfalls kostenlos sind dein Avatar und seine Ausrüstung, der Feed, Freunde, die Wochenliga, die wöchentlichen KI-News, Streaks, XP und Ränge. Iro Pro bietet unbegrenzte Lektionen und Übungen, den Podcast-Modus, das Prompt Lab, das Image Lab, KI-Duelle, die Prompt-Bibliothek, unbegrenztes Ask Iro, unbegrenzte eigene und Community-Lernpfade sowie Zertifikate auf deinen Namen.<br/><br/>Du kannst mit einer 7-tägigen Gratis-Testphase starten und nur upgraden, wenn du das unbegrenzte Erlebnis willst.",
+    "pt-br": "Sim. Você tem uma lição completa por dia, grátis, no iPhone e no navegador, em app.tryiro.com. Dá para ganhar mais uma convidando um amigo ou com gemas.<br/><br/>As 34 trilhas estão abertas, com os 23 tipos de exercício e 10 perguntas grátis ao Ask Iro. Também são grátis seu avatar e os itens dele, o feed, os amigos, a liga semanal, as notícias semanais de IA, as ofensivas, o XP e os ranks. O Iro Pro adiciona lições e prática ilimitadas, o modo podcast, o Prompt Lab, o Image Lab, os Duelos de IA, a biblioteca de prompts, Ask Iro ilimitado, trilhas personalizadas e da comunidade ilimitadas e o resgate de certificados com seu nome.<br/><br/>Você pode começar com um teste grátis de 7 dias e só assinar se quiser a experiência ilimitada.",
+    "it": "Sì. Hai una lezione completa al giorno, gratis, su iPhone e nel browser, su app.tryiro.com. Puoi guadagnarne un’altra invitando un amico o con le gemme.<br/><br/>Tutti i 34 percorsi sono aperti, con tutti i 23 tipi di esercizio e 10 domande gratis ad Ask Iro. Sono gratis anche il tuo avatar e il suo equipaggiamento, il feed, gli amici, la lega settimanale, le notizie settimanali sull’IA, le serie, gli XP e i gradi. Iro Pro aggiunge lezioni e pratica illimitate, la modalità podcast, il Prompt Lab, l’Image Lab, i Duelli di IA, la libreria di prompt, Ask Iro illimitato, percorsi personalizzati e della community illimitati e la possibilità di riscattare i certificati con il tuo nome.<br/><br/>Puoi iniziare con una prova gratuita di 7 giorni e passare a Pro solo se vuoi l’esperienza illimitata.",
+    "zh-hans": "可以免费使用。你每天能免费上一节完整的课，iPhone 和浏览器（app.tryiro.com）都一样。邀请好友或使用宝石，还能多得一节。<br/><br/>全部 34 条路径都已开放，包含全部 23 种练习类型和 10 次免费的 Ask Iro 提问。你的头像及其装备、动态、好友、每周联赛、每周 AI 新闻、连胜、XP 和段位也都免费。Iro Pro 额外提供无限课程和练习、播客模式、Prompt Lab、Image Lab、AI 对战、提示词库、无限次 Ask Iro、无限自定义路径和社区路径，以及证书认领。<br/><br/>你可以先免费试用 7 天，只有想要无限体验时再升级。在比较免费选项？看看 Iro 在我们的 <a href=\"/free-ai-learning-app\">免费 AI 学习 App</a> 指南（英文）中表现如何。"
    },
    "q2": {
     "en": "Do I need any AI experience?",
@@ -1850,13 +1868,13 @@
     "zh-hans": "<span class=\"accent\">今天</span>就开始你的第一节课。"
    },
    "sub": {
-    "en": "Five minutes. Free to start.",
-    "es": "Cinco minutos. Gratis para empezar.",
-    "fr": "Cinq minutes. Gratuit pour commencer.",
-    "de": "Fünf Minuten. Kostenlos starten.",
-    "pt-br": "Cinco minutos. Grátis para começar.",
-    "it": "Cinque minuti. Gratis per iniziare.",
-    "zh-hans": "五分钟。免费开始。"
+    "en": "Five minutes. One full lesson a day, free.",
+    "es": "Cinco minutos. Una lección completa al día, gratis.",
+    "fr": "Cinq minutes. Une leçon complète par jour, gratuite.",
+    "de": "Fünf Minuten. Eine komplette Lektion pro Tag, kostenlos.",
+    "pt-br": "Cinco minutos. Uma lição completa por dia, grátis.",
+    "it": "Cinque minuti. Una lezione completa al giorno, gratis.",
+    "zh-hans": "五分钟。每天免费上一节完整的课。"
    },
    "downloadOn": {
     "en": "Download on the",
@@ -1929,6 +1947,33 @@
     "pt-br": "Você está na lista. Vamos mandar um e-mail quando o Android chegar.",
     "it": "Sei in lista. Ti scriveremo quando arriva Android.",
     "zh-hans": "已加入名单。安卓版上线时我们会发邮件通知你。"
+   },
+   "fail": {
+    "en": "That did not go through. Please try again, or write to <a href=\"mailto:support@tryiro.com\">support@tryiro.com</a>.",
+    "es": "No se ha podido enviar. Inténtalo de nuevo o escribe a <a href=\"mailto:support@tryiro.com\">support@tryiro.com</a>.",
+    "fr": "L’envoi n’a pas abouti. Réessayez ou écrivez à <a href=\"mailto:support@tryiro.com\">support@tryiro.com</a>.",
+    "de": "Das hat nicht geklappt. Versuch es noch einmal oder schreib an <a href=\"mailto:support@tryiro.com\">support@tryiro.com</a>.",
+    "pt-br": "Não foi possível enviar. Tente de novo ou escreva para <a href=\"mailto:support@tryiro.com\">support@tryiro.com</a>.",
+    "it": "Invio non riuscito. Riprova o scrivi a <a href=\"mailto:support@tryiro.com\">support@tryiro.com</a>.",
+    "zh-hans": "提交没有成功。请重试，或发邮件至 <a href=\"mailto:support@tryiro.com\">support@tryiro.com</a>。"
+   },
+   "startBrowser": {
+    "en": "Start in your browser",
+    "es": "Empieza en tu navegador",
+    "fr": "Commencer dans le navigateur",
+    "de": "Im Browser starten",
+    "pt-br": "Comece no seu navegador",
+    "it": "Inizia nel tuo browser",
+    "zh-hans": "在浏览器中开始"
+   },
+   "getIphone": {
+    "en": "Get it on iPhone",
+    "es": "Consíguelo en iPhone",
+    "fr": "Télécharger sur iPhone",
+    "de": "Fürs iPhone holen",
+    "pt-br": "Baixe no iPhone",
+    "it": "Scaricalo su iPhone",
+    "zh-hans": "在 iPhone 上获取"
    }
   },
   "askAi": {
@@ -1987,6 +2032,15 @@
     "pt-br": "Iro AI, produto nº 1 do dia no PeerPush",
     "it": "Iro AI, prodotto n. 1 del giorno su PeerPush",
     "zh-hans": "Iro AI，PeerPush 每日产品榜第一名"
+   },
+   "label": {
+    "en": "Product directories",
+    "es": "Directorios de productos",
+    "fr": "Annuaires de produits",
+    "de": "Produktverzeichnisse",
+    "pt-br": "Diretórios de produtos",
+    "it": "Directory di prodotti",
+    "zh-hans": "产品目录网站"
    }
   },
   "footer": {
@@ -3626,13 +3680,13 @@
     "zh-hans": "23 种练习类型，3,000+ 道实操练习"
    },
    "f6": {
-    "en": "Daily streaks, XP, and 16 competitive ranks",
-    "es": "Rachas diarias, XP y 16 rangos competitivos",
-    "fr": "Séries quotidiennes, XP et 16 rangs compétitifs",
-    "de": "Tägliche Streaks, XP und 16 Ränge",
-    "pt-br": "Ofensivas diárias, XP e 16 ranks competitivos",
-    "it": "Serie quotidiane, XP e 16 gradi competitivi",
-    "zh-hans": "每日连胜、XP 和 16 个竞技段位"
+    "en": "Daily streaks, XP, and six competitive ranks",
+    "es": "Rachas diarias, XP y seis rangos competitivos",
+    "fr": "Séries quotidiennes, XP et six rangs compétitifs",
+    "de": "Tägliche Streaks, XP und sechs Ränge",
+    "pt-br": "Ofensivas diárias, XP e seis ranks competitivos",
+    "it": "Serie quotidiane, XP e sei gradi competitivi",
+    "zh-hans": "每日连胜、XP 和 6 个竞技段位"
    },
    "f7": {
     "en": "Weekly AI news briefings",

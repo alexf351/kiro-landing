@@ -7,7 +7,7 @@ app_store: "https://apps.apple.com/app/id6759628066"
 language: en-US
 keywords: ["move chatgpt memory to claude", "import chatgpt memory into claude", "transfer chatgpt memory", "claude import memory", "export chatgpt memory", "switch from chatgpt to claude", "claude memory import"]
 date_published: "2026-12-13"
-date_modified: "2026-12-13"
+date_modified: "2026-12-23"
 reading_time_minutes: 6
 author: "Alex Furukawa"
 license: "© 2026 Iro AI"
@@ -21,13 +21,14 @@ pillar: "ai-tools"
 
 **Canonical:** https://tryiro.com/blog/move-chatgpt-memory-to-claude
 **Published:** 2026-12-13
+**Updated:** 2026-12-23
 **Reading time:** ~6 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
 ## TL;DR
 
 - Claude can import memory from ChatGPT and other AI tools on every plan, including Free, on the web and the desktop app.
-- What moves is a written summary of what ChatGPT knows about you, not your chats, files or custom GPTs.
+- What moves is a written summary of what ChatGPT knows about you, not your chats or files.
 - Clean the list before you paste it: remove other people's details, client data and anything out of date.
 - Paste it at Settings > Your Claude > Start import, then ask Claude three test questions to see what it kept.
 - Claude's memory leans toward work, so some personal details may not stick.
@@ -36,7 +37,7 @@ pillar: "ai-tools"
 
 ChatGPT remembers you in a few ways. **Saved memories** are facts it stored on purpose, like your job or that you prefer short answers. **Reference chat history** is softer: it pulls relevant bits from past chats as you talk. There's no button that sends either one to Claude. What you can do is ask ChatGPT to write out everything it knows about you, and hand that text to Claude.
 
-So what moves is a summary, not your chats. Your old conversations stay in ChatGPT. Your custom GPTs and files don't come along either.
+So what moves is a summary, not your chats. Your old conversations stay in ChatGPT. Your files don't come along either.
 
 Claude also files memories with a lean toward work. Anthropic's own help page says Claude's memory focuses on work-related topics, so it may not keep personal details that have nothing to do with work, and it calls importing experimental, so not every entry may land. Expect most of your work context to come across, and some personal trivia to drop.
 
@@ -97,7 +98,7 @@ Still deciding which one to keep? See [ChatGPT vs Claude](/blog/chatgpt-vs-claud
 
 Memory is just context you don't have to retype. The people who get the most from either assistant are the ones who know what context to give: who the answer is for, what good looks like, what to avoid. (Memory isn't the same as a [context window](/blog/what-is-a-context-window), but both reward clear context.)
 
-That's a prompting skill, and it's the one [Iro](/prompt-engineering-app) teaches in short daily lessons where you write real prompts and get feedback on them. It's free to start on iPhone and the web. Want to see where you stand first? Take the [AI IQ test](/quiz).
+That's a prompting skill, and it's the one [Iro](/prompt-engineering-app) teaches in short daily lessons where you write real prompts and get feedback on them. You get one full lesson a day, free, on iPhone and the web. Want to see where you stand first? Take the [AI IQ test](/quiz).
 
 ## FAQ
 
@@ -107,7 +108,7 @@ Yes. Claude's memory import works on every plan, including Free, on the web and 
 
 **Does importing move my old ChatGPT conversations?**
 
-No. It moves a written summary of what ChatGPT knows about you. Your chats, files and custom GPTs stay in ChatGPT.
+No. It moves a written summary of what ChatGPT knows about you. Your chats and files stay in ChatGPT.
 
 **How long does a Claude memory import take?**
 

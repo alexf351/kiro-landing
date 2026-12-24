@@ -96,7 +96,7 @@ Agentic tools quietly move the work rather than removing it. You stop writing th
 
 Those are learnable, and they are the same skills whether the agent is Grok Bot, a Copilot agent or something that ships next quarter. Delegation was always a skill. It just used to only apply to people.
 
-If you want to build it deliberately rather than by accident, our [AI agents path](/ai-agents-course) covers what agents are and when to trust them, and [what agentic AI actually means](/blog/what-is-agentic-ai) is the shorter read. To see where you stand first, the [AI rank quiz](/quiz) is ten questions and about two minutes.
+If you want to build it deliberately rather than by accident, our [AI agents path](/ai-agents-course) covers what agents are and when to trust them, and [what agentic AI actually means](/blog/what-is-agentic-ai) is the shorter read. To see where you stand first, the [AI rank quiz](/quiz) is ten questions and about four minutes.
 
 ## FAQ
 

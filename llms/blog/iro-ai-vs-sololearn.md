@@ -44,7 +44,7 @@ These two apps are closer than most comparisons on this blog. Both teach people 
 | What it teaches | Prompting, ChatGPT, Claude, Gemini, Perplexity, agents and AI for work | Prompting and generative AI tools, per its App Store listing |
 | Format | 5-minute lessons on a path map, 3,000+ exercises across 23 exercise types, streaks, ranks and duels | Bite-sized micro-lessons and a hands-on playground with instant feedback |
 | Curriculum size | 34 paths, 522 lessons | Not verified by us |
-| Free tier | Every path open, paced by a Battery that gives a lesson a day and recharges overnight | Free to download, with in-app purchases |
+| Free tier | Every path open, one full lesson a day, free | Free to download, with in-app purchases |
 | Paid plan (US) | Pro: $9.99/month or $49.99/year, 7-day trial | MAX Monthly $34.99 or MAX Weekly $11.99 |
 | Platforms | iPhone, plus a web app at app.tryiro.com. Android in development. | iPhone, iPad and Apple Vision. Android: Not verified by us |
 | Also teaches coding | No | Sololearn's separate main app does |
@@ -74,7 +74,7 @@ We make Iro, so weigh this section accordingly. The table above uses each app's 
 - **You use a computer more than a phone:** Iro AI, because of the web app.
 - **You want to try prompts inside the lesson app itself:** Sololearn's playground is built for that.
 
-Not sure where you stand? The free [AI literacy test](/quiz) takes two minutes and shows which skills to work on first, whichever app you pick.
+Not sure where you stand? The free [AI literacy test](/quiz) takes about four minutes and shows which skills to work on first, whichever app you pick.
 
 ## FAQ
 

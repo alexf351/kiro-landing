@@ -39,7 +39,7 @@ Yes. Iro is available on iOS through the App Store.
 Android is in development.
 
 **Can I start free?**  
-Yes. Iro is free to start, with optional Pro plans through Apple.
+Yes. Iro gives you one full lesson a day, free, with optional Pro plans through Apple.
 
 ## Related
 

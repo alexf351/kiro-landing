@@ -7,7 +7,7 @@ app_store: "https://apps.apple.com/app/id6759628066"
 language: en-US
 keywords: ["Iro AI vs Coursiv", "Coursiv alternative", "Coursiv review", "best AI learning app", "AI course app 2026", "Coursiv reviews", "Coursiv pricing", "Coursiv reviews and pricing", "Coursiv cost", "is Coursiv worth it", "Coursiv refund policy"]
 date_published: "2026-05-31"
-date_modified: "2026-11-21"
+date_modified: "2026-12-23"
 reading_time_minutes: 9
 author: "Alex Furukawa"
 license: "© 2026 Iro AI"
@@ -21,7 +21,7 @@ pillar: "ai-learning-apps"
 
 **Canonical:** https://tryiro.com/blog/iro-ai-vs-coursiv
 **Published:** 2026-05-31
-**Updated:** 2026-11-21
+**Updated:** 2026-12-23
 **Reading time:** ~9 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
@@ -29,7 +29,7 @@ pillar: "ai-learning-apps"
 
 - Iro AI and Coursiv both teach AI in short daily lessons but differ in teaching style and pricing.
 - Iro AI is practice-first: drills, duels, and instant feedback rather than passive video lessons.
-- Coursiv sells auto-renewing 1-, 4- and 12-week plans and shows the price only at checkout; Iro AI is $9.99 a month or $49.99 a year with a free tier.
+- Coursiv sells auto-renewing 1-, 4- and 12-week plans at an intro price, then $39.99 every 4 weeks or $79.99 every 12 weeks; Iro AI is $9.99 a month or $49.99 a year with a free tier.
 - Coursiv rates 4.6 on Trustpilot from about 143,000 reviews; the complaints that do appear are mostly about extra charges and refunds.
 - Pick Iro AI if you learn by doing; pick a course app if you prefer guided video lessons.
 
@@ -48,7 +48,7 @@ The quick version, before the detail:
 | How you learn | Active practice: quizzes, drills, and feedback loops | Guided lessons in a 28-day challenge format |
 | Format | Game-like, bite-sized, mobile-first | Bite-sized daily lessons, mobile-first |
 | Free entry point | Free AI IQ test, no signup needed to try | Trial or intro offer, then a paid plan |
-| Pricing style | $9.99 a month or $49.99 a year, plus a free tier | Auto-renewing 1-, 4- or 12-week plans, price shown at checkout |
+| Pricing style | $9.99 a month or $49.99 a year, plus a free tier | Auto-renewing 1-, 4- or 12-week plans: an intro price, then $39.99 every 4 weeks or $79.99 every 12 weeks |
 | Best for | People who learn by doing and want predictable pricing | People who like a structured course to watch through |
 
 
@@ -63,7 +63,7 @@ If what you want is a guided curriculum (open the app, watch and read today's le
 
 ## What do Coursiv reviews and pricing say in 2026?
 
-**Pricing.** Coursiv's own pricing page lists no dollar amounts. It says Coursiv is a subscription with 1-week, 4-week and 12-week plans that renew automatically, and that the exact price, including any trial or intro price, is shown on the checkout screen before you pay. On the US App Store, Coursiv's in-app purchases appear as "Coursiv Premium" at $9.99, $29.99 and $79.99, without the plan lengths. Its subscription terms say a trial converts to a paid plan unless you cancel at least 24 hours before it ends, and that Coursiv may change its fees with reasonable notice.
+**Pricing.** Coursiv's [pricing page](https://coursiv.io/pricing) lists an intro price of $6.93 for the first week, $19.99 for the first 4 weeks or $39.99 for the first 12 weeks. Plans renew automatically and continue at $39.99 every 4 weeks, or $79.99 every 12 weeks on the 12-week plan. Prices may differ in your country, and Coursiv says you see today's charge and the renewal price before you pay. On the US App Store, its in-app purchases are Pro Monthly at $29.99 and Pro Yearly at $79.99 and $39.99. Its subscription terms say a trial converts to a paid plan unless you cancel at least 24 hours before it ends, and that Coursiv may change its fees with reasonable notice.
 
 **Refunds.** Coursiv's refund policy, last updated October 18, 2026, offers a full refund within 14 days of purchase only if you haven't used the product yet, and usually for the first payment only. Coursiv says it may decline other requests unless the law requires a refund. If you paid through Apple, the refund request goes to Apple. Our [Coursiv cancellation guide](/blog/cancel-coursiv) walks through each route.
 
@@ -71,7 +71,7 @@ If what you want is a guided curriculum (open the app, watch and read today's le
 
 **The upshot:** most reviewers are happy with the lessons, and the complaints cluster around billing. Before you pay, note the plan length and renewal price on the checkout screen, skip add-ons you didn't come for, and set a reminder before any trial ends.
 
-Prices, ratings and policies come from Coursiv's pricing and legal pages, its App Store listings and its Trustpilot page, read on November 21, 2026. Reviews are what reviewers report, not claims we verified.
+Prices, ratings and policies come from Coursiv's pricing and legal pages, its App Store listings and its Trustpilot page, read on November 21, 2026. Prices were rechecked December 23, 2026. Reviews are what reviewers report, not claims we verified.
 
 ## How is Iro AI different from Coursiv?
 
@@ -79,7 +79,7 @@ Iro AI starts from a different belief: you don't learn a skill by watching it, y
 
 The lessons are organized into dedicated paths for the tools people actually use, a [ChatGPT path](/learn-chatgpt), a [Claude path](/learn-claude), a [Gemini path](/learn-gemini), and more. And before you commit to anything, you can take the [free AI IQ test](/quiz) to see where you stand. New to all this? Start with [the 30-day AI plan for beginners](/blog/ai-for-beginners-30-day-plan).
 
-The scale is worth stating plainly, because a drill-based app can sound slighter than a video course when it is the opposite. Iro is **34 paths, 522 lessons and 3,000+ exercises across 23 exercise types**. The Prompt Lab sends prompts you write to a live model and grades them, Ask Iro explains what you got wrong by chat or voice, and duels, Custom Paths, an Image Lab and claimable certificates sit alongside. Every path is open on the free tier, paced by a battery that gives you a full lesson a day.
+The scale is worth stating plainly, because a drill-based app can sound slighter than a video course when it is the opposite. Iro is **34 paths, 522 lessons and 3,000+ exercises across 23 exercise types**. The Prompt Lab sends prompts you write to a live model and grades them, Ask Iro explains what you got wrong by chat or voice, and duels, Custom Paths, an Image Lab and claimable certificates sit alongside. Every path is open, and you get one full lesson a day, free.
 
 ![In Iro, write prompts and use feedback to improve them. Coursiv guides you through a daily lesson as part of a 28-day challenge.](https://tryiro.com/assets/figures/iro-coursiv-daily-lessons.png)
 
@@ -87,9 +87,9 @@ The scale is worth stating plainly, because a drill-based app can sound slighter
 
 This is where the two apps differ most, and it's worth being clear-eyed about.
 
-**Coursiv** sells auto-renewing 1-week, 4-week and 12-week plans and shows the exact price, including any intro offer, only at checkout. Auto-renewal and add-on charges are the most common things critical reviewers say caught them off guard, so read the checkout screen before you pay. The [reviews and pricing section](#reviews-pricing) above has the details.
+**Coursiv** sells auto-renewing 1-week, 4-week and 12-week plans. The 4-week plan is $19.99 for the first 4 weeks, then $39.99 every 4 weeks (Coursiv's pricing page, checked December 23, 2026). Auto-renewal and add-on charges are the most common things critical reviewers say caught them off guard, so read the checkout screen before you pay. The [reviews and pricing section](#reviews-pricing) above has the details.
 
-**Iro AI** keeps it simple: Pro is **$9.99 a month** or **$49.99 a year** (about **$4.17 a month**) with a **7-day free trial**, you can cancel anytime in your Apple settings, and the free tier opens every path at a pace of a full lesson a day.
+**Iro AI** keeps it simple: Pro is **$9.99 a month** or **$49.99 a year** (about **$4.17 a month**) with a **7-day free trial**, you can cancel anytime in your Apple settings, and every path is open, with one full lesson a day, free.
 
 Third-party prices and ratings here are US figures at the time of writing and change without notice. Last reviewed November 21, 2026.
 
@@ -110,7 +110,7 @@ Yes, especially if you learn by doing. Coursiv is built around guided lessons in
 
 **How much does Coursiv cost vs Iro AI?**
 
-Coursiv sells auto-renewing 1-week, 4-week and 12-week plans and shows the exact price at checkout; its US App Store in-app purchases are listed at $9.99, $29.99 and $79.99. Iro AI Pro is $9.99 a month or $49.99 a year (about $4.17 a month) with a 7-day free trial, and you can start free.
+Coursiv's pricing page lists $6.93 for the first week, $19.99 for the first 4 weeks or $39.99 for the first 12 weeks, then $39.99 every 4 weeks or $79.99 every 12 weeks. On the US App Store it lists $29.99 a month and $79.99 or $39.99 a year. Iro AI Pro is $9.99 a month or $49.99 a year (about $4.17 a month) with a 7-day free trial, and you get one full lesson a day, free.
 
 **What do Coursiv reviews say?**
 
@@ -130,7 +130,7 @@ Retention comes from practice and recall, not just watching. That's why Iro AI i
 
 **Is there a free Coursiv-style way to learn AI?**
 
-Yes, unlike Coursiv, Iro AI is free to start. You can build real skill without paying first. Here are the best free ways to learn AI, and a wider comparison of AI learning apps if you want to weigh the options.
+Yes, unlike Coursiv, Iro AI gives you one full lesson a day, free. You can build real skill without paying first. Here are the best free ways to learn AI, and a wider comparison of AI learning apps if you want to weigh the options.
 
 ## Read next
 

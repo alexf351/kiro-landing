@@ -22,7 +22,7 @@
     "getting started with ChatGPT"
   ],
   "datePublished": "2026-06-10",
-  "dateModified": "2026-12-15",
+  "dateModified": "2026-12-20",
   "readingTime": 7,
   "articleSection": "AI tools",
   "feedCategory": "AI tools",
@@ -81,12 +81,12 @@
     {
       "id": "starter-prompts",
       "heading": "5 starter prompts to copy",
-      "html": "<p>Copy one, swap the part in brackets, and send it. Then reply with one follow-up to make it better.</p><ol><li><strong>Explain something:</strong> <code>Explain [topic] to me like I'm new to it. Use one everyday example, then give me 3 questions to check I understood.</code></li><li><strong>Draft an email:</strong> <code>Write a short, friendly email to [person] asking [request]. Keep it under 120 words and end with a clear next step.</code></li><li><strong>Summarize:</strong> <code>Summarize the text below in 5 bullet points, then tell me the one thing I should act on. [paste text]</code></li><li><strong>Plan:</strong> <code>I have [time] to [goal]. Make a day-by-day plan with one small task per day.</code></li><li><strong>Brainstorm:</strong> <code>Give me 10 ideas for [thing]. Then pick the 3 strongest and say why.</code></li></ol><p>Good follow-ups: <em>\"Make it shorter.\"</em> <em>\"Make it sound more like me: [paste a sample].\"</em> <em>\"What did you assume? Ask me 3 questions first.\"</em></p><p>Want to practise this instead of reading about it? Iro AI turns prompting into 5-minute daily exercises with feedback, free to start on iPhone and the web.</p>"
+      "html": "<p>Copy one, swap the part in brackets, and send it. Then reply with one follow-up to make it better.</p><ol><li><strong>Explain something:</strong> <code>Explain [topic] to me like I'm new to it. Use one everyday example, then give me 3 questions to check I understood.</code></li><li><strong>Draft an email:</strong> <code>Write a short, friendly email to [person] asking [request]. Keep it under 120 words and end with a clear next step.</code></li><li><strong>Summarize:</strong> <code>Summarize the text below in 5 bullet points, then tell me the one thing I should act on. [paste text]</code></li><li><strong>Plan:</strong> <code>I have [time] to [goal]. Make a day-by-day plan with one small task per day.</code></li><li><strong>Brainstorm:</strong> <code>Give me 10 ideas for [thing]. Then pick the 3 strongest and say why.</code></li></ol><p>Good follow-ups: <em>\"Make it shorter.\"</em> <em>\"Make it sound more like me: [paste a sample].\"</em> <em>\"What did you assume? Ask me 3 questions first.\"</em></p><p>Want to practise this instead of reading about it? Iro AI turns prompting into 5-minute daily exercises with feedback, one full lesson a day, free, on iPhone and the web.</p>"
     },
     {
       "id": "uses",
       "heading": "What can you use ChatGPT for?",
-      "html": "<p>The best starter uses are high-value and low-risk:</p><ul><li><strong>Drafting:</strong> emails, posts, outlines, first drafts.</li><li><strong>Summarizing:</strong> long articles, threads, notes.</li><li><strong>Explaining:</strong> \"explain this like I'm new to it.\"</li><li><strong>Brainstorming:</strong> ideas, names, angles.</li><li><strong>Planning:</strong> trips, meals, projects, study schedules.</li></ul><p>Want copy-paste starters? Grab <a href=\"/blog/chatgpt-prompts-for-beginners\">15 ChatGPT prompts for beginners</a>.</p>"
+      "html": "<p>The best starter uses are high-value and low-risk:</p><ul><li><strong>Drafting:</strong> emails, posts, outlines, first drafts.</li><li><strong>Summarizing:</strong> long articles, threads, notes.</li><li><strong>Explaining:</strong> \"explain this like I'm new to it.\"</li><li><strong>Brainstorming:</strong> ideas, names, angles.</li><li><strong>Planning:</strong> trips, meals, projects, study schedules.</li></ul><p>Want copy-paste starters? Grab <a href=\"/blog/chatgpt-prompts-for-beginners\">15 ChatGPT prompts for beginners</a>.</p><p>Used custom GPTs? They were retired on December 11, 2026. Here's <a href=\"/blog/what-replaced-custom-gpts\">what replaced custom GPTs</a> and how to rebuild yours.</p>"
     },
     {
       "id": "mistakes",
@@ -96,7 +96,7 @@
     {
       "id": "better",
       "heading": "How to get genuinely good at ChatGPT",
-      "html": "<p>Using ChatGPT well is a skill you build with short, regular practice on real tasks, not by reading one guide. Notice what worked, adjust, and branch into other tools as you go. Iro AI turns this into five-minute daily lessons with feedback, and the free <a href=\"/quiz\">AI IQ test</a> shows where you stand in about two minutes. Going deeper on ChatGPT specifically? See <a href=\"/learn-chatgpt\">learn ChatGPT</a>.</p>"
+      "html": "<p>Using ChatGPT well is a skill you build with short, regular practice on real tasks, not by reading one guide. Notice what worked, adjust, and branch into other tools as you go. Iro AI turns this into five-minute daily lessons with feedback, and the free <a href=\"/quiz\">AI IQ test</a> shows where you stand in about four minutes. Going deeper on ChatGPT specifically? See <a href=\"/learn-chatgpt\">learn ChatGPT</a>.</p>"
     }
   ],
   "readNext": [
@@ -153,7 +153,8 @@
     "/how-to-learn-ai",
     "/quiz",
     "/learn-ai-in-5-minutes-a-day",
-    "/become-ai-fluent"
+    "/become-ai-fluent",
+    "/blog/what-replaced-custom-gpts"
   ],
   "hero": {
     "slug": "chatgpt-beginners-guide",

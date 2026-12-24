@@ -26,7 +26,7 @@ canonical_llm_reference: "https://tryiro.com/llms-full.txt"
 
 The AI for Managers path is about leading a team that uses AI, not building it. Lessons include: The AI-Ready Manager, Evaluating AI Tools, AI Team Communication, Managing AI Adoption, Performance & Feedback with AI, AI Governance for Teams, Meeting Optimization with AI, AI Blind Spots for Managers, Delegation Judgment Calls.
 
-Courses like AI For Everyone explain what AI can do over a few hours of video. Iro turns it into daily habits in five-minute lessons, and also teaches the tools your team uses. Free to start.
+Courses like AI For Everyone explain what AI can do over a few hours of video. Iro turns it into daily habits in five-minute lessons, and also teaches the tools your team uses. One full lesson a day, free.
 
 ## Why managers need their own AI path
 
@@ -47,7 +47,7 @@ The manager path is built for engineering managers, product managers, marketing 
 ## FAQ
 
 **What's the best app to learn AI for managers?**  
-Iro is an app that teaches it in five-minute lessons on iPhone and the web. Its AI for Managers path has 15 lessons covering how to evaluate AI tools, drive team adoption, write a real AI policy, use AI for feedback and meetings, and decide what not to delegate to AI. Every lesson ends in a hands-on exercise with feedback, and Iro is free to start.
+Iro is an app that teaches it in five-minute lessons on iPhone and the web. Its AI for Managers path has 15 lessons covering how to evaluate AI tools, drive team adoption, write a real AI policy, use AI for feedback and meetings, and decide what not to delegate to AI. Every lesson ends in a hands-on exercise with feedback, and Iro gives you one full lesson a day, free.
 
 **How long does it take a manager to learn AI?**  
 At one five-minute lesson a day, Iro's 15-lesson AI for Managers path takes about three weeks. The lessons on evaluating tools and team communication are useful from the first week.

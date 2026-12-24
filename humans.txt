@@ -3,12 +3,12 @@
 
 # TEAM
 Product, design, and engineering: Iro AI team
-Contact: see https://tryiro.com/about
+Contact: support@tryiro.com
 
 # SITE
 Site name: Iro AI
 Tagline: Master the AI tools that matter. Train like it's a game.
-Last updated: 2026-05-24
+Last updated: 2026-12-23
 Language: English (en-US)
 Doctype: HTML5
 Built with: static HTML, vanilla JS, inlined CSS

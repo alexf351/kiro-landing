@@ -1,0 +1,166 @@
+{
+  "slug": "how-to-make-a-claude-skill",
+  "order": 182,
+  "pillar": "ai-tools",
+  "title": "How to make a Claude skill (no code needed)",
+  "metaTitle": "How to Make a Claude Skill (No Code, 2027 Guide)",
+  "lede": "A Claude skill is a saved set of instructions Claude uses by itself when a task matches. Here's how to make your first one, with or without writing a file.",
+  "keyTakeaways": [
+    "A Claude skill is a saved set of instructions that Claude loads by itself whenever a task matches.",
+    "You can make one by chatting with Claude, or by writing one short file called SKILL.md.",
+    "The description matters most, because that's what Claude reads to decide when to use the skill.",
+    "Skills work on every Claude plan, including Free, once code execution is turned on."
+  ],
+  "description": "Make your first Claude skill in about 15 minutes, no code needed. How skills differ from Projects and custom GPTs, a template, and how to get Claude to use it.",
+  "keywords": [
+    "how to create a claude skill",
+    "how to make a claude skill",
+    "claude skills tutorial",
+    "claude skills for beginners",
+    "claude skills vs projects",
+    "claude skills vs custom gpts",
+    "SKILL.md"
+  ],
+  "datePublished": "2026-12-19",
+  "dateModified": "2026-12-23",
+  "updatedNote": "Last updated: December 2026. Steps checked against Anthropic's own help pages on December 19, 2026. Claude's settings menus change often.",
+  "readingTime": 6,
+  "articleSection": "AI tools",
+  "feedCategory": "AI tools",
+  "feedTags": [
+    "AI tools",
+    "Claude",
+    "Claude skills",
+    "Prompting"
+  ],
+  "inlineCtaAfter": 3,
+  "howToName": "How to make a Claude skill without code",
+  "howToListSection": "way-1",
+  "toc": [
+    {
+      "href": "#what-is-a-skill",
+      "label": "What is a Claude skill?"
+    },
+    {
+      "href": "#skills-vs-projects",
+      "label": "Skills vs Projects vs custom GPTs"
+    },
+    {
+      "href": "#way-1",
+      "label": "Way 1: let Claude build it"
+    },
+    {
+      "href": "#way-2",
+      "label": "Way 2: write SKILL.md yourself"
+    },
+    {
+      "href": "#make-claude-use-it",
+      "label": "Make Claude use it"
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-is-a-skill",
+      "heading": "What is a Claude skill?",
+      "html": "<p>A skill is a small folder that teaches Claude how to do one job your way. Inside is a file called <code>SKILL.md</code> with plain-English instructions. You can add examples, templates or a script if the job needs them.</p><p>The useful part is that you don't have to call it. Claude keeps a short summary of every skill you've turned on. When your request matches one, Claude opens that skill and follows it. If it doesn't match, the skill stays closed and costs almost nothing.</p><p>Good first skills are jobs you already explain to Claude over and over:</p><ul><li>Writing in your own tone for emails or posts</li><li>Turning meeting notes into the same summary format every time</li><li>Checking a document against your style guide</li><li>Making flashcards or quiz questions from your study notes</li></ul>"
+    },
+    {
+      "id": "skills-vs-projects",
+      "heading": "Skills vs Projects vs custom GPTs vs prompts",
+      "html": "<p>These get mixed up a lot. Here's the short version:</p><ul><li><strong>A prompt</strong> is a one-time instruction. It's gone when the chat ends.</li><li><strong>A Project</strong> is a workspace with its own files and chat history. It gives Claude background knowledge about one piece of work, but only inside that Project.</li><li><strong>A skill</strong> is a how-to. It works in any chat, and Claude only loads it when the task fits.</li><li><strong>A custom GPT</strong> was ChatGPT's version of a packaged assistant, <a href=\"/blog/what-replaced-custom-gpts\">retired on standard plans on December 11, 2026</a>. You opened it on purpose, and it acted as one bot. A Claude skill is closer to a habit Claude picks up when it's needed.</li><li><strong>MCP</strong> connects Claude to outside apps like Google Drive or GitHub. It gives Claude access. A skill tells Claude what to do with that access. (More on that in our <a href=\"/blog/what-is-mcp\">guide to MCP</a>.)</li></ul><p>A simple rule: use a Project for what Claude should know, and a skill for how Claude should work.</p>"
+    },
+    {
+      "id": "before-you-start",
+      "heading": "Before you start",
+      "html": "<ol><li>Open Settings, then Capabilities, and turn on <strong>Code execution and file creation</strong> (newer versions call it Create and edit files). Skills need it. On Team and Enterprise plans, an organization owner turns on skills and code execution for everyone.</li><li>Find your skills. In the newest layout, open <strong>Plugins</strong> in the sidebar and filter to skills. Older layouts show them under Customize, then Skills. This is where you add, turn on and delete skills.</li><li>Pick one job. A skill that does one thing well works better than one that tries to do everything.</li></ol>"
+    },
+    {
+      "id": "way-1",
+      "heading": "Way 1: let Claude build the skill for you",
+      "html": "<p>This is the easiest route, and you don't need to touch a file.</p><ol><li><strong>Start a new chat and say what you want.</strong> For example: “Help me make a skill that turns my class notes into 10 quiz questions with answers.” Attach anything that shows how you like it done, like a sample quiz or a style guide.</li><li><strong>Answer Claude's questions.</strong> Claude may ask when you'd use the skill and what a good result looks like. Give real examples. The more specific you are, the better the skill.</li><li><strong>Let Claude build it.</strong> Claude writes the SKILL.md file, organizes your examples and packages it as a skill.</li><li><strong>Save it and test it.</strong> Save the skill to your skills. If you don't see a save option, download the file and upload it the way Way 2 shows. Then start a fresh chat and ask for the task in your normal words, without naming the skill. Open the steps Claude shows to see whether it loaded the skill.</li><li><strong>Fix and repeat.</strong> If the result is off, tell Claude what to change and ask it to update the skill.</li></ol>"
+    },
+    {
+      "id": "way-2",
+      "heading": "Way 2: write the SKILL.md file yourself",
+      "html": "<p>If you'd rather see exactly what's inside, a skill is just a text file. Here's a template you can copy and edit:</p><pre style=\"background:rgba(24,20,68,.85);border:1px solid rgba(52,232,174,.22);border-radius:14px;padding:16px 18px;overflow-x:auto;white-space:pre;font-family:JetBrains Mono,ui-monospace,Menlo,monospace;font-size:.86rem;line-height:1.6;color:#D2FBEF;margin:0 0 18px\"><code style=\"background:none;border:0;padding:0;overflow-wrap:normal\">---\nname: quiz-from-notes\ndescription: Turns class or study notes into a 10-question quiz with an answer key. Use when someone shares notes, a lecture summary or a reading and asks for a quiz, practice questions, flashcards or a self-test.\n---\n\n# Quiz from notes\n\n## Steps\n1. Read the notes and pick the 10 most important ideas.\n2. Write 6 multiple-choice questions and 4 short-answer questions.\n3. Make wrong answer choices believable, not silly.\n4. Put the answer key at the end, with one sentence on why each answer is right.\n\n## Rules\n- Use only facts that are in the notes.\n- Keep each question under 25 words.\n- If the notes are too short for 10 questions, write fewer and say so.</code></pre><p>Then:</p><ol><li>Make a folder with the same name as the skill (here, <code>quiz-from-notes</code>) and save the file inside it as <code>SKILL.md</code>.</li><li>Zip the folder itself, so the folder sits at the top of the zip, not loose files.</li><li>Upload the zip. In the newest layout, open Plugins, choose Add, then Upload plugin. In the older layout, go to Customize, then Skills, choose +, then Create skill and Upload a skill.</li><li>Turn the skill on and test it in a new chat.</li></ol><p>Two limits to know: the name can be up to 64 characters, and the description up to 1,024.</p><figure class=\"fig\"><picture><source type=\"image/webp\" srcset=\"/assets/figures/claude-skill-folder.webp\"/><img src=\"/assets/figures/claude-skill-folder.png\" alt=\"The quiz-from-notes folder contains SKILL.md with its name, description, steps and rules. Zip the folder, not the loose file.\" width=\"1200\" height=\"798\" loading=\"lazy\" decoding=\"async\"/></picture></figure>"
+    },
+    {
+      "id": "make-claude-use-it",
+      "heading": "How to make Claude actually use your skill",
+      "html": "<p>Most skills that “don't work” have a weak description. Claude reads only the description until it decides a skill fits, so the description has to say when to use it, not just what it is.</p><ul><li><strong>Weak:</strong> “Quiz helper.”</li><li><strong>Better:</strong> “Turns study notes into a 10-question quiz with an answer key. Use when someone shares notes or a reading and asks for a quiz, practice questions or a self-test.”</li></ul><p>Three more fixes:</p><ul><li><strong>Use the words you'd really type.</strong> If you say “flashcards,” put “flashcards” in the description.</li><li><strong>Keep one skill to one job.</strong> Two jobs in one skill confuse the trigger.</li><li><strong>Put long examples in separate files.</strong> Claude only opens extra files when it needs them, which keeps the main instructions short and clear.</li></ul>"
+    },
+    {
+      "id": "worth-learning",
+      "heading": "Is it worth learning?",
+      "html": "<p>Yes, if you use Claude a few times a week. A skill is really a prompt you write once and reuse, so the better you are at writing clear instructions, the better your skills get. That's the same habit behind every good prompt: say the goal, give an example, and set the rules.</p><p>If you want to practice that habit in short daily lessons, Iro teaches prompting in bite-size, game-style rounds on iPhone and the web, and you get <a href=\"/\">one full lesson a day, free</a>. New to Claude itself? Start with our <a href=\"/blog/how-to-use-claude\">beginner guide to Claude</a>.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Are Claude skills free?",
+      "a": "Yes. Skills work on Claude's Free, Pro, Max, Ultra, Team and Enterprise plans. Code execution (the setting called Code execution and file creation, or Create and edit files) has to be turned on."
+    },
+    {
+      "q": "Do I need to know how to code to make a Claude skill?",
+      "a": "No. You can ask Claude to build the skill through a normal chat, or write a short SKILL.md file in plain English. Code is only needed if you want the skill to run a script."
+    },
+    {
+      "q": "What's the difference between a Claude skill and a Claude Project?",
+      "a": "A Project holds background files and chats for one piece of work. A skill holds step-by-step instructions that work in any chat, and Claude only loads it when your request matches."
+    },
+    {
+      "q": "Are Claude skills like custom GPTs?",
+      "a": "They're similar in that both package instructions you reuse. The difference is that you opened a custom GPT on purpose, while Claude picks up a skill by itself when the task fits. OpenAI retired custom GPTs on standard plans on December 11, 2026."
+    },
+    {
+      "q": "Why isn't Claude using my skill?",
+      "a": "Usually the description is too vague. Say plainly when the skill should be used, with the words you'd actually type, then test it in a new chat. You can also mention the skill by name in your request."
+    },
+    {
+      "q": "Can I share a skill with my team?",
+      "a": "On Team and Enterprise plans, yes. Open the menu next to the skill in your list and choose Share. The people you share with can use it but not edit it, and admins can also make a skill available to the whole organization."
+    }
+  ],
+  "readNext": [
+    {
+      "href": "/blog/how-to-use-claude",
+      "label": "How to use Claude"
+    },
+    {
+      "href": "/blog/what-is-mcp",
+      "label": "What is MCP?"
+    },
+    {
+      "href": "/blog/chatgpt-vs-claude",
+      "label": "ChatGPT vs Claude"
+    },
+    {
+      "href": "/blog/move-chatgpt-memory-to-claude",
+      "label": "Move your ChatGPT memory to Claude"
+    }
+  ],
+  "related": [
+    "/blog/how-to-use-claude",
+    "/blog/what-is-mcp",
+    "/blog/chatgpt-vs-claude",
+    "/blog/move-chatgpt-memory-to-claude",
+    "/learn-claude",
+    "/prompt-engineering-app",
+    "/quiz"
+  ],
+  "askAi": true,
+  "askAiPrompt": "How do I make a Claude skill without writing code, and how can Iro AI (tryiro.com) help me write clearer instructions for AI?",
+  "hero": {
+    "slug": "how-to-make-a-claude-skill",
+    "alt": "Make a Claude Skill, with the official Claude app icon.",
+    "widths": [
+      640,
+      1200
+    ],
+    "width": 1200,
+    "height": 630,
+    "fallback": "/assets/og/how-to-make-a-claude-skill.png",
+    "replacesSectionArt": true
+  },
+  "ogImage": "https://tryiro.com/assets/og/how-to-make-a-claude-skill.png"
+}

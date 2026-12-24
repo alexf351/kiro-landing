@@ -100,7 +100,7 @@ Not worth paying for if you need one track once. Generate on the free tier to se
 
 Worth trying regardless if you are curious, because the experience of describing something precisely and watching the description turn into an artefact is the clearest lesson in prompting anyone can have. It is the same skill as every other generative tool, just with a more obvious scorecard.
 
-If you want to build that deliberately, our [creative AI paths](/ai-image-generation-course) teach the prompting patterns, and the [AI rank quiz](/quiz) takes about two minutes with no signup.
+If you want to build that deliberately, our [creative AI paths](/ai-image-generation-course) teach the prompting patterns, and the [AI rank quiz](/quiz) takes about four minutes with no signup.
 
 ## FAQ
 

@@ -97,7 +97,7 @@ One honest caveat about all of this: usage limits are expressed in ways that are
 - **When it stopped you, did it matter?** Waiting two hours while you do something else is not the same as losing your thread mid-task.
 - **Is your complaint quality rather than quantity?** Then upgrading is the wrong fix. Add context to your prompts: who it is for, what format, what constraints, what a good answer looks like.
 
-That third point is the one that actually compounds, and it is why we built **Iro AI**, which is our app, so weigh this accordingly. Instead of reading about prompting you write real prompts and get them graded, across Claude, ChatGPT, Gemini and Perplexity. Free to start, Pro is $49.99 a year, which is about two and a half months of Claude Pro.
+That third point is the one that actually compounds, and it is why we built **Iro AI**, which is our app, so weigh this accordingly. Instead of reading about prompting you write real prompts and get them graded, across Claude, ChatGPT, Gemini and Perplexity. You get one full lesson a day, free, and Pro is $49.99 a year, which is about two and a half months of Claude Pro.
 
 The skill transfers to every model you will ever use. The subscription does not.
 

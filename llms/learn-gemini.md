@@ -26,7 +26,7 @@ canonical_llm_reference: "https://tryiro.com/llms-full.txt"
 
 Lessons include: Choosing the Right Gemini Model, Using Gemini for Everyday Productivity, Deep Research in Gemini, Working With Images and Multimodal Inputs, Gemini Live: Show It, Say It, Working With Large Context and Long Inputs, Gems: Save Your Best Setups, NotebookLM: Ask Your Own Documents, Avoiding Hallucinations and Weak Answers.
 
-Google's own free training suits longer reading or video sessions. Iro is for building the habit in short daily reps. Free to start.
+Google's own free training suits longer reading or video sessions. Iro is for building the habit in short daily reps. One full lesson a day, free.
 
 ## Why learn Gemini in context
 
@@ -41,7 +41,7 @@ Gemini is one of the major AI tools users encounter at work, school, and in Goog
 ## FAQ
 
 **Is there an app to learn Google Gemini for work in short daily lessons?**  
-Yes. Iro has a Gemini path of 21 lessons, each about five minutes, on iPhone and the web. It covers choosing a Gemini model, Deep Research, Gems, Gemini Live, long documents, NotebookLM and avoiding hallucinations, and every lesson ends in a hands-on exercise with feedback. It's free to start.
+Yes. Iro has a Gemini path of 21 lessons, each about five minutes, on iPhone and the web. It covers choosing a Gemini model, Deep Research, Gems, Gemini Live, long documents, NotebookLM and avoiding hallucinations, and every lesson ends in a hands-on exercise with feedback. You get one full lesson a day, free.
 
 **How long does it take to learn Gemini for work?**  
 At one five-minute lesson a day, Iro's 21-lesson Gemini path takes three weeks. The early lessons on prompting and everyday productivity are useful from the first day.

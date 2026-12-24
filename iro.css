@@ -7,16 +7,17 @@
    ============================================================ */
 :root{
   --bg:#0B0920; --bg-2:#100D2C; --elev:#16123A;
-  --surface:rgba(255,255,255,.028); --surface-2:rgba(255,255,255,.05);
+  --surface:var(--card); --surface-2:rgba(255,255,255,.05);
   --line:rgba(190,180,255,.13); --line-strong:rgba(190,180,255,.22);
   --ink:#F6F3FF; --ink-2:#B9B2E0; --ink-3:#8E88BD;
   --accent:#34E8AE; --accent-rgb:52,232,174; --accent-ink:#03261B; --accent-edge:#0F9E72;
-  --violet:#8F6BFF; --violet-rgb:143,107,255; --card:#181444;
+  --violet:#8F6BFF; --violet-rgb:143,107,255;
+  --card:#181444; --card-2:#221C5C; --card-mint:#112834; /* a card, a row inside a card, the night with 14% mint in it */
   --gold:#FFCB52; --gold-rgb:255,203,82;
   --ease:cubic-bezier(.2,.8,.2,1); --ease-out:cubic-bezier(.16,1,.3,1);
 
   /* legacy token names used by the legal pages — remap to the new palette */
-  --bg1:#100D2C; --surface-border:rgba(190,180,255,.13);
+  --bg1:#100D2C; --surface-50:var(--card); --surface-border:rgba(190,180,255,.13);
   --text:#F6F3FF; --text2:#B9B2E0; --text3:#8E88BD;
   --cyan:#34E8AE;
   --nav-bg:rgba(11,9,32,.8); --white-border:rgba(190,180,255,.13);
@@ -82,8 +83,8 @@ h1,h2,h3,h4{font-family:'Geist','Outfit',sans-serif;font-weight:800}
 
 /* ---------- cards / surfaces ---------- */
 .card{background:var(--surface);border:1px solid var(--line);border-radius:18px;
-  transition:transform .4s var(--ease),border-color .3s,box-shadow .3s}
-.card:hover{transform:translateY(-4px);border-color:var(--line-strong);box-shadow:0 16px 34px rgba(0,0,0,.4)}
+  transition:transform .4s var(--ease),border-color .3s}
+.card:hover{transform:translateY(-4px);border-color:var(--line-strong)}
 .card h3{font-family:'Geist',sans-serif;font-weight:700;color:var(--ink)}
 /* Feature-card labels that sit before the page's first h2 are paragraphs, not h3s (heading order); styled to match. */
 .card .card-h{font-family:'Geist',sans-serif;font-weight:700;font-size:1.17em;line-height:1.3;color:var(--ink);margin:1em 0}
@@ -114,7 +115,7 @@ h1,h2,h3,h4{font-family:'Geist','Outfit',sans-serif;font-weight:800}
 .toc{background:var(--surface);border:1px solid var(--line)}
 .toc strong{color:var(--accent)}
 .toc a{color:var(--ink)}
-.cta-box{background:var(--surface-2);border:1px solid rgba(var(--accent-rgb),.25)}
+.cta-box{background:var(--card-mint);border:1px solid rgba(var(--accent-rgb),.25)}
 .cta-box h3{color:var(--ink)}
 .cta-box .cta-h{font-family:'Geist','Outfit',sans-serif;font-weight:800;font-size:1.17em;line-height:1.3;color:var(--ink);margin:0 0 .6em}
 .cta-box p{color:var(--ink-2)}
@@ -132,6 +133,28 @@ h1,h2,h3,h4{font-family:'Geist','Outfit',sans-serif;font-weight:800}
 .cmp-table tbody th{color:var(--ink);font-weight:600;white-space:nowrap}
 .cmp-table tr:last-child th,.cmp-table tr:last-child td{border-bottom:0}
 
+/* ---------- flat cards ----------
+   Every box is one solid colour with a thin line, like the homepage's cards:
+   no see-through white, no gradient, no blur, no shadow, at rest or on hover.
+   These boxes get their look from a page's own <style> or from the generator
+   templates, so only colour is set here and the size stays theirs. `main`
+   is there to win over the few <style> blocks that come after this file. */
+.hub-card,.hub-pillar,.hub-explore-card,.sib-list li,.lesson,main .fit .box,.lib-bar,.prompt,.howto,
+.finding,.glossary dl,.pk-card,.entry{background:var(--surface);border-color:var(--line)}
+.practice,.content .log{background:var(--surface);box-shadow:none}
+.practice .opts li:not(.correct){background:var(--card-2);border-color:var(--line)}
+.practice .opts li.correct,.practice details{background:var(--card-mint)}
+.disclosure{background:var(--bg-2)}
+.hub-card:hover{box-shadow:none}
+/* the summary and call-to-action boxes keep their own mint line, plus a mint tint */
+main .tldr,main .hero .tldr,.key-takeaways,.answer .box,.verdict,.cite,.ctaband .box,.hub-editorial{background:var(--card-mint)}
+/* the steps inside /ai-prompts' own box are not cards of their own */
+.howto li{background:none;border-color:transparent}
+.legal-nav~main>section{-webkit-backdrop-filter:none;backdrop-filter:none}
+.legal-nav~main>section::before{content:none}
+/* on paper, plain cards stay see-through, as before */
+@media print{:root{--surface:transparent}}
+
 @media(prefers-reduced-motion:reduce){*{animation-duration:.001ms!important;transition-duration:.05s!important}}
 /* Generated hero art on root pages (blog-engine/tools/gen-hero-images.mjs) */
 .hero-media{margin:26px 0 0;border-radius:18px;overflow:hidden;border:1px solid var(--line);background:#0B0920}
@@ -142,8 +165,7 @@ h1,h2,h3,h4{font-family:'Geist','Outfit',sans-serif;font-weight:800}
    never fixed, so it can't cover the consent banner. */
 .iro-banner{display:flex;gap:clamp(18px,3vw,32px);align-items:center;
   max-width:760px;margin:clamp(28px,5vw,48px) auto;padding:clamp(20px,3vw,28px);
-  background:var(--surface);border:1px solid var(--line-strong);border-radius:20px;
-  box-shadow:0 0 0 1px rgba(var(--accent-rgb),.05),0 24px 60px rgba(0,0,0,.35)}
+  background:var(--surface);border:1px solid var(--line-strong);border-radius:20px}
 .iro-banner-shot{width:132px;height:auto;flex:0 0 auto;align-self:flex-start;
   border-radius:18px;border:1px solid var(--line-strong);
   box-shadow:0 0 0 6px #0D0B26,0 14px 30px rgba(0,0,0,.5)}

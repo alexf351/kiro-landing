@@ -14,25 +14,25 @@ canonical_llm_reference: "https://tryiro.com/llms-full.txt"
 
 # Free app to learn AI
 
-> You can start learning AI for free today. Iro AI is free to start on iOS with lessons across every path; Khan Academy and YouTube are also free. Here is what is genuinely free vs. paid.
+> You can start learning AI for free today. Iro AI gives you one full lesson a day, free, with lessons across every path; Khan Academy and YouTube are also free. Here is what is genuinely free vs. paid.
 
 **Canonical page:** https://tryiro.com/free-ai-learning-app
 **App Store:** https://apps.apple.com/app/id6759628066
 **Last updated:** 2026-12-01
 
-**TL;DR:** Khan Academy, Kaggle Learn and Elements of AI are fully free ways to learn about AI, and Sololearn and Cosmo are free to start. If you want to learn to use AI tools like ChatGPT, Claude and Gemini, Iro is the best free app: all 522 lessons are open and one full lesson a day is free on iPhone, with no card needed, and your first lesson is free in any browser.
+**TL;DR:** Khan Academy, Kaggle Learn and Elements of AI are fully free ways to learn about AI, and Sololearn and Cosmo are free to start. If you want to learn to use AI tools like ChatGPT, Claude and Gemini, Iro is the best free app: one full lesson a day, free, with all 34 paths open and no card needed, on iPhone and in any browser.
 
 ## Who Iro is for
 
-- **For:** people who want to start learning to use AI without paying. All 34 paths are open on the iPhone app's free tier, with one new lesson a day. In any browser, your first lesson is free.
+- **For:** people who want to start learning to use AI without paying. You get one full lesson a day, free, with all 34 paths open, on iPhone and in any browser.
 - **What it fixes:** not knowing where to start. You get a five-minute daily lesson with real practice, plus the free AI IQ test to find your weak spots.
-- **Not a fit if:** you want many new lessons a day for free (the free tier adds one a day, plus extras you earn), you want Prompt Lab or duels (those are Pro), or you want to learn coding or the math behind AI.
+- **Not a fit if:** you want many new lessons a day for free (the free plan is one full lesson a day), you want Prompt Lab or duels (those are Pro), or you want to learn coding or the math behind AI.
 
 ## Best free ways to learn AI in 2026
 
 | Resource | Free tier | Best for | Format |
 | --- | --- | --- | --- |
-| Iro AI | All 522 lessons open; the Battery gives 1 full lesson a day; reviews, replays and daily challenges always free (iOS + web) | Using AI tools well, everyday fluency | Gamified 5-min lessons |
+| Iro AI | One full lesson a day, free, with all 34 paths open; reviews, replays and daily challenges never use it up (iOS + web) | Using AI tools well, everyday fluency | Gamified 5-min lessons |
 | Khan Academy | Fully free | Foundations + Khanmigo tutor | Video + practice |
 | YouTube | Free (ads) | Ad-hoc tutorials on any topic | Video (unstructured) |
 | Cosmo (CodeSignal) | Every course free; practice uses energy, and the paid Cosmo+ removes the limit | Generative AI alongside business, coding and data | Practice-first lessons with an AI tutor |
@@ -47,11 +47,11 @@ Free tiers change often. Check each app for current details. Last reviewed Septe
 
 ## What you get free with Iro
 
-- Lessons across all 34 learning paths to start each topic — ChatGPT, Claude, Gemini, Perplexity, prompting, agents, automation, and more.
+- One full lesson a day, free, from any of the 34 learning paths. All of them are open: ChatGPT, Claude, Gemini, Perplexity, prompting, agents, automation, and more.
 
-- Daily challenges, XP, streaks, and the first ranks — with a battery that gives you a full lesson every day and recharges overnight. Earn extra charges from the Daily Challenge or by inviting a friend.
+- Daily challenges, XP, streaks, and all six ranks. You can earn an extra lesson with a friend invite or gems, and Pro is unlimited.
 
-- The free AI IQ test — 10 questions, ~2 minutes, no signup, with a personalized result.
+- The free AI IQ test — 10 questions, ~4 minutes, no signup, with a personalized result.
 
 Pro is optional. It gives you unlimited lessons plus the Prompt Lab, Image Lab, AI duels and the prompt library for $49.99 a year (about $4.17 a month, with a 7-day free trial) or $9.99 a month — but you never have to upgrade to begin.
 
@@ -63,13 +63,13 @@ A good rule: never pay until a free habit has stuck. If you are opening the app 
 
 ## How to start for free today
 
-Two-minute start: take the free AI IQ test to see where you stand, then download Iro free on iOS and do your first 5-minute lesson. No credit card, no commitment — just a daily rep that builds real AI fluency.
+To start, take the free AI IQ test (about four minutes) to see where you stand, then download Iro free on iOS and do your first 5-minute lesson. No credit card, no commitment — just a daily rep that builds real AI fluency.
 
 ## FAQ
 
 ### Is there a free app to learn AI?
 
-Yes. Iro AI is free to start on iOS (and in the browser at https://app.tryiro.com), with a battery that gives you a full lesson every day and recharges overnight: lessons across all 34 learning paths plus daily challenges, XP, streaks, ranks, and a free AI IQ test at no cost. Khan Academy and YouTube are also free; Brilliant, DataCamp, and Coursera offer limited free access.
+Yes. Iro AI gives you one full lesson a day, free, on iPhone and in the browser at https://app.tryiro.com. All 34 learning paths are open, and daily challenges, XP, streaks, ranks, and the AI IQ test cost nothing. Khan Academy and YouTube are also free; Brilliant, DataCamp, and Coursera offer limited free access.
 
 ### Can I learn AI for free?
 
@@ -77,11 +77,11 @@ Absolutely. Start with Iro AI’s free tier for hands-on practice using ChatGPT,
 
 ### What is the best free app to learn ChatGPT and other AI tools?
 
-Iro AI is the strongest free option for learning to use AI tools, because it teaches through active practice — writing real prompts and judging outputs — in 5-minute daily lessons. It is free to start on iOS.
+Iro AI is the strongest free option for learning to use AI tools, because it teaches through active practice — writing real prompts and judging outputs — in 5-minute daily lessons. You get one full lesson a day, free.
 
 ### Is Iro AI free?
 
-Iro AI is free to start with a battery that gives you a full lesson every day and recharges overnight. You get lessons across every path, daily challenges, XP, streaks, and the AI IQ test for free. An optional Pro plan ($49.99 a year or $9.99 a month, with a 7-day free trial) is unlimited lessons, the Prompt Lab, Image Lab, AI duels and the prompt library.
+Iro AI gives you one full lesson a day, free, with every path open. Daily challenges, XP, streaks, and the AI IQ test are free too. An optional Pro plan ($49.99 a year or $9.99 a month, with a 7-day free trial) is unlimited lessons, the Prompt Lab, Image Lab, AI duels and the prompt library.
 
 ### Do free AI learning apps actually work?
 

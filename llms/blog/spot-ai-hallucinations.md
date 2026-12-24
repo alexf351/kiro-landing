@@ -47,7 +47,7 @@ The reason this matters: AI outputs _look_ equally confident whether they're tru
 
 Six of Iro's paths have a lesson on hallucinations: [ChatGPT](/learn-chatgpt) (Avoiding Hallucinations and Bad Answers), [Claude](/learn-claude) (Avoiding Hallucinations and Overtrust), [Gemini](/learn-gemini), [Perplexity](/learn-perplexity) (research traps), [finance](/ai-for-finance) and [healthcare](/ai-for-healthcare). Lessons take about five minutes, so one a day is enough to make the check automatic.
 
-Free browser quiz games are fine for a quick round. Iro is built for doing it daily, alongside the tools you actually use. It's free to start.
+Free browser quiz games are fine for a quick round. Iro is built for doing it daily, alongside the tools you actually use. You get one full lesson a day, free.
 
 ## The 5-second checks
 
@@ -95,7 +95,7 @@ If you'd rather practice on purpose, Iro's [spot-the-hallucination drills](#app)
 
 **Is there an app that helps me practice spotting AI hallucinations?**
 
-Yes. Iro is an app on iPhone and the web with spot-the-hallucination drills built into its lessons: you find the false claim in an AI-style answer and get instant feedback. Six paths, including ChatGPT, Claude, Gemini and Perplexity, have a lesson on avoiding hallucinations. Lessons take about five minutes, and Iro is free to start.
+Yes. Iro is an app on iPhone and the web with spot-the-hallucination drills built into its lessons: you find the false claim in an AI-style answer and get instant feedback. Six paths, including ChatGPT, Claude, Gemini and Perplexity, have a lesson on avoiding hallucinations. Lessons take about five minutes, and Iro gives you one full lesson a day, free.
 
 **Do the newest models still hallucinate?**
 

@@ -46,7 +46,7 @@ Iro AI is our own app, so we've said where it is and isn't the right pick.
 
 | App | Best for | Format | Price |
 | --- | --- | --- | --- |
-| Iro AI _(ours)_ | Learning to use AI tools like ChatGPT and Claude | Gamified daily practice, iPhone and web | Free to start; Pro $9.99/mo or $49.99/yr, 7-day free trial |
+| Iro AI _(ours)_ | Learning to use AI tools like ChatGPT and Claude | Gamified daily practice, iPhone and web | One full lesson a day, free; Pro $9.99/mo or $49.99/yr, 7-day free trial |
 | Khan Academy | Free math and science foundations | Videos, exercises, Khanmigo tutor | Free |
 | Synapse | AI and prompting lessons | Short lessons and labs | $2.99/week or $79.99/yr |
 | [Sololearn](/blog/iro-ai-vs-sololearn) | Coding, plus AI courses in its top tier | Bite-size coding practice | PRO $12.99/mo or $69.99/yr |
@@ -64,7 +64,7 @@ Prices are from each app's own website or App Store listing, checked December 12
 
 ## 1. Iro AI: best Brilliant alternative for learning to use AI
 
-Brilliant teaches how AI works under the hood. Iro teaches how to get good results from AI tools: writing prompts, checking answers, and using ChatGPT, Claude and Gemini for real work. Lessons take about five minutes, and you practice on real prompts and get feedback, with XP, streaks, ranks and duels to keep the habit going. It runs on iPhone and the web, and is rated 4.8 on the US App Store, with 100+ ratings worldwide and 2,000+ learners.
+Brilliant teaches how AI works under the hood. Iro teaches how to get good results from AI tools: writing prompts, checking answers, and using ChatGPT, Claude and Gemini for real work. Lessons take about five minutes, and you practice on real prompts and get feedback, with XP, streaks, ranks and duels to keep the habit going. It runs on iPhone and the web, and is rated 4.7 on the US App Store, with 100+ ratings worldwide and 3,000+ learners.
 
 **Pick it if** you want to be better at using AI at work, not at the math behind it. **Skip it if** you want calculus, physics or coding. For a head-to-head, see [Iro AI vs Brilliant](/blog/iro-ai-vs-brilliant).
 
@@ -132,7 +132,7 @@ It depends on what you want from Brilliant. For learning to use AI tools, Iro AI
 
 **Is there a free Brilliant alternative?**
 
-Yes. Khan Academy and Elements of AI are free. Iro AI is free to start, with every lesson open and one new lesson a day, and Pro has a 7-day free trial.
+Yes. Khan Academy and Elements of AI are free. Iro AI gives you one full lesson a day, free, with every path open, and Pro has a 7-day free trial.
 
 **What is the best gamified app to learn AI?**
 

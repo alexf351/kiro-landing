@@ -91,7 +91,7 @@ It is overkill if you need one voiceover for one video. For that, the free tiers
 
 The broader point is the one worth internalising: **the tool is not the skill**. Getting good synthetic audio is mostly about writing for the ear, marking up emphasis and pacing, and knowing which model fits the job. Those transfer to whatever replaces ElevenLabs later.
 
-If you want to build that hands-on, our [ElevenLabs path](/learn-elevenlabs) covers it, and the [AI rank quiz](/quiz) is a two-minute check on where you stand.
+If you want to build that hands-on, our [ElevenLabs path](/learn-elevenlabs) covers it, and the [AI rank quiz](/quiz) is a four-minute check on where you stand.
 
 ## FAQ
 

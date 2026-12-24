@@ -1001,7 +1001,7 @@ function renderIndex() {
     })),
   };
 
-  // ---- hub blocks (design: dark glass cards, cyan accent; every post link stays in the DOM) ----
+  // ---- hub blocks (design: flat indigo cards, mint accent; every post link stays in the DOM) ----
   const ICONS = {
     map: '<path d="M3 6l6-2 6 2 6-2v14l-6 2-6-2-6 2z"/><path d="M9 4v14M15 6v14"/>',
     target: '<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5"/>',

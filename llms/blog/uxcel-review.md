@@ -93,9 +93,9 @@ The praise is about polish: clear lessons, good visuals and a game-like feel. Th
 Iro AI is our app, so weigh this accordingly. It teaches one thing: using AI tools well, for any job. You write real prompts in the Prompt Lab and get them scored, catch AI mistakes, and duel a skill-matched opponent, across ChatGPT, Claude, Gemini, Perplexity, prompting, agents and automation.
 
 - **Scale:** **34 learning paths, 522 lessons and 3,000+ exercises across 23 exercise types**.
-- **Free:** every path is open, and a battery gives you a full lesson every day.
-- **Pro:** one price, **$9.99 a month or $49.99 a year**, with a 7-day free trial on the annual plan, billed by Apple and cancellable in Settings.
-- **Platforms:** iPhone and the web. Rated 4.8 on the US App Store, with 100+ ratings worldwide.
+- **Free:** one full lesson a day, with every path open.
+- **Pro:** one price, **$9.99 a month or $49.99 a year**, with a 7-day free trial on the annual plan, billed by Apple in the iPhone app and cancellable in Settings.
+- **Platforms:** iPhone and the web. Rated 4.7 on the US App Store, with 100+ ratings worldwide.
 
 For a side-by-side, read [Iro AI vs Uxcel](/blog/iro-ai-vs-uxcel), or see the full list of [Uxcel alternatives](/blog/uxcel-alternatives).
 

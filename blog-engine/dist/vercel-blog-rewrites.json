@@ -713,6 +713,18 @@
       "destination": "/blog/move-chatgpt-memory-to-claude.html"
     },
     {
+      "source": "/blog/how-to-make-a-claude-skill",
+      "destination": "/blog/how-to-make-a-claude-skill.html"
+    },
+    {
+      "source": "/blog/how-to-use-claude-cowork",
+      "destination": "/blog/how-to-use-claude-cowork.html"
+    },
+    {
+      "source": "/blog/what-replaced-custom-gpts",
+      "destination": "/blog/what-replaced-custom-gpts.html"
+    },
+    {
       "source": "/de/blog/apps-like-duolingo-for-ai",
       "destination": "/de/blog/apps-like-duolingo-for-ai.html"
     },

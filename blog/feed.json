@@ -966,7 +966,7 @@
       "id": "https://tryiro.com/blog/ai-subscription-traps",
       "url": "https://tryiro.com/blog/ai-subscription-traps",
       "title": "How to spot an AI app subscription trap before you pay",
-      "summary": "A wave of AI learning apps run the same funnel: a personality quiz, a cheap first week, then a charge several times larger. None of it is illegal. All of it is visible before you enter a card, if you know the four things to look for.",
+      "summary": "A wave of AI learning apps run the same funnel: a personality quiz, a cheap first week, then a larger recurring charge. None of it is illegal. All of it is visible before you enter a card, if you know the four things to look for.",
       "date_published": "2026-08-06T00:00:00Z",
       "tags": [
         "AI fluency",
@@ -1988,6 +1988,44 @@
         "Claude",
         "ChatGPT",
         "Memory"
+      ]
+    },
+    {
+      "id": "https://tryiro.com/blog/how-to-make-a-claude-skill",
+      "url": "https://tryiro.com/blog/how-to-make-a-claude-skill",
+      "title": "How to make a Claude skill (no code needed)",
+      "summary": "A Claude skill is a saved set of instructions Claude uses by itself when a task matches. Here's how to make your first one, with or without writing a file.",
+      "date_published": "2026-12-19T00:00:00Z",
+      "tags": [
+        "AI tools",
+        "Claude",
+        "Claude skills",
+        "Prompting"
+      ]
+    },
+    {
+      "id": "https://tryiro.com/blog/how-to-use-claude-cowork",
+      "url": "https://tryiro.com/blog/how-to-use-claude-cowork",
+      "title": "How to use Claude Cowork (step by step, with a brief you can copy)",
+      "summary": "Claude Cowork does multi-step work for you, from a folder of notes to a finished report. Here's who can use it, how to start your first task, and the brief that gets good results.",
+      "date_published": "2026-12-19T00:00:00Z",
+      "tags": [
+        "AI agents",
+        "Claude",
+        "AI tools"
+      ]
+    },
+    {
+      "id": "https://tryiro.com/blog/what-replaced-custom-gpts",
+      "url": "https://tryiro.com/blog/what-replaced-custom-gpts",
+      "title": "What replaced custom GPTs in ChatGPT?",
+      "summary": "OpenAI retired custom GPTs on December 11, 2026. Projects took over for personal workflows and plugins for reusable ones. Here's how to rebuild yours.",
+      "date_published": "2026-12-20T00:00:00Z",
+      "tags": [
+        "AI tools",
+        "ChatGPT",
+        "Custom GPTs",
+        "Prompting"
       ]
     }
   ]

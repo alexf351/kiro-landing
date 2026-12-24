@@ -93,7 +93,7 @@ Usually not as a replacement. Most people keep ChatGPT as their default and add 
 
 **Is there a free app to actually learn these tools, not just switch between them?**
 
-Yes. Whichever model you settle on, the skill of using it well is what matters, and Iro AI is free to start. See the best free ways to learn AI and how to build real AI fluency that transfers across every tool.
+Yes. Whichever model you settle on, the skill of using it well is what matters, and Iro AI gives you one full lesson a day, free. See the best free ways to learn AI and how to build real AI fluency that transfers across every tool.
 
 ## Read next
 

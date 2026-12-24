@@ -6,7 +6,7 @@
   "lede": "ChatGPT is the polished all-rounder with the biggest ecosystem; DeepSeek offers strong reasoning and coding at much lower cost, with open models. Here's the honest comparison and how to choose.",
   "keyTakeaways": [
     "ChatGPT is the more polished, versatile all-rounder; DeepSeek's appeal is strong reasoning and coding at low or no cost, with several open models.",
-    "Both are free to start; ChatGPT has the larger ecosystem (voice, image gen, custom GPTs), DeepSeek has cost efficiency and openness.",
+    "Both are free to start; ChatGPT has the larger ecosystem (voice, image gen, plugins), DeepSeek has cost efficiency and openness.",
     "DeepSeek is built by a China-based company, so check your organization's data policy before using it for sensitive work.",
     "Prompting skill transfers between them and matters more than the choice."
   ],
@@ -19,7 +19,7 @@
     "DeepSeek ChatGPT comparison"
   ],
   "datePublished": "2026-06-14",
-  "dateModified": "2026-06-20",
+  "dateModified": "2026-12-23",
   "readingTime": 6,
   "articleSection": "AI tools",
   "feedCategory": "AI tools",
@@ -60,12 +60,12 @@
     {
       "id": "table",
       "heading": "ChatGPT vs DeepSeek, side by side",
-      "html": "<div class=\"cmp-wrap\"><table class=\"cmp-table\"><thead><tr><th></th><th>ChatGPT</th><th>DeepSeek</th></tr></thead><tbody><tr><th>Maker</th><td>OpenAI (US)</td><td>DeepSeek (China)</td></tr><tr><th>Best for</th><td>Polished, all-round use</td><td>Reasoning &amp; coding on a budget</td></tr><tr><th>Ecosystem</th><td>Largest: voice, image gen, custom GPTs</td><td>Leaner; several open models</td></tr><tr><th>Cost</th><td>Generous free tier; paid plans</td><td>Free to use; very cost-efficient</td></tr><tr><th>Open models</th><td>No</td><td>Yes, several openly available</td></tr><tr><th>Data note</th><td>US-based</td><td>China-based; check org policy</td></tr></tbody></table></div><p class=\"note\">Features, pricing, and availability change fast. Check each tool. Last reviewed June 2026.</p>"
+      "html": "<div class=\"cmp-wrap\"><table class=\"cmp-table\"><thead><tr><th></th><th>ChatGPT</th><th>DeepSeek</th></tr></thead><tbody><tr><th>Maker</th><td>OpenAI (US)</td><td>DeepSeek (China)</td></tr><tr><th>Best for</th><td>Polished, all-round use</td><td>Reasoning &amp; coding on a budget</td></tr><tr><th>Ecosystem</th><td>Largest: voice, image gen, plugins</td><td>Leaner; several open models</td></tr><tr><th>Cost</th><td>Generous free tier; paid plans</td><td>Free to use; very cost-efficient</td></tr><tr><th>Open models</th><td>No</td><td>Yes, several openly available</td></tr><tr><th>Data note</th><td>US-based</td><td>China-based; check org policy</td></tr></tbody></table></div><p class=\"note\">Features, pricing, and availability change fast. Check each tool. Last reviewed June 2026.</p>"
     },
     {
       "id": "chatgpt",
       "heading": "Where ChatGPT wins",
-      "html": "<ul><li><strong>Polish &amp; versatility</strong>: the safest default for general, everyday use.</li><li><strong>Ecosystem</strong>: voice, image generation, custom GPTs, and the most integrations.</li><li><strong>Ease</strong>: the most refined experience for non-technical users.</li></ul><p>New to it? See <a href=\"/blog/how-to-use-chatgpt\">how to use ChatGPT</a>.</p>"
+      "html": "<ul><li><strong>Polish &amp; versatility</strong>: the safest default for general, everyday use.</li><li><strong>Ecosystem</strong>: voice, image generation, <a href=\"/blog/what-replaced-custom-gpts\">Projects and plugins</a>, and the most integrations.</li><li><strong>Ease</strong>: the most refined experience for non-technical users.</li></ul><p>New to it? See <a href=\"/blog/how-to-use-chatgpt\">how to use ChatGPT</a>.</p>"
     },
     {
       "id": "deepseek",

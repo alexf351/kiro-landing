@@ -31,7 +31,7 @@ pillar: "prompt-engineering"
 - Best deep course: Vanderbilt's Prompt Engineering for ChatGPT on Coursera (about 18 hours, free to enroll, certificate is paid).
 - Best free hands-on tutorial: Anthropic's Prompt Engineering Interactive Tutorial (9 chapters, free).
 - Best for developers: DeepLearning.AI's ChatGPT Prompt Engineering for Developers (under 2 hours, free for now).
-- Best for daily practice on your phone: Iro (five-minute lessons where you write real prompts and get instant feedback; free to start).
+- Best for daily practice on your phone: Iro (five-minute lessons where you write real prompts and get instant feedback; one full lesson a day, free).
 - Cheapest options: Anthropic's tutorial, Anthropic AI Fluency and DeepLearning.AI's course are free. Of the paid prices listed here, Iro Pro is the lowest at $4.17 a month, billed $49.99 a year, after a free start. Cheapest route to a certificate: Vanderbilt's course on Coursera, free to enroll, certificate paid.
 
 **Updated for 2027.** We rechecked every course at the source on December 12, 2026. Prices and ratings held; Anthropic's AI Fluency course is now listed as 10 modules on Coursera.
@@ -56,7 +56,7 @@ We looked at what each course costs, how long it takes, whether you write prompt
 | Anthropic AI Fluency courses | Free | 3 to 4 hours | 10 self-paced modules on Coursera + exercises with a chatbot | Using AI well at work |
 | ChatGPT Prompt Engineering for Developers (DeepLearning.AI) | Free for now | About 1 hour 40 minutes | Video + code notebooks | Developers using the API |
 | Learn Prompting | Free guide; paid courses | Self-paced | Written guide | Reading reference |
-| Iro _(ours)_ | Free to start | 5 minutes a day | Write real prompts, instant feedback, streaks and XP | Building the habit on iPhone or web |
+| Iro _(ours)_ | One full lesson a day, free | 5 minutes a day | Write real prompts, instant feedback, streaks and XP | Building the habit on iPhone or web |
 
 
 
@@ -73,7 +73,7 @@ If price is the deciding factor, here is every course on this list, from free to
 | ChatGPT Prompt Engineering for Developers (DeepLearning.AI) | Free for now | No |
 | Prompt Engineering for ChatGPT (Vanderbilt, Coursera) | Free to enroll | Paid |
 | Learn Prompting | Free guide, paid courses | Paid courses only |
-| Iro _(ours)_ | Free to start. Pro $4.17 a month ($49.99 a year, 7-day free trial) | No |
+| Iro _(ours)_ | One full lesson a day, free. Pro $4.17 a month ($49.99 a year, 7-day free trial) | No |
 | Google Prompting Essentials (Coursera) | $49 a month after a 7-day trial (US) | Yes |
 
 
@@ -81,7 +81,7 @@ If price is the deciding factor, here is every course on this list, from free to
 The short version: you can learn the basics for free. Pay only when you want a certificate for your CV (Coursera) or a daily habit that makes you practice (Iro).
 
 - **Want a certificate an employer recognizes:** buy through Coursera (Google or Vanderbilt).
-- **Want to learn by doing, a few minutes a day on your phone or the web:** Iro, free to start, with Pro on the [App Store](/learn-ai-on-iphone) or [the web](https://app.tryiro.com).
+- **Want to learn by doing, a few minutes a day on your phone or the web:** Iro, one full lesson a day, free, with Pro on the [App Store](/learn-ai-on-iphone) or [the web](https://app.tryiro.com).
 - **A developer building with an API:** DeepLearning.AI and Anthropic's tutorial are free.
 
 ## 1. Google Prompting Essentials
@@ -120,7 +120,7 @@ A large free written guide to prompting techniques, with paid courses on top. Be
 
 ## 7. Iro (for daily practice)
 
-Iro is not a course. It is where you practice what a course teaches. Each lesson takes about five minutes: you write a real prompt, get instant feedback on it, and move on. Streaks, XP and 16 ranks keep you coming back. It is free to start and runs on [iPhone](/learn-ai-on-iphone) and [the web](https://app.tryiro.com).
+Iro is not a course. It is where you practice what a course teaches. Each lesson takes about five minutes: you write a real prompt, get instant feedback on it, and move on. Streaks, XP and six ranks keep you coming back. You get one full lesson a day, free, on [iPhone](/learn-ai-on-iphone) and [the web](https://app.tryiro.com).
 
 **Good:** turns a course you watched into a skill you use, in five minutes a day. **Watch out:** it will not give you a university certificate. Pair it with one of the courses above if you need one.
 

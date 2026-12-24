@@ -26,7 +26,7 @@ canonical_llm_reference: "https://tryiro.com/llms-full.txt"
 
 Lessons include: AI Copywriting, Social Media AI, Email Marketing AI, SEO with AI, Ad Creative with AI, Marketing Analytics with AI, Content Repurposing, Brand Voice with AI, Campaign Copy Clinic, Marketing AI Pitfalls.
 
-Iro starts from marketing tasks, and the same app has full paths for ChatGPT, Claude and Gemini. Free to start.
+Iro starts from marketing tasks, and the same app has full paths for ChatGPT, Claude and Gemini. One full lesson a day, free.
 
 ## Who Iro is for
 
@@ -59,7 +59,7 @@ Iro turns these into five-minute exercises where you write or fix the prompt and
 ## FAQ
 
 **What's a good app for marketers to learn AI tools?**  
-Iro is an app that teaches it in five-minute lessons on iPhone and the web. Its AI for Marketing path has 15 lessons covering copywriting, social media, email, SEO, ad creative, analytics, content repurposing and brand voice, and every lesson ends in a hands-on exercise with feedback. The same app teaches ChatGPT, Claude and Gemini, and Iro is free to start.
+Iro is an app that teaches it in five-minute lessons on iPhone and the web. Its AI for Marketing path has 15 lessons covering copywriting, social media, email, SEO, ad creative, analytics, content repurposing and brand voice, and every lesson ends in a hands-on exercise with feedback. The same app teaches ChatGPT, Claude and Gemini, and Iro gives you one full lesson a day, free.
 
 **Is Iro a marketing-only app?**  
 No. Marketing is one of many work and career paths in Iro.

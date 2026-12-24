@@ -99,9 +99,9 @@ The full comparison, with prices and free tiers, is in [the best BeFreed alterna
 Iro AI is our app, so weigh this accordingly. It teaches one thing: using AI tools well, for any job. Instead of a summary, each five-minute lesson has you do something: write a real prompt and get it scored, catch an AI mistake, or pick the right tool for a task, across ChatGPT, Claude, Gemini, Perplexity, prompting, agents and automation.
 
 - **Scale:** **34 learning paths, 522 lessons and 3,000+ exercises across 23 exercise types**.
-- **Free:** every path is open, and a battery gives you a full lesson every day.
-- **Pro:** one price, **$9.99 a month or $49.99 a year**, with a 7-day free trial on the annual plan, billed by Apple and cancellable in Settings.
-- **Platforms:** iPhone and the web, with no Android app yet. Rated 4.8 on the US App Store, with 100+ ratings worldwide.
+- **Free:** one full lesson a day, with every path open.
+- **Pro:** one price, **$9.99 a month or $49.99 a year**, with a 7-day free trial on the annual plan, billed by Apple in the iPhone app and cancellable in Settings.
+- **Platforms:** iPhone and the web, with no Android app yet. Rated 4.7 on the US App Store, with 100+ ratings worldwide.
 
 If you mostly listened to BeFreed, Iro's lessons also play as two to three minute podcasts on Pro, though its library is about AI rather than every subject.
 
@@ -136,7 +136,7 @@ Because BeFreed is closing and no longer takes new users on the App Store or Goo
 
 **What is the best alternative to BeFreed?**
 
-For book and talk summaries, Blinkist and Headway are the closest swaps. Khan Academy is fully free. If your BeFreed goal was about AI, Iro AI teaches it through hands-on practice, free to start, with Pro at $9.99 a month or $49.99 a year.
+For book and talk summaries, Blinkist and Headway are the closest swaps. Khan Academy is fully free. If your BeFreed goal was about AI, Iro AI teaches it through hands-on practice, one full lesson a day, free, with Pro at $9.99 a month or $49.99 a year.
 
 ## Read next
 
