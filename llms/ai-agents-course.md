@@ -26,7 +26,7 @@ canonical_llm_reference: "https://tryiro.com/llms-full.txt"
 
 Iro covers the first step: its AI Agents path is 30 five-minute lessons on iPhone and the web, each ending in a hands-on exercise. Lessons include: What Is an AI Agent?, Tools Agents Use, Memory and Context in Agents, Agents vs Prompts vs Automation, Task Decomposition, How Agents Fail, Human-in-the-Loop Design, Personal Agent Tools Landscape, Building Your First Agent Workflow.
 
-Start with one small, repetitive task with a clear finish line. Iro is free to start.
+Start with one small, repetitive task with a clear finish line. Iro gives you one full lesson a day, free.
 
 ## What AI agents actually are
 

@@ -98,7 +98,7 @@ Still deciding which one to keep? See [ChatGPT vs Claude](/blog/chatgpt-vs-claud
 
 Memory is just context you don't have to retype. The people who get the most from either assistant are the ones who know what context to give: who the answer is for, what good looks like, what to avoid. (Memory isn't the same as a [context window](/blog/what-is-a-context-window), but both reward clear context.)
 
-That's a prompting skill, and it's the one [Iro](/prompt-engineering-app) teaches in short daily lessons where you write real prompts and get feedback on them. It's free to start on iPhone and the web. Want to see where you stand first? Take the [AI IQ test](/quiz).
+That's a prompting skill, and it's the one [Iro](/prompt-engineering-app) teaches in short daily lessons where you write real prompts and get feedback on them. You get one full lesson a day, free, on iPhone and the web. Want to see where you stand first? Take the [AI IQ test](/quiz).
 
 ## FAQ
 

@@ -83,7 +83,7 @@ You measure AI fluency by what you can do, not what you know. Concretely, an AI-
 - Spot a hallucination or unsupported claim in an answer before relying on it.
 - Get a finished result that's better and faster than doing the task unaided.
 
-If you want a quick read on where you stand, the free [AI IQ test](/quiz) scores you across these skills in about two minutes and points you to the gaps worth closing first.
+If you want a quick read on where you stand, the free [AI IQ test](/quiz) scores you across these skills in about four minutes and points you to the gaps worth closing first.
 
 ## Three myths about AI fluency
 

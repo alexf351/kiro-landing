@@ -42,9 +42,9 @@ The most common mistake is assuming "learning AI" means studying neural networks
 
 ## The lowest-effort way to start
 
-If you are convinced it is worth it, do not over-invest up front. Start with a 2-minute free AI IQ test to see where you stand, then build the habit with Iro — the Duolingo for AI. It teaches practical AI fluency in 5-minute daily lessons across 34 paths (ChatGPT, Claude, Gemini, Perplexity, prompting, agents, automation), with a Prompt Lab, streaks, XP, and timed duels to keep you going.
+If you are convinced it is worth it, do not over-invest up front. Start with a 4-minute free AI IQ test to see where you stand, then build the habit with Iro — the Duolingo for AI. It teaches practical AI fluency in 5-minute daily lessons across 34 paths (ChatGPT, Claude, Gemini, Perplexity, prompting, agents, automation), with a Prompt Lab, streaks, XP, and timed duels to keep you going.
 
-Free to start on iOS; Pro is $49.99 a year (about $4.17 a month, 7-day free trial) or $9.99 a month. The worth-it test is simple: try a week of 5-minute lessons and see how much time AI starts saving you.
+One full lesson a day, free; Pro is $49.99 a year (about $4.17 a month, 7-day free trial) or $9.99 a month. The worth-it test is simple: try a week of 5-minute lessons and see how much time AI starts saving you.
 
 ## FAQ
 
@@ -66,4 +66,4 @@ Most people feel noticeably more capable within 2–4 weeks of daily 5-minute pr
 
 ### What is the easiest way to start learning AI?
 
-Take a quick AI IQ test to find your starting point, then build a daily habit with a short-lesson app. Iro AI is designed for this — 5-minute gamified lessons that teach you to use ChatGPT, Claude, Gemini, and Perplexity. Free to start on iOS.
+Take a quick AI IQ test to find your starting point, then build a daily habit with a short-lesson app. Iro AI is designed for this — 5-minute gamified lessons that teach you to use ChatGPT, Claude, Gemini, and Perplexity. One full lesson a day, free.

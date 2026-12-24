@@ -105,7 +105,7 @@ Three more fixes:
 
 Yes, if you use Claude a few times a week. A skill is really a prompt you write once and reuse, so the better you are at writing clear instructions, the better your skills get. That's the same habit behind every good prompt: say the goal, give an example, and set the rules.
 
-If you want to practice that habit in short daily lessons, Iro teaches prompting in bite-size, game-style rounds on iPhone and the web, and it's [free to start](/). New to Claude itself? Start with our [beginner guide to Claude](/blog/how-to-use-claude).
+If you want to practice that habit in short daily lessons, Iro teaches prompting in bite-size, game-style rounds on iPhone and the web, and you get [one full lesson a day, free](/). New to Claude itself? Start with our [beginner guide to Claude](/blog/how-to-use-claude).
 
 ## FAQ
 

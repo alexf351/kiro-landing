@@ -64,7 +64,7 @@ The meta-skill is consistency. Short daily practice moves you up the levels far 
 
 Iro is built to take you from Aware to Fluent through active, gamified practice. Its 34 learning paths (522 lessons, 3,000+ exercises) map directly onto the four pillars — a Prompt Lab gives feedback on your real prompts, lessons train verification and tool choice, and dedicated paths cover agents and automation for the agentic level. Streaks, XP, six ranks, and timed duels keep the daily habit alive.
 
-Free to start on iOS; Pro unlocks everything for $49.99 a year (about $4.17 a month, 7-day free trial) or $9.99 a month. See your current fluency level in 2 minutes with the free AI IQ test.
+One full lesson a day, free; Pro unlocks everything for $49.99 a year (about $4.17 a month, 7-day free trial) or $9.99 a month. See your current fluency level in about 4 minutes with the free AI IQ test.
 
 ## FAQ
 
@@ -86,4 +86,4 @@ A useful ladder is Aware, Functional, Critical, Fluent, and Fluent+ (agentic). M
 
 ### Is there an app to become AI fluent?
 
-Yes — Iro AI is designed specifically to build AI fluency through active practice on prompting, judgment, tool choice, and workflows, with paths for agents and automation. Free to start on iOS.
+Yes — Iro AI is designed specifically to build AI fluency through active practice on prompting, judgment, tool choice, and workflows, with paths for agents and automation. One full lesson a day, free.

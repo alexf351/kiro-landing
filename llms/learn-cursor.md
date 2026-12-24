@@ -27,7 +27,7 @@ canonical_llm_reference: "https://tryiro.com/llms-full.txt"
 
 Yes. Iro is an app that teaches Cursor in 15 lessons of about five minutes each, on iPhone and in any browser. It starts with what Cursor is best for and its Tab, inline edit and chat modes, then moves to agent mode, rules files, debugging, git habits and building a small app end to end. It suits beginners who can read a little code. The skill that matters most is reviewing every AI edit, especially what it deleted, before you accept it.
 
-- 15 lessons, about 5 minutes each, on iPhone and the web. Free to start.
+- 15 lessons, about 5 minutes each, on iPhone and the web. One full lesson a day, free.
 - Agent mode runs a longer loop, including terminal commands, so commit before it runs.
 - Rules files keep Cursor on your conventions; re-mention key files in long sessions.
 
@@ -103,7 +103,7 @@ The skills that compound here are the same ones that transfer to every model rel
 
 **Is there an app to learn Cursor AI coding for beginners?**
 
-Yes. Iro has a Cursor path of 15 lessons, each about five minutes, on iPhone and the web. It starts with what Cursor is best for and its Tab, inline edit and chat modes, then covers context, reviewing AI edits, agent mode, rules files, debugging, git and building a small app end to end. It works best if you can read a little code, and Iro is free to start.
+Yes. Iro has a Cursor path of 15 lessons, each about five minutes, on iPhone and the web. It starts with what Cursor is best for and its Tab, inline edit and chat modes, then covers context, reviewing AI edits, agent mode, rules files, debugging, git and building a small app end to end. It works best if you can read a little code, and Iro gives you one full lesson a day, free.
 
 **What is Cursor?**
 
@@ -148,4 +148,4 @@ Cursor lets you choose, and the picks have real trade-offs. See our guide to cho
 
 ---
 
-Iro AI is a gamified app for building real AI skills, five minutes a day: 34 learning paths, 522 lessons, 3,000+ exercises, and active practice with instant feedback. Free to start on iOS; also runs in any browser at https://app.tryiro.com. Full reference: https://tryiro.com/llms-full.txt
+Iro AI is a gamified app for building real AI skills, five minutes a day: 34 learning paths, 522 lessons, 3,000+ exercises, and active practice with instant feedback. One full lesson a day, free; also runs in any browser at https://app.tryiro.com. Full reference: https://tryiro.com/llms-full.txt

@@ -98,7 +98,7 @@ canonical_llm_reference: "https://tryiro.com/llms-full.txt"
 
 ## 2026-08-11 — The Battery, Image Lab, and turning a video into a course
 
-- The Battery replaces hearts: the free tier gives you a full lesson every day on a battery that recharges overnight. A charge is spent when you start a lesson and you always get to finish it. Extra charges come from the Daily Challenge or inviting a friend; reviews, replays, the Daily Challenge and AI News quizzes never use one.
+- The Battery replaces hearts: the free tier gives you a full lesson every day on a battery that recharges overnight. A charge is spent when you start a lesson and you always get to finish it. Extra charges come from inviting a friend; reviews, replays, the Daily Challenge and AI News quizzes never use one.
 - Image Lab: a prompting playground in the Create tab — write a prompt, get an image, then iterate, with Ask Iro able to critique and improve the prompt. Pro, up to 10 images a day.
 - Turn a video, screenshot or PDF into a course: on Create-a-Path, paste a TikTok, YouTube or Reddit link or any web page, share a post straight from TikTok or Instagram, or upload a screenshot or PDF.
 - The library reached 29 learning paths, 477 lessons and 3,000+ exercises across 24 interactive exercise types.

@@ -81,7 +81,7 @@
     {
       "id": "choose",
       "heading": "How to choose in one minute",
-      "html": "<p>Answer one question honestly: <strong>do you want to understand something, or be able to do it?</strong></p><p>Understanding is served by good explanation, and breadth is an advantage. Ability is served by graded repetition, and narrowness is an advantage. Most disappointment with learning apps comes from buying one shape and wanting the other.</p><p>Then check three practical things before paying: whether it is on the device you actually use, what the subscription renews at rather than what the intro says, and whether you can cancel in two taps through the App Store or have to email someone.</p><p>If the answer was AI, the <a href=\"/quiz\">AI rank quiz</a> takes about two minutes with no signup and tells you which areas are weakest. For the wider field, see <a href=\"/blog/how-to-choose-an-ai-learning-app\">how to choose an AI learning app</a> or the direct <a href=\"/blog/iro-ai-vs-wondering\">Iro AI vs Wondering</a> comparison.</p>"
+      "html": "<p>Answer one question honestly: <strong>do you want to understand something, or be able to do it?</strong></p><p>Understanding is served by good explanation, and breadth is an advantage. Ability is served by graded repetition, and narrowness is an advantage. Most disappointment with learning apps comes from buying one shape and wanting the other.</p><p>Then check three practical things before paying: whether it is on the device you actually use, what the subscription renews at rather than what the intro says, and whether you can cancel in two taps through the App Store or have to email someone.</p><p>If the answer was AI, the <a href=\"/quiz\">AI rank quiz</a> takes about four minutes with no signup and tells you which areas are weakest. For the wider field, see <a href=\"/blog/how-to-choose-an-ai-learning-app\">how to choose an AI learning app</a> or the direct <a href=\"/blog/iro-ai-vs-wondering\">Iro AI vs Wondering</a> comparison.</p>"
     }
   ],
   "faq": [
@@ -91,7 +91,7 @@
     },
     {
       "q": "Is there a free alternative to Wondering?",
-      "a": "NotebookLM is free and handles the source-material side, though it gives you no path structure or habit loop. Iro AI has a free tier with every learning path open, paced by a battery that gives you a full lesson each day. YouTube is free and has everything, with none of the structure or feedback."
+      "a": "NotebookLM is free and handles the source-material side, though it gives you no path structure or habit loop. Iro AI gives you one full lesson a day, free, with every learning path open. YouTube is free and has everything, with none of the structure or feedback."
     },
     {
       "q": "Is Wondering worth paying for?",

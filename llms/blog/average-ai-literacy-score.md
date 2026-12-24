@@ -117,7 +117,7 @@ We'll keep refreshing these numbers as the sample grows, and we'll keep showing 
 
 ## Find out where you land
 
-The fastest way to see your own AI literacy is to take the test: free, about two minutes, no signup, and you get a per-topic skill profile with the area you're weakest on.
+The fastest way to see your own AI literacy is to take the test: free, about four minutes, no signup, and you get a per-topic skill profile with the area you're weakest on.
 
 The median is 7, so that's the bar. If you land under it, that's not a verdict, it's a starting point. **Iro** is built to close exactly these gaps: short, gamified daily lessons that take you from "I've used ChatGPT" to genuinely fluent across ChatGPT, Claude, Gemini, Perplexity, prompting, and more, in about five minutes a day.
 

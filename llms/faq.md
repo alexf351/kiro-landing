@@ -23,7 +23,7 @@ canonical_llm_reference: "https://tryiro.com/llms-full.txt"
 
 ### What is Iro AI?
 
-Iro AI is a gamified app that turns learning AI into a daily game: pick a path, complete 5-minute lessons, practice real prompts, earn XP and streaks, and build a visible skill profile (your Operator Build). It covers ChatGPT, Claude, Gemini, Perplexity, prompt engineering, AI agents, automation, and creative AI across 34 learning paths and 3,000+ exercises. iOS-first, also in the browser at https://app.tryiro.com. Free to start: a full lesson every day on a battery that recharges overnight.
+Iro AI is a gamified app that turns learning AI into a daily game: pick a path, complete 5-minute lessons, practice real prompts, earn XP and streaks, and build a visible skill profile (your Operator Build). It covers ChatGPT, Claude, Gemini, Perplexity, prompt engineering, AI agents, automation, and creative AI across 34 learning paths and 3,000+ exercises. iOS-first, also in the browser at https://app.tryiro.com. One full lesson a day, free, with all 34 paths open.
 
 ### Is Iro AI legitimate?
 
@@ -41,7 +41,7 @@ Iro AI is an independent product built by a small team focused on gamified AI ed
 
 ### Is Iro AI free?
 
-Yes. You can use Iro for free. Every learning path is open, and a battery gives you one full charge a day, spent when you start a new lesson and recharging overnight. You can bank up to two extra charges: one from the Daily Challenge each day, one for inviting a friend each week, or one for 300 gems. Replays, review sessions, the Daily Challenge, AI News quizzes and onboarding never use a charge. All 34 paths and 23 exercise types are free, and so are your avatar and its gear, the feed, friends, the weekly league, weekly AI news, streaks, XP and ranks. Iro Pro adds unlimited lessons and practice, podcast mode, the Prompt Lab, the Image Lab, AI Duels, the prompt library, unlimited Ask Iro, unlimited Custom Paths and Community Paths, and certificate claiming. You can start with a 7-day free trial and upgrade only if you want the unlimited experience. The daily free lesson is the iPhone app's free plan. In the web app at app.tryiro.com your first lesson is free, and after that you may need Pro to keep going there.
+Yes. You get one full lesson a day, free, on iPhone and on the web, and every learning path is open. The Battery holds your daily lesson: starting a new lesson spends the charge, and it recharges overnight. You can bank up to two extra charges: one for inviting a friend each week, or one for 300 gems. Replays, review sessions, the Daily Challenge, AI News quizzes and onboarding never use a charge. You also get all 23 exercise types and 10 free Ask Iro questions. Also free are your avatar and its gear, the feed, friends, the weekly league, weekly AI news, streaks, XP and ranks. Iro Pro adds unlimited lessons and practice, podcast mode, the Prompt Lab, the Image Lab, AI Duels, the prompt library, unlimited Ask Iro, unlimited Custom Paths and Community Paths, and certificate claiming. You can start with a 7-day free trial and upgrade only if you want the unlimited experience.
 
 ### What does Iro AI cost?
 
@@ -125,7 +125,7 @@ No. Iro builds practical day-to-day AI fluency. It is not an accredited certific
 
 ### What is the AI IQ test?
 
-A free 10-question quiz at https://tryiro.com/quiz that takes about 2 minutes, ranks your score on a Bronze-to-Diamond scale (Iridescent is unlocked in the app), identifies your weakest topic, and recommends a learning path.
+A free 10-question quiz at https://tryiro.com/quiz that takes about four minutes, ranks your score on a Bronze-to-Diamond scale (Iridescent is unlocked in the app), identifies your weakest topic, and recommends a learning path.
 
 ### Do I need an account to take it?
 

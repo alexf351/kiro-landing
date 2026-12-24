@@ -61,11 +61,11 @@ Instagram links can't be read. Share the post as a screenshot instead. Sources a
 
 The course can only be as good as the source. A long video with clear captions or a well-structured PDF gives the best result. For a short clip, pick the quick depth; for a long lecture or a dense report, go deep.
 
-If you want to learn AI itself rather than a topic of your own, you don't need a Custom Path: Iro's 34 built-in paths cover tools like [ChatGPT](/learn-chatgpt), [Claude](/learn-claude) and [Gemini](/learn-gemini), and they're free to start.
+If you want to learn AI itself rather than a topic of your own, you don't need a Custom Path: Iro's 34 built-in paths cover tools like [ChatGPT](/learn-chatgpt), [Claude](/learn-claude) and [Gemini](/learn-gemini), and you get one full lesson a day, free.
 
 ## What it costs
 
-Custom Paths are part of Iro Pro, which is $49.99 a year or $9.99 a month, with a 7-day trial, and Pro makes them unlimited. The 34 built-in AI paths are open without Pro, paced at a full lesson a day.
+Custom Paths are part of Iro Pro, which is $49.99 a year or $9.99 a month, with a 7-day trial, and Pro makes them unlimited. The 34 built-in AI paths are open without Pro, with one full lesson a day, free.
 
 ## FAQ
 

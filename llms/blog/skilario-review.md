@@ -140,9 +140,9 @@ It is a poor fit in three cases:
 
 Iro AI is our app, so weigh this accordingly. If what drew you to Skilario was learning to use AI in a few minutes a day, Iro does it by practice rather than reading: you write real prompts in the Prompt Lab and get them scored, learn to spot AI mistakes, and keep the habit going with streaks, ranks and timed duels against a skill-matched opponent.
 
-On price, since that is what brings most people to a review like this: Iro is **free to start**, with a battery that gives you a full lesson every day and recharges overnight. Pro is **$9.99 a month or $49.99 a year**, the annual plan includes a 7-day free trial, and it is billed by Apple in the iPhone app, so cancelling is the same two taps in Settings. That is about half Skilario's App Store monthly price, and $30 a year less on the annual plan. There is no intro rate that converts to a higher one.
+On price, since that is what brings most people to a review like this: Iro gives you **one full lesson a day, free**. Pro is **$9.99 a month or $49.99 a year**, the annual plan includes a 7-day free trial, and it is billed by Apple in the iPhone app, so cancelling is the same two taps in Settings. That is about half Skilario's App Store monthly price, and $30 a year less on the annual plan. There is no intro rate that converts to a higher one.
 
-For scale: **34 learning paths, 522 lessons and 3,000+ exercises across 23 exercise types**, covering ChatGPT, Claude, Gemini, Perplexity, prompting, agents and automation, with every path open on the free tier. See [exactly what the free tier includes](/free-ai-learning-app), or take the [two-minute AI rank quiz](/quiz) first. For the wider field, see [the best Skilario alternatives](/blog/skilario-alternatives).
+For scale: **34 learning paths, 522 lessons and 3,000+ exercises across 23 exercise types**, covering ChatGPT, Claude, Gemini, Perplexity, prompting, agents and automation, with every path open on the free tier. See [exactly what the free tier includes](/free-ai-learning-app), or take the [four-minute AI rank quiz](/quiz) first. For the wider field, see [the best Skilario alternatives](/blog/skilario-alternatives).
 
 ## FAQ
 

@@ -92,7 +92,7 @@ A simple routine that works with any of the courses:
 - Compare the two answers and note which change helped.
 - Do this for 10 minutes a day for two weeks.
 
-If you'd rather have that practice set up for you, [Iro](/prompt-engineering-app) gives you 5-minute daily lessons and a Prompt Lab that scores your prompts and tells you what to fix. It's free to start on iPhone and the web, and it works alongside any of these courses. See [how to learn prompt engineering](/blog/how-to-learn-prompt-engineering) for a full plan, and [the best prompt engineering courses](/blog/best-prompt-engineering-courses) for paid options.
+If you'd rather have that practice set up for you, [Iro](/prompt-engineering-app) gives you 5-minute daily lessons and a Prompt Lab that scores your prompts and tells you what to fix. You get one full lesson a day, free, on iPhone and the web, and it works alongside any of these courses. See [how to learn prompt engineering](/blog/how-to-learn-prompt-engineering) for a full plan, and [the best prompt engineering courses](/blog/best-prompt-engineering-courses) for paid options.
 
 ## FAQ
 

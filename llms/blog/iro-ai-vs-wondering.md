@@ -106,7 +106,7 @@ Both are free to start. The paid tiers are where they separate.
 
 Annual against annual, that is **$40 a year more for Wondering, or about 80% more per month**.
 
-Two things make the gap wider than the headline. The $7.50 is an **early-supporter founding rate** rather than the standing price, so new subscribers should check what they are actually quoted. And the free tiers differ in kind: Iro opens **every one of its 34 paths** on the free tier, paced by a battery that gives you a full lesson a day, so the paid upgrade buys speed rather than access.
+Two things make the gap wider than the headline. The $7.50 is an **early-supporter founding rate** rather than the standing price, so new subscribers should check what they are actually quoted. And the free tiers differ in kind: Iro opens **every one of its 34 paths** and gives you one full lesson a day, free, so the paid upgrade buys speed rather than access.
 
 Cheaper is not automatically better. But if you are weighing two apps and one costs nearly twice as much for a broader, shallower treatment of your actual subject, that belongs in the decision.
 
@@ -118,7 +118,7 @@ Cheaper is not automatically better. But if you are weighing two apps and one co
 
 **Choose both if** you can justify two subscriptions. They are not really competing for the same hour.
 
-If you want a read on where you stand before spending anything, the [AI rank quiz](/quiz) is ten questions and about two minutes, with no signup and no card.
+If you want a read on where you stand before spending anything, the [AI rank quiz](/quiz) is ten questions and about four minutes, with no signup and no card.
 
 ## FAQ
 

@@ -87,7 +87,7 @@ It depends on the task. ChatGPT is the best all-round AI app, Claude is best for
 
 **What is the best free AI app?**
 
-ChatGPT and Gemini have the most generous free tiers for general use, Perplexity is great free for research, and Iro AI is free to start for learning AI skills.
+ChatGPT and Gemini have the most generous free tiers for general use, Perplexity is great free for research, and Iro AI gives you one full lesson a day, free, for learning AI skills.
 
 **What is the best AI app for iPhone?**
 

@@ -131,7 +131,7 @@ The tools change monthly. The direction is steadier: [the big AI trends in 2026]
 
 You don't need to try every new model. Keep a small daily practice habit, learn new tools as you need them, and apply what you learn to real work. [AI for work](/ai-for-work) covers the job-specific side.
 
-To find your starting point, take the free [AI literacy test](/quiz). It takes about two minutes and shows your weakest topic. Curious how other people do? We publish the results in [our AI literacy score report](/blog/average-ai-literacy-score). Then pick one gap and close it, a few minutes a day. That's what Iro is for.
+To find your starting point, take the free [AI literacy test](/quiz). It takes about four minutes and shows your weakest topic. Curious how other people do? We publish the results in [our AI literacy score report](/blog/average-ai-literacy-score). Then pick one gap and close it, a few minutes a day. That's what Iro is for.
 
 ## Posts in this pillar
 

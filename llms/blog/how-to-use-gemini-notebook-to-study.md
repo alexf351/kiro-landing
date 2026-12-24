@@ -105,7 +105,7 @@ School accounts work too, once your school's admin turns Gemini Notebook on. Stu
 
 Every step above comes down to one skill: writing a clear prompt. Gemini Notebook, ChatGPT and Claude all reward the same habits: say your goal, give context, set the format, and ask it to show its work.
 
-That's what [Iro](/prompt-engineering-app) teaches. It gives you five-minute daily lessons where you write real prompts for tools like ChatGPT and Claude and get scored on them, so the habits stick. It's free to start on iPhone and the web. If you want to see where you stand first, take the [free AI IQ test](/quiz).
+That's what [Iro](/prompt-engineering-app) teaches. It gives you five-minute daily lessons where you write real prompts for tools like ChatGPT and Claude and get scored on them, so the habits stick. You get one full lesson a day, free, on iPhone and the web. If you want to see where you stand first, take the [free AI IQ test](/quiz).
 
 For more ways to study with AI, see [how to use AI for studying](/blog/how-to-use-ai-for-studying) and [the best AI tools for students](/blog/best-ai-tools-for-students).
 

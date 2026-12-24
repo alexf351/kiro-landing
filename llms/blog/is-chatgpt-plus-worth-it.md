@@ -100,7 +100,7 @@ Here is the pattern behind most upgrade decisions. Someone asks ChatGPT a broad 
 
 The variable that moved the result was never the tier. It was the amount of context in the question. A prompt that names the audience, the format, the constraints and what a good answer looks like will get more out of the free tier than a one-line question gets out of Pro. This is measurable and you can test it yourself in ten minutes: take your last disappointing prompt, add those four things, and rerun it on the same model.
 
-That is what [most prompting problems](/blog/why-your-ai-prompts-arent-working) come down to, and it is why we built Iro AI, which is our app, so weigh this accordingly. Instead of reading about prompting, you write real prompts in a Prompt Lab and get them graded, learn to spot where models go wrong, and build the habit with short daily drills. It is free to start, and Pro is $49.99 a year, which is less than three months of ChatGPT Plus.
+That is what [most prompting problems](/blog/why-your-ai-prompts-arent-working) come down to, and it is why we built Iro AI, which is our app, so weigh this accordingly. Instead of reading about prompting, you write real prompts in a Prompt Lab and get them graded, learn to spot where models go wrong, and build the habit with short daily drills. You get one full lesson a day, free, and Pro is $49.99 a year, which is less than three months of ChatGPT Plus.
 
 The point is not to sell you a different subscription. It is that the skill transfers across every model you will ever use, and the subscription does not.
 
@@ -112,7 +112,7 @@ Answer three questions honestly.
 - **Are the tasks you bring it multi-step?** Analysis, planning, debugging, anything with stages. If yes, Plus. If it is mostly drafting and rewriting, Go or free will do.
 - **Is your actual complaint that answers are generic?** If yes, spend a week improving your prompts before you spend anything. If they are still generic after that, upgrade with confidence, because now you know it is the model.
 
-Not sure where your AI skills stand? The [AI rank quiz](/quiz) takes about two minutes, ten questions, no signup and no card.
+Not sure where your AI skills stand? The [AI rank quiz](/quiz) takes about four minutes, ten questions, no signup and no card.
 
 ## FAQ
 
@@ -138,7 +138,7 @@ For most people, yes. The free tier handles drafting, summarising, rewriting and
 
 **What is the cheapest way to get good at using AI?**
 
-Free, in most cases. Improving how you prompt costs nothing and transfers to every model you will use, where a subscription only applies to one. Iro AI is free to start and teaches this through practice rather than reading, and the AI rank quiz needs no signup or card at all.
+Free, in most cases. Improving how you prompt costs nothing and transfers to every model you will use, where a subscription only applies to one. Iro AI gives you one full lesson a day, free, and teaches this through practice rather than reading, and the AI rank quiz needs no signup or card at all.
 
 ## Read next
 

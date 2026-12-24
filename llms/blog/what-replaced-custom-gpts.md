@@ -147,7 +147,7 @@ The same prompt works there. A [Claude Project](/blog/how-to-use-claude) holds i
 
 GPTs came and went in about three years. The prompt inside them kept working. Writing clear instructions, giving one good example and checking the output are habits you take from tool to tool.
 
-That's what Iro teaches, in 5-minute lessons with hands-on prompt practice on iPhone and the web. It's [free to start](/), so you can get better at the part that doesn't get retired.
+That's what Iro teaches, in 5-minute lessons with hands-on prompt practice on iPhone and the web. You get [one full lesson a day, free](/), so you can get better at the part that doesn't get retired.
 
 ## Sources
 

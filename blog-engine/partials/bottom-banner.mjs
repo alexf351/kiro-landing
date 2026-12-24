@@ -8,23 +8,18 @@
 // the visitor has accepted, because PostHog is never loaded before that.
 
 export const BANNER_SUB =
-  'Free to start · iPhone and any browser · ★ 4.7 on the US App Store · 100+ ratings worldwide · 2,000+ learners';
+  'One full lesson a day, free · iPhone and any browser · ★ 4.7 on the US App Store · 100+ ratings worldwide · 3,000+ learners';
 
-// Set 2026-12-08 at Alex's request for Iro 4.0: the star rating is the US App Store's
-// (4.8 then; changed to 4.7 on 2026-12-23, when the US listing read 4.7), the count is ratings across all
-// storefronts (100+), plus 2,000+ learners. Keep the two apart: never write the US
-// rating next to the worldwide count as if one produced the other.
-// "2,000+ learners" is the approved wording, but the number behind it is App Store
-// DOWNLOADS, not verified unique learners. Do not present it as active or verified
-// users, and re-check the wording with Alex before it is used anywhere new.
-// "Free to start" rather than "free every day": the daily free lesson is the iPhone
-// app's free tier. The web app is running a hard-paywall experiment (web only): the
-// first onboarding lesson stays free, and after it a new web account can need Pro.
-// So nothing here may promise a daily free lesson on the web, and the "switch"
-// headline no longer says "no trial trap". Re-check before changing.
+// The star rating is the US App Store's (4.7 when checked on 2026-12-23); the count is ratings
+// across all storefronts (100+). Keep the two apart: never write the US rating next to the
+// worldwide count as if one produced the other.
+// "3,000+ learners" is Alex's number and wording (set 2026-12-24). Do not present it as active or
+// verified users, and check with Alex before changing it or using it anywhere new.
+// "One full lesson a day, free" is Alex's wording for free access on iPhone and on the web
+// (set 2026-12-24). All paths are open; never write that all lessons are free.
 
 const HEADLINES = {
-  switch: 'Still want to get good at AI? Your first lesson is free.',
+  switch: 'Still want to get good at AI?',
   habit: 'Keep a streak that actually makes you better at AI.',
   tool: 'Get fluent in the tools you already use, in 5 minutes a day.',
   prompt: 'Write prompts that work the first time, in 5 minutes a day.',

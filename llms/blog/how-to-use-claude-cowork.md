@@ -128,7 +128,7 @@ More than a chat, because a multi-step task does more work. Group related work i
 
 ## Cowork is a skill, not a button
 
-The people who get the most from Cowork aren't the ones with the biggest plan. They're the ones who can describe a task clearly, split it into parts and check the output. That's exactly what [Iro](/prompt-engineering-app) trains, in 5-minute daily lessons with instant feedback on the prompts you write. It's free to start on iPhone and the web, so your first Cowork brief can be a good one. Want to see where you stand first? Take the [AI IQ test](/quiz).
+The people who get the most from Cowork aren't the ones with the biggest plan. They're the ones who can describe a task clearly, split it into parts and check the output. That's exactly what [Iro](/prompt-engineering-app) trains, in 5-minute daily lessons with instant feedback on the prompts you write. You get one full lesson a day, free, on iPhone and the web, so your first Cowork brief can be a good one. Want to see where you stand first? Take the [AI IQ test](/quiz).
 
 ## FAQ
 

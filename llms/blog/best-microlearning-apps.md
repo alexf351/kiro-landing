@@ -27,7 +27,7 @@ pillar: "ai-learning-apps"
 
 ## TL;DR
 
-- For learning to use AI tools (ChatGPT, Claude, Gemini) in five minutes a day, pick a practice app built for AI. Iro AI is ours and opens all 522 lessons on its free tier; general microlearning apps treat AI as one topic among many.
+- For learning to use AI tools (ChatGPT, Claude, Gemini) in five minutes a day, pick a practice app built for AI. Iro AI is ours and gives you one full lesson a day, free; general microlearning apps treat AI as one topic among many.
 - Microlearning apps split into three jobs that get confused constantly: summary libraries (Blinkist, Headway, BeFreed), curated concept courses (Brilliant, Kinnu, Imprint, Khan Academy), and practice apps (Duolingo, Iro AI). Picking the wrong category is the usual reason an app does not stick.
 - The single best predictor of whether an app will change anything: count the seconds you spend consuming versus producing in one session. Reading and tapping 'next' is consumption with a progress bar.
 - Free tiers in this category mean wildly different things. Check whether the free tier lets you finish one real session including the feedback, or only tours the interface.
@@ -41,7 +41,7 @@ pillar: "ai-learning-apps"
 
 So the useful question is not which app is best. It is _which job you are hiring an app to do_:
 
-- **Learn to use AI tools well** — a practice app built for AI. Iro AI (ours) is free to start and runs five-minute lessons on ChatGPT, Claude, Gemini and prompting.
+- **Learn to use AI tools well** — a practice app built for AI. Iro AI (ours) gives you one full lesson a day, free, and runs five-minute lessons on ChatGPT, Claude, Gemini and prompting.
 - **Cover a lot of ground quickly** — a summary library. Blinkist, Headway, BeFreed.
 - **Understand a subject properly** — a curated concept course. Brilliant, Kinnu, Imprint, Khan Academy.
 - **Get measurably better at doing something else** — a practice app. Duolingo for languages.
@@ -81,7 +81,7 @@ We included consumer apps built around short daily sessions that you can use on 
 
 | App | Job it does | Best for | Free tier | Price (US) | Platforms |
 | --- | --- | --- | --- | --- | --- |
-| Iro AI _(ours)_ | Practice | Using AI tools well: ChatGPT, Claude, Gemini, Perplexity, prompting, agents. See [the best AI learning apps](/best-ai-learning-app). | All 34 paths and 522 lessons open, paced by a Battery giving a lesson a day | $49.99/yr or $9.99/mo; 7-day free trial | iOS, plus a web app where the first lesson is free with no signup. Android in development. |
+| Iro AI _(ours)_ | Practice | Using AI tools well: ChatGPT, Claude, Gemini, Perplexity, prompting, agents. See [the best AI learning apps](/best-ai-learning-app). | All 34 paths open; one full lesson a day, free | $49.99/yr or $9.99/mo; 7-day free trial | iOS, plus any browser with no signup to start. Android in development. |
 | [Duolingo](/blog/does-duolingo-teach-ai) | Practice | Languages, plus maths and music. The benchmark for habit design. | Full courses with ads | Varies; see app (Super Duolingo has a 14-day free trial) | iOS, Android, web |
 | [Brilliant](/blog/iro-ai-vs-brilliant) | Concept course | Maths, logic, computer science. The strongest interactive teaching in this list. | Free to start | Premium plans $19.99 to $149.99 in the App Store | iOS, Android, web |
 | Khan Academy | Concept course | Academic foundations on no budget. Non-profit. | Entirely free, no paid tier | Free | iOS, Android, web |
@@ -105,7 +105,7 @@ Prices, free tiers and platforms come from each app's own US App Store listing, 
 If you don't want to pay, the free tier matters more than the feature list. The test is simple: can you finish one full session, with feedback, without paying? Going by the Free tier column in the table above:
 
 - **Khan Academy:** entirely free, with no paid tier. Best for school-level maths, science and economics.
-- **Iro AI (ours):** all 34 paths and 522 lessons are open on the iPhone app's free tier, paced by a battery that gives a lesson a day, and the first lesson in the web app is free with no signup. Pro is $9.99 a month or $49.99 a year.
+- **Iro AI (ours):** one full lesson a day, free, with all 34 paths open, on iPhone and on the web. Pro is $9.99 a month or $49.99 a year.
 - **Duolingo:** full courses are free, with ads.
 - **Kinnu:** free, with an optional subscription.
 - **Brilliant:** free to start, with paid Premium plans.
@@ -124,7 +124,7 @@ This list is for people learning on their own phone. If you're choosing a microl
 
 **Iro AI is the practice app for one subject: using AI tools well.** Five-minute sessions built on exercises rather than reading — you write a real prompt and get told which part was weak, you spot the fabricated citation inside an answer that reads perfectly well, you choose between two tools and learn why the other loses.
 
-**Where it genuinely wins:** if the thing you want is to get good at AI specifically, a dedicated practice app beats a general catalogue with an AI chapter in it. Every one of the 34 paths and all 522 lessons are open on the iPhone app's free tier, and the first lesson in the web app at [app.tryiro.com](https://app.tryiro.com) is free with no signup, so you can run the ten-minute test above without giving anyone an email address.
+**Where it genuinely wins:** if the thing you want is to get good at AI specifically, a dedicated practice app beats a general catalogue with an AI chapter in it. Every one of the 34 paths is open, with one full lesson a day, free, on iPhone and in any browser at [app.tryiro.com](https://app.tryiro.com). You do not need to sign up to start in the browser, so you can run the ten-minute test above without giving anyone an email address.
 
 **Where something else is the better answer, honestly:**
 
@@ -176,7 +176,7 @@ Short, consistent practice with feedback is well supported as a way to build a s
 
 **Is there a free microlearning app?**
 
-Khan Academy is entirely free with no paid tier. Duolingo's full courses are free with ads. Kinnu is free, with an optional subscription. Iro AI opens all 34 paths and 522 lessons on its iPhone free tier, paced by a battery that grants a lesson a day, and the first lesson in its web app is free with no signup. Compare what each free tier lets you actually finish, since the word covers very different offers here.
+Khan Academy is entirely free with no paid tier. Duolingo's full courses are free with ads. Kinnu is free, with an optional subscription. Iro AI opens all 34 paths and gives you one full lesson a day, free, on iPhone and on the web. Compare what each free tier lets you actually finish, since the word covers very different offers here.
 
 **What is a microlearning app?**
 

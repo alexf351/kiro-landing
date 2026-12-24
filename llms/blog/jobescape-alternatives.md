@@ -56,7 +56,7 @@ If you are leaving because of a charge, cancel first: see [how to cancel Jobesca
 
 | Option | Best for | How you learn | Cost |
 | --- | --- | --- | --- |
-| Iro AI _(ours)_ | Getting good at ChatGPT, Claude, Gemini and prompting at work | Write and fix real prompts, graded, in 5-minute lessons | Free to start; Pro $9.99 a month or $49.99 a year |
+| Iro AI _(ours)_ | Getting good at ChatGPT, Claude, Gemini and prompting at work | Write and fix real prompts, graded, in 5-minute lessons | One full lesson a day, free; Pro $9.99 a month or $49.99 a year |
 | Google AI Essentials | A recognised certificate | Short video courses with hands-on activities, on Coursera | $49 a month in the US after a 7-day trial (October 2026) |
 | OpenAI Academy | Free, short ChatGPT courses | Video lessons, 60 to 90 minutes per course | Free with a ChatGPT account |
 | Elements of AI | Understanding how AI works, no coding | Reading with exercises | Free |
@@ -73,7 +73,7 @@ Iro AI is our app. If what drew you to Jobescape was getting useful with AI at w
 
 The scale: **34 learning paths, 522 lessons and 3,000+ exercises across 23 exercise types**, covering ChatGPT, Claude, Gemini, Perplexity, prompting, agents and AI for specific jobs. Custom Paths turn any topic you type into a short path of its own.
 
-On price, since it is usually why people are here: Iro is **free to start**, with every path open and a battery that gives you a full lesson every day and recharges overnight. Pro is **$9.99 a month or $49.99 a year**, one price with no intro rate that steps up later, and the annual plan includes a 7-day free trial. On iPhone it is billed by Apple, so you cancel anytime in Settings in two taps. There are no add-on bundles at checkout, and we make no income or job promises: Iro teaches the skill, and what you do with it is up to you. It runs on iPhone and on the web.
+On price, since it is usually why people are here: Iro gives you **one full lesson a day, free**, with every path open. Pro is **$9.99 a month or $49.99 a year**, one price with no intro rate that steps up later, and the annual plan includes a 7-day free trial. On iPhone it is billed by Apple, so you cancel anytime in Settings in two taps. There are no add-on bundles at checkout, and we make no income or job promises: Iro teaches the skill, and what you do with it is up to you. It runs on iPhone and on the web.
 
 Where Iro falls short of Jobescape: there is no native Android app yet (the web app runs in any browser), the app is not available in 17 languages, and Jobescape has a far larger review base. See the full side-by-side in [Iro vs Jobescape](/blog/iro-ai-vs-jobescape).
 
@@ -121,11 +121,11 @@ It depends on what you want. For hands-on daily practice with AI tools, Iro AI i
 
 **Is there a cheaper alternative to Jobescape?**
 
-Yes. Iro AI is free to start, with Pro at $9.99 a month or $49.99 a year. OpenAI Academy and Elements of AI are free. Jobescape's App Store Premium is $29.99 a month or $117.99 a year.
+Yes. Iro AI gives you one full lesson a day, free, with Pro at $9.99 a month or $49.99 a year. OpenAI Academy and Elements of AI are free. Jobescape's App Store Premium is $29.99 a month or $117.99 a year.
 
 **Is there a free alternative to Jobescape?**
 
-Yes. OpenAI Academy and Elements of AI are free courses, and Iro AI is free to start on iPhone with every path open and a battery that gives you a full lesson a day. Cosmo's courses are also free with an energy limit.
+Yes. OpenAI Academy and Elements of AI are free courses, and Iro AI gives you one full lesson a day, free, with every path open. Cosmo's courses are also free with an energy limit.
 
 **What does Jobescape do better than its alternatives?**
 
