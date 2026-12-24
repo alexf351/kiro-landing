@@ -1531,13 +1531,13 @@
     "zh-hans": "免费试用 7 天"
    },
    "price": {
-    "en": "On iPhone and on the web: $49.99 a year after a 7-day free trial (about $4.17 a month), or $9.99 a month. Only App Store prices vary by country. Billed by Apple on iPhone and by our payment provider on the web. Cancel anytime. Without Pro, you get one full lesson a day, free, with every path open.",
-    "es": "En iPhone y en la web: 49,99 US$ al año tras una prueba gratis de 7 días (unos 4,17 US$ al mes), o 9,99 US$ al mes. Solo los precios del App Store varían según el país. En iPhone lo cobra Apple y, en la web, nuestro proveedor de pagos. Cancela cuando quieras. Sin Pro, tienes una lección completa al día, gratis, con todas las rutas abiertas.",
-    "fr": "Sur iPhone et sur le web : 49,99 $ US par an après un essai gratuit de 7 jours (environ 4,17 $ US par mois), ou 9,99 $ US par mois. Seuls les prix de l’App Store varient selon le pays. Facturé par Apple sur iPhone et par notre prestataire de paiement sur le web. Résiliable à tout moment. Sans Pro, vous avez une leçon complète par jour, gratuite, avec tous les parcours ouverts.",
-    "de": "Auf dem iPhone und im Web: 49,99 US-$ pro Jahr nach einer 7-tägigen Gratis-Testphase (etwa 4,17 US-$ im Monat) oder 9,99 US-$ im Monat. Nur die Preise im App Store unterscheiden sich je nach Land. Abgerechnet wird auf dem iPhone über Apple und im Web über unseren Zahlungsanbieter. Jederzeit kündbar. Ohne Pro bekommst du eine komplette Lektion pro Tag, kostenlos, und alle Lernpfade sind offen.",
-    "pt-br": "No iPhone e na web: US$ 49,99 por ano após um teste grátis de 7 dias (cerca de US$ 4,17 por mês), ou US$ 9,99 por mês. Só os preços da App Store variam de acordo com o país. No iPhone, a cobrança é da Apple; na web, do nosso provedor de pagamentos. Cancele quando quiser. Sem o Pro, você tem uma lição completa por dia, grátis, com todas as trilhas abertas.",
-    "it": "Su iPhone e sul web: 49,99 USD all’anno dopo una prova gratuita di 7 giorni (circa 4,17 USD al mese), oppure 9,99 USD al mese. Solo i prezzi dell’App Store variano in base al paese. Su iPhone l’addebito è di Apple, sul web del nostro fornitore di pagamenti. Disdici quando vuoi. Senza Pro hai una lezione completa al giorno, gratis, con tutti i percorsi aperti.",
-    "zh-hans": "iPhone 和网页版：7 天免费试用后每年 49.99 美元（约合每月 4.17 美元），或每月 9.99 美元。只有 App Store 的价格会因国家/地区而异。iPhone 上由 Apple 收费，网页版由我们的支付服务商收费。可随时取消。不订阅 Pro，也能每天免费上一节完整的课，所有路径都开放。"
+    "en": "$49.99 a year after a 7-day free trial, or $9.99 a month. Cancel anytime.",
+    "es": "49,99 US$ al año tras una prueba gratis de 7 días, o 9,99 US$ al mes. Cancela cuando quieras.",
+    "fr": "49,99 $ US par an après un essai gratuit de 7 jours, ou 9,99 $ US par mois. Résiliable à tout moment.",
+    "de": "49,99 US-$ pro Jahr nach einer 7-tägigen Gratis-Testphase oder 9,99 US-$ im Monat. Jederzeit kündbar.",
+    "pt-br": "US$ 49,99 por ano após um teste grátis de 7 dias, ou US$ 9,99 por mês. Cancele quando quiser.",
+    "it": "49,99 USD all’anno dopo una prova gratuita di 7 giorni, oppure 9,99 USD al mese. Disdici quando vuoi.",
+    "zh-hans": "7 天免费试用后每年 49.99 美元，或每月 9.99 美元。可随时取消。"
    },
    "h2": {
     "en": "Start free. <span class=\"gold-accent\">Go Pro to go faster.</span>",
