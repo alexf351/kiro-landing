@@ -80,7 +80,7 @@ Already paying for Coursiv and want out first? See [how to cancel Coursiv and ge
 
 ## Why is Iro AI the closest Coursiv alternative?
 
-If what drew you to Coursiv was learning to _use_ AI in a few minutes a day, Iro AI does the same job with a different method: **active practice instead of passive lessons.** You write real prompts in a Prompt Lab and get instant feedback, spot AI mistakes, and duel a skill-matched opponent, across ChatGPT, Claude, Gemini, Perplexity, prompting, and more. It's free to start, and Pro is $9.99 a month or $49.99 a year, billed by Apple, with no intro price that converts to a higher one. It's often called [the Duolingo for AI](/duolingo-for-ai).
+If what drew you to Coursiv was learning to _use_ AI in a few minutes a day, Iro AI does the same job with a different method: **active practice instead of passive lessons.** You write real prompts in a Prompt Lab and get instant feedback, spot AI mistakes, and duel a skill-matched opponent, across ChatGPT, Claude, Gemini, Perplexity, prompting, and more. It's free to start, and Pro is $9.99 a month or $49.99 a year, billed by Apple in the iPhone app, with no intro price that converts to a higher one. It's often called [the Duolingo for AI](/duolingo-for-ai).
 
 On volume it is not the lightweight option: **34 paths, 522 lessons and 3,000+ exercises across 23 exercise types**, plus Prompt Lab grading against a live model, Ask Iro by chat and voice, an Image Lab, timed duels, Custom Paths built from a topic or a link, screenshot or PDF, and certificates earned free and claimed with Pro.
 
@@ -108,7 +108,7 @@ Yes. Iro AI is free to start on iPhone with every path open, paced by a daily le
 
 **What is the difference between Iro AI and Coursiv?**
 
-Both teach you to use AI in a few minutes a day. Coursiv uses guided lessons, often as a multi-day challenge; Iro AI uses active, gamified practice where you write real prompts and get feedback. Iro is free to start, and Pro is billed by Apple at $9.99 a month or $49.99 a year. See the full Iro AI vs Coursiv comparison.
+Both teach you to use AI in a few minutes a day. Coursiv uses guided lessons, often as a multi-day challenge; Iro AI uses active, gamified practice where you write real prompts and get feedback. Iro is free to start, and Pro is billed by Apple in the iPhone app at $9.99 a month or $49.99 a year. See the full Iro AI vs Coursiv comparison.
 
 **Why do people look for Coursiv alternatives?**
 

@@ -7,7 +7,7 @@ app_store: "https://apps.apple.com/app/id6759628066"
 language: en-US
 keywords: ["Coursiv vs Finestro", "Finestro vs Learnova", "Coursiv vs Learnova vs Finestro", "is Coursiv legit", "is Finestro legit", "best AI learning app 2026", "AI learning app refund policy"]
 date_published: "2026-08-03"
-date_modified: "2026-12-01"
+date_modified: "2026-12-23"
 reading_time_minutes: 8
 author: "Alex Furukawa"
 license: "© 2026 Iro AI"
@@ -21,15 +21,15 @@ pillar: "ai-learning-apps"
 
 **Canonical:** https://tryiro.com/blog/coursiv-vs-finestro-vs-learnova
 **Published:** 2026-08-03
-**Updated:** 2026-12-01
+**Updated:** 2026-12-23
 **Reading time:** ~8 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
 ## TL;DR
 
-- These are not three different products so much as three versions of one format: a quiz funnel, a cheap first week, then a much larger recurring charge.
+- These are not three different products so much as three versions of one format: a quiz, then a subscription that renews. Coursiv and Finestro open with a cheaper intro price.
 - Coursiv rewrote its refund policy on 18 October 2026: a web purchase is refundable within 14 days, and only if you have made no progress beyond onboarding. The old usage-based guarantee is gone.
-- Finestro rewrote its refund policy on 29 October 2026 to decide refunds case by case; the earlier version ruled out forgetting to cancel. It runs about $10 for a week, then roughly $49.99 a month.
+- Finestro rewrote its refund policy on 29 October 2026 to decide refunds case by case; the earlier version ruled out forgetting to cancel. Customers who bought on its website report paying about $10 for a week, then roughly $49.99 a month.
 - Finestro and Learnova ship under near-identical names, both built on 'AI Tools Mastery', from two unrelated developers.
 - Judge any of them, ours included, on three things you can check in under a minute: the renewal price, the renewal date, and where the cancel button is.
 
@@ -43,45 +43,51 @@ The real difference is what happens on day eight. That is where the three separa
 
 Read the three sign-up flows back to back and the same structure appears every time:
 
-- **A quiz.** Ten or so questions about your job and your goals, which produce a personalised plan. The quiz has no effect on the price.
+- **A quiz.** Ten or so questions about your job and your goals, which produce a personalised plan.
 - **A cheap first week.** Usually somewhere around $1 to $10, presented as the headline number.
-- **A much larger recurring charge** once that week ends, typically five to fifty times the intro price.
+- **A larger recurring charge** once the intro period ends. Coursiv's published 4-week price goes from $19.99 to $39.99; Finestro customers report going from about $10 for a week to about $49.99 a month.
 - **A refund policy with conditions** that are easy to miss at sign-up and hard to satisfy afterwards.
 
-How closely they converge is easiest to see in the names. Finestro ships as **Finestro: AI Tools Mastery**. Learnova ships as **AI Tools Mastery - Learnova**. Same phrase, same category, two unrelated developers: Finestro's Android build is published under `com.applyft.finestro.AI`, Learnova's under `com.codeway.courseai`, with the App Store listing crediting DEEP FLOW SOFTWARE SERVICES.
+How closely they converge is easiest to see in the names. Finestro ships as **Finestro: AI Tools Mastery**. Learnova ships as **AI Tools Mastery - Learnova**. Same phrase, same category, two unrelated developers: Finestro's Android build is published under `com.applyft.finestro.AI`, Learnova's under `com.codeway.courseai`, with the App Store listing crediting CODEWAY TECHNOLOGIES - FZCO and its terms naming DEEP FLOW SOFTWARE SERVICES – FZCO.
 
 That matters for how you read reviews. You are not choosing between three companies with three philosophies. You are choosing between three implementations of one funnel, which is why comparing their lesson counts is close to useless and comparing their billing terms tells you everything.
 
 ## What the terms actually say
 
-Everything below comes from each company's own published policy or its store listing. Where something is a user account rather than a documented fact, it says so.
+Most of what follows comes from each company's own published pages or its store listing. Where something is a customer report instead, it says so.
 
-Coursiv's refund policy was rewritten on **October 18, 2026**, and it is now much narrower than the old money-back guarantee. It offers a **14-day non-usage refund**: a full refund within 14 days of purchase, but only if you have **not interacted with the product**, meaning no progress in your course and no activity beyond the initial onboarding. Refunds are typically for the **first payment only**, and Coursiv reserves the right to decline requests unless the law requires otherwise.
+Coursiv is the only one of the three with web prices we could find on its own site. Its [pricing page](https://coursiv.io/pricing) lists **$6.93 for the first week, $19.99 for the first 4 weeks or $39.99 for the first 12 weeks**, then **$39.99 every 4 weeks, or $79.99 every 12 weeks** on the 12-week plan. Prices may differ in your country.
 
-Read that in practical terms. If you subscribe, try a lesson on day two and decide it is not for you, you have already used it, so the policy as written does not cover you. The earlier version at least paid out to people who used the app enough; the current one pays out only to people who did not use it at all. That is not hidden and it is not illegal, but it is narrower than most people expect from a subscription refund. If you are already subscribed, see [how to cancel Coursiv and get your money back](/blog/cancel-coursiv).
+Coursiv's refund policy was rewritten on **October 18, 2026**, and it is now much narrower than the old money-back guarantee. It offers a **14-day non-usage refund**: a full refund within 14 days of purchase, but only if you have **not interacted with the product**, meaning no progress in your course and no activity beyond the initial onboarding. Refunds are typically for the **first payment only**, and Coursiv reserves the right to decline requests unless the law requires otherwise. Buyers in the EEA and Switzerland also have a legal right to withdraw within 14 days, minus the part already used.
 
-Finestro runs about **$10 for a one-week trial, then roughly $49.99 a month**. Finestro's refund policy was rewritten on 29 October 2026. It now says refund requests are **reviewed case by case** and may be granted in full or in part, and it treats a charge **taken after a proper cancellation** as a billing error to be refunded or credited. The earlier version listed forgetting to cancel and not knowing about auto-renewal as reasons that did not qualify, and the new subscription terms still say a trial converts to a paid plan automatically unless you cancel before it ends. The trial deadline is still yours to track.
+Read that in practical terms. If you subscribe, try a lesson on day two and decide it is not for you, you have already used it, so outside the EEA and Switzerland the policy as written does not cover you. The earlier version at least paid out to people who used the app enough; the current one pays out only to people who did not use it at all. That is not hidden and it is not illegal, but it is narrower than most people expect from a subscription refund. If you are already subscribed, see [how to cancel Coursiv and get your money back](/blog/cancel-coursiv).
+
+Finestro does not publish web prices on a page we could read. Customers who bought on its website report paying about **$10 for a one-week trial, then roughly $49.99 a month**. Its US App Store listing shows **$8.99 a month or $59.99 a year**.
+
+Finestro's refund policy was rewritten on 29 October 2026. It now says refund requests are **reviewed case by case** and may be granted in full or in part, and it treats a charge **taken after a proper cancellation** as a billing error to be refunded or credited. The earlier version listed forgetting to cancel and not knowing about auto-renewal as reasons that did not qualify, and the new subscription terms still say a trial converts to a paid plan automatically unless you cancel before it ends. The trial deadline is still yours to track.
 
 Separately, and at a lower level of certainty: App Store reviewers and people filing complaints with the Better Business Bureau describe charges continuing after cancellation requests and refunds being refused. Those are user accounts, not findings. Set against them, plenty of customers have no complaint at all.
 
-Learnova is the hardest of the three to pin down, which is itself the finding. Its pricing and refund terms are not published anywhere we could verify, and its App Store listing carries too few ratings to show a rating overview at all.
+Learnova's US App Store listing shows in-app purchases from **$9.99 to $59.99**, all named Learnova Pro, without saying which plan each one buys. It is rated 4.6 from 317 ratings. We found no web prices on its own site.
 
-We are not going to invent numbers to fill the row. If you are considering Learnova, open the App Store listing, tap through to the subscription details before you subscribe, and screenshot the renewal price and date. If a price is hard to find before you pay, treat that as information.
+On refunds, Learnova's [terms](https://static.learnova-ai.com/terms-and-conditions.html) send App Store and Google Play purchases to the store's own process. For a purchase made from the company directly, they say you cannot cancel or get a refund once the app is downloaded. Buyers in the EU, or anywhere with a legal right to cancel, are asked to give up that right at download. Paddle handles its online orders, and the terms send billing and refund questions there.
 
-![Coursiv web refunds require a request within 14 days and no use beyond onboarding. Finestro reviews requests individually. Learnova terms could not be verified. Apple handles Iro App Store refunds.](https://tryiro.com/assets/figures/coursiv-finestro-learnova-refund-terms.png)
+If you are considering Learnova, open the subscription details before you subscribe, and screenshot the renewal price and date. If a price is hard to find before you pay, treat that as information.
+
+![Coursiv web refunds require a request within 14 days and no use beyond onboarding. Finestro reviews requests individually. Learnova sends store purchases to the store's refund process. Its direct purchases are not refundable after download, and EU buyers are asked to give up their right to cancel. Apple handles Iro App Store refunds.](https://tryiro.com/assets/figures/coursiv-finestro-learnova-refund-terms.png)
 
 ## Side by side
 
 | App | Pricing shape | What the refund policy requires | How you learn |
 | --- | --- | --- | --- |
-| **Coursiv** | Cheap intro, then weekly or multi-week plans | Full refund within 14 days only if unused (since 18 October 2026), usually first payment only | Guided lessons, packaged as a challenge |
-| **Finestro** | About $10 for a week, then about $49.99 a month | Case by case since a 29 October 2026 rewrite; charges after a proper cancellation are refunded | Guided lessons and readable modules |
-| **Learnova** | Not publicly documented | Not publicly documented | Course-style lessons, quizzes, a playground |
-| **Iro AI** (ours) | Free to start; $49.99 a year or $9.99 a month | Billed by Apple, so Apple's refund process applies | Active practice, drills, ranks, an AI coach |
+| **Coursiv** | $6.93 to $39.99 intro, then $39.99 every 4 weeks or $79.99 every 12 weeks | Full refund within 14 days only if unused (since 18 October 2026), usually first payment only | Guided lessons, packaged as a challenge |
+| **Finestro** | Web, reported by customers: about $10 for a week, then about $49.99 a month. App Store: $8.99 a month or $59.99 a year | Case by case since a 29 October 2026 rewrite; charges after a proper cancellation are refunded | Guided lessons and readable modules |
+| **Learnova** | $9.99 to $59.99 in the App Store; no web prices found | Store rules for app purchases; none on direct purchases after download, and EU buyers are asked to give up their right to cancel | Course-style lessons, quizzes, a playground |
+| **Iro AI** (ours) | Free to start; $49.99 a year or $9.99 a month | Billed by Apple in the iPhone app, so Apple's refund process applies | Active practice, drills, ranks, an AI coach |
 
 
 
-Every plan here changes without notice, ours included. Check current terms in the App Store listing before you subscribe. Coursiv's policy checked December 1, 2026.
+Every plan here changes without notice, ours included. Check current terms in the App Store listing before you subscribe. Refund terms and prices for Coursiv, Finestro and Learnova checked December 23, 2026.
 
 ## Are any of them scams?
 
@@ -120,7 +126,7 @@ If you subscribed to something through the App Store and want out, that is a dif
 
 **Which is better, Coursiv, Finestro or Learnova?**
 
-On content they are close enough that the choice rarely comes down to lessons. Finestro publishes the clearest pricing of the three, at roughly $10 for a week then about $49.99 a month. Coursiv's refund policy is the narrowest: since October 2026 it refunds only an unused purchase within 14 days. Learnova publishes the least, with no verifiable pricing and too few ratings to show an overview.
+On content they are close enough that the choice rarely comes down to lessons. Coursiv publishes its web prices: $19.99 for the first 4 weeks, then $39.99 every 4 weeks. Finestro's web price is reported by customers, at roughly $10 for a week then about $49.99 a month. Learnova lists $9.99 to $59.99 on the App Store without saying which plan each buys. On refunds, Coursiv covers only an unused purchase within 14 days, Finestro decides case by case, and Learnova's terms refuse refunds on direct purchases after download.
 
 **What is Coursiv's refund policy?**
 
@@ -132,7 +138,7 @@ No. Both are real companies with real apps, real content and working support. Th
 
 **Are Finestro and Learnova the same company?**
 
-No. They ship under near-identical names, Finestro: AI Tools Mastery and AI Tools Mastery - Learnova, but they are separate developers. Finestro's Android build is published under com.applyft.finestro.AI, while Learnova's is com.codeway.courseai with the App Store listing crediting DEEP FLOW SOFTWARE SERVICES. The similarity is in the format they both copied, not in the ownership.
+No. They ship under near-identical names, Finestro: AI Tools Mastery and AI Tools Mastery - Learnova, but they are separate developers. Finestro's Android build is published under com.applyft.finestro.AI, while Learnova's is com.codeway.courseai with the App Store listing crediting CODEWAY TECHNOLOGIES - FZCO. The similarity is in the format, not in the ownership.
 
 **What is the cheapest way to learn AI properly?**
 

@@ -64,7 +64,7 @@ Our [Enki review](/blog/enki-review) goes through its prices and terms.
 
 Iro AI is our app. Where Enki uses AI to help you learn code, Iro teaches AI itself: how to get reliable, useful work out of ChatGPT, Claude, Gemini and other tools. You write a prompt, the Prompt Lab sends it to a live model and grades it, and you see what made it weak. Other lessons have you catch a fabricated citation, compare two tools on the same task, or fix an output that sounds right and isn't.
 
-The scale is **34 learning paths, 522 lessons and 3,000+ exercises across 23 exercise types** on ChatGPT, Claude, Gemini, Perplexity, prompting, agents and automation. No coding is needed. It is rated 4.8 on the US App Store, with 100+ ratings worldwide.
+The scale is **34 learning paths, 522 lessons and 3,000+ exercises across 23 exercise types** on ChatGPT, Claude, Gemini, Perplexity, prompting, agents and automation. No coding is needed. It is rated 4.7 on the US App Store, with 100+ ratings worldwide.
 
 If your goal is AI skills for everyday work, Iro covers far more of that than Enki's single generative AI skill. If you want to code, Enki covers what Iro doesn't.
 
@@ -72,7 +72,7 @@ If your goal is AI skills for everyday work, Iro covers far more of that than En
 
 **Enki** shows different prices in different places. Its pricing page lists Enki Mobile at **$4 a month billed annually** and Enki Desktop at **$10 a month billed annually**; its FAQ gives Desktop as $120 a year or $25 a month. On the US App Store, subscriptions run from **$7.99 to $11.99 a month** and **$38.99 to $59.99 a year**. It offers a 7-day free trial.
 
-**Iro AI** is free to start, with every path open and a full lesson every day. Pro is one price: **$9.99 a month or $49.99 a year**, with a 7-day free trial on the annual plan. Apple bills it, so you can cancel any time in Settings, then your name, then Subscriptions.
+**Iro AI** is free to start, with every path open and a full lesson every day. Pro is one price: **$9.99 a month or $49.99 a year**, with a 7-day free trial on the annual plan. Apple bills it in the iPhone app, so you can cancel any time in Settings, then your name, then Subscriptions.
 
 ## Should you choose Iro AI or Enki?
 

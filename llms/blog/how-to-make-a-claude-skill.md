@@ -7,7 +7,7 @@ app_store: "https://apps.apple.com/app/id6759628066"
 language: en-US
 keywords: ["how to create a claude skill", "how to make a claude skill", "claude skills tutorial", "claude skills for beginners", "claude skills vs projects", "claude skills vs custom gpts", "SKILL.md"]
 date_published: "2026-12-19"
-date_modified: "2026-12-19"
+date_modified: "2026-12-23"
 reading_time_minutes: 6
 author: "Alex Furukawa"
 license: "© 2026 Iro AI"
@@ -21,6 +21,7 @@ pillar: "ai-tools"
 
 **Canonical:** https://tryiro.com/blog/how-to-make-a-claude-skill
 **Published:** 2026-12-19
+**Updated:** 2026-12-23
 **Reading time:** ~6 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
@@ -51,7 +52,7 @@ These get mixed up a lot. Here's the short version:
 - **A prompt** is a one-time instruction. It's gone when the chat ends.
 - **A Project** is a workspace with its own files and chat history. It gives Claude background knowledge about one piece of work, but only inside that Project.
 - **A skill** is a how-to. It works in any chat, and Claude only loads it when the task fits.
-- **A custom GPT** is ChatGPT's version of a packaged assistant. You open it on purpose, and it acts as one bot. A Claude skill is closer to a habit Claude picks up when it's needed.
+- **A custom GPT** was ChatGPT's version of a packaged assistant, [retired on standard plans on December 11, 2026](/blog/what-replaced-custom-gpts). You opened it on purpose, and it acted as one bot. A Claude skill is closer to a habit Claude picks up when it's needed.
 - **MCP** connects Claude to outside apps like Google Drive or GitHub. It gives Claude access. A skill tells Claude what to do with that access. (More on that in our [guide to MCP](/blog/what-is-mcp).)
 
 A simple rule: use a Project for what Claude should know, and a skill for how Claude should work.
@@ -122,7 +123,7 @@ A Project holds background files and chats for one piece of work. A skill holds 
 
 **Are Claude skills like custom GPTs?**
 
-They're similar in that both package instructions you reuse. The difference is that you open a custom GPT on purpose, while Claude picks up a skill by itself when the task fits.
+They're similar in that both package instructions you reuse. The difference is that you opened a custom GPT on purpose, while Claude picks up a skill by itself when the task fits. OpenAI retired custom GPTs on standard plans on December 11, 2026.
 
 **Why isn't Claude using my skill?**
 

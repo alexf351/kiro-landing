@@ -7,7 +7,7 @@ app_store: "https://apps.apple.com/app/id6759628066"
 language: en-US
 keywords: ["Learnova alternatives", "Learnova alternative", "apps like Learnova", "better than Learnova", "alternative to Learnova", "Learnova vs"]
 date_published: "2026-06-13"
-date_modified: "2026-11-06"
+date_modified: "2026-12-23"
 reading_time_minutes: 6
 author: "Alex Furukawa"
 license: "© 2026 Iro AI"
@@ -21,7 +21,7 @@ pillar: "ai-learning-apps"
 
 **Canonical:** https://tryiro.com/blog/learnova-alternatives
 **Published:** 2026-06-13
-**Updated:** 2026-11-06
+**Updated:** 2026-12-23
 **Reading time:** ~6 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
@@ -58,7 +58,7 @@ We compared each app on four things: whether you practise or mostly read, what y
 | App | Best for | How you learn | Free tier | Price (US) | Platforms |
 | --- | --- | --- | --- | --- | --- |
 | Iro AI _(ours)_ | Using AI tools well, as a daily habit | Game-like active practice, drills & ranks | All 34 paths open; 1 new lesson a day | $49.99/yr or $9.99/mo; 7-day free trial | iOS, web |
-| [Coursiv](/blog/coursiv-alternatives) | Guided AI tool courses | Daily guided lessons in a challenge format | None stated; paid access | App Store items $9.99 to $79.99; plans of 1, 4 or 12 weeks | iPhone, Android, web |
+| [Coursiv](/blog/coursiv-alternatives) | Guided AI tool courses | Daily guided lessons in a challenge format | None stated; paid access | App Store items $29.99 to $79.99; plans of 1, 4 or 12 weeks | iPhone, Android, web |
 | Synapse | AI literacy, prompting and tool labs | Short lessons, practice questions and labs | 14-day free trial; 3 lessons free on the web | $2.99/week | iPhone, iPad |
 | [Sololearn](/blog/iro-ai-vs-sololearn) (Learn AI) | Coding, with AI courses in its top tier | Interactive lessons and code practice | Free plan | PRO $12.99/mo or $69.99/yr; Learn AI content in MAX, $119.88/yr | iOS, web |
 | [Brilliant](/blog/iro-ai-vs-brilliant) | Math, logic & CS foundations | Interactive lessons | Free with daily limits | $24.99/mo or $119.99/yr in the App Store | iOS, Android, web |
@@ -67,7 +67,7 @@ We compared each app on four things: whether you practise or mostly read, what y
 
 
 
-Prices are US figures from each app's own App Store listing or pricing page, checked November 6, 2026, and change without notice. Where a listing shows in-app items without saying which plan they belong to, we give the range rather than guess.
+Prices are US figures from each app's own App Store listing or pricing page, checked November 6, 2026 (Coursiv: December 23, 2026), and change without notice. Where a listing shows in-app items without saying which plan they belong to, we give the range rather than guess.
 
 Sources: each app's App Store listing, plus the pricing pages at sololearn.com, coursiv.io, learnsynapse.app and datacamp.com.
 

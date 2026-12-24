@@ -64,7 +64,7 @@ Prices are from each app's own website or App Store listing, checked December 12
 
 ## 1. Iro AI: best Brilliant alternative for learning to use AI
 
-Brilliant teaches how AI works under the hood. Iro teaches how to get good results from AI tools: writing prompts, checking answers, and using ChatGPT, Claude and Gemini for real work. Lessons take about five minutes, and you practice on real prompts and get feedback, with XP, streaks, ranks and duels to keep the habit going. It runs on iPhone and the web, and is rated 4.8 on the US App Store, with 100+ ratings worldwide and 2,000+ learners.
+Brilliant teaches how AI works under the hood. Iro teaches how to get good results from AI tools: writing prompts, checking answers, and using ChatGPT, Claude and Gemini for real work. Lessons take about five minutes, and you practice on real prompts and get feedback, with XP, streaks, ranks and duels to keep the habit going. It runs on iPhone and the web, and is rated 4.7 on the US App Store, with 100+ ratings worldwide and 2,000+ learners.
 
 **Pick it if** you want to be better at using AI at work, not at the math behind it. **Skip it if** you want calculus, physics or coding. For a head-to-head, see [Iro AI vs Brilliant](/blog/iro-ai-vs-brilliant).
 

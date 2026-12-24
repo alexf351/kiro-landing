@@ -7,7 +7,7 @@ app_store: "https://apps.apple.com/app/id6759628066"
 language: en-US
 keywords: ["ChatGPT vs DeepSeek", "DeepSeek vs ChatGPT", "is DeepSeek better than ChatGPT", "ChatGPT or DeepSeek", "DeepSeek ChatGPT comparison"]
 date_published: "2026-06-14"
-date_modified: "2026-06-20"
+date_modified: "2026-12-23"
 reading_time_minutes: 6
 author: "Alex Furukawa"
 license: "© 2026 Iro AI"
@@ -21,14 +21,14 @@ pillar: "ai-comparisons"
 
 **Canonical:** https://tryiro.com/blog/chatgpt-vs-deepseek
 **Published:** 2026-06-14
-**Updated:** 2026-06-20
+**Updated:** 2026-12-23
 **Reading time:** ~6 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
 ## TL;DR
 
 - ChatGPT is the more polished, versatile all-rounder; DeepSeek's appeal is strong reasoning and coding at low or no cost, with several open models.
-- Both are free to start; ChatGPT has the larger ecosystem (voice, image gen, custom GPTs), DeepSeek has cost efficiency and openness.
+- Both are free to start; ChatGPT has the larger ecosystem (voice, image gen, plugins), DeepSeek has cost efficiency and openness.
 - DeepSeek is built by a China-based company, so check your organization's data policy before using it for sensitive work.
 - Prompting skill transfers between them and matters more than the choice.
 
@@ -42,7 +42,7 @@ pillar: "ai-comparisons"
 | --- | --- | --- |
 | Maker | OpenAI (US) | DeepSeek (China) |
 | Best for | Polished, all-round use | Reasoning & coding on a budget |
-| Ecosystem | Largest: voice, image gen, custom GPTs | Leaner; several open models |
+| Ecosystem | Largest: voice, image gen, plugins | Leaner; several open models |
 | Cost | Generous free tier; paid plans | Free to use; very cost-efficient |
 | Open models | No | Yes, several openly available |
 | Data note | US-based | China-based; check org policy |
@@ -54,7 +54,7 @@ Features, pricing, and availability change fast. Check each tool. Last reviewed 
 ## Where ChatGPT wins
 
 - **Polish & versatility**: the safest default for general, everyday use.
-- **Ecosystem**: voice, image generation, custom GPTs, and the most integrations.
+- **Ecosystem**: voice, image generation, [Projects and plugins](/blog/what-replaced-custom-gpts), and the most integrations.
 - **Ease**: the most refined experience for non-technical users.
 
 New to it? See [how to use ChatGPT](/blog/how-to-use-chatgpt).
