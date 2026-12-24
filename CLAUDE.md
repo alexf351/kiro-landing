@@ -58,12 +58,25 @@ except `/consent.js`, `/iro.css` and the mascot player `/assets/iro/motion/iro-m
 - Responsive breakpoints: 1024px, 768px, 480px
 
 ### Quiz Engine (`quiz.html`)
-- 3 rotating quiz sets of 10 questions each (30 total), selected randomly per session
-- Answer options are shuffled to prevent positional bias
-- Each question has: text, 4 options, correct index, difficulty (easy/medium/hard), topic, and educational nudge
+- 3 quiz sets of 10 questions each (30 total), in a fixed order: everyone starts on set 1, and only the retake button
+  moves on to set 2, then 3, then 1. Nothing is random. The published score data is about set 1, so changing a set 1
+  question breaks that comparison
+- Answer options are **not** shuffled: they show in the order they are stored. Page copy must not say otherwise
+- Each question has: text, 4 options, correct index, difficulty (easy/medium/hard), topic, `why` (one plain sentence on
+  why the answer is right, always shown) and `nudge` (the Iro path line, hidden on short screens where it does not fit)
+- `topic` is what PostHog receives and what picks the result link. Rename a topic for visitors in `topicLabel()` only
+- Copy says the quiz takes "about 4 minutes". Do not write "2 minutes": most people need longer
 - Streak counter with animated feedback words ("Nice!", "On fire!", "Genius!")
 - Results map scores to rank tiers (Bronze 0-3, Silver 4-5, Gold 6-7, Platinum 8-9, Diamond 10)
-- Identifies weakest topic and recommends a learning path
+- Identifies weakest topic, shows it in a card above the buttons and links to a page about it
+- The main result button depends on the device, decided in the result template: iPhone and iPod get the App Store, everyone
+  else (iPad, Android, computers) gets the web app, and the other one is the small link below. `consent.js` reads the
+  `href` for `cta_clicked`; `data-placement="page"` keeps the placement value it has always had
+- On phones the question, the sticky progress line and Next must all stay on screen, also with the cookie banner open.
+  The CSS block `THE RUN ON PHONES` and the scroll to top in `showQuestion()` belong together; do not ship one alone
+- Focus moves to each question, to Next after an answer, and to the result heading. `#quizSay` (`role="status"`) speaks
+  the feedback. The 1-4 keys work wherever the focus is; Enter moves on only while focus
+  is on the question or on nothing
 - Supports `?score=X` URL parameter for friend challenge mode
 
 ### Analytics
