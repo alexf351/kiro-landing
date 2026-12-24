@@ -45,7 +45,7 @@
     {
       "name": "AI Rank Quiz",
       "short_name": "AI Rank Quiz",
-      "description": "Free, 2-minute AI rank quiz",
+      "description": "Free, 4-minute AI rank quiz",
       "url": "/quiz",
       "icons": [{ "src": "/assets/favicon-64.png", "sizes": "64x64" }]
     },

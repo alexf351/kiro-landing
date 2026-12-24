@@ -89,7 +89,7 @@ Before you enter a card into any AI app, ours included, find these four things. 
 - **Where cancelling happens.** Phone settings, or an email to support?
 - **What the refund policy requires of you.** Not whether one exists. What you must have done to qualify.
 
-Since we are asking you to apply this to us: **Iro AI is our app.** It is free to start, every lesson in all 34 paths is [free, with a battery pacing practice](/free-ai-learning-app), and Pro is $49.99 a year with a 7-day trial or $9.99 a month. In the iPhone app it is billed by Apple, so cancelling is the two-tap route. There is no discounted intro week that converts to a higher rate. Check those claims against our App Store listing before you believe them.
+Since we are asking you to apply this to us: **Iro AI is our app.** You get [one full lesson a day, free](/free-ai-learning-app), all 34 paths are open, and Pro is $49.99 a year with a 7-day trial or $9.99 a month. In the iPhone app it is billed by Apple, so cancelling is the two-tap route. There is no discounted intro week that converts to a higher rate. Check those claims against our App Store listing before you believe them.
 
 And since we are asking you to apply the four checks to us, the product behind them: **34 paths, 522 lessons and 3,000+ exercises across 23 exercise types**, Prompt Lab, Ask Iro, an Image Lab, duels, Custom Paths and certificates, with every path open on the free tier so you can test the claim before paying.
 
@@ -103,7 +103,7 @@ For an App Store charge, request the refund through Apple at reportaproblem.appl
 
 We have step-by-step guides for the two apps people ask about most: [how to cancel Coursiv](/blog/cancel-coursiv) and [how to cancel Finestro](/blog/cancel-finestro). For how the main three compare on terms, see [Coursiv vs Finestro vs Learnova](/blog/coursiv-vs-finestro-vs-learnova).
 
-And if what you wanted in the first place was to actually get good at AI, the [AI rank quiz](/quiz) takes two minutes, needs no signup and no card, and tells you which topics you are weakest on.
+And if what you wanted in the first place was to actually get good at AI, the [AI rank quiz](/quiz) takes about four minutes, needs no signup and no card, and tells you which topics you are weakest on.
 
 ## FAQ
 

@@ -50,7 +50,7 @@ For the details, see [our Skilario review](/blog/skilario-review), and if you ar
 
 | App | Best for | How you learn | Free tier |
 | --- | --- | --- | --- |
-| Iro AI | Using AI tools well, as a daily habit | Active, gamified practice with feedback | Yes, a full lesson a day |
+| Iro AI | Using AI tools well, as a daily habit | Active, gamified practice with feedback | Yes, one full lesson a day, free |
 | Khan Academy | Free foundational learning | Video + practice (+ Khanmigo tutor) | Yes |
 | Brilliant | Math, logic & CS foundations | Interactive lessons | Limited |
 | DataCamp | Data science & coding | In-browser coding exercises | Limited |
@@ -68,7 +68,7 @@ Iro AI is our app, so read this as an interested party. If what drew you to Skil
 
 On the three reasons above:
 
-- **Price.** Free to start, with a battery that gives you a full lesson every day. Pro is **$9.99 a month or $49.99 a year**, with a 7-day free trial on the annual plan: about half Skilario's App Store monthly price, and $30 a year less.
+- **Price.** One full lesson a day, free. Pro is **$9.99 a month or $49.99 a year**, with a 7-day free trial on the annual plan: about half Skilario's App Store monthly price, and $30 a year less.
 - **Billing.** Pro is billed by Apple in the iPhone app, so cancelling is two taps in Settings and refunds go through Apple. No intro rate that converts to a higher one.
 - **Method.** **34 paths, 522 lessons and 3,000+ exercises across 23 exercise types**, plus Ask Iro by chat and voice, an Image Lab, timed duels, Custom Paths built from a topic, link, screenshot or PDF, and certificates earned free and claimed with Pro.
 
@@ -84,21 +84,21 @@ Coursiv comes up in every search for apps like Skilario, and it covers similar g
 - **You want data or coding skills →** DataCamp.
 - **You want a formal certificate →** Coursera.
 
-Before you subscribe to any of them, take a minute on the checkout page: find the renewal price, the renewal date and the refund policy. Our guide to [spotting an AI subscription trap](/blog/ai-subscription-traps) shows what to look for. Or see where your AI skills stand first with the free [AI rank quiz](/quiz), ten questions and about two minutes.
+Before you subscribe to any of them, take a minute on the checkout page: find the renewal price, the renewal date and the refund policy. Our guide to [spotting an AI subscription trap](/blog/ai-subscription-traps) shows what to look for. Or see where your AI skills stand first with the free [AI rank quiz](/quiz), ten questions and about four minutes.
 
 ## FAQ
 
 **What is the best Skilario alternative?**
 
-It depends why you are leaving. Iro AI is the closest like-for-like alternative: short daily AI lessons built on practice with feedback, free to start, and about half Skilario's App Store monthly price. Khan Academy is free, Brilliant suits foundations, DataCamp data skills, and Coursera formal certificates.
+It depends why you are leaving. Iro AI is the closest like-for-like alternative: short daily AI lessons built on practice with feedback, one full lesson a day, free, and about half Skilario's App Store monthly price. Khan Academy is free, Brilliant suits foundations, DataCamp data skills, and Coursera formal certificates.
 
 **Is there a free alternative to Skilario?**
 
-Yes. Khan Academy is free, and Iro AI is free to start with a full lesson every day. Brilliant, DataCamp and Coursera offer limited free access with paid upgrades.
+Yes. Khan Academy is free, and Iro AI gives you one full lesson a day, free. Brilliant, DataCamp and Coursera offer limited free access with paid upgrades.
 
 **Is Iro AI cheaper than Skilario?**
 
-On the App Store, yes. Iro Pro is $9.99 a month or $49.99 a year, with a 7-day free trial on the annual plan. Skilario lists $19.99 a month or $79.99 a year. Iro also has a free tier with a full lesson every day.
+On the App Store, yes. Iro Pro is $9.99 a month or $49.99 a year, with a 7-day free trial on the annual plan. Skilario lists $19.99 a month or $79.99 a year. Iro also gives you one full lesson a day, free.
 
 **Is Coursiv a good alternative to Skilario?**
 

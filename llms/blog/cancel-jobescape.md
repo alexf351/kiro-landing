@@ -110,7 +110,7 @@ For a web charge that Jobescape refuses, your card issuer or PayPal can open a d
 
 Plenty of people cancel the billing, not the goal. Before you subscribe to anything else, check three things: the renewal price, the renewal date, and where the cancel button lives. Our guide to [spotting an AI subscription trap](/blog/ai-subscription-traps) takes a minute.
 
-Iro AI is our app, so weigh this accordingly. Iro is **free to start**, with every path open and a battery that gives you a full lesson every day and recharges overnight. Pro is **$9.99 a month or $49.99 a year**, one price with no intro rate that steps up later, and the annual plan includes a 7-day free trial. On iPhone it is billed by Apple, so you cancel anytime in Settings in two taps. Instead of reading lessons, you write real prompts and get them graded, across **34 learning paths, 522 lessons and 3,000+ exercises across 23 exercise types**. It runs on iPhone and on the web.
+Iro AI is our app, so weigh this accordingly. Iro gives you **one full lesson a day, free**, with every path open. Pro is **$9.99 a month or $49.99 a year**, one price with no intro rate that steps up later, and the annual plan includes a 7-day free trial. On iPhone it is billed by Apple, so you cancel anytime in Settings in two taps. Instead of reading lessons, you write real prompts and get them graded, across **34 learning paths, 522 lessons and 3,000+ exercises across 23 exercise types**. It runs on iPhone and on the web.
 
 For a wider list, see [the best Jobescape alternatives](/blog/jobescape-alternatives), our [full Jobescape review](/blog/jobescape-review), or the side-by-side [Iro vs Jobescape](/blog/iro-ai-vs-jobescape).
 

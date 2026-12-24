@@ -27,7 +27,7 @@ pillar: "ai-learning-apps"
 ## TL;DR
 
 - Iro is practice-first: you write and fix real prompts and get them graded. Jobescape is course-first: role-based lessons you read or listen to, with AI tools built in.
-- Price: Iro Pro is $9.99 a month or $49.99 a year, free to start. Jobescape's App Store Premium is $29.99 a month or $117.99 a year, and its website prices plans at checkout after a quiz.
+- Price: Iro Pro is $9.99 a month or $49.99 a year, one full lesson a day, free. Jobescape's App Store Premium is $29.99 a month or $117.99 a year, and its website prices plans at checkout after a quiz.
 - Cancelling: on iPhone, Iro is billed by Apple, so you cancel in Settings anytime. Jobescape web plans must be cancelled in Plan Management more than 24 hours before the period ends.
 - Jobescape is better on breadth: 15+ role-based paths, an Android app, 17 languages, audio lessons and a much larger review base.
 - Neither app promises income. Jobescape's terms disclaim any guarantee of earnings, and Iro makes no income claims.
@@ -46,7 +46,7 @@ The short version, before the detail. We make Iro, so weigh our view accordingly
 | --- | --- | --- |
 | How you learn | Write and fix real prompts, graded against a live model, in 5-minute lessons | Role-based lessons you read or listen to, with AI tools built in |
 | Content | 34 paths, 522 lessons, 3,000+ exercises | 15+ role-based paths, 30+ AI tools covered |
-| Free option | Free to start, every path open, a full lesson a day | Paid plans; App Store lists a $0.99 1-Year App Access item |
+| Free option | One full lesson a day, free, every path open | Paid plans; App Store lists a $0.99 1-Year App Access item |
 | Price | Pro $9.99 a month or $49.99 a year | App Store Premium $29.99 a month, $59.99 for 3 months, $117.99 a year; web priced at checkout |
 | Intro offers | None that step up; annual plan has a 7-day free trial | Web intro offers renew at the full plan price automatically |
 | Cancelling | On iPhone, Settings > Subscriptions, anytime | Web: Plan Management, more than 24 hours before the period ends |
@@ -82,7 +82,7 @@ This is where the two differ most, and where most complaints about Jobescape sit
 
 **Jobescape.** On the US App Store, Premium is $29.99 a month, $59.99 for three months or $117.99 a year, with add-ons such as an AI Toolkit ($29.99) and a Prompts Library ($49.99). On the website, prices appear at checkout after an onboarding quiz. Its Subscription Terms say intro offers convert to the full plan price automatically, and that you must cancel more than 24 hours before the period ends, because the next payment is taken 24 hours before. Recent negative reviews describe extra bundles added at checkout. Its money-back guarantee needs 28 days in a row of documented use in your first month.
 
-**Iro.** Iro is **free to start**, with every path open and a battery that gives you a full lesson every day and recharges overnight. Pro is **$9.99 a month or $49.99 a year**, one price with no intro rate that steps up later, and the annual plan includes a 7-day free trial. On iPhone it is billed by Apple, so you cancel anytime in Settings in two taps. There are no add-on bundles. That makes Iro's monthly plan a third of Jobescape's App Store monthly price, and its yearly plan less than half.
+**Iro.** Iro gives you **one full lesson a day, free**, with every path open. Pro is **$9.99 a month or $49.99 a year**, one price with no intro rate that steps up later, and the annual plan includes a 7-day free trial. On iPhone it is billed by Apple, so you cancel anytime in Settings in two taps. There are no add-on bundles. That makes Iro's monthly plan a third of Jobescape's App Store monthly price, and its yearly plan less than half.
 
 **Neither promises income.** Jobescape's homepage talks about skills you can offer as services, but it publishes no earnings figures, its terms disclaim any guarantee of earnings, and its help center says it does not provide jobs. Iro makes no income or job claims at all.
 
@@ -95,7 +95,7 @@ Prices are US figures as listed on November 21, 2026 and change without notice, 
 - **Choose Iro** if you learn by doing, want a five-minute daily habit, and want one price you can cancel in your phone settings.
 - **Choose Jobescape** if you want AI taught for your specific role, lessons you can listen to, an Android app, a language other than English, or a project-based certificate. Buy through the App Store or Play Store, so cancelling and refunds go through the store.
 
-You do not have to decide blind. Iro is free to start, and the [free AI rank quiz](/quiz) shows where your skills stand in two minutes. For more options, see [the best Jobescape alternatives](/blog/jobescape-alternatives).
+You do not have to decide blind. Iro gives you one full lesson a day, free, and the [free AI rank quiz](/quiz) shows where your skills stand in about four minutes. For more options, see [the best Jobescape alternatives](/blog/jobescape-alternatives).
 
 ## Sources
 
@@ -109,7 +109,7 @@ For hands-on practice and simple pricing, yes: Iro grades the prompts you write 
 
 **Is Iro cheaper than Jobescape?**
 
-Yes. Iro Pro is $9.99 a month or $49.99 a year and is free to start. Jobescape's App Store Premium is $29.99 a month, $59.99 for three months or $117.99 a year, with add-ons sold separately.
+Yes. Iro Pro is $9.99 a month or $49.99 a year, and without it you still get one full lesson a day, free. Jobescape's App Store Premium is $29.99 a month, $59.99 for three months or $117.99 a year, with add-ons sold separately.
 
 **Which is easier to cancel, Iro or Jobescape?**
 

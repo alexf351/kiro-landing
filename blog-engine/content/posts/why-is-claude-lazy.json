@@ -115,7 +115,7 @@
     {
       "id": "practice",
       "heading": "Practice it so it sticks",
-      "html": "<p>Writing a finish line is a skill, and like any skill it gets faster with reps. <a href=\"/prompt-engineering-app\">Iro</a> teaches it in 5-minute daily lessons: you write a real prompt, Prompt Lab runs it against a live model and grades it on clarity, specificity, constraints and context, then tells you what to fix. It's free to start on iPhone and the web.</p>"
+      "html": "<p>Writing a finish line is a skill, and like any skill it gets faster with reps. <a href=\"/prompt-engineering-app\">Iro</a> teaches it in 5-minute daily lessons: you write a real prompt, Prompt Lab runs it against a live model and grades it on clarity, specificity, constraints and context, then tells you what to fix. You get one full lesson a day, free, on iPhone and the web.</p>"
     }
   ],
   "readNext": [

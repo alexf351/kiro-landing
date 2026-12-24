@@ -138,15 +138,17 @@ app's screenshot-panel labels like `de-01-learn.png`, or `<locale>-<name>`) with
 (the app's own capture tool, all 8 scenes x 7 languages, then import + generator).
 
 **Social proof and "free" claims:** the star rating shown is the US App Store's (4.7); the ratings count (100+) is
-worldwide; learners are 2,000+. Keep the US rating and the worldwide count as separate statements. **Internal flag:
-"2,000+ learners" is the approved wording (owner call, 2026-12-08), but the number behind it is App Store
-downloads, not verified unique learners.** Keep the wording as it is, never dress it up as active or verified users,
-and check with the owner before using it anywhere new. The daily free lesson is the iPhone app's free tier. **The
-web app is running a web-only hard-paywall experiment**: the first onboarding lesson stays free (no signup needed),
-and after it a new web account can need Pro. So sitewide copy says "free to start", a daily free lesson is always
-attributed to the iPhone app, the web is described as "your first lesson is free", and nothing promises a free
-lesson every day in the browser or calls the web app "free" outright. The shared banner line and headlines live in
-`blog-engine/partials/bottom-banner.mjs` (the old "no trial trap" headline was retired for the same reason).
+worldwide; learners are 3,000+. Keep the US rating and the worldwide count as separate statements. **"3,000+
+learners" is the owner's number and wording (set 2026-12-24).** Never dress it up as active or verified users, and
+check with the owner before changing it or using it anywhere new.
+
+**Free access (owner's wording, set 2026-12-24):** the paywall is off on iPhone and on the web, so both get the same
+free plan. Describe it as "one full lesson a day, free" on every page that mentions free access. Say all paths are
+open; never say that all lessons are free. Ask Iro is "10 free Ask Iro questions". Do not say the web app may ask
+people to go Pro after the first lesson, and do not say the Daily Challenge earns an extra lesson charge (a friend
+invite or gems can). The AI quiz takes about four minutes. The shared banner line and headlines live in
+`blog-engine/partials/bottom-banner.mjs`, and the translated ones in `blog-engine/i18n/blog-ui.json`. If the paywall
+comes back, every one of these lines has to change again.
 
 OG/Twitter meta images use the absolute URL `https://www.tryiro.com/assets/...` for social preview cards.
 

@@ -108,9 +108,9 @@ Weighing other apps? See our [Cosmo alternatives](/blog/cosmo-alternatives), or 
 
 Iro AI is our app, so weigh this accordingly. Where Cosmo covers 200+ skills, Iro covers one: using AI well. That focus is the point. You write real prompts in the Prompt Lab and get them scored, learn to spot AI mistakes and hallucinations, and keep the habit going with streaks, ranks and timed duels against a skill-matched opponent.
 
-On price: Iro is **free to start**, with a battery that gives you a full lesson every day and recharges overnight, much like Cosmo's energy. Pro is **$9.99 a month or $49.99 a year**, the annual plan includes a 7-day free trial, and it is billed by Apple in the iPhone app, so cancelling is the same two taps in Settings. That is less than half of Cosmo+'s $24.99 monthly price and a third of its $149.99 yearly one.
+On price: Iro gives you **one full lesson a day, free**, a daily limit much like Cosmo's energy. Pro is **$9.99 a month or $49.99 a year**, the annual plan includes a 7-day free trial, and it is billed by Apple in the iPhone app, so cancelling is the same two taps in Settings. That is less than half of Cosmo+'s $24.99 monthly price and a third of its $149.99 yearly one.
 
-For scale: **34 learning paths, 522 lessons and 3,000+ exercises across 23 exercise types**, covering ChatGPT, Claude, Gemini, Perplexity, prompting, agents and automation, with every path open on the free tier. One honest limit: Iro is on iPhone today, and Android is still in development. See [exactly what the free tier includes](/free-ai-learning-app), or take the [two-minute AI rank quiz](/quiz) first.
+For scale: **34 learning paths, 522 lessons and 3,000+ exercises across 23 exercise types**, covering ChatGPT, Claude, Gemini, Perplexity, prompting, agents and automation, with every path open on the free tier. One honest limit: Iro is on iPhone today, and Android is still in development. See [exactly what the free tier includes](/free-ai-learning-app), or take the [four-minute AI rank quiz](/quiz) first.
 
 ## FAQ
 

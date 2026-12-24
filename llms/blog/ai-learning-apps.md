@@ -111,13 +111,13 @@ Leaving a specific app? Start with its alternatives page: [Coursiv](/blog/coursi
 - If you're unsure about an app, buy through the App Store or Google Play rather than a website. Cancelling is two taps, and refunds follow the store's rules.
 - Put the renewal date in your calendar, then after a month ask whether the app changed how you work. If not, switch.
 
-The longer version, with the six things that predict whether you'll stick with an app, is in [how to choose an AI learning app](/blog/how-to-choose-an-ai-learning-app). If you'd like to see your starting point first, the free [AI rank quiz](/quiz) takes about two minutes and needs no signup.
+The longer version, with the six things that predict whether you'll stick with an app, is in [how to choose an AI learning app](/blog/how-to-choose-an-ai-learning-app). If you'd like to see your starting point first, the free [AI rank quiz](/quiz) takes about four minutes and needs no signup.
 
 ## Where Iro fits, and who should pick something else
 
 Iro AI publishes this hub and makes one of the apps in it, so weigh this section accordingly. Iro is a gamified practice app for one subject: using AI tools well. In five-minute lessons you write real prompts and get told which part was weak, catch made-up citations, and choose between tools, with streaks, ranks and timed duels keeping the habit going. It runs on iPhone and in the browser.
 
-On billing, the free tier opens every [learning path](/paths), paced at about one new lesson a day. On iPhone, Pro is billed through the App Store, so cancelling is the two-tap route above, and there's no cheap intro week that jumps to a higher price.
+On billing, every [learning path](/paths) is open and you get one full lesson a day, free. On iPhone, Pro is billed through the App Store, so cancelling is the two-tap route above, and there's no cheap intro week that jumps to a higher price.
 
 Pick something else if you want to:
 
@@ -217,7 +217,7 @@ No. Duolingo teaches languages, math and music, and uses AI behind the scenes to
 
 ### Are there free AI learning apps?
 
-Yes, though free means different things. Khan Academy is entirely free, Cosmo's courses are free with a daily energy limit, and Iro AI's free tier opens every path at about one new lesson a day. Compare what each free tier lets you actually finish, including the feedback.
+Yes, though free means different things. Khan Academy is entirely free, Cosmo's courses are free with a daily energy limit, and Iro AI gives you one full lesson a day, free, with every path open. Compare what each free tier lets you actually finish, including the feedback.
 
 ### Is an AI learning app better than a course or bootcamp?
 

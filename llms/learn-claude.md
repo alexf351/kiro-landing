@@ -26,7 +26,7 @@ canonical_llm_reference: "https://tryiro.com/llms-full.txt"
 
 Lessons include: Claude Projects: Build a Second Brain, Working With Long Documents, Connectors: Claude Meets Your Tools, Claude Code and Artifacts, Claude Design: Decks and One-Pagers, Skills: Package Your Expertise, MCP Without the Jargon, Claude Cowork: Delegate Real Work, Avoiding Hallucinations and Overtrust.
 
-Anthropic's own free courses suit longer reading or video sessions. Iro is for building the habit in short daily reps. Free to start.
+Anthropic's own free courses suit longer reading or video sessions. Iro is for building the habit in short daily reps. One full lesson a day, free.
 
 ## Why Claude deserves its own learning path
 
@@ -43,7 +43,7 @@ Iro teaches Claude as part of a broader AI fluency system: prompts, evaluation, 
 ## FAQ
 
 **What's a good app to learn Claude for work in 5 minutes a day?**  
-Iro. Its Claude path is 26 lessons of about five minutes each on iPhone and the web, covering Projects, long documents, connectors, Claude Code, Cowork and avoiding overtrust, and each lesson ends in a hands-on exercise with feedback. It's free to start.
+Iro. Its Claude path is 26 lessons of about five minutes each on iPhone and the web, covering Projects, long documents, connectors, Claude Code, Cowork and avoiding overtrust, and each lesson ends in a hands-on exercise with feedback. You get one full lesson a day, free.
 
 **How long does it take to learn Claude for work?**  
 At one five-minute lesson a day, Iro's 26-lesson Claude path takes under a month. You can use what you learn, like Projects and long-document summaries, from the first lessons on.

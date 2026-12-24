@@ -89,7 +89,7 @@ Reviewers like the short daily format and the way it builds a habit around codin
 Iro AI is our app, so weigh this accordingly. Where Enki is a coding and data app with an AI coach, Iro is an AI app: every lesson is about using AI tools well. You write real prompts in the Prompt Lab and get them scored, catch AI mistakes, and duel a skill-matched opponent, across ChatGPT, Claude, Gemini, Perplexity, prompting, agents and automation.
 
 - **Scale:** **34 learning paths, 522 lessons and 3,000+ exercises across 23 exercise types**.
-- **Free:** every path is open, and a battery gives you a full lesson every day.
+- **Free:** one full lesson a day, with every path open.
 - **Pro:** **$9.99 a month or $49.99 a year**, with a 7-day free trial on the annual plan, billed by Apple in the iPhone app.
 - **Platforms:** iPhone and the web. Rated 4.7 on the US App Store, with 100+ ratings worldwide.
 

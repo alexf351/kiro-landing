@@ -14,7 +14,7 @@ canonical_llm_reference: "https://tryiro.com/llms-full.txt"
 
 # Iro AI — Learn AI Skills | The Duolingo for AI
 
-> Iro AI turns learning AI into a daily game: 5-minute lessons, hands-on prompt practice, custom learning paths, XP, streaks, timed duels, Ask Iro coaching, and an Operator Build skill profile. iOS-first, also in the browser at https://app.tryiro.com. Free to start: a full lesson every day on a battery that recharges overnight. Pro from $4.17 a month ($49.99 a year with 7-day free trial; or $9.99 a month).
+> Iro AI turns learning AI into a daily game: 5-minute lessons, hands-on prompt practice, custom learning paths, XP, streaks, timed duels, Ask Iro coaching, and an Operator Build skill profile. iOS-first, also in the browser at https://app.tryiro.com. One full lesson a day, free, with all 34 paths open. Pro from $4.17 a month ($49.99 a year with 7-day free trial; or $9.99 a month).
 
 **Website:** https://tryiro.com
 **App Store:** https://apps.apple.com/app/id6759628066
@@ -48,7 +48,7 @@ ChatGPT · Claude · Gemini · Perplexity · prompt engineering · AI foundation
 
 | Plan | Price | Effective rate | Trial |
 | --- | --- | --- | --- |
-| Free | $0 (a lesson a day on the battery) | — | No card required |
+| Free | $0 (one full lesson a day, free) | — | No card required |
 | Pro Annual | $49.99 a year | about $4.17 a month | 7-day free trial |
 | Pro Monthly | $9.99 a month | $9.99 a month | — |
 
@@ -65,7 +65,7 @@ Billed by Apple in the iPhone app and by our payment provider on the web. Cancel
 
 ## Try it free
 
-- [Take the AI IQ Test (free, 2 minutes, no signup)](https://tryiro.com/quiz)
+- [Take the AI IQ Test (free, about 4 minutes, no signup)](https://tryiro.com/quiz)
 - [Download Iro AI on the App Store](https://apps.apple.com/app/id6759628066)
 - [About Iro AI](https://tryiro.com/about)
 

@@ -71,7 +71,7 @@ Copy one, swap the part in brackets, and send it. Then reply with one follow-up 
 
 Good follow-ups: _"Make it shorter."_ _"Make it sound more like me: [paste a sample]."_ _"What did you assume? Ask me 3 questions first."_
 
-Want to practise this instead of reading about it? Iro AI turns prompting into 5-minute daily exercises with feedback, free to start on iPhone and the web.
+Want to practise this instead of reading about it? Iro AI turns prompting into 5-minute daily exercises with feedback, one full lesson a day, free, on iPhone and the web.
 
 ## What can you use ChatGPT for?
 
@@ -93,7 +93,7 @@ Used custom GPTs? They were retired on December 11, 2026. Here's [what replaced 
 
 ## How to get genuinely good at ChatGPT
 
-Using ChatGPT well is a skill you build with short, regular practice on real tasks, not by reading one guide. Notice what worked, adjust, and branch into other tools as you go. Iro AI turns this into five-minute daily lessons with feedback, and the free [AI IQ test](/quiz) shows where you stand in about two minutes. Going deeper on ChatGPT specifically? See [learn ChatGPT](/learn-chatgpt).
+Using ChatGPT well is a skill you build with short, regular practice on real tasks, not by reading one guide. Notice what worked, adjust, and branch into other tools as you go. Iro AI turns this into five-minute daily lessons with feedback, and the free [AI IQ test](/quiz) shows where you stand in about four minutes. Going deeper on ChatGPT specifically? See [learn ChatGPT](/learn-chatgpt).
 
 ## FAQ
 

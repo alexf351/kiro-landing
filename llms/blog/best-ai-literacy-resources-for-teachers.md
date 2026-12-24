@@ -28,12 +28,12 @@ pillar: "ai-at-work"
 
 - Split the question in two: tools that help you plan (Khanmigo, MagicSchool) and curricula that teach students AI literacy. Most lists mix them up.
 - For a ready-to-teach unit, the strongest free options are Code.org's How AI Works (grades 6–12), Day of AI (pre-K–12), Experience AI (ages 8–16) and Common Sense Education's lessons.
-- If you want something you can print and run without student accounts, Iro's free classroom kit (ours) gives high school teachers five lessons and a two-minute pre and post check.
+- If you want something you can print and run without student accounts, Iro's free classroom kit (ours) gives high school teachers five lessons and a four-minute pre and post check.
 - Apps for adults, including ours and Synapse, are better for building your own skills first than for running a class.
 
 ## The short answer
 
-**The best AI literacy resource for your class depends on grade level and how much setup you can take on.** For middle and high school, Code.org's _How AI Works_ and Day of AI give you full, free units. For ages 8 to 16, Experience AI from the Raspberry Pi Foundation and Google DeepMind is free and well structured. For a printable high school unit that needs no student accounts, Iro's free [AI literacy classroom kit](/ai-literacy-classroom-kit) (ours) runs in five lessons with a two-minute check before and after.
+**The best AI literacy resource for your class depends on grade level and how much setup you can take on.** For middle and high school, Code.org's _How AI Works_ and Day of AI give you full, free units. For ages 8 to 16, Experience AI from the Raspberry Pi Foundation and Google DeepMind is free and well structured. For a printable high school unit that needs no student accounts, Iro's free [AI literacy classroom kit](/ai-literacy-classroom-kit) (ours) runs in five lessons with a four-minute check before and after.
 
 One distinction saves a lot of time: tools that help _you_ plan, like Khanmigo, are not AI literacy curricula. They are useful, but they do not teach students how AI works, where it fails, or how to check it.
 
@@ -41,7 +41,7 @@ One distinction saves a lot of time: tools that help _you_ plan, like Khanmigo, 
 
 | Resource | Who it's for | Format | Student accounts | Cost (US) |
 | --- | --- | --- | --- | --- |
-| [Iro AI literacy classroom kit](/ai-literacy-classroom-kit) _(ours)_ | High school, ages 13+ | 5 lessons, 5 no-software activities, a 2-minute pre and post check, printable | None | Free |
+| [Iro AI literacy classroom kit](/ai-literacy-classroom-kit) _(ours)_ | High school, ages 13+ | 5 lessons, 5 no-software activities, a 4-minute pre and post check, printable | None | Free |
 | Code.org: How AI Works | Grades 6–12 | 9 videos with 7 core lessons, or a one-day version | Not stated (lessons run on Code.org) | Free |
 | Common Sense Education: AI literacy lessons | K–12 (grade bands K–5, 6–8, 9–12) | 32 short lessons: videos, games, dilemma discussions | Not stated | Not verified by us |
 | Day of AI (MIT RAISE) | Pre-K–12, grade by grade | Open curriculum: lesson plans, slides, activities, assessments; some unplugged | Not stated | Free |
@@ -79,7 +79,7 @@ Iro's kit is ours. We list it because it fills a specific gap (a short, printabl
 
 ## Building your own AI skills first
 
-Teaching AI literacy is easier once you use the tools well yourself. Apps for adults fit that job better than the classroom. Iro AI (ours) is free to start, with five-minute lessons on ChatGPT, Claude and Gemini on iPhone and the web, and every path open on the iPhone app's free tier. Synapse is another option for teachers learning on iPhone or iPad, at $2.99 a week after a 14-day trial.
+Teaching AI literacy is easier once you use the tools well yourself. Apps for adults fit that job better than the classroom. Iro AI (ours) gives you one full lesson a day, free, with five-minute lessons on ChatGPT, Claude and Gemini on iPhone and the web, with every path open and one full lesson a day, free. Synapse is another option for teachers learning on iPhone or iPad, at $2.99 a week after a 14-day trial.
 
 Iro is a self-paced app for individual learners aged 13 and up. It has no class management or student roster, which is why the kit exists as a separate, account-free resource. For more on using AI in your own teaching, see [AI for teachers](/blog/ai-for-teachers).
 

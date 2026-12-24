@@ -26,7 +26,7 @@ pillar: "ai-learning-apps"
 
 ## TL;DR
 
-- Iro AI is the closest alternative if you want daily AI practice for any job: scored prompts, a free lesson every day, and one price billed by Apple in the iPhone app.
+- Iro AI is the closest alternative if you want daily AI practice for any job: scored prompts, one full lesson a day, free, and one price billed by Apple in the iPhone app.
 - If you want to stay in UX, the Interaction Design Foundation and Google's UX Design certificate on Coursera are the usual next steps.
 - Cosmo and Enki also teach in short daily lessons, with coding and data as well as AI. Elements of AI is free if you want to understand how AI works.
 - Whatever you pick, check the renewal price and refund terms on the paywall before you subscribe.
@@ -51,7 +51,7 @@ For the details, see [our Uxcel review](/blog/uxcel-review).
 
 | App | Best for | How you learn | Free tier |
 | --- | --- | --- | --- |
-| Iro AI _(ours)_ | Using AI tools well in any job | Gamified practice with scored prompts, iPhone and web | Yes, a full lesson a day |
+| Iro AI _(ours)_ | Using AI tools well in any job | Gamified practice with scored prompts, iPhone and web | Yes, one full lesson a day, free |
 | Interaction Design Foundation | Deep UX and design courses | Self-paced online courses with certificates | Articles free; courses need a membership |
 | Coursera | Certificates, including Google UX Design | Video courses and graded assignments | Many courses can be audited free |
 | [Cosmo](/blog/iro-ai-vs-cosmo) | Short lessons across many career skills | Bite-size exercises with an AI tutor | Courses free, with an energy limit |
@@ -68,7 +68,7 @@ Iro AI is our app, so weigh this accordingly. Where Uxcel teaches AI through des
 
 On the three reasons above:
 
-- **Paywall.** Every path is open on the free tier, and a battery gives you a full lesson every day, so you can finish a path without paying.
+- **Paywall.** Every path is open, and you get one full lesson a day, free, so you can finish a path without paying.
 - **Price.** One price: **$9.99 a month or $49.99 a year**, with a 7-day free trial on the annual plan. Apple bills it in the iPhone app, so you cancel in Settings.
 - **Focus.** **34 learning paths, 522 lessons and 3,000+ exercises across 23 exercise types**, built around everyday work. It runs on iPhone and the web and is rated 4.7 on the US App Store, with 100+ ratings worldwide.
 
@@ -94,7 +94,7 @@ A free online course on what AI is and how it works, from the University of Hels
 - **You want to code:** Enki.
 - **You want it free:** Elements of AI, or the Iro free tier.
 
-Not sure where your AI skills stand? Take the free [AI rank quiz](/quiz), ten questions and about two minutes.
+Not sure where your AI skills stand? Take the free [AI rank quiz](/quiz), ten questions and about four minutes.
 
 ## Sources
 
@@ -104,11 +104,11 @@ Uxcel facts come from its US App Store and Google Play listings, its pricing pag
 
 **What is the best Uxcel alternative?**
 
-It depends on what you want. Iro AI is the closest alternative for AI skills in any job, with daily scored practice and a free lesson every day. For UX depth, try the Interaction Design Foundation or Coursera; for many skills, Cosmo; for coding, Enki.
+It depends on what you want. Iro AI is the closest alternative for AI skills in any job, with daily scored practice and one full lesson a day, free. For UX depth, try the Interaction Design Foundation or Coursera; for many skills, Cosmo; for coding, Enki.
 
 **Is there a free alternative to Uxcel?**
 
-Yes. Elements of AI is fully free, many Coursera courses can be audited free, Cosmo's courses are free with an energy limit, and Iro AI gives you a full lesson every day for free.
+Yes. Elements of AI is fully free, many Coursera courses can be audited free, Cosmo's courses are free with an energy limit, and Iro AI gives you one full lesson a day, free.
 
 **Is Iro AI cheaper than Uxcel?**
 

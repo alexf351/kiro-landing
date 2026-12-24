@@ -27,7 +27,7 @@ pillar: "ai-learning-apps"
 ## TL;DR
 
 - Cosmo's courses are free, and Cosmo+ removes the energy limit. The US App Store lists Unlimited Access at $24.99, $12.99, $149.99 and $78.00 without naming the periods.
-- For learning to use AI tools specifically, Iro AI (ours) is the focused pick: five-minute practice lessons, free to start, then $9.99 a month or $49.99 a year.
+- For learning to use AI tools specifically, Iro AI (ours) is the focused pick: five-minute practice lessons, one full lesson a day, free, then $9.99 a month or $49.99 a year.
 - For coding and data, DataCamp, Sololearn or Mimo go deeper than Cosmo's general catalogue.
 - For how AI works, Brilliant or Khan Academy. For a certificate, Coursera.
 - Whichever you pick, check the renewal price and the cancel path before you pay.
@@ -44,7 +44,7 @@ It depends on why you are leaving. Cosmo is a broad, free-to-learn app from Code
 
 | App | Best for | Price (US) |
 | --- | --- | --- |
-| [Iro AI](/best-ai-learning-app) (ours) | Learning to use AI tools at work | Free to start; Pro $9.99/mo or $49.99/yr |
+| [Iro AI](/best-ai-learning-app) (ours) | Learning to use AI tools at work | One full lesson a day, free; Pro $9.99/mo or $49.99/yr |
 | [DataCamp](/blog/datacamp-alternatives) | Data science, Python, SQL and AI courses | First chapter of every course free; Premium $35/mo, or yearly (see below) |
 | [Sololearn](/blog/iro-ai-vs-sololearn) | Coding, with AI courses in its top tier | PRO $12.99/mo or $69.99/yr |
 | Mimo | Beginner coding on your phone | Free basic plan, paid upgrades |
@@ -71,7 +71,7 @@ People look elsewhere for four reasons:
 
 Iro AI is our app, so weigh this accordingly. Where Cosmo covers 200+ skills, Iro covers one: using AI well. In five-minute lessons you write real prompts in the Prompt Lab and get them scored, learn to spot hallucinations and made-up sources, and pick the right tool for a task, with streaks, ranks and timed duels against a skill-matched opponent to keep the habit going.
 
-It is **34 learning paths, 522 lessons and 3,000+ exercises across 23 exercise types**, covering ChatGPT, Claude, Gemini, Perplexity, prompting, agents and automation. Every path is open on the free tier, paced by a battery that gives you a full lesson a day, much like Cosmo's energy. Pro is **$9.99 a month or $49.99 a year**, the annual plan has a 7-day free trial, and Apple bills it in the iPhone app, so you can cancel any time in your iPhone's Settings. Iro makes no job or income promises: it is a practice app, and it is rated 4.7 on the US App Store, with 100+ ratings worldwide.
+It is **34 learning paths, 522 lessons and 3,000+ exercises across 23 exercise types**, covering ChatGPT, Claude, Gemini, Perplexity, prompting, agents and automation. Every path is open, and you get one full lesson a day, free, much like Cosmo's energy. Pro is **$9.99 a month or $49.99 a year**, the annual plan has a 7-day free trial, and Apple bills it in the iPhone app, so you can cancel any time in your iPhone's Settings. Iro makes no job or income promises: it is a practice app, and it is rated 4.7 on the US App Store, with 100+ ratings worldwide.
 
 It runs on iPhone and the web; Android is in development. **Pick it if** AI tools are the reason you opened Cosmo. **Skip it if** you want business, coding or data courses too. For the head-to-head, see [Iro AI vs Cosmo](/blog/iro-ai-vs-cosmo).
 
@@ -97,7 +97,7 @@ The nonprofit covers math, science and computing for free, with its Khanmigo tut
 - **You need a certificate:** Coursera.
 - **You liked Cosmo's spread of business and soft skills:** stay on Cosmo's free courses. No app here matches that breadth.
 
-Whichever you try, run the free tier for a week and find the renewal price and the cancel path before you pay. Our checklist for [spotting an AI subscription trap](/blog/ai-subscription-traps) takes two minutes. Not sure where your AI skills stand? The [free AI rank quiz](/quiz) tells you in two minutes.
+Whichever you try, run the free tier for a week and find the renewal price and the cancel path before you pay. Our checklist for [spotting an AI subscription trap](/blog/ai-subscription-traps) takes two minutes. Not sure where your AI skills stand? The [free AI rank quiz](/quiz) tells you in about four minutes.
 
 ## Sources
 
@@ -111,7 +111,7 @@ For learning to use AI tools such as ChatGPT, Claude and Gemini, Iro AI is the f
 
 **Is there a free alternative to Cosmo?**
 
-Khan Academy is entirely free. Iro AI is free to start, with every path open and a battery that gives you a full lesson a day. DataCamp's free tier includes the first chapter of every course. Cosmo's own courses are free too, limited by energy.
+Khan Academy is entirely free. Iro AI gives you one full lesson a day, free, with every path open. DataCamp's free tier includes the first chapter of every course. Cosmo's own courses are free too, limited by energy.
 
 **Is Cosmo cheaper than Iro AI?**
 

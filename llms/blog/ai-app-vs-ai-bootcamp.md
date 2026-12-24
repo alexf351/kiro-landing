@@ -41,7 +41,7 @@ The confusion comes from the word "learn." Both promise to teach you AI, but the
 
 |  | AI bootcamp | AI learning app |
 | --- | --- | --- |
-| Cost | Often thousands of dollars; many run roughly $5,000–$20,000+ | A few dollars a week; Iro is free to start, Pro is $49.99 a year (about $4.17 a month) |
+| Cost | Often thousands of dollars; many run roughly $5,000–$20,000+ | A few dollars a week; Iro gives you one full lesson a day, free, and Pro is $49.99 a year (about $4.17 a month) |
 | Time commitment | Weeks to months, frequently full-time or heavy part-time | About 5 minutes a day, on your own schedule |
 | Best for | Career changers targeting a technical AI/ML or data role | Anyone who wants to use AI tools well in their current work or life |
 | Teaching style | Live cohort, instructors, projects, deadlines | Short, gamified practice with instant feedback |
@@ -64,7 +64,7 @@ Three conditions make a bootcamp the right call. First, **your goal is a technic
 
 Here's the part the bootcamp ads don't say out loud: most people don't need one. If your actual goal is to write better prompts, pick the right tool for a task, spot when AI is wrong, and get faster at your everyday work, you're describing _practical fluency_ — and you don't build that by spending $10,000 and a summer of evenings. You build it by practicing a little every day.
 
-That's what an app is for. [Iro AI](/) teaches AI the way Duolingo teaches languages: five-minute gamified lessons, a Prompt Lab where you write real prompts and get instant feedback, streaks and ranks to keep you coming back, an **Ask Iro** coach that explains anything you're stuck on by chat or voice, and **Custom Paths** that generate a structured path on almost any topic you type. It's [the best AI learning app](/best-ai-learning-app) for exactly this job because it fits a real schedule: five minutes between meetings, not a full-time commitment. A [free AI IQ test](/quiz) shows you where to start with no signup, and you can [learn AI in five minutes a day](/learn-ai-in-5-minutes-a-day) instead of blocking off your calendar. Iro is free to start on iOS and also runs [in your browser](https://app.tryiro.com); Pro is one predictable price: $49.99 a year (about $4.17 a month) with a 7-day free trial. That's the cost of one bootcamp lunch, for the whole quarter.
+That's what an app is for. [Iro AI](/) teaches AI the way Duolingo teaches languages: five-minute gamified lessons, a Prompt Lab where you write real prompts and get instant feedback, streaks and ranks to keep you coming back, an **Ask Iro** coach that explains anything you're stuck on by chat or voice, and **Custom Paths** that generate a structured path on almost any topic you type. It's [the best AI learning app](/best-ai-learning-app) for exactly this job because it fits a real schedule: five minutes between meetings, not a full-time commitment. A [free AI IQ test](/quiz) shows you where to start with no signup, and you can [learn AI in five minutes a day](/learn-ai-in-5-minutes-a-day) instead of blocking off your calendar. Iro gives you one full lesson a day, free, and it also runs [in your browser](https://app.tryiro.com); Pro is one predictable price: $49.99 a year (about $4.17 a month) with a 7-day free trial. That's the cost of one bootcamp lunch, for the whole quarter.
 
 ## The bottom line
 
@@ -80,7 +80,7 @@ It depends on your goal. An AI bootcamp is worth it if you're making a genuine c
 
 **How much does an AI bootcamp cost?**
 
-Most AI and machine-learning bootcamps cost several thousand dollars, and many run from roughly $5,000 to $20,000 or more depending on length, format, and whether they include career services. By contrast, an AI learning app like Iro AI is free to start and about $4.17 a month on the Pro plan ($49.99 a year). That gap is the whole reason to be sure a bootcamp matches your goal before you enroll.
+Most AI and machine-learning bootcamps cost several thousand dollars, and many run from roughly $5,000 to $20,000 or more depending on length, format, and whether they include career services. By contrast, an AI learning app like Iro AI gives you one full lesson a day, free, and costs about $4.17 a month on the Pro plan ($49.99 a year). That gap is the whole reason to be sure a bootcamp matches your goal before you enroll.
 
 **Can I learn AI without a bootcamp?**
 
@@ -92,7 +92,7 @@ For most beginners, an app is the better starting point. It's low-cost, low-pres
 
 **What's a good alternative to an AI bootcamp?**
 
-If you don't need a technical-career credential, the best alternative to an AI bootcamp is a daily-practice app plus real projects. Iro AI is built for exactly this: five-minute gamified lessons, a Prompt Lab where you write real prompts and get instant feedback, an Ask Iro coach, and Custom Paths on almost any topic you type. It's free to start on iOS and costs a fraction of a bootcamp. See our pick for the best AI learning app for the full comparison.
+If you don't need a technical-career credential, the best alternative to an AI bootcamp is a daily-practice app plus real projects. Iro AI is built for exactly this: five-minute gamified lessons, a Prompt Lab where you write real prompts and get instant feedback, an Ask Iro coach, and Custom Paths on almost any topic you type. You get one full lesson a day, free, and it costs a fraction of a bootcamp. See our pick for the best AI learning app for the full comparison.
 
 ## Read next
 

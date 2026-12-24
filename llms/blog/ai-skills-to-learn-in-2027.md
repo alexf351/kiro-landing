@@ -73,7 +73,7 @@ The gap between the first and last rows is the point. Employers want people who 
 
 Reading about AI skills is not the same as having them. They are built by doing: writing a prompt, seeing the result, getting told what to fix, and trying again.
 
-That is how [Iro](/how-to-learn-ai) works. Each lesson takes about 5 minutes. You write real prompts for ChatGPT, Claude and Gemini, and Prompt Lab scores them and shows you how to make them better. There are 34 learning paths and more than 3,000 exercises, from AI basics to agents and workflows, with streaks and leagues to keep you coming back. Iro is free to start on iPhone and the web, and it's rated 4.7 on the US App Store. Not sure where you stand? The free [AI IQ test](/quiz) takes about two minutes.
+That is how [Iro](/how-to-learn-ai) works. Each lesson takes about 5 minutes. You write real prompts for ChatGPT, Claude and Gemini, and Prompt Lab scores them and shows you how to make them better. There are 34 learning paths and more than 3,000 exercises, from AI basics to agents and workflows, with streaks and leagues to keep you coming back. Iro gives you one full lesson a day, free, on iPhone and the web, and it's rated 4.7 on the US App Store. Not sure where you stand? The free [AI IQ test](/quiz) takes about four minutes.
 
 ![Four weeks of practice. Compare tools, write a clear brief, verify a claim and save a prompt for a recurring task.](https://tryiro.com/assets/figures/ai-skills-four-week-plan.png)
 

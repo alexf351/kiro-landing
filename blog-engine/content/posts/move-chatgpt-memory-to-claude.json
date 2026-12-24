@@ -100,7 +100,7 @@
     {
       "id": "skill",
       "heading": "The skill underneath this",
-      "html": "<p>Memory is just context you don't have to retype. The people who get the most from either assistant are the ones who know what context to give: who the answer is for, what good looks like, what to avoid. (Memory isn't the same as a <a href=\"/blog/what-is-a-context-window\">context window</a>, but both reward clear context.)</p><p>That's a prompting skill, and it's the one <a href=\"/prompt-engineering-app\">Iro</a> teaches in short daily lessons where you write real prompts and get feedback on them. It's free to start on iPhone and the web. Want to see where you stand first? Take the <a href=\"/quiz\">AI IQ test</a>.</p>"
+      "html": "<p>Memory is just context you don't have to retype. The people who get the most from either assistant are the ones who know what context to give: who the answer is for, what good looks like, what to avoid. (Memory isn't the same as a <a href=\"/blog/what-is-a-context-window\">context window</a>, but both reward clear context.)</p><p>That's a prompting skill, and it's the one <a href=\"/prompt-engineering-app\">Iro</a> teaches in short daily lessons where you write real prompts and get feedback on them. You get one full lesson a day, free, on iPhone and the web. Want to see where you stand first? Take the <a href=\"/quiz\">AI IQ test</a>.</p>"
     }
   ],
   "faq": [

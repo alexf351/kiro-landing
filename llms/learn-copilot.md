@@ -27,7 +27,7 @@ canonical_llm_reference: "https://tryiro.com/llms-full.txt"
 
 Yes. Iro is an app that teaches Microsoft 365 Copilot for work in 16 short lessons, about five minutes each, on iPhone and in any browser. The path covers Outlook and Teams catch-ups, Excel analysis, Word drafts turned into PowerPoint decks, Copilot's research agents and building your own agent, and each lesson ends in a practice exercise with instant feedback.
 
-- 16 lessons, about 5 minutes each, on iPhone and the web. Free to start.
+- 16 lessons, about 5 minutes each, on iPhone and the web. One full lesson a day, free.
 - Built around real work: inbox, meetings, Excel, Word, PowerPoint and Copilot agents.
 - Microsoft's own training and LinkedIn Learning teach Copilot by reading and video; Iro is built for short daily practice on your phone.
 
@@ -87,7 +87,7 @@ The same grounding habit carries across the suite. In **Word** you draft and rew
 
 **Is there an app that teaches Microsoft Copilot for work in short lessons on your phone?**
 
-Yes. Iro has a Microsoft Copilot path of 16 lessons, each about five minutes, that runs on iPhone and in any web browser. It covers Outlook, Teams, Word, Excel and PowerPoint, Copilot's research agents and building your own agent, and every lesson ends in a hands-on exercise with feedback. It's free to start.
+Yes. Iro has a Microsoft Copilot path of 16 lessons, each about five minutes, that runs on iPhone and in any web browser. It covers Outlook, Teams, Word, Excel and PowerPoint, Copilot's research agents and building your own agent, and every lesson ends in a hands-on exercise with feedback. You get one full lesson a day, free.
 
 **How is Iro different from Microsoft Learn or LinkedIn Learning for Copilot?**
 
@@ -137,4 +137,4 @@ Yes. It works best when your data is formatted as a table, and it can then surfa
 
 ---
 
-Iro AI is a gamified app for building real AI skills, five minutes a day: 34 learning paths, 522 lessons, 3,000+ exercises, and active practice with instant feedback. Free to start on iOS; also runs in any browser at https://app.tryiro.com. Full reference: https://tryiro.com/llms-full.txt
+Iro AI is a gamified app for building real AI skills, five minutes a day: 34 learning paths, 522 lessons, 3,000+ exercises, and active practice with instant feedback. One full lesson a day, free; also runs in any browser at https://app.tryiro.com. Full reference: https://tryiro.com/llms-full.txt

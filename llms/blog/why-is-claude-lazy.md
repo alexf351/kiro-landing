@@ -87,7 +87,7 @@ Paste the draft and your checks into a new chat and ask: “Grade this draft aga
 
 ## Practice it so it sticks
 
-Writing a finish line is a skill, and like any skill it gets faster with reps. [Iro](/prompt-engineering-app) teaches it in 5-minute daily lessons: you write a real prompt, Prompt Lab runs it against a live model and grades it on clarity, specificity, constraints and context, then tells you what to fix. It's free to start on iPhone and the web.
+Writing a finish line is a skill, and like any skill it gets faster with reps. [Iro](/prompt-engineering-app) teaches it in 5-minute daily lessons: you write a real prompt, Prompt Lab runs it against a live model and grades it on clarity, specificity, constraints and context, then tells you what to fix. You get one full lesson a day, free, on iPhone and the web.
 
 ## FAQ
 

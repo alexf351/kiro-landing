@@ -107,7 +107,7 @@ By default, Claude tends to write in a plainer, less salesy voice, and ChatGPT l
 
 ## Practice it
 
-Knowing the fixes is the easy part; using them without thinking takes practice. [Iro](/prompt-engineering-app) teaches AI skills in five-minute daily lessons where you write real prompts, get a score and see how to improve them. It's free to start on iPhone and the web.
+Knowing the fixes is the easy part; using them without thinking takes practice. [Iro](/prompt-engineering-app) teaches AI skills in five-minute daily lessons where you write real prompts, get a score and see how to improve them. You get one full lesson a day, free, on iPhone and the web.
 
 For a narrower version of this guide, see [how to write an AI cold email that doesn't sound like AI](/blog/ai-cold-email-that-doesnt-sound-like-ai). If your drafts are vague rather than robotic, [why your AI prompts aren't working](/blog/why-your-ai-prompts-arent-working) is the next place to look.
 

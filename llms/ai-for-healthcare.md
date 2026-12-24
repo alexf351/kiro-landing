@@ -26,7 +26,7 @@ canonical_llm_reference: "https://tryiro.com/llms-full.txt"
 
 Clinical scribe and documentation tools are things your employer provides. Iro teaches the judgment to use them, and general assistants like ChatGPT and Claude, safely. Lessons include: Clinical Documentation AI, Patient Communication AI, Healthcare Data & Privacy, Healthcare AI Hallucinations, Clinical Decision Support, Medical Billing & Coding AI, Clinical AI Safety.
 
-Iro is not medical advice or clinical training; your organization's policies come first. Free to start.
+Iro is not medical advice or clinical training; your organization's policies come first. One full lesson a day, free.
 
 ## Why healthcare needs careful AI practice
 
@@ -50,7 +50,7 @@ The healthcare path is built for clinicians, residents, medical students, nurses
 Start with low-risk uses like drafting patient education material, summarizing guidelines and handling admin, and learn the checks before anything clinical. Iro's AI for Healthcare path covers documentation, patient communication, privacy, hallucinations and clinical AI safety in 15 five-minute lessons on iPhone and the web. Follow your employer's AI policy, and never paste identifiable patient information into a public chatbot.
 
 **Is there an app to help nurses learn AI?**  
-Yes. Iro is an app with an AI for Healthcare path of 15 short lessons, about five minutes each, that works on iPhone and in a browser. It teaches AI skills, not medicine, and it's free to start.
+Yes. Iro is an app with an AI for Healthcare path of 15 short lessons, about five minutes each, that works on iPhone and in a browser. It teaches AI skills, not medicine, and you get one full lesson a day, free.
 
 **Is Iro medical advice?**  
 No. Iro teaches AI skills. It does not provide medical advice, diagnosis, or treatment recommendations. Always follow your organization's clinical policies and applicable regulations.

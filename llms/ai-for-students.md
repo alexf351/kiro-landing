@@ -29,7 +29,7 @@ canonical_llm_reference: "https://tryiro.com/llms-full.txt"
 - **Keep your own thinking:** brainstorm and get feedback while the ideas and words stay yours (Brainstorm Essays Ethically, Improve Your Writing).
 - **Study actively:** study guides, flashcards and recall practice (Turn Class Notes Into Study Guides, Make Flashcards and Practice Quizzes, Study With Active Recall).
 
-Your school's and instructor's AI policy always comes first. Free to start.
+Your school's and instructor's AI policy always comes first. One full lesson a day, free.
 
 ## Why students should learn AI skills
 
@@ -44,7 +44,7 @@ AI tools are becoming part of school, internships, and early-career work. Studen
 ## FAQ
 
 **How can college students learn to use AI responsibly?**  
-Practice a few habits until they're automatic: have AI explain and quiz you rather than write for you, check its claims against real sources, keep your own ideas and words in your essays, and follow your course's AI policy. Iro's AI for School path drills these in 15 five-minute lessons on iPhone and the web, free to start.
+Practice a few habits until they're automatic: have AI explain and quiz you rather than write for you, check its claims against real sources, keep your own ideas and words in your essays, and follow your course's AI policy. Iro's AI for School path drills these in 15 five-minute lessons on iPhone and the web, one full lesson a day, free.
 
 **Is there an app that teaches students to use AI responsibly?**  
 Yes. Iro is an app with an AI for School path of 15 short lessons covering AI as a tutor, study guides and flashcards, research without getting fooled, finding better sources and brainstorming essays ethically. Each lesson ends in a hands-on exercise with feedback.
@@ -56,7 +56,7 @@ Yes. Iro is built for learners who want practical AI fluency, including students
 No. Iro teaches responsible AI use, verification, and skill-building rather than blind copying.
 
 **Can students start free?**  
-Yes. Iro is free to start on iOS.
+Yes. Iro gives you one full lesson a day, free.
 
 ## Related
 

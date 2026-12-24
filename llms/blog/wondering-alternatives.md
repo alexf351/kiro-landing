@@ -89,7 +89,7 @@ Understanding is served by good explanation, and breadth is an advantage. Abilit
 
 Then check three practical things before paying: whether it is on the device you actually use, what the subscription renews at rather than what the intro says, and whether you can cancel in two taps through the App Store or have to email someone.
 
-If the answer was AI, the [AI rank quiz](/quiz) takes about two minutes with no signup and tells you which areas are weakest. For the wider field, see [how to choose an AI learning app](/blog/how-to-choose-an-ai-learning-app) or the direct [Iro AI vs Wondering](/blog/iro-ai-vs-wondering) comparison.
+If the answer was AI, the [AI rank quiz](/quiz) takes about four minutes with no signup and tells you which areas are weakest. For the wider field, see [how to choose an AI learning app](/blog/how-to-choose-an-ai-learning-app) or the direct [Iro AI vs Wondering](/blog/iro-ai-vs-wondering) comparison.
 
 ## FAQ
 
@@ -99,7 +99,7 @@ It depends on the job. For getting good at using AI, a single-subject app that g
 
 **Is there a free alternative to Wondering?**
 
-NotebookLM is free and handles the source-material side, though it gives you no path structure or habit loop. Iro AI has a free tier with every learning path open, paced by a battery that gives you a full lesson each day. YouTube is free and has everything, with none of the structure or feedback.
+NotebookLM is free and handles the source-material side, though it gives you no path structure or habit loop. Iro AI gives you one full lesson a day, free, with every learning path open. YouTube is free and has everything, with none of the structure or feedback.
 
 **Is Wondering worth paying for?**
 

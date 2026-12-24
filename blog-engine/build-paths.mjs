@@ -319,7 +319,7 @@ function buildPage(p, allBySlug, siblings = []) {
   const cover = p.hero
     ? `<picture class="hero-art"><source type="image/webp" srcset="${p.hero.widths.map(w => `/assets/hero/${p.hero.slug}-${w}.webp ${w}w`).join(', ')}" sizes="(max-width: 900px) calc(100vw - 40px), 480px"/><img src="${p.hero.fallback}" width="${p.hero.width}" height="${p.hero.height}" alt="${esc(p.hero.alt)}" fetchpriority="high" decoding="async"/></picture>`
     : '';
-  const hero = `${cover ? '<section class="hero hero-split"><div class="hero-copy">' : '<section class="hero">'}<p class="eyebrow">${esc(p.eyebrow)}</p><h1>${esc(p.h1)}</h1><p>${esc(p.lede)}</p><p class="byline-top">By <a href="${AU.url}" rel="author">${esc(AU.name)}</a>, ${esc(AU.jobTitle)} · Last updated <time datetime="${dateM}">${enDate(dateM)}</time></p>${pills ? `<div class="pill-list">${pills}</div>` : ''}<div class="cta-row"><a class="btn" href="${CTA_UTM(p.slug, 'hero')}" data-cta="app_store">Download Iro free</a><a class="btn secondary" href="/quiz">Take the AI IQ test</a></div><p class="note">On iPhone and the web now. Android is in development. Join the waitlist on the home page. Free to start; on iPhone, the optional Pro upgrade is managed through Apple. Prefer your desktop? Iro also runs in your browser at <a href="https://app.tryiro.com">app.tryiro.com</a>.</p>${cover ? '</div>' + cover : ''}</section>`;
+  const hero = `${cover ? '<section class="hero hero-split"><div class="hero-copy">' : '<section class="hero">'}<p class="eyebrow">${esc(p.eyebrow)}</p><h1>${esc(p.h1)}</h1><p>${esc(p.lede)}</p><p class="byline-top">By <a href="${AU.url}" rel="author">${esc(AU.name)}</a>, ${esc(AU.jobTitle)} · Last updated <time datetime="${dateM}">${enDate(dateM)}</time></p>${pills ? `<div class="pill-list">${pills}</div>` : ''}<div class="cta-row"><a class="btn" href="${CTA_UTM(p.slug, 'hero')}" data-cta="app_store">Download Iro free</a><a class="btn secondary" href="/quiz">Take the AI IQ test</a></div><p class="note">On iPhone and the web now. Android is in development. Join the waitlist on the home page. One full lesson a day, free; on iPhone, the optional Pro upgrade is managed through Apple. Prefer your desktop? Iro also runs in your browser at <a href="https://app.tryiro.com">app.tryiro.com</a>.</p>${cover ? '</div>' + cover : ''}</section>`;
 
   const answer = `<div class="answer"><div class="box"><p class="lbl">The short version</p><p>${esc(p.tldr.answer)}</p><ul>${p.tldr.bullets.map((b) => `<li>${esc(b)}</li>`).join('')}</ul></div></div>`;
 
@@ -602,7 +602,7 @@ ${readNext}
 
 ---
 
-Iro AI is a gamified app for building real AI skills, five minutes a day: 34 learning paths, 522 lessons, 3,000+ exercises, and active practice with instant feedback. Free to start on iOS; also runs in any browser at https://app.tryiro.com. Full reference: ${D}/llms-full.txt
+Iro AI is a gamified app for building real AI skills, five minutes a day: 34 learning paths, 522 lessons, 3,000+ exercises, and active practice with instant feedback. One full lesson a day, free; also runs in any browser at https://app.tryiro.com. Full reference: ${D}/llms-full.txt
 `;
 }
 

@@ -62,7 +62,7 @@ Not everything with a streak counter will actually teach you. Four things separa
 
 | Option | Best for | Price (US) | Watch-out |
 | --- | --- | --- | --- |
-| Iro AI _(ours)_ | Duolingo-style daily reps for AI skills: real prompts, tool choice, judgment | $49.99/yr or $9.99/mo; free tier opens all lessons | Made by us, hold it to the checklist above |
+| Iro AI _(ours)_ | Duolingo-style daily reps for AI skills: real prompts, tool choice, judgment | $49.99/yr or $9.99/mo; one full lesson a day, free | Made by us, hold it to the checklist above |
 | Synapse | Five-minute AI lessons with labs in tools like Claude and ChatGPT, XP and weekly leaderboards | $2.99/week or $79.99/yr after a 14-day trial | iPhone and iPad only |
 | [Sololearn](/blog/iro-ai-vs-sololearn) | Gamified coding, with AI courses in its top tier | Free plan; AI features like the Prompting Playground in MAX, $119.88/yr | Mostly coding; the AI courses sit in the top tier |
 | Mimo | Gamified coding lessons with AI-assisted projects | Basic plan free; App Store Pro plans $9.99 to $99.99 | Teaches coding, not everyday AI tool use |
@@ -77,7 +77,7 @@ Prices are US figures from each app's own App Store listing or pricing page, che
 
 Here are the honest options, ordered from closest-to-Duolingo to furthest.
 
-[Iro AI](/best-ai-learning-app) is built to be exactly this, and is often called [the Duolingo for AI](/duolingo-for-ai). You keep a streak, earn XP, climb six ranks from Bronze to Iridescent, and can go head-to-head in timed duels against a skill-matched opponent. Lessons run about five minutes each. The difference from a quiz app is the **Prompt Lab**, where you write real prompts and get specific feedback on what made them work or fail. An **Ask Iro** coach explains anything you're stuck on by chat or voice, and **Custom Paths** generate a structured path on almost any topic you type in. It's free to start on iOS or in the browser at [app.tryiro.com](https://app.tryiro.com), and Pro is $9.99 a month or $49.99 a year (about $4.17 a month), with a 7-day free trial on the yearly plan.
+[Iro AI](/best-ai-learning-app) is built to be exactly this, and is often called [the Duolingo for AI](/duolingo-for-ai). You keep a streak, earn XP, climb six ranks from Bronze to Iridescent, and can go head-to-head in timed duels against a skill-matched opponent. Lessons run about five minutes each. The difference from a quiz app is the **Prompt Lab**, where you write real prompts and get specific feedback on what made them work or fail. An **Ask Iro** coach explains anything you're stuck on by chat or voice, and **Custom Paths** generate a structured path on almost any topic you type in. You get one full lesson a day, free, on iPhone or in the browser at [app.tryiro.com](https://app.tryiro.com), and Pro is $9.99 a month or $49.99 a year (about $4.17 a month), with a 7-day free trial on the yearly plan.
 
 Apps like Coursiv borrow the gamified feel (a daily streak, a 28-day challenge to complete), but the underlying unit is lesson completion, not active practice. You tick off today's guided lesson rather than write and defend your own prompts. That's better than nothing, and the challenge framing does drive momentum, but ticking a box is closer to watching than doing. If you're weighing these, see our roundup of [Coursiv alternatives](/blog/coursiv-alternatives).
 
@@ -97,7 +97,7 @@ That's the line we try to walk with Iro, the game layer exists to get you to the
 
 **Is there a Duolingo for AI?**
 
-Yes. Iro AI is the closest thing to a Duolingo for AI: it uses the same model (daily streaks, XP, short five-minute lessons, and instant feedback) but applied to AI skills like prompting ChatGPT, Claude, and Gemini. Instead of only quizzing you, it has you write real prompts and get feedback on them. It's free to start on iOS or in the browser at app.tryiro.com.
+Yes. Iro AI is the closest thing to a Duolingo for AI: it uses the same model (daily streaks, XP, short five-minute lessons, and instant feedback) but applied to AI skills like prompting ChatGPT, Claude, and Gemini. Instead of only quizzing you, it has you write real prompts and get feedback on them. You get one full lesson a day, free, on iPhone or in the browser at app.tryiro.com.
 
 **What apps are like Duolingo but for AI?**
 
@@ -109,7 +109,7 @@ Yes, when the game rewards practice rather than passive watching. The parts of D
 
 **Is there a free app like Duolingo for AI?**
 
-Iro AI is free to start on iOS with a battery that gives you a full lesson every day and recharges overnight, so you get a real taste of every feature; Pro is unlimited lessons and everything else at $9.99 a month or $49.99 a year (about $4.17 a month), with a 7-day free trial on the yearly plan. You can also take the free AI IQ test, which needs no signup at all. Iro also runs in your browser at app.tryiro.com.
+Iro AI gives you one full lesson a day, free, so you get a real taste of every feature; Pro is unlimited lessons and everything else at $9.99 a month or $49.99 a year (about $4.17 a month), with a 7-day free trial on the yearly plan. You can also take the free AI IQ test, which needs no signup at all. Iro also runs in your browser at app.tryiro.com.
 
 **What's the best gamified app to learn AI?**
 

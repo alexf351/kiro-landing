@@ -30,7 +30,7 @@ pillar: "ai-learning-apps"
 - Working professionals don't need a computer science degree or a long course. They need job-relevant AI tool skills (ChatGPT, Claude, and the rest) they can use on real work.
 - The learning has to survive a busy schedule: 5-minute daily reps beat weekend marathons you keep skipping.
 - Active practice (writing real prompts and getting feedback) is what makes skills stick when you're actually at work.
-- For using AI tools at work, a practice app beats a course: Iro AI (ours) is free to start; Synapse and Coursiv are paid-first alternatives; DataCamp and Coursera fit technical or certificate goals. Full table below.
+- For using AI tools at work, a practice app beats a course: Iro AI (ours) gives you one full lesson a day, free; Synapse and Coursiv are paid-first alternatives; DataCamp and Coursera fit technical or certificate goals. Full table below.
 
 ## What working professionals actually need from AI
 
@@ -46,7 +46,7 @@ We judged each app on what matters for someone learning on the job: whether you 
 
 | App | Best for at work | How you learn | Free tier | Price (US) | Platforms |
 | --- | --- | --- | --- | --- | --- |
-| Iro AI _(ours)_ | Using ChatGPT, Claude and Gemini on real tasks, with role paths for business, marketing, finance and managers | 5-minute practice: write prompts, judge output, get feedback | All 34 paths open; 1 new lesson a day | $49.99/yr or $9.99/mo; 7-day free trial | iOS, web |
+| Iro AI _(ours)_ | Using ChatGPT, Claude and Gemini on real tasks, with role paths for business, marketing, finance and managers | 5-minute practice: write prompts, judge output, get feedback | All 34 paths open; one full lesson a day, free | $49.99/yr or $9.99/mo; 7-day free trial | iOS, web |
 | Synapse | AI literacy and prompting, with "AI for your job" courses and labs in tools like Claude and ChatGPT | Short lessons, practice questions and labs | 14-day free trial; 3 lessons free on the web | $2.99/week | iPhone, iPad |
 | [Coursiv](/blog/iro-ai-vs-coursiv) | Guided courses on AI tools for work, in a challenge format | Daily guided lessons | None stated; paid access | App Store items $29.99 to $79.99; plans of 1, 4 or 12 weeks | iPhone, Android, web |
 | [Learnova](/blog/iro-ai-vs-learnova) | Step-by-step courses on AI tools | Bite-sized lessons with quizzes | Not verified by us | App Store items $9.99 to $59.99; billing periods not stated | iPhone |
@@ -78,7 +78,7 @@ Being visibly the AI-fluent person on your team is worth something. Certificates
 
 Iro is built for exactly this constraint. Lessons are about five minutes each, so a single rep fits between calls without derailing your afternoon. Instead of watching, you practice: the Prompt Lab drops you into real prompt-writing with instant feedback on what to fix, so the skill transfers to the work in front of you rather than staying stuck in a course.
 
-When you get stuck, **Ask Iro** (a personal AI coach you can chat or talk to) explains the thing you missed in plain language. And because no two jobs are the same, Iro's [path library](/paths) covers role- and use-case-specific tracks, from [using AI at work](/ai-for-work) to marketing and beyond; **Custom Paths** can generate a track on almost any topic you type in, so you can aim the practice at your exact responsibilities. It's free to start on iOS and also runs [in your browser](https://app.tryiro.com). None of this replaces judgment about which tool to trust, but it does build the habit that makes AI useful at work instead of a novelty you tried once.
+When you get stuck, **Ask Iro** (a personal AI coach you can chat or talk to) explains the thing you missed in plain language. And because no two jobs are the same, Iro's [path library](/paths) covers role- and use-case-specific tracks, from [using AI at work](/ai-for-work) to marketing and beyond; **Custom Paths** can generate a track on almost any topic you type in, so you can aim the practice at your exact responsibilities. You get one full lesson a day, free, and it also runs [in your browser](https://app.tryiro.com). None of this replaces judgment about which tool to trust, but it does build the habit that makes AI useful at work instead of a novelty you tried once.
 
 ## Match it to your goal
 
@@ -93,11 +93,11 @@ Whichever you pick, start small and start today. The professionals who pull ahea
 
 **What is the best app to learn AI for work?**
 
-For learning to use AI tools like ChatGPT, Claude and Gemini on real work, a practice app fits a workday best. Iro AI (our app) runs 5-minute lessons with role paths and is free to start; Synapse and Coursiv are paid-first alternatives. If your work needs Python or SQL, DataCamp fits better, and for a recognised certificate, Coursera. See the full table above.
+For learning to use AI tools like ChatGPT, Claude and Gemini on real work, a practice app fits a workday best. Iro AI (our app) runs 5-minute lessons with role paths and gives you one full lesson a day, free; Synapse and Coursiv are paid-first alternatives. If your work needs Python or SQL, DataCamp fits better, and for a recognised certificate, Coursera. See the full table above.
 
 **What's the best AI learning app for working professionals?**
 
-For most working professionals, Iro AI is the best fit: it teaches the AI tools you already use at work (ChatGPT, Claude, and others) through 5-minute practice sessions you can do between meetings, not multi-hour courses. It's free to start on iOS and also runs in the browser at app.tryiro.com. For the full ranking of options, see our guide to the best AI learning app.
+For most working professionals, Iro AI is the best fit: it teaches the AI tools you already use at work (ChatGPT, Claude, and others) through 5-minute practice sessions you can do between meetings, not multi-hour courses. You get one full lesson a day, free, and it also runs in the browser at app.tryiro.com. For the full ranking of options, see our guide to the best AI learning app.
 
 **How can a busy professional find time to learn AI?**
 
@@ -113,7 +113,7 @@ Yes, if it teaches applied skills you use on real tasks rather than AI theory. B
 
 **Should professionals use a free or paid AI app?**
 
-Start free. Iro's free tier lets you try lessons across every path, and the free AI IQ test needs no signup. Upgrade to Pro only once the daily habit sticks: it's $49.99 a year (about $4.17 a month) with a 7-day free trial, or $9.99 a month, and unlocks every path, unlimited Custom Paths, and unlimited Ask Iro.
+Start free. Iro gives you one full lesson a day, free, with every path open, and the free AI IQ test needs no signup. Upgrade to Pro only once the daily habit sticks: it's $49.99 a year (about $4.17 a month) with a 7-day free trial, or $9.99 a month, and unlocks every path, unlimited Custom Paths, and unlimited Ask Iro.
 
 ## Read next
 

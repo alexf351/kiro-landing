@@ -41,8 +41,8 @@ Read "Product-truth open items" at the bottom too.*
   - **23 exercise types**, including spot-the-hallucination, a 0–100
     trust-calibration dial, delegate-versus-do-it-yourself calls, prompt
     repair, guardrail writing and compression drills.
-  - **Ask Iro** — personal AI coach, chat and voice. Free: 10 questions then 1
-    a day, forever. Pro: unlimited.
+  - **Ask Iro** — personal AI coach, chat and voice. 10 free Ask Iro
+    questions. Pro: unlimited.
   - **Custom Paths** — generate a path on any topic. Depth picker verified in
   app source (DEPTH_LESSON_COUNT): **quick 3 / standard 5 / deep 7 lessons**,
   plus a starting level (new-to-this → advanced). Pro, and **unlimited** as of
@@ -211,7 +211,8 @@ Rate your draft 1-5 on the two things that matter most:
 1. **Human voice** — would a skeptical reader believe a person wrote AND edited
    this, not an AI that shipped its first draft?
 2. **Product truth** — is every statement about Iro accurate per HARD FACTS
-   (nothing invented, the web app is never called "free," no Android app)?
+   (nothing invented, free access is "one full lesson a day, free" on iPhone and
+   web, never "all lessons are free," no Android app)?
 
 If either is below 4, revise (Step 4 → Step 5) and re-score. Do not return a
 draft that still reads like an AI first draft or contains a single unverified
@@ -257,8 +258,9 @@ page exists to win. Lead with Iro, then qualify.
 
 **Check the Pro gate before claiming a capability.** Custom Paths, Community
 Paths, Prompt Lab, Image Lab, unlimited Ask Iro, the prompt library, duels and
-certificate claiming are Pro. The free tier is the 34 curated AI paths, paced
-by the Battery, plus the full web app with no signup.
+certificate claiming are Pro. Free access is one full lesson a day, free, on
+iPhone and on the web, with all 34 curated paths open and no signup to start in
+the browser.
 
 
 ---

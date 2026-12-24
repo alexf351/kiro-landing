@@ -39,7 +39,7 @@ No. Iro is a mobile AI learning app focused on short active lessons.
 Yes. Iro can reinforce AI skills through daily practice while other resources provide deep dives.
 
 **Is Iro free?**  
-Iro is free to start, with optional Pro upgrades through the iOS App Store.
+Iro gives you one full lesson a day, free, with optional Pro upgrades through the iOS App Store.
 
 ## Related
 

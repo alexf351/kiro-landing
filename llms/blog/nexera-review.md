@@ -113,9 +113,9 @@ Read that together and the picture is consistent: the trial-to-full-price renewa
 
 Iro AI is our app, so weigh this accordingly. If what drew you to Nexera was learning AI tools in a few minutes a day, Iro does it by practice rather than reading: you write real prompts in the Prompt Lab and get them scored, learn to spot AI mistakes, and keep the habit going with streaks, ranks and timed duels against a skill-matched opponent.
 
-On billing, since that is what brings most people to a review like this: Iro is **free to start**, with a battery that gives you a full lesson every day and recharges overnight. Pro is **$9.99 a month or $49.99 a year**, one price with no intro rate that converts to a higher one, and the annual plan includes a 7-day free trial. It is billed by Apple in the iPhone app, so you can cancel anytime in two taps in Settings. Iro makes no income promises: it teaches you to use AI well, and that is the claim.
+On billing, since that is what brings most people to a review like this: Iro gives you **one full lesson a day, free**. Pro is **$9.99 a month or $49.99 a year**, one price with no intro rate that converts to a higher one, and the annual plan includes a 7-day free trial. It is billed by Apple in the iPhone app, so you can cancel anytime in two taps in Settings. Iro makes no income promises: it teaches you to use AI well, and that is the claim.
 
-For scale: **34 learning paths, 522 lessons and 3,000+ exercises across 23 exercise types**, covering ChatGPT, Claude, Gemini, Perplexity, prompting, agents and automation, on iPhone and the web. It is rated 4.7 on the US App Store, with 100+ ratings worldwide. See [exactly what the free tier includes](/free-ai-learning-app), or take the [two-minute AI rank quiz](/quiz) first. For the wider field, see [the best Nexera alternatives](/blog/nexera-alternatives).
+For scale: **34 learning paths, 522 lessons and 3,000+ exercises across 23 exercise types**, covering ChatGPT, Claude, Gemini, Perplexity, prompting, agents and automation, on iPhone and the web. It is rated 4.7 on the US App Store, with 100+ ratings worldwide. See [exactly what the free tier includes](/free-ai-learning-app), or take the [four-minute AI rank quiz](/quiz) first. For the wider field, see [the best Nexera alternatives](/blog/nexera-alternatives).
 
 ## Sources
 
@@ -161,7 +161,7 @@ For a website subscription, open your account profile in the app or at web.nexer
 
 **Is Iro AI cheaper than Nexera?**
 
-On the App Store, the monthly price is the same: $9.99. Iro's annual plan is $49.99, against Nexera's $69.99 or $59.99 yearly plans, and Iro has a free tier with a full lesson every day. Iro is billed by Apple in the iPhone app, so you can cancel anytime in Settings.
+On the App Store, the monthly price is the same: $9.99. Iro's annual plan is $49.99, against Nexera's $69.99 or $59.99 yearly plans, and Iro gives you one full lesson a day, free. Iro is billed by Apple in the iPhone app, so you can cancel anytime in Settings.
 
 ## Read next
 
