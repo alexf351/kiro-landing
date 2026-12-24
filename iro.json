@@ -463,11 +463,15 @@
       },
       {
         "q": "What does Iro AI cost?",
-        "a": "Pro Annual is $49.99 a year (about $4.17 a month) and includes a 7-day free trial. Pro Monthly is $9.99 a month with no trial. The annual plan saves 58% versus paying monthly ($49.99 vs $119.88 a year). In the iPhone app, Apple bills you. On the web, our payment provider does. You can cancel either one anytime."
+        "a": "Pro Annual is $49.99 a year (about $4.17 a month) and includes a 7-day free trial. Pro Monthly is $9.99 a month with no trial. The annual plan saves 58% versus paying monthly ($49.99 vs $119.88 a year). Web prices are in US dollars, and only App Store prices vary by country. In the iPhone app, Apple bills you. On the web, our payment provider does. You can cancel either one anytime."
       },
       {
         "q": "Can I cancel anytime?",
-        "a": "Yes. If you subscribed in the iPhone app, cancel in your Apple subscription settings. If you subscribed on the web, use the manage link in your confirmation email, or write to support@tryiro.com."
+        "a": "Yes. If you subscribed in the iPhone app, cancel in your Apple subscription settings. If you subscribed on the web, use the manage link in your confirmation email, or write to support@tryiro.com, any time before your trial or billing period ends. Do it at least a day ahead, because the renewal can be charged up to an hour before the end. You keep Pro until the period ends. Web plans renew until you cancel, and a web trial becomes a paid plan unless you cancel it first."
+      },
+      {
+        "q": "Can I get a refund?",
+        "a": "If you paid on the web, email support@tryiro.com within 14 days of a charge for a full refund. After that, we decide case by case. This does not limit any rights you have by law. If you paid in the iPhone app, Apple handles refunds at reportaproblem.apple.com."
       },
       {
         "q": "What devices does Iro AI run on?",

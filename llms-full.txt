@@ -382,7 +382,16 @@ The annual plan saves 58% versus paying monthly ($49.99 vs $119.88 a year).
 Subscriptions bought in the iPhone app are billed by Apple and cancelled in
 Apple subscription settings. Web subscriptions are billed by our payment provider and cancelled
 with the manage link in the confirmation email, or by writing to
-support@tryiro.com.
+support@tryiro.com, any time before the trial or billing period ends. The renewal can be
+charged up to an hour before the end, so cancel at least a day ahead. Pro stays on until
+the period ends. Web plans renew until cancelled, and a web trial becomes a paid plan
+unless it is cancelled first.
+
+Refunds: for web purchases, email support@tryiro.com within 14 days of a charge for a full
+refund. After that, refunds are decided case by case. This does not limit any legal rights.
+For iPhone app purchases, Apple handles refunds at reportaproblem.apple.com.
+
+Web prices are in US dollars. Only App Store prices vary by country.
 
 ## Comparison summary
 
