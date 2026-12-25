@@ -65,7 +65,7 @@
     {
       "id": "best",
       "heading": "What is Claude best at?",
-      "html": "<ul><li><strong>Writing</strong>: natural prose and editing that needs nuance.</li><li><strong>Long documents</strong>: summarizing and reasoning over big inputs.</li><li><strong>Code</strong>: explaining, writing, and reviewing it.</li><li><strong>Following detailed instructions</strong>: it handles multi-part requests carefully.</li></ul><p>Dig deeper at <a href=\"/learn-claude\">learn Claude</a>.</p>"
+      "html": "<ul><li><strong>Writing</strong>: natural prose and editing that needs nuance.</li><li><strong>Long documents</strong>: summarizing and reasoning over big inputs.</li><li><strong>Code</strong>: explaining, writing, and reviewing it.</li><li><strong>Following detailed instructions</strong>: it handles multi-part requests carefully.</li></ul><p>Dig deeper at <a href=\"/learn-claude\">learn Claude</a>. Thinking about a paid Claude course? Read our <a href=\"/blog/nexera-review\">Nexera review</a> first.</p>"
     },
     {
       "id": "prompts",

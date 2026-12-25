@@ -5,9 +5,9 @@ site: "Iro AI"
 site_url: "https://tryiro.com"
 app_store: "https://apps.apple.com/app/id6759628066"
 language: en-US
-keywords: ["Jobescape review", "Jobescape reviews", "is Jobescape legit", "Jobescape scam", "Jobescape price", "Jobescape refund", "cancel Jobescape", "Jobescape app"]
+keywords: ["Jobescape review", "Jobescape reviews", "is Jobescape legit", "Jobescape scam", "Jobescape price", "Jobescape refund", "cancel Jobescape", "Jobescape app", "DataDreamer AI charge", "DataDreamer AI Inc", "DataDreamer AI charge on credit card"]
 date_published: "2026-11-04"
-date_modified: "2026-12-23"
+date_modified: "2026-12-25"
 reading_time_minutes: 7
 author: "Alex Furukawa"
 license: "© 2026 Iro AI"
@@ -21,13 +21,13 @@ pillar: "ai-learning-apps"
 
 **Canonical:** https://tryiro.com/blog/jobescape-review
 **Published:** 2026-11-04
-**Updated:** 2026-12-23
+**Updated:** 2026-12-25
 **Reading time:** ~7 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
 ## TL;DR
 
-- Jobescape's terms name Nomad Venture Studio FZE, a company registered in Sharjah, UAE, as the company you contract with. The App Store lists the seller as Nomad Venture Studio (FZC), and 2024 press coverage described Jobescape as a Kazakh start-up.
+- Jobescape publishes two copies of its terms. The one on jobescape.me names Nomad Venture Studio FZE, registered in Sharjah, UAE. The one its sign-up quiz links to names DataDreamer AI Inc., a Delaware company. The App Store lists the seller as Nomad Venture Studio (FZC).
 - It is a real company selling a real course app. Nothing we found suggests a scam; what deserves your attention is the purchase terms, not the lessons.
 - On the App Store, Premium is $29.99 a month, $59.99 for three months or $117.99 a year. Website plans are sold after an onboarding quiz, and an introductory offer renews automatically at the full plan price.
 - The money-back guarantee only applies if you follow the plan for 28 days in a row in your first month and can prove it. Jobescape's help center adds finishing every course and three months of documented job-seeking.
@@ -37,13 +37,26 @@ pillar: "ai-learning-apps"
 
 Jobescape is a legitimate company with a working product and a large review base. Its weak spot is the purchase terms: a low entry price that renews automatically, a 24-hour cancellation cutoff, and a money-back guarantee with conditions most buyers will not meet. If you go in knowing that, it can be a reasonable way to get a structured start with AI tools at work.
 
-Every claim here comes from Jobescape's App Store listing, its Terms and Conditions and Subscription Terms (both dated October 2025), its help center, Trustpilot and published press coverage. We make a competing app, so weigh our view accordingly. Last reviewed November 2026; the company name, governing law and arbitration terms were rechecked on December 23, 2026.
+Every claim here comes from Jobescape's App Store listing, its Terms and Conditions and Subscription Terms (both dated October 2025), its help center, Trustpilot and published press coverage, plus 7ART's terms for the DataDreamer section. We make a competing app, so weigh our view accordingly. Last reviewed November 2026; the governing law and arbitration terms were rechecked on December 23, 2026, and the company names on December 25, 2026.
 
 ## Who makes Jobescape
 
-On December 23, 2026 the [terms](https://jobescape.me/terms-and-conditions) name **Nomad Venture Studio FZE** (Sharjah, UAE) as the company you are contracting with. An earlier version of this page named DataDreamer AI Inc.; the current terms do not mention it. The App Store lists the developer and seller as **Nomad Venture Studio (FZC)**, the same studio name with a different company ending. If you ever need to complain, use the name printed in the terms, because that is who your agreement is with.
+It depends which copy of the terms you read. On December 25, 2026, the [terms on jobescape.me](https://jobescape.me/terms-and-conditions) name **Nomad Venture Studio FZE** (Sharjah, UAE) as the company you are contracting with. The [Subscription Terms](https://legal.jobescape.me/subscription-terms) that the website's sign-up quiz links to name **DataDreamer AI Inc.**, a Delaware company, and so does the footer of the quiz. The App Store lists the developer and seller as **Nomad Venture Studio (FZC)**, the same studio name with a different company ending. If you ever need to complain, use the name printed in the terms you accepted, because that is who your agreement is with. Save a copy when you sign up.
 
 The Times of Central Asia reported in June 2024 that Jobescape was a Kazakh start-up, quoting co-founder and CEO Miras Sovetov, and that it had raised $450,000 at that point. The current iPhone app was released in October 2025, according to third-party app trackers. Support is by email at the address in its terms, or through the help center's live chat.
+
+## What is a DataDreamer AI charge on your card?
+
+**A DataDreamer AI charge may be a Jobescape subscription.** DataDreamer AI Inc. is the company named in the terms that Jobescape's sign-up quiz links to, checked December 25, 2026.
+
+It may also be something else. The same company is named in the [terms of 7ART](https://www.7art.ai/legal/terms), a separate AI video and short-drama service. We found nothing in either service's terms about the name that appears on a card statement, so check before you assume:
+
+- Search your email and PayPal for "Jobescape" and "7ART" around the date of the charge.
+- If you find a Jobescape sign-up, log in on Jobescape's website and turn off auto-renewal under Plan Management. Deleting the app does not cancel the plan.
+- Email support@jobescape.me with the date and amount, and ask what the charge was for. For 7ART, the address in its terms is support@7art.ai. Never send your full card number.
+- If you never signed up, or support can't explain it, call the number on the back of your card and report the charge.
+
+Our guide to [cancelling Jobescape](/blog/cancel-jobescape) covers iPhone, Android and refunds.
 
 ## What you actually get
 
@@ -86,7 +99,7 @@ EU and EEA residents normally have 14 days to withdraw from a digital purchase. 
 
 If you live in the US, the Terms and Conditions send disputes to **binding individual arbitration** run by National Arbitration & Mediation, and you waive the right to a jury trial or a class action. Small-claims court and intellectual property matters are the exceptions.
 
-Before you can file, you must send a signed written notice to Jobescape's support address, then negotiate in good faith for 60 days, including at least one video call that you attend personally, even if you have a lawyer. The terms are governed by the laws of England and Wales, except where other law prohibits that, and the arbitration section tells the arbitrator to apply Florida law.
+Before you can file, you must send a signed written notice to Jobescape's support address, then negotiate in good faith for 60 days, including at least one video call that you attend personally, even if you have a lawyer. The terms are governed by the laws of England and Wales, except where other law prohibits that, and the arbitration section tells the arbitrator to apply Florida law. That is the copy on jobescape.me. The copy on legal.jobescape.me names Delaware law for US residents instead.
 
 **You can opt out of arbitration.** Send written notice to support@jobescape.me within 30 days of the date you first accepted the terms. Give your full name and account email address, and say that you opt out.
 
@@ -133,7 +146,7 @@ For a full side-by-side, see [Iro vs Jobescape](/blog/iro-ai-vs-jobescape), or m
 
 **Is Jobescape legit?**
 
-Yes. Jobescape is an established AI course app with a large review base, sold on the App Store and its website. Its terms name Nomad Venture Studio FZE, a company registered in Sharjah, UAE, as the operator. The part to check carefully is the purchase terms, especially automatic renewals and the conditions on its money-back guarantee.
+Yes. Jobescape is an established AI course app with a large review base, sold on the App Store and its website. Its terms name Nomad Venture Studio FZE, registered in Sharjah, UAE, in one copy and DataDreamer AI Inc., a Delaware company, in another. The part to check carefully is the purchase terms, especially automatic renewals and the conditions on its money-back guarantee.
 
 **Is Jobescape a scam?**
 
@@ -149,7 +162,15 @@ Only in limited cases. Its Subscription Terms offer a full refund if you contact
 
 **Who owns Jobescape?**
 
-Its terms name Nomad Venture Studio FZE, a company registered in Sharjah, UAE (checked December 23, 2026). The App Store lists Nomad Venture Studio (FZC) as the seller, and 2024 press coverage described Jobescape as a Kazakh start-up led by co-founder and CEO Miras Sovetov.
+The terms on jobescape.me name Nomad Venture Studio FZE, registered in Sharjah, UAE. The terms its sign-up quiz links to name DataDreamer AI Inc., a Delaware company (both checked December 25, 2026). The App Store lists Nomad Venture Studio (FZC) as the seller, and 2024 press coverage described Jobescape as a Kazakh start-up led by co-founder and CEO Miras Sovetov.
+
+**Is DataDreamer AI the same as Jobescape?**
+
+They're connected. The terms that Jobescape's sign-up quiz links to name DataDreamer AI Inc. as the company behind the service, while the terms on jobescape.me name Nomad Venture Studio FZE (both checked December 25, 2026). DataDreamer AI Inc. is also named in the terms of 7ART, a separate AI video service.
+
+**Why is there a DataDreamer AI charge on my credit card?**
+
+It may be a Jobescape plan, an add-on or a renewal, or a 7ART subscription. Search your email for both names, then ask support@jobescape.me or support@7art.ai about the charge. If you never signed up, contact your card issuer.
 
 **How do I cancel Jobescape?**
 
