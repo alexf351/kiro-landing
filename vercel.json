@@ -1843,6 +1843,10 @@
     {
       "source": "/blog/what-replaced-custom-gpts",
       "destination": "/blog/what-replaced-custom-gpts.html"
+    },
+    {
+      "source": "/blog/outskill-review",
+      "destination": "/blog/outskill-review.html"
     }
   ]
 }

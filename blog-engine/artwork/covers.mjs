@@ -3,6 +3,7 @@ import { illustrations } from './illustrations.mjs';
 // The lines, palette, layout and marks are art-directed separately for each article.
 // Coordinates are centers on a 1200 × 630 canvas. Text and logos are never generated.
 export const covers = {
+  'outskill-review': ['cream', ['Is Outskill', 'legit?'], 'lens', 'Outskill'],
   'what-replaced-custom-gpts': ['mint', ['What replaced', 'custom GPTs?'], 'gptFork', 'ChatGPT'],
   'skilario-legit-review': ['night', ['Is Skilario', 'legit?'], 'lens', 'Skilario'],
   'befreed-alternatives-2027': ['cream', ['BeFreed', 'alternatives', '2027'], 'switch', 'BeFreed', 'Blinkist', 'Headway'],

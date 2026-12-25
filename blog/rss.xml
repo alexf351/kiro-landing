@@ -9,7 +9,7 @@
     <description>Short, practical writing on AI fluency, prompting, AI tools, and the active-practice method that beats endless video courses.</description>
     <language>en-US</language>
     <atom:link href="https://tryiro.com/blog/rss.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sun, 20 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 00:00:00 GMT</lastBuildDate>
     <generator>tryiro.com</generator>
     <copyright>© 2026 Iro AI</copyright>
     <image>
@@ -1573,6 +1573,15 @@
       <dc:creator>Iro AI</dc:creator>
       <category>AI tools</category>
       <description>OpenAI retired custom GPTs on Dec 11, 2026. What replaced them (Projects and plugins), what happened to old GPTs, and how to rebuild yours step by step.</description>
+    </item>
+    <item>
+      <title>Is Outskill legit? What it costs and how refunds work</title>
+      <link>https://tryiro.com/blog/outskill-review</link>
+      <guid isPermaLink="true">https://tryiro.com/blog/outskill-review</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <dc:creator>Iro AI</dc:creator>
+      <category>AI fluency</category>
+      <description>Outskill is a real company with free AI workshops. What the paid programs cost, how the refund rules work, and what to check before you buy.</description>
     </item>
   </channel>
 </rss>
