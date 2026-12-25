@@ -5,9 +5,9 @@ site: "Iro AI"
 site_url: "https://tryiro.com"
 app_store: "https://apps.apple.com/app/id6759628066"
 language: en-US
-keywords: ["Nexera review", "Nexera reviews", "is Nexera legit", "Nexera scam", "Nexera app", "Nexera AI app", "Nexera price", "Nexera Trustpilot", "Nexera EmberTech", "nexera-app.com legit", "Nexera learn AI tools", "what is Nexera", "Nexera complaints", "Nexera AI learning app review"]
+keywords: ["Nexera review", "Nexera reviews", "is Nexera legit", "Nexera scam", "Nexera app", "Nexera AI app", "Nexera price", "Nexera Trustpilot", "Nexera EmberTech", "nexera-app.com legit", "Nexera learn AI tools", "what is Nexera", "Nexera complaints", "Nexera AI learning app review", "Nexera Claude training cost", "Nexera Claude training reviews", "is Nexera Claude training worth it"]
 date_published: "2026-11-21"
-date_modified: "2026-12-23"
+date_modified: "2026-12-25"
 reading_time_minutes: 7
 author: "Alex Furukawa"
 license: "© 2026 Iro AI"
@@ -21,7 +21,7 @@ pillar: "ai-learning-apps"
 
 **Canonical:** https://tryiro.com/blog/nexera-review
 **Published:** 2026-11-21
-**Updated:** 2026-12-23
+**Updated:** 2026-12-25
 **Reading time:** ~7 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
@@ -39,7 +39,7 @@ pillar: "ai-learning-apps"
 
 If you have not paid yet, decide how you are buying before you enter a card, for the reasons below. If you already have and want out, go straight to [how to cancel Nexera](/blog/cancel-nexera).
 
-We make Iro AI, a competing app, so read this as an interested party. Every claim about Nexera below comes from its App Store and Google Play listings, its own website, its published Terms of Use or its public Trustpilot page, as they read on 21 November 2026. App Store prices and ratings were rechecked on 23 December 2026. Prices are US App Store figures and change without notice.
+We make Iro AI, a competing app, so read this as an interested party. Every claim about Nexera below comes from its App Store and Google Play listings, its own website, its published Terms of Use or its public Trustpilot page, as they read on 21 November 2026, apart from one public review of the Claude course that we link to. App Store prices and ratings and the Trustpilot page were rechecked on 25 December 2026. Prices are US App Store figures and change without notice.
 
 ## Who makes Nexera?
 
@@ -62,9 +62,11 @@ The listing also includes a course called **AI-Driven Income Growth**. Nexera's 
 
 We have not paid for Nexera, so we are not rating lesson quality here. Reviewers on Trustpilot split on it: some praise clear, easy lessons, while a few describe the courses as mostly slides and more theory than practice. The honest test takes one session: are you writing prompts and getting feedback, or reading and copying? Only one of those builds the skill.
 
-## How much does Nexera cost?
+## How much does Nexera's AI and Claude training cost?
 
-Nexera is free to download. On the US App Store it lists these in-app purchases (checked 23 December 2026):
+**Nexera's Claude course comes with its subscription.** On the US App Store, plans run from $7.99 a week or $9.99 a month to $69.99 a year. On Nexera's website, the price only shows at checkout. Two Trustpilot reviewers in fall 2026 said they paid about €30 a month and nearly £30. They don't say where they bought, but a web plan may cost more than the iPhone one, so compare before you pay.
+
+The app is free to download. The US App Store lists these in-app purchases (checked 25 December 2026):
 
 - **Weekly subscription:** $7.99
 - **Monthly subscription:** $9.99
@@ -73,7 +75,7 @@ Nexera is free to download. On the US App Store it lists these in-app purchases 
 
 The listing does not say which offer you will see. Those are billed by Apple and behave like any other App Store subscription.
 
-The website works differently. Nexera's FAQ says the cost "depends on the offer and subscription terms displayed during the sign-up process", and its terms list possible plan lengths from one week to a year. We did not go through checkout, so we cannot quote web prices; several Trustpilot reviewers mention paying around 30 euros or pounds a month. What the terms do say about web plans:
+The website works differently. Nexera's FAQ says the cost "depends on the offer and subscription terms displayed during the sign-up process", and its terms list possible plan lengths from one week to a year. We did not go through checkout, so we cannot quote web prices. What the terms do say about web plans:
 
 - **Trials turn into the plan you picked.** When a trial ends, you are charged for the subscription you chose at sign-up unless you cancel first.
 - **Plans renew automatically** until you cancel, and you have to cancel **at least 24 hours before** the end of the trial or period to avoid the next charge.
@@ -91,14 +93,26 @@ The terms set no usage condition on that guarantee, unlike Coursiv's policy, whi
 
 ![For Nexera web purchases, email support@nexera-app.com within 28 days of the trial or first subscription charge. Request in-app refunds from Apple or Google Play.](https://tryiro.com/assets/figures/nexera-refunds-by-seller.png)
 
+## Is Nexera's Claude training worth it?
+
+It can be, if you have a paid Claude plan and use it for work. We have not taken the course, so this rests on a public review by Pat Walsh, a freelance software tester who [finished the 28-day Claude challenge](https://www.patwalsh.co.uk/completed-nexera-28-day-claude-challenge/) in August 2026. Pat lists lessons on prompts, projects, connectors, Claude for Office apps, Claude Code and Cowork.
+
+On a free Claude plan, you may get less from it. Pat doesn't have a paid plan and found only about half the lessons useful, because the course is mostly aimed at people who pay for Claude and use it at work. Pat still felt there was just about enough to be worthwhile.
+
+Before you pay:
+
+- Check whether your Claude plan includes the features you want to learn.
+- Try a free course first. We compare [Anthropic's and OpenAI's free courses with Google's paid one](/blog/claude-academy-vs-openai-academy).
+- Set a reminder to cancel when you finish, because the plan keeps renewing.
+
 ## What do Nexera reviews and complaints say?
 
-Nexera rates well on every platform we checked: **4.4 stars from about 1,300 ratings** on the US App Store (23 December 2026), **4.4 on Google Play** with about 1,000 reviews and 50K+ downloads, and a **TrustScore of 4.4** from about 210 reviews on Trustpilot, where Nexera claimed its profile in February 2026 and replies to negative reviews.
+Nexera rates well on every platform we checked: **4.4 stars from about 1,300 ratings** on the US App Store, **4.4 on Google Play** with about 1,000 reviews and 50K+ downloads, and a **TrustScore of 4.4** from 277 reviews on Trustpilot, where Nexera claimed its profile in February 2026 and replies to negative reviews. The App Store and Trustpilot figures are from 25 December 2026, the Google Play ones from 21 November.
 
 The pattern in the reviews:
 
 - **The praise** is mostly about customer support. Many five-star Trustpilot reviews say a refund or a cancellation was handled quickly, sometimes the same day.
-- **The complaints** are mostly about billing. About 9% of Trustpilot reviews are one star, and the ones we read describe a renewal after a trial that the customer had not expected, or charges they say continued after cancelling. One five-star review describes a trial renewal at about five times the first charge, which support then reversed. On the App Store, one reviewer reports being charged twice.
+- **The complaints** are mostly about billing. About 7% of Trustpilot reviews are one star, and the ones we read describe a renewal after a trial that the customer had not expected, or charges they say continued after cancelling. One five-star review describes a trial renewal at about five times the first charge, which support then reversed. On the App Store, one reviewer reports being charged twice.
 
 Read that together and the picture is consistent: the trial-to-full-price renewal catches people out, and support usually fixes it when asked inside the refund window. Many reviews also describe refund requests, so expect that to colour the overall score. Sort by newest and read the low ratings as well as the high ones.
 
@@ -119,11 +133,12 @@ For scale: **34 learning paths, 522 lessons and 3,000+ exercises across 23 exerc
 
 ## Sources
 
-- Nexera's US App Store listing (seller, ratings, in-app purchase prices, version history), checked 21 November 2026; ratings and prices rechecked 23 December 2026.
+- Nexera's US App Store listing (seller, ratings, in-app purchase prices, version history), checked 21 November 2026; ratings and prices rechecked 25 December 2026.
 - Nexera's Google Play listing (developer, address, ratings, downloads), checked 21 November 2026.
 - Nexera's Terms of Use, linked from nexera-app.com/terms (operator, resellers, merchants of record, trials, renewals, 28-day refund, disclaimers).
 - Nexera's website FAQ, "Is Nexera legit" and Cancel and Refund pages on nexera-app.com.
-- Nexera's Trustpilot page (score, star split, review themes), checked 21 November 2026.
+- Nexera's Trustpilot page (score, star split, review themes), checked 21 November 2026; score and star split rechecked 25 December 2026.
+- Pat Walsh's review of the 28-day Claude challenge (25 August 2026), read 25 December 2026.
 
 ## FAQ
 
@@ -142,6 +157,14 @@ Nothing we found suggests a scam. It is a registered company with a working prod
 **How much does Nexera cost?**
 
 On the US App Store, Nexera lists a $7.99 weekly plan, a $9.99 monthly plan, yearly plans at $69.99 and $59.99, and promotional annual plans at $59.99 and $39.99. On the website, the price depends on the offer shown at checkout, and trials renew into the plan you picked.
+
+**How much does Nexera Claude training cost?**
+
+It comes with a Nexera subscription. The US App Store lists $7.99 a week, $9.99 a month and yearly plans from $39.99 to $69.99 (checked December 25, 2026). Website prices show only at checkout.
+
+**Is the Nexera Claude challenge worth it?**
+
+It suits people who already pay for Claude and use it at work. One reviewer without a paid plan found about half the lessons useful.
 
 **Does Nexera offer refunds?**
 

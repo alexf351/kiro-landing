@@ -51,7 +51,7 @@ No technical skills required. See [learning AI without coding](/blog/how-to-lear
 - **Code**: explaining, writing, and reviewing it.
 - **Following detailed instructions**: it handles multi-part requests carefully.
 
-Dig deeper at [learn Claude](/learn-claude).
+Dig deeper at [learn Claude](/learn-claude). Thinking about a paid Claude course? Read our [Nexera review](/blog/nexera-review) first.
 
 ## How to prompt Claude well
 

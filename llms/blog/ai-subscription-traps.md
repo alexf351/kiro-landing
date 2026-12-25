@@ -101,6 +101,8 @@ Cancel first, then pursue the refund. Cancelling is instant and cannot be refuse
 
 For an App Store charge, request the refund through Apple at reportaproblem.apple.com rather than the app's support inbox. Apple decides it under Apple's rules, which means the app's usage thresholds do not apply. That is usually the better route and it costs nothing to try.
 
+The name on your statement can differ from the app's name. [DataDreamer AI and Jobescape](/blog/jobescape-review#datadreamer) may be one example.
+
 We have step-by-step guides for the two apps people ask about most: [how to cancel Coursiv](/blog/cancel-coursiv) and [how to cancel Finestro](/blog/cancel-finestro). For how the main three compare on terms, see [Coursiv vs Finestro vs Learnova](/blog/coursiv-vs-finestro-vs-learnova).
 
 And if what you wanted in the first place was to actually get good at AI, the [AI rank quiz](/quiz) takes about four minutes, needs no signup and no card, and tells you which topics you are weakest on.
