@@ -6,8 +6,8 @@ site_url: "https://tryiro.com"
 app_store: "https://apps.apple.com/app/id6759628066"
 language: en-US
 keywords: ["outskill review", "is outskill legit", "outskill price", "outskill refund", "outskill reviews", "outskill scam", "outskill trustpilot", "outskill free workshop", "outskill claude workshop", "outskill ai generalist fellowship", "outskill ai orchestrator program", "who owns outskill", "outskill alternatives"]
-date_published: "2026-12-24"
-date_modified: "2026-12-24"
+date_published: "2026-12-26"
+date_modified: "2026-12-26"
 reading_time_minutes: 7
 author: "Alex Furukawa"
 license: "© 2026 Iro AI"
@@ -20,7 +20,7 @@ pillar: "ai-learning-apps"
 > Short answer: yes, Outskill is a real company with free AI workshops and paid programs. The part to check is the refund policy, because discounts offered during a free class may be final.
 
 **Canonical:** https://tryiro.com/blog/outskill-review
-**Published:** 2026-12-24
+**Published:** 2026-12-26
 **Reading time:** ~7 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
