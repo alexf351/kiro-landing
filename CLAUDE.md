@@ -27,6 +27,8 @@ There are no build, test, or lint commands. To develop locally, serve the files 
   stale and every new string with no translation, and refuses to write if a script or JSON-LD block would break.
   `--check` builds in memory without writing. The blog, path pages, quiz and legal pages are English-only.
 
+**Server code:** `middleware.ts`, and `api/fill.js` (the Krillion maker's AI fill: `GET /api/fill?q=` asks Claude Haiku 5.5 for a ranked answer list; needs `ANTHROPIC_API_KEY` in Vercel, answers 503 `not_configured` without it; identical prompts are CDN-cached for 30 days).
+
 **All CSS and JavaScript are inlined** in each HTML file. There are no external stylesheets or script files,
 except `/consent.js`, `/iro.css` and the mascot player `/assets/iro/motion/iro-motion.js` (see Assets).
 
