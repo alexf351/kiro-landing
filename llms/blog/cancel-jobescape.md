@@ -100,6 +100,8 @@ To ask, email **support@jobescape.me** (the address in its terms) or use the liv
 
 **Two charges you do not recognise?** Jobescape's help center explains that a checkout can add a special offer alongside the membership, which shows up as a separate charge. If you did not mean to buy it, say so in the same message.
 
+See a charge from DataDreamer AI? Here is [how it may connect to Jobescape](/blog/jobescape-review#datadreamer).
+
 ## The better route for App Store and Play charges
 
 If you paid through the App Store, go to **reportaproblem.apple.com**, find the charge and choose **Request a refund**. Apple decides under its own rules, not Jobescape's guarantee, so the 28-day condition does not apply there. For Google Play, request it from your Play account's order history, and do it quickly, because Google's window is short.
