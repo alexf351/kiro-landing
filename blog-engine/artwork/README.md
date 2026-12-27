@@ -65,6 +65,8 @@ These local inputs are excluded from deployment. The Iro mark is the existing Ro
 
 Other publisher assets
 
+- [Outskill](https://www.outskill.com/fav.avif), official site icon converted to PNG and resized to 512 px.
+
 - [Midjourney](https://www.midjourney.com/public/apple-touch-icon.png)
 - [Veo](https://storage.googleapis.com/gdm-deepmind-com-prod-public/icons/google_deepmind_2x_96dp.png)
 - [MCP](https://modelcontextprotocol.io/mintlify-assets/_mintlify/favicons/mcp/ebiVJzri-bsiCfVZ/_generated/favicon/android-chrome-192x192.png)

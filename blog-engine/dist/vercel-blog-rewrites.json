@@ -725,6 +725,10 @@
       "destination": "/blog/what-replaced-custom-gpts.html"
     },
     {
+      "source": "/blog/outskill-review",
+      "destination": "/blog/outskill-review.html"
+    },
+    {
       "source": "/de/blog/apps-like-duolingo-for-ai",
       "destination": "/de/blog/apps-like-duolingo-for-ai.html"
     },

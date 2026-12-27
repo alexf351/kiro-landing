@@ -109,6 +109,8 @@ Read that together and the picture is consistent: the trial-to-full-price renewa
 - **Set a reminder three days before the trial ends,** and another before day 28 if you are unsure. The 24-hour cutoff is where most surprise renewals happen.
 - **Remember that deleting the app does not cancel.** Nexera's terms and FAQ both say so, and neither does deleting your account.
 
+Prefer classes to an app? Read our [Outskill review](/blog/outskill-review) first.
+
 ## The alternative we make
 
 Iro AI is our app, so weigh this accordingly. If what drew you to Nexera was learning AI tools in a few minutes a day, Iro does it by practice rather than reading: you write real prompts in the Prompt Lab and get them scored, learn to spot AI mistakes, and keep the habit going with streaks, ranks and timed duels against a skill-matched opponent.

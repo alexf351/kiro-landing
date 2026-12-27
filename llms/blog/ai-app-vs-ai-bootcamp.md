@@ -60,6 +60,8 @@ A bootcamp is not a scam, and it's a real fit for a specific person. If you're m
 
 Three conditions make a bootcamp the right call. First, **your goal is a technical job**, not just using AI better in your current one. Second, **you need external structure**: a cohort, live accountability, and a schedule someone else sets, because self-paced learning quietly stalls for you. Third, **you can afford both the money and the time**: several thousand dollars and weeks of near-full-time focus is a serious commitment, and doing it half-heartedly wastes the biggest advantage a bootcamp has. If all three are true, the price can absolutely pay for itself. Just go in knowing that no bootcamp guarantees a job, so the ROI depends on you finishing and shipping work.
 
+Looking at one program in particular? See our [Outskill review](/blog/outskill-review) for prices and refund rules.
+
 ## When an app wins
 
 Here's the part the bootcamp ads don't say out loud: most people don't need one. If your actual goal is to write better prompts, pick the right tool for a task, spot when AI is wrong, and get faster at your everyday work, you're describing _practical fluency_ — and you don't build that by spending $10,000 and a summer of evenings. You build it by practicing a little every day.
