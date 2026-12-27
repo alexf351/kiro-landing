@@ -90,7 +90,7 @@ If your organization runs on Microsoft 365, Copilot integrates most smoothly. If
 
 **Is Microsoft Copilot free?**
 
-Copilot has a free tier, but full integration across Word, Excel, Outlook, and Teams typically requires a paid Microsoft 365 plan. ChatGPT has a generous free tier for general use.
+Copilot has a free tier, but full integration across Word, Excel, Outlook, and Teams typically requires a paid Microsoft 365 plan. See monthly prices for both. ChatGPT has a generous free tier for general use.
 
 **What is the fastest way to get good with these AI tools?**
 

@@ -112,7 +112,7 @@
     },
     {
       "q": "Is Microsoft Copilot free?",
-      "a": "Copilot has a free tier, but full integration across Word, Excel, Outlook, and Teams typically requires a paid Microsoft 365 plan. ChatGPT has a generous free tier for general use."
+      "a": "Copilot has a free tier, but full integration across Word, Excel, Outlook, and Teams typically requires a paid Microsoft 365 plan. See <a href=\"/ai-tools-comparison#prices\">monthly prices for both</a>. ChatGPT has a generous free tier for general use."
     },
     {
       "q": "What is the fastest way to get good with these AI tools?",
