@@ -94,7 +94,7 @@ All three hallucinate sometimes. Accuracy depends more on how you prompt and ver
 
 **Do I need to pay for all three?**
 
-No. The free tiers of ChatGPT, Claude, and Gemini cover most everyday work. Start free and only upgrade the one you use most.
+No. The free tiers of ChatGPT, Claude, and Gemini cover most everyday work. Start free and only upgrade the one you use most. Here is what each plan costs per month.
 
 **Is ChatGPT still the best in 2026?**
 
