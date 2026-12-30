@@ -53,6 +53,8 @@ Iro's daily lesson covers the practice minutes for you: a short lesson with hand
 | 6 | Iterate | Take day 1's prompt and improve it twice. |
 | 7 | Real task | Use ChatGPT on one real task from your week, start to finish. |
 
+Want a lesson for each day instead of a prompt pattern? Follow the [7-day ChatGPT plan](https://tryiro.com/learn-ai-in-5-minutes-a-day#7-day-chatgpt-plan).
+
 ## What you practice in Iro
 
 - Writing clearer prompts with role, goal, context, constraints, and output format

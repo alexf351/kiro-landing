@@ -46,6 +46,8 @@ The goal this week is reps, not perfection. Pick one assistant ([ChatGPT](/learn
 
 Do not optimise yet. You are building the reflex of reaching for AI when a task appears. Notice which answers feel useful and which feel generic. That gap is the thing the next three weeks fix.
 
+Prefer a set order? Here is [a lesson for each day of week one](/learn-ai-in-5-minutes-a-day#7-day-chatgpt-plan), all on ChatGPT.
+
 ## Week 2: prompt with structure
 
 Now add structure. Average prompts get average output; specific prompts get specific output. The most reliable opener is Role-Goal-Constraints: tell the model who to be, what you want, and what the output must do or avoid.
