@@ -87,7 +87,7 @@ We included consumer apps built around short daily sessions that you can use on 
 | Khan Academy | Concept course | Academic foundations on no budget. Non-profit. | Entirely free, no paid tier | Free | iOS, Android, web |
 | [NerdSip](/blog/nerdsip-alternatives) | Concept course, generated | Short AI-generated courses on topics you pick. See [NerdSip's own microlearning roundup](https://nerdsip.com/blog/best-microlearning-apps-2026-nerdsip). | One course a day; 7-day Gold trial | Gold $7.99/mo or $49.99/yr | iPhone |
 | [Nibble](/blog/nibble-alternatives) | Concept course | Short daily lessons and quizzes on general knowledge. | Free trial, then paid | $19.99/mo; annual plans $12.99 to $89.99 | iPhone (site also lists Android and web) |
-| [Chunks](https://chunks.app) | Concept course | Short illustrated lessons on big ideas. | Some free stories | $9.99/mo or $49.99/yr | iPhone, iPad |
+| [Chunks](/blog/chunks-alternatives) | Concept course | Short illustrated lessons on big ideas. | Some free stories | $9.99/mo or $49.99/yr | iPhone, iPad |
 | [Kinnu](/blog/kinnu-alternatives) | Concept course | Broad general knowledge in structured paths. | Free, with an optional subscription | Optional subscription from $1.99/mo | iPhone, iPad, Android |
 | [Imprint](/blog/imprint-alternatives) | Concept course | Visually taught big ideas from non-fiction. | Varies; see app | $15.99/mo or $74.99 to $99.99/yr | iPhone, iPad, Mac, Android |
 | [Blinkist](/blog/blinkist-alternatives) | Summary library | Broad non-fiction exposure, text and audio. | One free summary a day (Blinkist Basic) | Premium about $80 to $120/yr | iOS, Android, web |
