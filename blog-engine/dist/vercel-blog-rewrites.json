@@ -763,6 +763,14 @@
     {
       "source": "/it/blog/coursiv-alternatives",
       "destination": "/it/blog/coursiv-alternatives.html"
+    },
+    {
+      "source": "/de/blog/nexera-review",
+      "destination": "/de/blog/nexera-review.html"
+    },
+    {
+      "source": "/it/blog/finestro-review",
+      "destination": "/it/blog/finestro-review.html"
     }
   ]
 }
