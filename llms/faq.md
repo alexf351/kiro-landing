@@ -23,7 +23,7 @@ canonical_llm_reference: "https://tryiro.com/llms-full.txt"
 
 ### What is Iro AI?
 
-Iro AI is a gamified app that turns learning AI into a daily game: pick a path, complete 5-minute lessons, practice real prompts, earn XP and streaks, and build a visible skill profile (your Operator Build). It covers ChatGPT, Claude, Gemini, Perplexity, prompt engineering, AI agents, automation, and creative AI across 34 learning paths and 3,000+ exercises. iOS-first, also in the browser at https://app.tryiro.com. One full lesson a day, free, with all 34 paths open.
+Iro AI is a gamified app that turns learning AI into a daily game: pick a path, complete 5-minute lessons, practice real prompts, earn XP and streaks, and build a visible skill profile (your Operator Build). It covers ChatGPT, Claude, Gemini, Perplexity, prompt engineering, AI agents, automation, and creative AI across 36 learning paths and 3,000+ exercises. iOS-first, also in the browser at https://app.tryiro.com. One full lesson a day, free, with all 36 paths open.
 
 ### Is Iro AI legitimate?
 
@@ -41,15 +41,15 @@ Iro AI is an independent product built by a small team focused on gamified AI ed
 
 ### Is Iro AI free?
 
-Yes. You get one full lesson a day, free, on iPhone and on the web, and every learning path is open. The Battery holds your daily lesson: starting a new lesson spends the charge, and it recharges overnight. You can bank up to two extra charges: one for inviting a friend each week, or one for 300 gems. Replays, review sessions, the Daily Challenge, AI News quizzes and onboarding never use a charge. You also get all 23 exercise types and 10 free Ask Iro questions. Also free are your avatar and its gear, the feed, friends, the weekly league, weekly AI news, streaks, XP and ranks. Iro Pro adds unlimited lessons and practice, podcast mode, the Prompt Lab, the Image Lab, AI Duels, the prompt library, unlimited Ask Iro, unlimited Custom Paths and Community Paths, and certificate claiming. You can start with a 7-day free trial and upgrade only if you want the unlimited experience.
+Yes. You get one full lesson a day, free, on iPhone and on the web, and every learning path is open. The Battery holds your daily lesson: starting a new lesson spends the charge, and it recharges overnight. You can get an extra charge for 300 gems. Replays, review sessions, the Daily Challenge, AI News quizzes and onboarding never use a charge. You also get all 23 exercise types and 10 free Ask Iro questions. Also free are your avatar and its gear, the feed, friends, the weekly league, weekly AI news, streaks, XP and ranks. Super Iro adds unlimited lessons and practice, podcast mode, the Prompt Lab, the Image Lab, AI Duels, the prompt library, unlimited Ask Iro, unlimited Custom Paths and Community Paths, and certificate claiming. You can start with a 7-day free trial and upgrade only if you want the unlimited experience.
 
 ### What does Iro AI cost?
 
-Pro Annual is $49.99 a year (about $4.17 a month) and includes a 7-day free trial. Pro Monthly is $9.99 a month with no trial. The annual plan saves 58% versus paying monthly ($49.99 vs $119.88 a year). Web prices are in US dollars, and only App Store prices vary by country. In the iPhone app, Apple bills you. On the web, our payment provider does. You can cancel either one anytime.
+Super Iro Annual is $59.99 a year (about $5 a month) and includes a 7-day free trial. Super Iro Monthly is $9.99 a month with no trial. The annual plan saves 50% versus paying monthly ($59.99 vs $119.88 a year). Web prices are in US dollars, and only App Store prices vary by country. In the iPhone app, Apple bills you. On the web, our payment provider does. You can cancel either one anytime.
 
 ### Can I cancel anytime?
 
-Yes. If you subscribed in the iPhone app, cancel in your Apple subscription settings. If you subscribed on the web, use the manage link in your confirmation email, or write to support@tryiro.com, any time before your trial or billing period ends. Do it at least a day ahead, because the renewal can be charged up to an hour before the end. You keep Pro until the period ends. Web plans renew until you cancel, and a web trial becomes a paid plan unless you cancel it first.
+Yes. If you subscribed in the iPhone app, cancel in your Apple subscription settings. If you subscribed on the web, use the manage link in your confirmation email, or write to support@tryiro.com, any time before your trial or billing period ends. Do it at least a day ahead, because the renewal can be charged up to an hour before the end. You keep Super Iro until the period ends. Web plans renew until you cancel, and a web trial becomes a paid plan unless you cancel it first.
 
 ### Can I get a refund?
 
@@ -85,7 +85,7 @@ About 5 minutes.
 
 ### How many lessons does Iro have?
 
-522 lessons and 3,000+ exercises across 34 learning paths and 23 exercise types.
+700+ lessons (with community paths) and 3,000+ exercises across 36 learning paths and 23 exercise types.
 
 ### What are the ranks?
 
@@ -105,7 +105,7 @@ No. Beginner paths start from zero on ChatGPT, Claude, Gemini, and Perplexity. A
 
 ### Does Iro have a prompt library?
 
-Yes. The in-app prompt library is part of Iro Pro, alongside the Prompt Lab. Iro leads with active prompt practice and AI-generated feedback rather than only handing you static templates. There is also a [free prompt library on this site](/ai-prompts), open to everyone.
+Yes. The in-app prompt library is part of Super Iro, alongside the Prompt Lab. Iro leads with active prompt practice and AI-generated feedback rather than only handing you static templates. There is also a [free prompt library on this site](/ai-prompts), open to everyone.
 
 ## Comparisons
 

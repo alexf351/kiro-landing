@@ -120,7 +120,7 @@ SQL behavior checked against the PostgreSQL, MySQL and SQL Server documentation.
 
 The checklist works, but the real skill sits underneath it: seeing a confident, well-formatted answer and asking what it assumed. It's the same skill for a query, a formula or a summary, and practice builds it faster than reading does.
 
-That's the habit Iro trains. Lessons take about five minutes and you do the work, with instant feedback: spot-the-hallucination exercises, a 0–100 trust-calibration dial for deciding how far to trust an output, and prompt repair. There's an Excel path, and on Pro you can generate a Custom Path on any topic you type, SQL review included. If your query results end up in a spreadsheet, our [AI for Excel](/ai-for-excel) guide applies the same checks to formulas.
+That's the habit Iro trains. Lessons take about five minutes and you do the work, with instant feedback: spot-the-hallucination exercises, a 0–100 trust-calibration dial for deciding how far to trust an output, and prompt repair. There's an Excel path, and on Super Iro you can generate a Custom Path on any topic you type, SQL review included. If your query results end up in a spreadsheet, our [AI for Excel](/ai-for-excel) guide applies the same checks to formulas.
 
 ## FAQ
 

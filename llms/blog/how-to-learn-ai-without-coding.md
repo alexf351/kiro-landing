@@ -41,7 +41,7 @@ Coding enters the picture only if you want to _build_ AI: train models, fine-tun
 
 ## What's the best app to learn AI if I'm not technical at all?
 
-**Iro is an app built for exactly this: five-minute lessons on iPhone and the web that teach you to use AI with no code, no maths and no jargon.** Its 33-lesson AI Foundations path starts from zero, with lessons like What Is AI?, AI vs Search Engines, AI Can Be Wrong, How to Talk to AI and Give AI the Real Thing, and works up to using AI for writing, research and data.
+**Iro is an app built for exactly this: five-minute lessons on iPhone and the web that teach you to use AI with no code, no maths and no jargon.** Its 33-lesson AI Foundations path starts from zero, with lessons like Ask AI Anything, Take a Photo, Then Ask, An Email in Two Minutes and Why AI Makes Things Up, and works up to building a tiny app.
 
 Every lesson ends in a hands-on exercise with instant feedback, so you learn by doing rather than watching. When you're ready for a specific tool, the same app has full paths for [ChatGPT](/learn-chatgpt), [Claude](/learn-claude) and [Gemini](/learn-gemini). Iro gives you one full lesson a day, free.
 
@@ -103,7 +103,7 @@ This bundle is what we call [AI fluency](/blog/what-is-ai-fluency), and it is en
 
 **What's the best app to learn AI if I'm not technical at all?**
 
-Iro is an app that teaches AI to complete beginners in five-minute lessons on iPhone and the web, with no code or maths. Its 33-lesson AI Foundations path starts with what AI is and how to talk to it, then moves on to using AI for writing, research and data, and every lesson ends in a hands-on exercise with feedback. Iro gives you one full lesson a day, free.
+Iro is an app that teaches AI to complete beginners in five-minute lessons on iPhone and the web, with no code or maths. Its 33-lesson AI Foundations path starts with asking AI your first questions, then moves on to photos, emails, checking answers and building a tiny app, and every lesson ends in a hands-on exercise with feedback. Iro gives you one full lesson a day, free.
 
 **Can I learn AI without knowing how to code?**
 

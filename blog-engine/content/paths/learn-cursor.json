@@ -2,13 +2,15 @@
   "slug": "learn-cursor",
   "order": 32,
   "category": "tools",
-  "eyebrow": "Learn Cursor",
-  "hubTitle": "Learn Cursor",
-  "hubBlurb": "Get an AI editor to work on your codebase without wrecking it.",
-  "title": "Learn Cursor AI Coding in 5-Minute Lessons | Iro AI",
-  "h1": "Cursor writes code faster than you can read it. That's the problem to solve.",
-  "metaDescription": "Yes, there is an app to learn Cursor: Iro teaches it in 15 five-minute lessons on iPhone and web, from Tab and chat to agent mode, rules and reviewing edits.",
+  "eyebrow": "Learn Grok Build",
+  "hubTitle": "Learn Grok Build (was Cursor)",
+  "hubBlurb": "Get the AI coding app formerly called Cursor to work on your project without wrecking it.",
+  "title": "Learn Cursor, Now Grok Build, in 5-Minute Lessons | Iro AI",
+  "h1": "Grok Build, the app you knew as Cursor, writes code faster than you can read it.",
+  "metaDescription": "Cursor is called Grok Build since November 2026. Iro teaches it in 6 five-minute lessons on iPhone and web: clear requests, plans, pictures and undoing changes.",
   "keywords": [
+    "learn Grok Build",
+    "Grok Build for beginners",
     "app to learn Cursor",
     "learn Cursor for beginners",
     "Cursor lessons",
@@ -19,28 +21,28 @@
     "Cursor tutorial",
     "AI code editor"
   ],
-  "lede": "Cursor is an AI-first code editor that can edit across files, run terminal commands, and iterate on its own mistakes. The people who get value from it are not the ones who prompt best. They are the ones who review best.",
+  "lede": "Cursor was renamed Grok Build on November 30, 2026; the app itself works as it did before. It is an AI code editor that can edit across files, run terminal commands, and work through its own mistakes. The people who get value from it are not the ones who prompt best. They are the ones who review best.",
   "pills": [
+    "Grok Build",
     "Cursor",
     "AI coding",
-    "Agent mode",
     "Code review"
   ],
-  "about": "Cursor and AI-assisted coding",
+  "about": "Grok Build (formerly Cursor) and AI-assisted coding",
   "level": "Beginner to intermediate",
-  "audience": "Beginners who can read a little code, developers, and technical founders shipping code with AI",
+  "audience": "Beginners building their first app, developers, and technical founders shipping code with AI",
   "teaches": [
-    "Choosing between inline edits, Composer, and Agent mode",
+    "Choosing between Ask, Plan and Agent mode",
     "Writing rules files that survive long sessions",
     "Managing context so the model sees what matters",
     "Reviewing generated code adversarially"
   ],
   "tldr": {
-    "answer": "Yes. Iro is an app that teaches Cursor in 15 lessons of about five minutes each, on iPhone and in any browser. It starts with what Cursor is best for and its Tab, inline edit and chat modes, then moves to agent mode, rules files, debugging, git habits and building a small app end to end. It suits beginners who can read a little code. The skill that matters most is reviewing every AI edit, especially what it deleted, before you accept it.",
+    "answer": "Yes. Iro is an app that teaches Grok Build, the coding app called Cursor until November 30, 2026, in 6 lessons of about five minutes each, on iPhone and in any browser. You start with what it can do for your app, then add pictures and a clip, explain a problem so it gets fixed, ask for a plan before it changes things, undo one change and keep the rest, and add a feature. You don't need to know how to code. The skill that matters most is checking every AI change before you build on it.",
     "bullets": [
-      "15 lessons, about 5 minutes each, on iPhone and the web. One full lesson a day, free.",
-      "Agent mode runs a longer loop, including terminal commands, so commit before it runs.",
-      "Rules files keep Cursor on your conventions; re-mention key files in long sessions."
+      "6 lessons, about 5 minutes each, on iPhone and the web. One full lesson a day, free.",
+      "Agent mode edits files and runs terminal commands, so commit before it runs.",
+      "Rules files keep it on your conventions; re-mention key files in long sessions."
     ]
   },
   "outcomesHeading": "What you'll be able to do",
@@ -52,44 +54,34 @@
   ],
   "lessons": [
     {
-      "t": "What Cursor Is Best For",
+      "t": "What Grok Build Can Do for Your App",
       "dur": "5 min",
-      "blurb": "Why an editor that reads your whole project beats pasting snippets into a chatbot."
+      "blurb": "What the app is good at and a first small change to try."
     },
     {
-      "t": "Tab, Inline Edit, and Chat",
+      "t": "Put Pictures and a Clip in Your App",
       "dur": "5 min",
-      "blurb": "Four surfaces for four sizes of change, and when to use each."
+      "blurb": "Hand over your own files and say exactly where they go."
     },
     {
-      "t": "Giving Cursor the Right Context",
+      "t": "Explain a Problem So It Gets Fixed",
       "dur": "5 min",
-      "blurb": "Two or three named files beat a whole-repo search."
+      "blurb": "Say what you did, what you saw and what should have happened."
     },
     {
-      "t": "Reading an AI Edit Before You Accept It",
+      "t": "Ask for a Plan Before It Changes Things",
       "dur": "5 min",
-      "blurb": "Deletions are the dangerous half of a diff, so read what the edit removed."
+      "blurb": "Read the plan first, while a wrong turn is still cheap."
     },
     {
-      "t": "Agent Mode and Multi-File Changes",
+      "t": "Undo One Change and Keep the Rest",
       "dur": "5 min",
-      "blurb": "How the agent loops through context, edits and commands, and how to keep it on track."
+      "blurb": "Go back one step without losing the work you like."
     },
     {
-      "t": "Rules Files: Teach It Your Codebase",
+      "t": "Add a Shopping List to Your Recipe App",
       "dur": "5 min",
-      "blurb": "Write down only the conventions the model would otherwise guess."
-    },
-    {
-      "t": "Git Workflows and Small Commits",
-      "dur": "5 min",
-      "blurb": "Commit before the agent runs, so every change can be undone."
-    },
-    {
-      "t": "Build a Small App End to End",
-      "dur": "5 min",
-      "blurb": "Get a skeleton running, then add one thing at a time."
+      "blurb": "Put it together: add one real feature and test it."
     }
   ],
   "practice": {
@@ -102,25 +94,25 @@
         "correct": false
       },
       {
-        "text": "Use Composer, name the old and new column, list the migration and test files explicitly, then review each file's diff before accepting.",
+        "text": "Start in Plan mode, name the old and new column, list the migration and test files explicitly, approve the plan, then review each file's diff before keeping it.",
         "correct": true
       },
       {
-        "text": "Use inline edit in each of the fifteen files one at a time.",
+        "text": "Open each of the fifteen files and ask for the change one at a time.",
         "correct": false
       },
       {
-        "text": "Ask Cursor in chat how to do it, then make all the edits by hand.",
+        "text": "Ask in chat how to do it, then make all the edits by hand.",
         "correct": false
       }
     ],
     "revealLabel": "See why the second approach wins",
-    "feedback": "The second option wins on two counts. First, <strong>Composer shows a diff per file</strong>, so you approve fifteen small reviewable changes rather than one opaque result. Second, naming the migration and test files explicitly stops the model guessing at scope, which is where renames usually go wrong. Agent mode with a vague prompt is the expensive failure: passing tests prove the tests still pass, not that the rename was complete or that a migration was not silently rewritten. Inline editing fifteen files is slow and invites you to miss one. Doing it entirely by hand throws away the leverage."
+    "feedback": "The second option wins on two counts. First, <strong>you see the plan before anything changes and a diff per file after</strong>, so you approve fifteen small reviewable changes rather than one opaque result. Second, naming the migration and test files explicitly stops the model guessing at scope, which is where renames usually go wrong. Agent mode with a vague prompt is the expensive failure: passing tests prove the tests still pass, not that the rename was complete or that a migration was not silently rewritten. Going file by file is slow and invites you to miss one. Doing it entirely by hand throws away the leverage."
   },
   "body": [
     {
       "h2": "Three modes, and how much rope to give",
-      "html": "<p>Cursor offers escalating levels of autonomy, and matching the level to the task is most of the skill.</p><ul><li><strong>Inline edit</strong> for a single function or block. You see exactly what changed.</li><li><strong>Composer</strong> for changes across several files. It proposes a diff per file and you accept or reject each one. This is the workhorse.</li><li><strong>Agent mode</strong> for longer tasks where you want it to read the codebase, run commands, watch output, and iterate. Powerful and the easiest to misuse.</li></ul><p>A useful rule: the more files a change touches, the more you want to see diffs rather than outcomes. Agent mode is best on work you could describe precisely to a competent contractor, and worst on work you have not fully thought through yourself.</p>"
+      "html": "<p>Grok Build offers escalating levels of autonomy, and matching the level to the task is most of the skill. You switch modes with the mode picker.</p><ul><li><strong>Ask</strong> reads your project and answers without editing anything. Use it to understand code.</li><li><strong>Plan</strong> asks questions and writes a plan you approve before files change. This is the safe start for anything that touches several files.</li><li><strong>Agent</strong> reads the codebase, edits files, runs commands, watches output and iterates. Powerful and the easiest to misuse.</li></ul><p>The old inline edit box from Cursor is gone since October 2026: select the lines and tell the agent instead. A useful rule: the more files a change touches, the more you want to see a plan and diffs rather than outcomes.</p>"
     },
     {
       "h2": "Rules files, and why they stop working",
@@ -128,38 +120,38 @@
     },
     {
       "h2": "Reviewing generated code",
-      "html": "<p>Cursor writes faster than you read. That inverts where your time goes, and most people have not adjusted: the bottleneck stopped being typing and became reviewing.</p><p>Read a generated diff looking for what is <em>wrong</em>, not checking whether it looks reasonable. Agreeable-looking code is exactly what these models are best at producing. Specifically:</p><ul><li>Does it solve the problem you described, or a slightly different one? This is the most expensive failure and the hardest to spot.</li><li>Did it touch files you did not expect?</li><li>Did it handle the edge case, or add a comment claiming it did?</li><li>Do the tests actually exercise the change, or did the model write tests that pass by construction?</li></ul>"
+      "html": "<p>Grok Build writes faster than you read. That inverts where your time goes, and most people have not adjusted: the bottleneck stopped being typing and became reviewing.</p><p>Read a generated diff looking for what is <em>wrong</em>, not checking whether it looks reasonable. Agreeable-looking code is exactly what these models are best at producing. Specifically:</p><ul><li>Does it solve the problem you described, or a slightly different one? This is the most expensive failure and the hardest to spot.</li><li>Did it touch files you did not expect?</li><li>Did it handle the edge case, or add a comment claiming it did?</li><li>Do the tests actually exercise the change, or did the model write tests that pass by construction?</li></ul>"
     },
     {
-      "h2": "What Cursor does not fix",
+      "h2": "What Grok Build does not fix",
       "html": "<p>An AI editor makes a good engineer faster. It does not make an unclear specification clear. If you cannot describe what you want precisely, the model will produce something plausible in the wrong direction, and you will spend longer unpicking it than you would have spent writing it.</p><p>The skills that compound here are the same ones that transfer to every model release: specifying constraints up front, reading adversarially, and knowing which tasks are faster done by hand.</p>"
     }
   ],
-  "faqHeading": "Cursor questions",
+  "faqHeading": "Grok Build and Cursor questions",
   "faq": [
     {
       "q": "Is there an app to learn Cursor AI coding for beginners?",
-      "a": "Yes. Iro has a Cursor path of 15 lessons, each about five minutes, on iPhone and the web. It starts with what Cursor is best for and its Tab, inline edit and chat modes, then covers context, reviewing AI edits, agent mode, rules files, debugging, git and building a small app end to end. It works best if you can read a little code, and Iro gives you one full lesson a day, free."
+      "a": "Yes. Iro has a path on Grok Build, the new name of Cursor, with 6 lessons of about five minutes each on iPhone and the web. It covers what the app can do for your project, adding pictures and a clip, explaining a problem so it gets fixed, asking for a plan first, undoing one change and adding a feature. If you have never built anything, Iro's Vibecoding path of 15 lessons is the better start. Iro gives you one full lesson a day, free."
     },
     {
-      "q": "What is Cursor?",
-      "a": "Cursor is an AI-first code editor. It offers inline edits for single changes, Composer for multi-file edits reviewed as diffs, and Agent mode, which reads your codebase, edits files, runs terminal commands, and iterates until a task is finished."
+      "q": "Is Cursor the same as Grok Build?",
+      "a": "Yes. Cursor was renamed Grok Build on November 30, 2026. The announcement says the editor, agent sessions and third-party models work as they did before, and the .cursor folder in a project keeps its name."
     },
     {
-      "q": "What is the difference between Composer and Agent mode in Cursor?",
-      "a": "Composer proposes multi-file edits and shows a diff per file for you to accept or reject. Agent mode runs a longer autonomous loop, executing terminal commands and iterating on its own output with less intervention. Use Composer when you want to review each change, and Agent mode for well-specified longer tasks."
+      "q": "What is the difference between Plan and Agent mode in Grok Build?",
+      "a": "Plan mode asks questions and writes a plan that you approve before anything changes. Agent mode searches your codebase, edits several files and runs terminal commands while it works. Use Plan when a change touches many files or you are not sure yet, and Agent for well-specified tasks."
     },
     {
       "q": "What should go in a .cursor/rules file?",
-      "a": "Your conventions, the packages and framework versions you actually use, and patterns specific to your codebase. Keep it short. Rules prevent the model importing non-existent packages or using outdated APIs. Avoid explaining standard patterns, which wastes context."
+      "a": "Your conventions, the packages and framework versions you actually use, and patterns specific to your codebase. Keep it short. Rules prevent the model importing non-existent packages or using outdated APIs. Grok Build also reads an AGENTS.md file."
     },
     {
-      "q": "Why does Cursor stop following my rules mid-session?",
+      "q": "Why does Grok Build stop following my rules mid-session?",
       "a": "Long sessions compact context, which can silently drop rules. If output starts drifting from your conventions, re-mention the rule or the relevant file explicitly rather than assuming it is still in context."
     },
     {
-      "q": "Which AI model should I use inside Cursor?",
-      "a": "Cursor lets you choose, and the picks have real trade-offs. See our guide to choosing an AI model for coding for how the current options compare on agentic work, raw capability, and cost."
+      "q": "Which AI model should I use inside Grok Build?",
+      "a": "You can choose or leave it on Auto. The Free and Plus plans include only Grok Build's own models. See our guide to choosing an AI model for coding for how the options compare on agentic work, raw capability, and cost."
     }
   ],
   "related": [
@@ -186,12 +178,12 @@
       "label": "Which AI model should you use for coding?"
     }
   ],
-  "llmsBlurb": "Iro's Cursor path: 15 five-minute lessons on iPhone and web, from Tab and chat to agent mode, rules files, git habits and reviewing AI edits.",
+  "llmsBlurb": "Iro's path on Grok Build, the coding app formerly called Cursor: 6 five-minute lessons on iPhone and web about clear requests, plans, fixing problems and undoing changes.",
   "ctaHeading": "Practise reviewing AI code.",
   "ctaBody": "Iro turns specification, adversarial review, and knowing when not to delegate into five-minute exercises with feedback.",
   "datePublished": "2026-07-29",
-  "dateModified": "2026-11-25",
-  "lessonsHeading": "Eight of the 15 lessons in Iro's Cursor path",
+  "dateModified": "2026-12-31",
+  "lessonsHeading": "The six lessons in Iro's Grok Build path",
   "hero": {
     "slug": "learn-cursor-guide",
     "alt": "Learn to code with Cursor. The Cursor icon with a pointer.",

@@ -17,7 +17,7 @@ pillar: "ai-learning-apps"
 
 # The best Uxcel alternatives in 2026
 
-> People look past Uxcel for one of three reasons: the paywall comes early, the Pro price is hard to pin down, or they want AI skills for work outside design. Here are the alternatives that answer each one.
+> People look past Uxcel for one of three reasons: the paywall comes early, the Super Iro price is hard to pin down, or they want AI skills for work outside design. Here are the alternatives that answer each one.
 
 **Canonical:** https://tryiro.com/blog/uxcel-alternatives
 **Published:** 2026-12-01
@@ -69,8 +69,8 @@ Iro AI is our app, so weigh this accordingly. Where Uxcel teaches AI through des
 On the three reasons above:
 
 - **Paywall.** Every path is open, and you get one full lesson a day, free, so you can finish a path without paying.
-- **Price.** One price: **$9.99 a month or $49.99 a year**, with a 7-day free trial on the annual plan. Apple bills it in the iPhone app, so you cancel in Settings.
-- **Focus.** **34 learning paths, 522 lessons and 3,000+ exercises across 23 exercise types**, built around everyday work. It runs on iPhone and the web and is rated 4.7 on the US App Store, with 100+ ratings worldwide.
+- **Price.** One price: **$9.99 a month or $59.99 a year**, with a 7-day free trial on the annual plan. Apple bills it in the iPhone app, so you cancel in Settings.
+- **Focus.** **36 learning paths, 700+ lessons (with community paths) and 3,000+ exercises across 23 exercise types**, built around everyday work. It runs on iPhone and the web and is rated 4.7 on the US App Store, with 178 ratings worldwide.
 
 Iro does not teach UX design or offer design certifications. If those are what you want, stay with Uxcel or one of the UX options below. Head-to-head: [Iro AI vs Uxcel](/blog/iro-ai-vs-uxcel).
 
@@ -112,7 +112,7 @@ Yes. Elements of AI is fully free, many Coursera courses can be audited free, Co
 
 **Is Iro AI cheaper than Uxcel?**
 
-At list prices, yes. Iro AI Pro is $9.99 a month or $49.99 a year. Uxcel Pro's US App Store prices run from $24.99 to $38.99 a month and $71.99 to $284.99 a year.
+At list prices, yes. Super Iro is $9.99 a month or $59.99 a year. Uxcel Pro's US App Store prices run from $24.99 to $38.99 a month and $71.99 to $284.99 a year.
 
 **What apps are similar to Uxcel?**
 

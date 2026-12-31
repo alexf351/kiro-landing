@@ -126,7 +126,7 @@
     {
       "id": "instead",
       "heading": "What to try instead",
-      "html": "<ul><li><strong>Free official courses:</strong> Anthropic and OpenAI both run free AI courses, and Google has short intro ones. Start with our <a href=\"/blog/claude-academy-vs-openai-academy\">comparison of the three academies</a>.</li><li><strong>A structured course:</strong> our list of the <a href=\"/blog/best-prompt-engineering-courses\">best prompt engineering courses</a> covers free and paid picks.</li><li><strong>Short daily practice:</strong> Iro AI, the app we make, teaches prompting through 5-minute lessons and exercises on iPhone and the web. You get <a href=\"/free-ai-learning-app\">one full lesson a day, free</a>, and Pro is $9.99 a month or $49.99 a year. Iro has no live teacher and no classmates, so choose a cohort if you need those.</li></ul><p>Still deciding between the two formats? Read <a href=\"/blog/ai-app-vs-ai-bootcamp\">AI learning app vs AI bootcamp</a>.</p>"
+      "html": "<ul><li><strong>Free official courses:</strong> Anthropic and OpenAI both run free AI courses, and Google has short intro ones. Start with our <a href=\"/blog/claude-academy-vs-openai-academy\">comparison of the three academies</a>.</li><li><strong>A structured course:</strong> our list of the <a href=\"/blog/best-prompt-engineering-courses\">best prompt engineering courses</a> covers free and paid picks.</li><li><strong>Short daily practice:</strong> Iro AI, the app we make, teaches prompting through 5-minute lessons and exercises on iPhone and the web. You get <a href=\"/free-ai-learning-app\">one full lesson a day, free</a>, and Super Iro is $9.99 a month or $59.99 a year. Iro has no live teacher and no classmates, so choose a cohort if you need those.</li></ul><p>Still deciding between the two formats? Read <a href=\"/blog/ai-app-vs-ai-bootcamp\">AI learning app vs AI bootcamp</a>.</p>"
     },
     {
       "id": "sources",
@@ -165,7 +165,7 @@
     },
     {
       "q": "What is a cheaper alternative to Outskill?",
-      "a": "Anthropic's and OpenAI's own AI courses are free. For daily practice, Iro AI, the app we make, gives you one full lesson a day, free, with Pro at $9.99 a month."
+      "a": "Anthropic's and OpenAI's own AI courses are free. For daily practice, Iro AI, the app we make, gives you one full lesson a day, free, with Super Iro at $9.99 a month."
     }
   ],
   "readNext": [

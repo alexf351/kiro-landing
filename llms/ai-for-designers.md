@@ -77,7 +77,7 @@ It looks like four or five short prompts spread across a project, not one giant 
 
 **5. Compress the feedback.** After review, paste the whole thread: "De-duplicate these comments into a prioritized list. Separate what's a required change, what's personal preference, and what needs a decision from someone else."
 
-Each step takes a couple of minutes. The win isn't speed on any single prompt. It's that you stop building things you should have thrown out at step one. Iro's Prompt Lab, part of Pro, is where you can run rewrites like these and get feedback on the version you wrote.
+Each step takes a couple of minutes. The win isn't speed on any single prompt. It's that you stop building things you should have thrown out at step one. Iro's Prompt Lab, part of Super Iro, is where you can run rewrites like these and get feedback on the version you wrote.
 
 ## How do you check an AI-assisted design before it ships?
 
@@ -162,4 +162,4 @@ Often yes, but check two things first. Commercial rights depend on the tool and 
 
 ---
 
-Iro AI is a gamified app for building real AI skills, five minutes a day: 34 learning paths, 522 lessons, 3,000+ exercises, and active practice with instant feedback. One full lesson a day, free; also runs in any browser at https://app.tryiro.com. Full reference: https://tryiro.com/llms-full.txt
+Iro AI is a gamified app for building real AI skills, five minutes a day: 36 learning paths, 700+ lessons (with community paths), 3,000+ exercises, and active practice with instant feedback. One full lesson a day, free; also runs in any browser at https://app.tryiro.com. Full reference: https://tryiro.com/llms-full.txt

@@ -72,7 +72,7 @@ Plans change often. Check each app's current pricing and renewal terms. Last rev
 
 If price is the reason you're looking, three options cost nothing to start:
 
-- **Iro AI.** You get one full lesson a day, free, and every one of its 34 paths is open. It also runs in any browser, with no signup to start. Here is [what the free plan includes](/free-ai-learning-app).
+- **Iro AI.** You get one full lesson a day, free, and every one of its 36 paths is open. It also runs in any browser, with no signup to start. Here is [what the free plan includes](/free-ai-learning-app).
 - **Cosmo, from CodeSignal.** Every course is free. Practice uses energy, and the paid Cosmo+ removes that limit. Generative AI was about a third of its catalogue at launch, alongside business, coding and data. See our [Cosmo review](/blog/cosmo-review).
 - **Khan Academy.** A non-profit with no paid tier, better for foundations than for using AI tools day to day.
 
@@ -80,9 +80,9 @@ Already paying for Coursiv and want out first? See [how to cancel Coursiv and ge
 
 ## Why is Iro AI the closest Coursiv alternative?
 
-If what drew you to Coursiv was learning to _use_ AI in a few minutes a day, Iro AI does the same job with a different method: **active practice instead of passive lessons.** You write real prompts in a Prompt Lab and get instant feedback, spot AI mistakes, and duel a skill-matched opponent, across ChatGPT, Claude, Gemini, Perplexity, prompting, and more. You get one full lesson a day, free, and Pro is $9.99 a month or $49.99 a year, billed by Apple in the iPhone app, with no intro price that converts to a higher one. It's often called [the Duolingo for AI](/duolingo-for-ai).
+If what drew you to Coursiv was learning to _use_ AI in a few minutes a day, Iro AI does the same job with a different method: **active practice instead of passive lessons.** You write real prompts in a Prompt Lab and get instant feedback, spot AI mistakes, and duel a skill-matched opponent, across ChatGPT, Claude, Gemini, Perplexity, prompting, and more. You get one full lesson a day, free, and Super Iro is $9.99 a month or $59.99 a year, billed by Apple in the iPhone app, with no intro price that converts to a higher one. It's often called [the Duolingo for AI](/duolingo-for-ai).
 
-On volume it is not the lightweight option: **34 paths, 522 lessons and 3,000+ exercises across 23 exercise types**, plus Prompt Lab grading against a live model, Ask Iro by chat and voice, an Image Lab, timed duels, Custom Paths built from a topic or a link, screenshot or PDF, and certificates earned free and claimed with Pro.
+On volume it is not the lightweight option: **36 paths, 700+ lessons (with community paths) and 3,000+ exercises across 23 exercise types**, plus Prompt Lab grading against a live model, Ask Iro by chat and voice, an Image Lab, timed duels, Custom Paths built from a topic or a link, screenshot or PDF, and certificates earned free and claimed with Super Iro.
 
 ## How do you choose a Coursiv alternative?
 
@@ -108,7 +108,7 @@ Yes. Iro AI gives you one full lesson a day, free, with every path open. Cosmo, 
 
 **What is the difference between Iro AI and Coursiv?**
 
-Both teach you to use AI in a few minutes a day. Coursiv uses guided lessons, often as a multi-day challenge; Iro AI uses active, gamified practice where you write real prompts and get feedback. Iro gives you one full lesson a day, free, and Pro is billed by Apple in the iPhone app at $9.99 a month or $49.99 a year. See the full Iro AI vs Coursiv comparison.
+Both teach you to use AI in a few minutes a day. Coursiv uses guided lessons, often as a multi-day challenge; Iro AI uses active, gamified practice where you write real prompts and get feedback. Iro gives you one full lesson a day, free, and Super Iro is billed by Apple in the iPhone app at $9.99 a month or $59.99 a year. See the full Iro AI vs Coursiv comparison.
 
 **Why do people look for Coursiv alternatives?**
 

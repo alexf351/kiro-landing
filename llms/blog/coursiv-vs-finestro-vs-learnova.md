@@ -62,13 +62,13 @@ Coursiv's refund policy was rewritten on **October 18, 2026**, and it is now muc
 
 Read that in practical terms. If you subscribe, try a lesson on day two and decide it is not for you, you have already used it, so outside the EEA and Switzerland the policy as written does not cover you. The earlier version at least paid out to people who used the app enough; the current one pays out only to people who did not use it at all. That is not hidden and it is not illegal, but it is narrower than most people expect from a subscription refund. If you are already subscribed, see [how to cancel Coursiv and get your money back](/blog/cancel-coursiv).
 
-Finestro does not publish web prices on a page we could read. Customers who bought on its website report paying about **$10 for a one-week trial, then roughly $49.99 a month**. Its US App Store listing shows **$8.99 a month or $59.99 a year**.
+Finestro does not publish web prices on a page we could read. Customers who bought on its website report paying about **$10 for a one-week trial, then roughly $59.99 a month**. Its US App Store listing shows **$8.99 a month or $59.99 a year**.
 
 Finestro's refund policy was rewritten on 29 October 2026. It now says refund requests are **reviewed case by case** and may be granted in full or in part, and it treats a charge **taken after a proper cancellation** as a billing error to be refunded or credited. The earlier version listed forgetting to cancel and not knowing about auto-renewal as reasons that did not qualify, and the new subscription terms still say a trial converts to a paid plan automatically unless you cancel before it ends. The trial deadline is still yours to track.
 
 Separately, and at a lower level of certainty: App Store reviewers and people filing complaints with the Better Business Bureau describe charges continuing after cancellation requests and refunds being refused. Those are user accounts, not findings. Set against them, plenty of customers have no complaint at all.
 
-Learnova's US App Store listing shows in-app purchases from **$9.99 to $59.99**, all named Learnova Pro, without saying which plan each one buys. It is rated 4.6 from 317 ratings. We found no web prices on its own site.
+Learnova's US App Store listing shows in-app purchases from **$9.99 to $59.99**, all named Learnova Super Iro, without saying which plan each one buys. It is rated 4.6 from 317 ratings. We found no web prices on its own site.
 
 On refunds, Learnova's [terms](https://static.learnova-ai.com/terms-and-conditions.html) send App Store and Google Play purchases to the store's own process. For a purchase made from the company directly, they say you cannot cancel or get a refund once the app is downloaded. Buyers in the EU, or anywhere with a legal right to cancel, are asked to give up that right at download. Paddle handles its online orders, and the terms send billing and refund questions there.
 
@@ -83,7 +83,7 @@ If you are considering Learnova, open the subscription details before you subscr
 | **Coursiv** | $6.93 to $39.99 intro, then $39.99 every 4 weeks or $79.99 every 12 weeks | Full refund within 14 days only if unused (since 18 October 2026), usually first payment only | Guided lessons, packaged as a challenge |
 | **Finestro** | Web, reported by customers: about $10 for a week, then about $49.99 a month. App Store: $8.99 a month or $59.99 a year | Case by case since a 29 October 2026 rewrite; charges after a proper cancellation are refunded | Guided lessons and readable modules |
 | **Learnova** | $9.99 to $59.99 in the App Store; no web prices found | Store rules for app purchases; none on direct purchases after download, and EU buyers are asked to give up their right to cancel | Course-style lessons, quizzes, a playground |
-| **Iro AI** (ours) | One full lesson a day, free; $49.99 a year or $9.99 a month | Billed by Apple in the iPhone app, so Apple's refund process applies | Active practice, drills, ranks, an AI coach |
+| **Iro AI** (ours) | One full lesson a day, free; $59.99 a year or $9.99 a month | Billed by Apple in the iPhone app, so Apple's refund process applies | Active practice, drills, ranks, an AI coach |
 
 
 
@@ -105,11 +105,11 @@ Iro AI is our app, so treat this section as an interested party talking. It earn
 
 The method is different from all three: instead of reading lessons about AI, you write real prompts in a Prompt Lab and get them graded, spot AI mistakes, and duel a skill-matched opponent across ChatGPT, Claude, Gemini, Perplexity, prompting and agents. Custom Paths turn any topic you type into a structured path in seconds. Ask Iro, the built-in coach, explains graded answers by chat or voice. People tend to call it [the Duolingo for AI](/duolingo-for-ai).
 
-On the billing question, since that is why you are on this page: Iro gives you one full lesson a day, free, and Pro is **$49.99 a year or $9.99 a month**, the annual plan includes a 7-day free trial, and it is billed through the App Store. There is no discounted intro week that converts to a higher monthly rate, and cancelling is two taps in your iPhone subscription settings rather than an email to support.
+On the billing question, since that is why you are on this page: Iro gives you one full lesson a day, free, and Super Iro is **$59.99 a year or $9.99 a month**, the annual plan includes a 7-day free trial, and it is billed through the App Store. There is no discounted intro week that converts to a higher monthly rate, and cancelling is two taps in your iPhone subscription settings rather than an email to support.
 
 If you would rather not take our word for any of it, the [AI rank quiz](/quiz) is ten questions, about four minutes, no signup and no card.
 
-For like-for-like scale against three video-led products: **34 learning paths, 522 lessons and 3,000+ hands-on exercises across 23 exercise types**, with Prompt Lab grading, Ask Iro by chat and voice, an Image Lab, timed duels, Custom Paths and certificates. Every path is open on the free tier.
+For like-for-like scale against three video-led products: **36 learning paths, 700+ lessons (with community paths) and 3,000+ hands-on exercises across 23 exercise types**, with Prompt Lab grading, Ask Iro by chat and voice, an Image Lab, timed duels, Custom Paths and certificates. Every path is open on the free tier.
 
 ## The 60-second check for any of them
 

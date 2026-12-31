@@ -7,7 +7,7 @@
   "hubBlurb": "Write formulas, clean data, and build models with AI as your spreadsheet copilot.",
   "title": "Learn AI for Excel in 5-Minute Lessons | Iro AI",
   "h1": "Use AI to actually get good at Excel.",
-  "metaDescription": "Yes, there's an app for it: Iro teaches AI for Excel in six five-minute lessons on iPhone and web: formulas from plain English, cleanup, analysis and charts.",
+  "metaDescription": "Yes, there's an app for it: Iro teaches AI for Excel in six five-minute lessons on iPhone and web: formulas, messy columns, wrong totals and monthly sheets.",
   "keywords": [
     "app to learn AI for Excel",
     "AI for Excel lessons",
@@ -37,7 +37,7 @@
     "Verifying AI-generated formulas"
   ],
   "tldr": {
-    "answer": "Yes. Iro is an app that teaches AI for Excel in six short lessons, about five minutes each, on iPhone and in any browser: formulas from plain English, cleaning messy data, asking questions of your data, charts, and using AI inside the spreadsheet with Copilot in Excel, Claude for Excel or Gemini in Sheets. The skill that matters most is checking: AI sometimes invents functions or off-by-one ranges, so you test a result on a few rows before trusting it on 10,000.",
+    "answer": "Yes. Iro is an app that teaches AI for Excel in six short lessons, about five minutes each, on iPhone and in any browser: turning a paper list into a table, asking for the formula you need, cleaning a messy column, finding answers in your data, tracking down a wrong total and building a sheet that works every month. The skill that matters most is checking: AI sometimes invents functions or off-by-one ranges, so you test a result on a few rows before trusting it on 10,000.",
     "bullets": [
       "6 lessons, about 5 minutes each, on iPhone and the web. One full lesson a day, free.",
       "Describe the goal and your columns, let AI write the formula, then test it on a few rows.",
@@ -54,34 +54,34 @@
   ],
   "lessons": [
     {
-      "t": "Formulas From Plain English",
+      "t": "Turn a Paper List Into a Table",
       "dur": "5 min",
-      "blurb": "Describe the goal, your columns and one example row, and AI picks the right function, even one you wouldn't have reached for."
+      "blurb": "Take a photo of a handwritten or printed list and get clean rows and columns back."
     },
     {
-      "t": "Clean Messy Data",
+      "t": "Ask AI for the Formula You Need",
       "dur": "5 min",
-      "blurb": "Show a few messy rows next to one row shaped the way you want, and AI infers the cleanup rules from the pair."
+      "blurb": "Say what you want to know in plain words, name your columns, and get a formula you can test."
     },
     {
-      "t": "Ask Questions of Your Data",
+      "t": "Clean Up a Messy Column",
       "dur": "5 min",
-      "blurb": "Ask a specific question, like which region's revenue fell while volume grew, instead of \"what insights do you see?\""
+      "blurb": "Fix names, dates and numbers written five different ways, and check what changed."
     },
     {
-      "t": "Charts and Takeaways",
+      "t": "Find Answers in Your Spreadsheet",
       "dur": "5 min",
-      "blurb": "Have AI recommend a chart type and explain why, so you learn the pattern behind the choice."
+      "blurb": "Ask a clear question about your data and see which rows the answer comes from."
     },
     {
-      "t": "AI Inside the Spreadsheet",
+      "t": "Find Out Why a Total Is Wrong",
       "dur": "5 min",
-      "blurb": "Use Copilot in Excel, Claude for Excel or Gemini in Sheets, which read the live workbook and put formulas in place."
+      "blurb": "Track down the row or formula behind a number that doesn't add up."
     },
     {
-      "t": "The Spreadsheet Workflow",
+      "t": "Build a Sheet That Works Every Month",
       "dur": "5 min",
-      "blurb": "Save your cleanup prompts, standing questions and checks so a recurring report gets faster every week."
+      "blurb": "Set up a sheet once so next month you only add the new numbers."
     }
   ],
   "practice": {
@@ -131,7 +131,7 @@
   "faq": [
     {
       "q": "Is there an app that teaches AI for Excel in short lessons?",
-      "a": "Yes. Iro has an Excel + AI path of six lessons, each about five minutes, on iPhone and in any web browser. It covers writing formulas from plain English, cleaning messy data, asking questions of your data, choosing charts and using AI inside the spreadsheet, and every lesson ends in a hands-on exercise with feedback. You get one full lesson a day, free."
+      "a": "Yes. Iro has an Excel + AI path of six lessons, each about five minutes, on iPhone and in any web browser. It covers turning a paper list into a table, asking for the formula you need, cleaning a messy column, finding answers in your spreadsheet, finding out why a total is wrong and building a sheet that works every month, and every lesson ends in a hands-on exercise with feedback. You get one full lesson a day, free."
     },
     {
       "q": "Can ChatGPT write Excel formulas?",
@@ -139,19 +139,19 @@
     },
     {
       "q": "Does this work for Google Sheets too?",
-      "a": "Yes, the approach is identical. Just tell the model you're in Google Sheets so it uses the right function names (like ARRAYFORMULA or QUERY). Iro's lessons cover both."
+      "a": "Yes, the approach is identical. Just tell the model you're in Google Sheets so it uses the right function names (like ARRAYFORMULA or QUERY). What you practise in Iro works in both."
     },
     {
       "q": "Is it safe to paste my company data into AI?",
-      "a": "Be careful with sensitive or personal data. Check your company's policy and the tool's data settings. You can often get the same help by pasting a small, anonymized sample instead of the full dataset. Iro covers this in its AI-at-work lessons."
+      "a": "Be careful with sensitive or personal data. Check your company's policy and the tool's data settings. You can often get the same help by pasting a small, anonymized sample instead of the full dataset. Iro teaches you to take names out before you paste."
     },
     {
       "q": "Why did the AI formula give the wrong answer?",
-      "a": "Usually a wrong range, a bad assumption about your data, or a function that behaves differently in your version. That's why the last lesson is about checking: test on a few known rows and read what the formula does. AI is a fast draft, not a final answer."
+      "a": "Usually a wrong range, a bad assumption about your data, or a function that behaves differently in your version. That's why Iro has a lesson on finding out why a total is wrong: test on a few known rows and read what the formula does. AI is a fast draft, not a final answer."
     },
     {
       "q": "Do I need to be good at Excel already?",
-      "a": "No. Beginners can get working formulas immediately, and you'll learn what they mean as you go. Iro starts simple and builds up to cleanup, analysis, and modeling."
+      "a": "No. Beginners can get working formulas immediately, and you'll learn what they mean as you go. Iro starts with turning a list into a table and builds up to a sheet you can reuse every month."
     },
     {
       "q": "Can I upload an Excel file to ChatGPT?",
@@ -194,7 +194,7 @@
   "ctaHeading": "Practice AI for spreadsheets.",
   "ctaBody": "Iro turns formula-writing, cleanup, and error-fixing into five-minute exercises with feedback — so the next messy sheet is a rep you've already done.",
   "datePublished": "2026-07-09",
-  "dateModified": "2026-11-25",
+  "dateModified": "2026-12-31",
   "lessonsHeading": "The six lessons in Iro's Excel + AI path",
   "hero": {
     "slug": "ai-for-excel-guide",

@@ -37,15 +37,15 @@ Read "Product-truth open items" at the bottom too.*
   Describe the roster, not the roster's names, unless Alex says otherwise.
 - **Real features you may reference:**
   - **Prompt Lab** — write a real prompt, scored on clarity, specificity,
-    constraints and context (Pro).
+    constraints and context (Super Iro).
   - **23 exercise types**, including spot-the-hallucination, a 0–100
     trust-calibration dial, delegate-versus-do-it-yourself calls, prompt
     repair, guardrail writing and compression drills.
   - **Ask Iro** — personal AI coach, chat and voice. 10 free Ask Iro
-    questions. Pro: unlimited.
+    questions. Super Iro: unlimited.
   - **Custom Paths** — generate a path on any topic. Depth picker verified in
   app source (DEPTH_LESSON_COUNT): **quick 3 / standard 5 / deep 7 lessons**,
-  plus a starting level (new-to-this → advanced). Pro, and **unlimited** as of
+  plus a starting level (new-to-this → advanced). Super Iro, and **unlimited** as of
     the 2026-09-17 listing — the old 3-a-day / 40-a-month cap is gone, so never
     publish it again. Four intake lanes, verified against `extract-post` v9 (Aug 2026):
     a **topic you type**; a **link** — TikTok, YouTube, Reddit or **any web
@@ -72,25 +72,24 @@ Read "Product-truth open items" at the bottom too.*
     two straight: the app deliberately names Instagram on the screenshot card
     and not on the link field.
   - **Community Paths** — paths built by other learners. Browsing and liking
-    are free; taking one into your library is Pro.
+    are free; taking one into your library is Super Iro.
   - **Lesson podcasts** — any lesson as a 2–3 minute episode with two hosts,
-    Sam and Ava. Pro, live on iOS and the web. No availability qualifier
+    Sam and Ava. Super Iro, live on iOS and the web. No availability qualifier
     needed (confirmed 2026-08-21).
-  - **Image Lab** — 3 images free, up to 10 a day on Pro (not unlimited).
-  - **Prompt library** — 250 prompts across 8 categories (Pro).
+  - **Image Lab** — 3 images free, up to 10 a day on Super Iro (not unlimited).
+  - **Prompt library** — 250 prompts across 8 categories (Super Iro).
   - **Certificates** — one per path, each with a credential ID. **Earned free**
-    by finishing every lesson; *claiming* one with your name, to share, is Pro.
+    by finishing every lesson; *claiming* one with your name, to share, is Super Iro.
     Not accredited and never to be described as a qualification.
-  - **34 built-in learning paths; 522 lessons; 3,000+ exercises.**
+  - **36 built-in learning paths; 700+ lessons (with community paths); 3,000+ exercises.**
 - **Named paths, when a page needs to show breadth:** tool courses for ChatGPT,
-  Claude, Gemini, Grok, Microsoft Copilot, Perplexity, NotebookLM, Cursor,
-  DeepSeek, Suno and ElevenLabs; "Make Money with AI" paths; applied paths
+  Claude, Gemini, Grok, Microsoft Copilot, Perplexity, Gemini Notebook, Grok Build
+  (formerly Cursor), DeepSeek, Suno and ElevenLabs; "Make Money with AI" paths; applied paths
   (Excel, email, slides, vibe coding, agents, automation); role paths (business,
   marketing, finance, managers, healthcare, school, job hunting, productivity).
   Sizes run from 5-lesson sprints to a 33-lesson AI Foundations flagship.
-  **Only 29 of the 34 are individually named anywhere we hold** — the Aug 2026
-  skill-map mirror plus Cursor and DeepSeek from the Sept listing. Do not invent
-  the remainder; write to the count, not to a list you cannot verify.
+  Two paths are new in 4.0.5: Learn a Language With AI and Spot AI Fakes and Scams.
+  The full list with lesson titles is `data/paths.ts` in the app repo.
 - **Never publish which AI models or vendors power Iro's own features** — the
   coach, Image Lab and podcasts included. That is deliberate product policy.
 - **Never claim Android.** iOS and web only; Android is in development with a
@@ -232,7 +231,7 @@ Three errors on 19 August all cut the other way, and all three were factually
 wrong as well as off-message:
 
 1. "Iro covers one subject" — false. Custom Paths and Community Paths cover
-   anything (both Pro).
+   anything (both Super Iro).
 2. "NerdSip's free tier is the most generous cold demo" — false.
    app.tryiro.com is the full product with no signup; their browser surface is
    read-only.
@@ -256,10 +255,10 @@ concessions, or one in the key takeaways, is over-correcting.
 **Never close an FAQ answer by recommending the competitor** on the query the
 page exists to win. Lead with Iro, then qualify.
 
-**Check the Pro gate before claiming a capability.** Custom Paths, Community
+**Check the Super Iro gate before claiming a capability.** Custom Paths, Community
 Paths, Prompt Lab, Image Lab, unlimited Ask Iro, the prompt library, duels and
-certificate claiming are Pro. Free access is one full lesson a day, free, on
-iPhone and on the web, with all 34 curated paths open and no signup to start in
+certificate claiming are Super Iro. Free access is one full lesson a day, free, on
+iPhone and on the web, with all 36 curated paths open and no signup to start in
 the browser.
 
 
@@ -270,13 +269,13 @@ the browser.
 Two of the three below are now closed. Kept rather than deleted, because the
 history is what stops the old numbers coming back.
 
-- **Custom Paths cap: REMOVED 2026-09-17 — Pro is now unlimited.** History, so
+- **Custom Paths cap: REMOVED 2026-09-17 — Super Iro is now unlimited.** History, so
   the old numbers do not creep back: the app-repo brief once said 20 a month,
   Alex corrected it to 3 a day and 40 a month on 2026-08-21, and the App Store
   listing he supplied on 2026-09-17 drops the cap entirely ("unlimited custom
   and community paths"). Publish "unlimited", never a cap.
 - **Lesson podcasts: SETTLED — live on iOS and the web.** Two hosts, Sam and
-  Ava, roughly two to three minutes, Pro. Alex confirmed on 2026-08-21 that the
+  Ava, roughly two to three minutes, Super Iro. Alex confirmed on 2026-08-21 that the
   App Store build is close enough to treat as live and asked that we not carry
   a qualifier we would only have to remove again. Every "in the web app, iOS
   shortly" hedge has been dropped.

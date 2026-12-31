@@ -24,7 +24,7 @@ canonical_llm_reference: "https://tryiro.com/llms-full.txt"
 
 **Learn the building blocks first, then build in a no-code tool.** An agent is a goal, a set of tools it may use, some memory, and checks on what it does. None of that needs code. Visual builders such as Make, Zapier or n8n then let you wire an agent together.
 
-Iro covers the first step: its AI Agents path is 30 five-minute lessons on iPhone and the web, each ending in a hands-on exercise. Lessons include: What Is an AI Agent?, Tools Agents Use, Memory and Context in Agents, Agents vs Prompts vs Automation, Task Decomposition, How Agents Fail, Human-in-the-Loop Design, Personal Agent Tools Landscape, Building Your First Agent Workflow.
+Iro covers the first step: its AI Agents path is 30 five-minute lessons on iPhone and the web, each ending in a hands-on exercise. Lessons include: An Agent Does the Job, Does This Job Need an Agent?, Connect Only the Apps It Needs, When It Has to Ask You, Write Your Bot a Job Description, Which Agent for Which Job?, Set Up a Job That Repeats, Is It Really Done?, Hidden Instructions, Set Up Your Own Bot.
 
 Start with one small, repetitive task with a clear finish line. Iro gives you one full lesson a day, free.
 
@@ -47,7 +47,7 @@ Iro is not only for developers. The agent and automation paths are designed for 
 ## FAQ
 
 **How can I learn to build AI agents without knowing how to code?**  
-Learn the building blocks first: what an agent is, the tools it can use, memory, how to break a task into steps, and where a human should check its work. Then build one in a no-code tool such as Make, Zapier or n8n. Iro's AI Agents path teaches those building blocks in 30 five-minute lessons on iPhone and the web, ending with building your first agent workflow.
+Start by handing one real job to an agent you already have, connect only the apps it needs, decide what it has to ask you first and check its work. Then write your own bot a job description, or build one in a no-code tool such as Make, Zapier or n8n. Iro's AI Agents path teaches those steps in 30 five-minute lessons on iPhone and the web, ending with setting up your own bot.
 
 **Do I need to code to build an AI agent?**  
 No. No-code builders like Make, Zapier and n8n let you set an agent's job in plain language and connect it to your apps visually. What you do need is a clear goal, the right tools, and a check before the agent acts on anything important.
