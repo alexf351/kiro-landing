@@ -109,7 +109,7 @@ If your firm has an AI policy, read it first. If it doesn't, these questions get
 
 The professionals who get the most out of AI aren't the ones who paste the most into it. They write prompts with all the context the model needs and none of the client, and they know which jobs to keep for themselves.
 
-That's a learnable skill, and Iro AI trains it in about five minutes a day. Delegate-versus-do-it-yourself exercises train the call on what to hand off, guardrail-writing drills teach you to set limits inside the prompt, and on Pro the Prompt Lab scores your real prompts on clarity, specificity, constraints and context. If ChatGPT is your main tool, start with [learning ChatGPT properly](/learn-chatgpt).
+That's a learnable skill, and Iro AI trains it in about five minutes a day. Delegate-versus-do-it-yourself exercises train the call on what to hand off, guardrail-writing drills teach you to set limits inside the prompt, and on Pro the Prompt Lab scores your real prompts on clarity, specificity, constraints and context. If ChatGPT is your main tool, start with [learning ChatGPT properly](/learn-chatgpt). If you're setting the rules for a team, our [AI training plan for employees](/blog/ai-training-for-employees) begins with this one.
 
 ## FAQ
 

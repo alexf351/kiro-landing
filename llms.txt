@@ -278,7 +278,7 @@ Human-readable version of this section: https://tryiro.com/editorial-policy
 
 ## Every blog post, by topic
 
-174 posts in 7 topic hubs, newest first within each hub. Generated from the published pages on every deploy (scripts/seo-indexes.mjs).
+175 posts in 7 topic hubs, newest first within each hub. Generated from the published pages on every deploy (scripts/seo-indexes.mjs).
 
 ### [Learn AI from scratch](https://tryiro.com/blog/ai-fluency)
 - [The 7 AI skills to learn in 2027](https://tryiro.com/blog/ai-skills-to-learn-in-2027): The WEF's Future of Jobs Report 2027 ranks AI literacy the #1 skill employers want. The 7 AI skills to learn in 2027, no coding needed, and how to practice each.
@@ -438,6 +438,7 @@ Human-readable version of this section: https://tryiro.com/editorial-policy
 - [How to actually learn ChatGPT in 2026](https://tryiro.com/blog/how-to-learn-chatgpt-in-2026): Most people learn ChatGPT by random experimentation and hit a ceiling. Here's the active-practice method that builds judgment, not memorised prompts.
 
 ### [Using AI at work and school](https://tryiro.com/blog/ai-at-work)
+- [AI training for employees: a four-week plan that takes five minutes a day](https://tryiro.com/blog/ai-training-for-employees): A free four-week AI training plan for any team. One shared task a day, what to measure, and when a workshop is the better choice.
 - [The best AI literacy apps and resources for teachers in 2026](https://tryiro.com/blog/best-ai-literacy-resources-for-teachers): The best AI literacy apps and curricula for teachers in 2026: Code.org, Day of AI, Experience AI, Common Sense and Iro's kit, by grade, format and cost.
 - [The Air Canada chatbot case: what happened, and how to stop a support bot inventing policy](https://tryiro.com/blog/air-canada-chatbot-case): A tribunal held Air Canada liable for its chatbot's wrong bereavement-fare advice. What happened, and how support teams stop AI replies inventing policy.
 - [How to analyze customer feedback with AI and get themes you can trust](https://tryiro.com/blog/how-to-analyze-customer-feedback-with-ai): How to analyze customer feedback with AI: anonymize it, build a codebook, demand counts and quotes with IDs, and spot-check each theme before the roadmap.
