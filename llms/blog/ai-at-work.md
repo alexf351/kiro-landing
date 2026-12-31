@@ -73,7 +73,7 @@ Qualitative work has its own version. [How to analyze customer feedback with AI]
 
 ## Keep people decisions with people
 
-AI can tighten a review's wording, but it has no idea what anyone did this year. The performance review guide draws the line: use AI to structure notes and flag vague or biased language, never to decide a rating, compare people or rank a team. It notes that the EU AI Act lists systems intended to monitor and evaluate workers' performance and behavior as high-risk. The same goes for hiring and discipline. [AI for managers](/ai-for-managers) and [AI for recruiters](/ai-for-recruiters) cover where the help stops.
+AI can tighten a review's wording, but it has no idea what anyone did this year. The performance review guide draws the line: use AI to structure notes and flag vague or biased language, never to decide a rating, compare people or rank a team. It notes that the EU AI Act lists systems intended to monitor and evaluate workers' performance and behavior as high-risk. The same goes for hiring and discipline. [AI for managers](/ai-for-managers) and [AI for recruiters](/ai-for-recruiters) cover where the help stops. To get a whole team practicing, follow the [four-week AI training plan for employees](/blog/ai-training-for-employees).
 
 That line also answers the bigger worry. [Will AI take your job?](/blog/will-ai-take-your-job) argues that AI mostly automates tasks, not whole roles, and that judgment, relationships, accountability and taste are the durable parts. The real risk is a colleague who uses AI well doing the same work faster.
 
@@ -130,6 +130,7 @@ Once these habits are second nature, the next step is handing AI whole multi-ste
 - [The Air Canada chatbot case: what happened, and how to stop a support bot inventing policy](https://tryiro.com/blog/air-canada-chatbot-case) — A tribunal held Air Canada liable for its chatbot's wrong bereavement-fare advice. What happened, and how support teams stop AI replies inventing policy.
 - [How to analyze customer feedback with AI and get themes you can trust](https://tryiro.com/blog/how-to-analyze-customer-feedback-with-ai) — How to analyze customer feedback with AI: anonymize it, build a codebook, demand counts and quotes with IDs, and spot-check each theme before the roadmap.
 - [The best AI literacy apps and resources for teachers in 2026](https://tryiro.com/blog/best-ai-literacy-resources-for-teachers) — The best AI literacy apps and curricula for teachers in 2026: Code.org, Day of AI, Experience AI, Common Sense and Iro's kit, by grade, format and cost.
+- [AI training for employees: a four-week plan that takes five minutes a day](https://tryiro.com/blog/ai-training-for-employees) — A free four-week AI training plan for any team. One shared task a day, what to measure, and when a workshop is the better choice.
 
 ## FAQ
 

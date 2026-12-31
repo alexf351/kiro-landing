@@ -127,7 +127,7 @@ Nibble is paid after a free trial, and Imprint's free tier varies, so check its 
 
 ## Looking for microlearning for your team?
 
-This list is for people learning on their own phone. If you're choosing a microlearning platform to train employees, you need different things: admin dashboards, course authoring, SSO and completion reporting. Look at workplace platforms instead, and judge them on whether your team can finish a lesson in under five minutes on mobile and whether managers can see completion without chasing people. If your team needs to get better at AI tools specifically, Iro works as a personal app each person uses on their own.
+This list is for people learning on their own phone. If you're choosing a microlearning platform to train employees, you need different things: admin dashboards, course authoring, SSO and completion reporting. Look at workplace platforms instead, and judge them on whether your team can finish a lesson in under five minutes on mobile and whether managers can see completion without chasing people. If your team needs to get better at AI tools specifically, Iro works as a personal app each person uses on their own, and our [four-week AI training plan for employees](/blog/ai-training-for-employees) needs no platform at all.
 
 ## Where Iro fits, and where it doesn't
 

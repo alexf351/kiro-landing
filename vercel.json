@@ -1847,6 +1847,10 @@
     {
       "source": "/blog/outskill-review",
       "destination": "/blog/outskill-review.html"
+    },
+    {
+      "source": "/blog/ai-training-for-employees",
+      "destination": "/blog/ai-training-for-employees.html"
     }
   ]
 }

@@ -9,7 +9,7 @@
     <description>Short, practical writing on AI fluency, prompting, AI tools, and the active-practice method that beats endless video courses.</description>
     <language>en-US</language>
     <atom:link href="https://tryiro.com/blog/rss.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sat, 26 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 00:00:00 GMT</lastBuildDate>
     <generator>tryiro.com</generator>
     <copyright>© 2026 Iro AI</copyright>
     <image>
@@ -1582,6 +1582,15 @@
       <dc:creator>Iro AI</dc:creator>
       <category>AI fluency</category>
       <description>Outskill is a real company with free AI workshops. What the paid programs cost, how the refund rules work, and what to check before you buy.</description>
+    </item>
+    <item>
+      <title>AI training for employees: a four-week plan that takes five minutes a day</title>
+      <link>https://tryiro.com/blog/ai-training-for-employees</link>
+      <guid isPermaLink="true">https://tryiro.com/blog/ai-training-for-employees</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+      <dc:creator>Iro AI</dc:creator>
+      <category>AI fluency</category>
+      <description>A free four-week AI training plan for any team. One shared task a day, what to measure, and when a workshop is the better choice.</description>
     </item>
   </channel>
 </rss>
