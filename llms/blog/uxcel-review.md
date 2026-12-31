@@ -60,7 +60,7 @@ App Store reviewers mostly praise the lesson design. The complaint that comes up
 Uxcel has a free **Starter** plan and a paid **Pro** plan billed monthly or yearly, plus a one-time **Lifetime Pro** and team plans.
 
 - **Starter (free):** the first level of every course, limited skill assessments and the arcade games. No card needed.
-- **Pro:** all 60+ courses, career paths, certificates, unlimited assessments and project reviews. Uxcel says annual billing saves about 40%.
+- **Super Iro:** all 60+ courses, career paths, certificates, unlimited assessments and project reviews. Uxcel says annual billing saves about 40%.
 - **Lifetime Pro:** a one-time payment instead of a subscription.
 
 The exact price is the hard part. On the US App Store, Uxcel lists Pro in-app purchases at **$24.99 and $38.99 a month** and **$71.99, $141.99, $143.99 and $284.99 a year**, without saying which one you will be offered. Its web pricing page runs rotating discounts. Check the price on the paywall in front of you, and whether it is a first-year price that renews higher.
@@ -92,10 +92,10 @@ The praise is about polish: clear lessons, good visuals and a game-like feel. Th
 
 Iro AI is our app, so weigh this accordingly. It teaches one thing: using AI tools well, for any job. You write real prompts in the Prompt Lab and get them scored, catch AI mistakes, and duel a skill-matched opponent, across ChatGPT, Claude, Gemini, Perplexity, prompting, agents and automation.
 
-- **Scale:** **34 learning paths, 522 lessons and 3,000+ exercises across 23 exercise types**.
+- **Scale:** **36 learning paths, 700+ lessons (with community paths) and 3,000+ exercises across 23 exercise types**.
 - **Free:** one full lesson a day, with every path open.
-- **Pro:** one price, **$9.99 a month or $49.99 a year**, with a 7-day free trial on the annual plan, billed by Apple in the iPhone app and cancellable in Settings.
-- **Platforms:** iPhone and the web. Rated 4.7 on the US App Store, with 100+ ratings worldwide.
+- **Super Iro:** one price, **$9.99 a month or $59.99 a year**, with a 7-day free trial on the annual plan, billed by Apple in the iPhone app and cancellable in Settings.
+- **Platforms:** iPhone and the web. Rated 4.7 on the US App Store, with 178 ratings worldwide.
 
 For a side-by-side, read [Iro AI vs Uxcel](/blog/iro-ai-vs-uxcel), or see the full list of [Uxcel alternatives](/blog/uxcel-alternatives).
 

@@ -32,7 +32,7 @@ pillar: "ai-learning-apps"
 - Five minutes a day is about thirty hours a year. That is enough to get genuinely good at something narrow, and nowhere near enough to get good at everything.
 - Which is why the subject you choose matters more than the app you choose. Spread thirty hours across twelve topics and you get thirty hours of trivia.
 - Reading-shaped and doing-shaped sessions compound differently. Practice with feedback is what converts time into capability.
-- Iro AI spends the whole thirty hours on one subject: using AI tools well, across 34 curated paths, 522 lessons and 3,000+ exercises.
+- Iro AI spends the whole thirty hours on one subject: using AI tools well, across 36 curated paths, 700+ lessons (with community paths) and 3,000+ exercises.
 
 **Updated for 2027.** We rechecked Nibble's App Store listing on December 12, 2026: it is still $19.99 a month after a free trial, with a 3-month plan at $39.99 and annual plans from $12.99 to $89.99.
 
@@ -78,7 +78,7 @@ What we could verify, and an honest blank where we could not.
 | App | Best for | What you get | Free tier | Platforms |
 | --- | --- | --- | --- | --- |
 | Nibble | Bite-size general knowledge | About 10-minute lessons and quizzes across maths, science, art and history | Free trial, then paid: $19.99 a month, annual plans $12.99 to $89.99 (App Store) | iOS (App Store rating 4.3 from about 47K) |
-| Iro AI _(ours)_ | Using AI tools well | 34 curated paths, 522 lessons, 3,000+ exercises across 23 exercise types | Every path open, one full lesson a day, free | iOS, plus any browser with no signup to start. Android in development. |
+| Iro AI _(ours)_ | Using AI tools well | 36 curated paths, 700+ lessons (with community paths), 3,000+ exercises across 23 exercise types | Every path open, one full lesson a day, free | iOS, plus any browser with no signup to start. Android in development. |
 | Brilliant | Maths, logic, CS foundations | Curated interactive problem sets | Not verified by us | iOS, Android, web |
 | Khan Academy | Academic foundations | Curated courses and exercises, from a non-profit | Free, with no paid tier | iOS, Android, web |
 
@@ -90,13 +90,13 @@ Nibble figures are from its US App Store listing, checked December 12, 2026. Its
 
 ## Where Iro AI fits, and where it does not
 
-**Iro is the version of this bet that concentrates the thirty hours.** Its curated library is about using AI tools well, across 34 paths covering ChatGPT, Claude, Gemini, Perplexity, prompt engineering, agents and automation: 522 lessons and 3,000+ exercises across 23 exercise types.
+**Iro is the version of this bet that concentrates the thirty hours.** Its curated library is about using AI tools well, across 36 paths covering ChatGPT, Claude, Gemini, Perplexity, prompt engineering, agents and automation: 700+ lessons (with community paths) and 3,000+ exercises across 23 exercise types.
 
 And the sessions are doing-shaped. The Prompt Lab has you write an actual prompt and then tells you which part was weak, scoring clarity, specificity, constraints and context. Other exercises have you catch a fabricated citation in an answer that reads perfectly well, or pick between two tools and learn why the other one loses. Duels run the same material against a skill-matched opponent, which is a different kind of pressure and a good test of whether you actually know it.
 
 Streaks, XP and six ranks do the same habit work as any app in this category. The free plan gives you one full lesson a day, so a missed day costs a day rather than a number.
 
-- **You want a curated catalogue written by people.** Iro is not limited to AI &mdash; Custom Paths (a Pro feature) generate a path on any topic you name, from a typed subject, a link, a screenshot or a PDF &mdash; but generated breadth is not the same as a general app's editorially written library, and grazing for pleasure is a legitimate reason to prefer one.
+- **You want a curated catalogue written by people.** Iro is not limited to AI &mdash; Custom Paths (a Super Iro feature) generate a path on any topic you name, from a typed subject, a link, a screenshot or a PDF &mdash; but generated breadth is not the same as a general app's editorially written library, and grazing for pleasure is a legitimate reason to prefer one.
 - **You are on Android.** Iro is iOS plus a web app with no signup to start; Android is in development with a waitlist on the home page.
 
 Open [app.tryiro.com](https://app.tryiro.com) and do one lesson. Two minutes tells you more about whether the format works for you than any comparison page, including this one.
@@ -105,7 +105,7 @@ Open [app.tryiro.com](https://app.tryiro.com) and do one lesson. Two minutes tel
 
 **What is the best Nibble alternative?**
 
-Pick by subject rather than by app, because the format barely differs across the category. For using AI tools well, Iro AI: 34 curated paths, 522 lessons and 3,000+ hands-on exercises. For maths, logic and computer science, Brilliant. For academic foundations at no cost, Khan Academy. If you want broad general knowledge for enjoyment, staying in the general microlearning category is a reasonable answer.
+Pick by subject rather than by app, because the format barely differs across the category. For using AI tools well, Iro AI: 36 curated paths, 700+ lessons (with community paths) and 3,000+ hands-on exercises. For maths, logic and computer science, Brilliant. For academic foundations at no cost, Khan Academy. If you want broad general knowledge for enjoyment, staying in the general microlearning category is a reasonable answer.
 
 **Is Nibble free?**
 
@@ -113,7 +113,7 @@ No. Nibble is a paid app after a free trial. On the US App Store it lists $19.99
 
 **Is there a free app like Nibble?**
 
-Yes. Khan Academy is entirely free, with no paid tier. Iro AI gives you one full lesson a day, free, with every one of its 34 paths open, and it runs in any browser at app.tryiro.com, with no signup to start. Pick the subject first, then the app.
+Yes. Khan Academy is entirely free, with no paid tier. Iro AI gives you one full lesson a day, free, with every one of its 36 paths open, and it runs in any browser at app.tryiro.com, with no signup to start. Pick the subject first, then the app.
 
 **Does five minutes a day actually work?**
 
@@ -125,7 +125,7 @@ Because the streak measures attendance, not learning. If the fastest way to keep
 
 **How is Iro AI different from a general microlearning app?**
 
-Scope and session shape. Iro's curated library covers using AI tools in depth: 34 paths and 3,000+ exercises across 23 exercise types, with Custom Paths (a Pro feature) generate a path on any topic you name, from a typed subject, a link, a screenshot or a PDF for anything else. And the sessions ask you to do things rather than read them, with a Prompt Lab that grades prompts you write on clarity, specificity, constraints and context, plus head-to-head duels matched by rating. It runs on iOS and in any browser at app.tryiro.com, with no signup to start.
+Scope and session shape. Iro's curated library covers using AI tools in depth: 36 paths and 3,000+ exercises across 23 exercise types, with Custom Paths (a Super Iro feature) generate a path on any topic you name, from a typed subject, a link, a screenshot or a PDF for anything else. And the sessions ask you to do things rather than read them, with a Prompt Lab that grades prompts you write on clarity, specificity, constraints and context, plus head-to-head duels matched by rating. It runs on iOS and in any browser at app.tryiro.com, with no signup to start.
 
 ## Read next
 

@@ -45,7 +45,7 @@ The reason this matters: AI outputs _look_ equally confident whether they're tru
 
 **Yes. Iro is an app on iPhone and the web with spot-the-hallucination drills built into its lessons.** You read an AI-style answer, find the claim that isn't true, and get instant feedback on why. A trust-calibration exercise has you rate how far to trust an answer on a 0 to 100 dial, which trains the habit of doubting confident output.
 
-Six of Iro's paths have a lesson on hallucinations: [ChatGPT](/learn-chatgpt) (Avoiding Hallucinations and Bad Answers), [Claude](/learn-claude) (Avoiding Hallucinations and Overtrust), [Gemini](/learn-gemini), [Perplexity](/learn-perplexity) (research traps), [finance](/ai-for-finance) and [healthcare](/ai-for-healthcare). Lessons take about five minutes, so one a day is enough to make the check automatic.
+Iro's AI Foundations path has a whole run of lessons on this, including Why AI Makes Things Up, AI Sounds Sure Even When It's Wrong and Check the Links Under an Answer. [Perplexity](/learn-perplexity) adds one on checking what a source really says. Lessons take about five minutes, so one a day is enough to make the check automatic.
 
 Free browser quiz games are fine for a quick round. Iro is built for doing it daily, alongside the tools you actually use. You get one full lesson a day, free.
 

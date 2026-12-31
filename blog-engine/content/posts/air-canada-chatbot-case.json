@@ -97,7 +97,7 @@
     {
       "id": "practice",
       "heading": "How to get better at catching invented policy",
-      "html": "<p>A checklist catches the errors you look for. Noticing that a smooth, confident answer has no source behind it is a reflex, and reflexes come from repetition.</p><p>Iro AI trains that habit in about five minutes a day. Spot-the-hallucination exercises put a confident wrong answer in front of you, a 0 to 100 trust-calibration dial asks how far you'd actually rely on an output, and guardrail-writing drills practice telling a model what it must not do. The <a href=\"/ai-for-customer-support\">AI for customer support</a> page covers the support side: brand-voice replies, ticket summaries, triage and the never-invent-policy rule. On Pro, you can also generate a Custom Path from a link to your own public help-center page, so you practice on your actual rules.</p>"
+      "html": "<p>A checklist catches the errors you look for. Noticing that a smooth, confident answer has no source behind it is a reflex, and reflexes come from repetition.</p><p>Iro AI trains that habit in about five minutes a day. Spot-the-hallucination exercises put a confident wrong answer in front of you, a 0 to 100 trust-calibration dial asks how far you'd actually rely on an output, and guardrail-writing drills practice telling a model what it must not do. The <a href=\"/ai-for-customer-support\">AI for customer support</a> page covers the support side: brand-voice replies, ticket summaries, triage and the never-invent-policy rule. On Super Iro, you can also generate a Custom Path from a link to your own public help-center page, so you practice on your actual rules.</p>"
     }
   ],
   "faq": [

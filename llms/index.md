@@ -14,7 +14,7 @@ canonical_llm_reference: "https://tryiro.com/llms-full.txt"
 
 # Iro AI — Learn AI Skills | The Duolingo for AI
 
-> Iro AI turns learning AI into a daily game: 5-minute lessons, hands-on prompt practice, custom learning paths, XP, streaks, timed duels, Ask Iro coaching, and an Operator Build skill profile. iOS-first, also in the browser at https://app.tryiro.com. One full lesson a day, free, with all 34 paths open. Pro from $4.17 a month ($49.99 a year with 7-day free trial; or $9.99 a month).
+> Iro AI turns learning AI into a daily game: 5-minute lessons, hands-on prompt practice, custom learning paths, XP, streaks, timed duels, Ask Iro coaching, and an Operator Build skill profile. iOS-first, also in the browser at https://app.tryiro.com. One full lesson a day, free, with all 36 paths open. Super Iro from $5 a month ($59.99 a year with 7-day free trial; or $9.99 a month).
 
 **Website:** https://tryiro.com
 **App Store:** https://apps.apple.com/app/id6759628066
@@ -27,8 +27,8 @@ Iro AI is a mobile microlearning app for AI fluency. It is closer to Duolingo th
 
 ## What you can do in Iro
 
-- **34 learning paths** across Tool Mastery, Creative & Coding, Work & Career, and Core Skills
-- **522 lessons** and **3,000+ exercises** across 23 exercise types
+- **36 learning paths** across Tool Mastery, Creative & Coding, Work & Career, and Core Skills
+- **700+ lessons (with community paths)** and **3,000+ exercises** across 23 exercise types
 - **Prompt Lab** — write real prompts and receive AI-generated feedback
 - **Prompt Library** — 250 copy-ready prompts in 8 categories (writing, coding, career and more): copy one, fill in the blanks, paste it into any AI
 - **Timed duels** — Rating-matched 5-question speed rounds against simulated opponents from a curated pool
@@ -49,8 +49,8 @@ ChatGPT · Claude · Gemini · Perplexity · prompt engineering · AI foundation
 | Plan | Price | Effective rate | Trial |
 | --- | --- | --- | --- |
 | Free | $0 (one full lesson a day, free) | — | No card required |
-| Pro Annual | $49.99 a year | about $4.17 a month | 7-day free trial |
-| Pro Monthly | $9.99 a month | $9.99 a month | — |
+| Super Iro Annual | $59.99 a year | about $5 a month | 7-day free trial |
+| Super Iro Monthly | $9.99 a month | $9.99 a month | — |
 
 Billed by Apple in the iPhone app and by our payment provider on the web. Cancel anytime.
 

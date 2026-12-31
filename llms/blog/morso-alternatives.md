@@ -30,7 +30,7 @@ pillar: "ai-learning-apps"
 - Ignore feature lists. Four checks decide whether a microlearning app works for you: what a session asks of you, how the content is made, what the free tier actually unlocks, and how it behaves on the day you miss.
 - Generated content is the right answer for breadth and the wrong one for depth. If you want to get good at a specific thing, curated beats generated.
 - The strongest signal is whether the session is reading-shaped or doing-shaped. Everything else follows from that.
-- Iro AI is the pick if the specific thing is using AI: 34 curated paths, 522 lessons and 3,000+ hands-on exercises, five minutes a day.
+- Iro AI is the pick if the specific thing is using AI: 36 curated paths, 700+ lessons (with community paths) and 3,000+ hands-on exercises, five minutes a day.
 
 ## The short answer
 
@@ -67,7 +67,7 @@ Same discipline as the rest of this site: we publish what we could verify and ma
 | App | Best for | What you get | Free tier | Platforms |
 | --- | --- | --- | --- | --- |
 | Morso | Any topic you name | AI-generated 3 to 5 minute lessons with quizzes | Free, according to morso.app | Not verified by us |
-| Iro AI _(ours)_ | Using AI tools well | 34 curated paths, 522 lessons, 3,000+ exercises across 23 exercise types | Every path open, one full lesson a day, free | iOS, plus any browser with no signup to start. Android in development. |
+| Iro AI _(ours)_ | Using AI tools well | 36 curated paths, 700+ lessons (with community paths), 3,000+ exercises across 23 exercise types | Every path open, one full lesson a day, free | iOS, plus any browser with no signup to start. Android in development. |
 | Brilliant | Maths, logic, CS foundations | Curated interactive problem sets | Not verified by us | iOS, Android, web |
 | Khan Academy | Academic foundations | Curated courses and exercises, from a non-profit | Free, with no paid tier | iOS, Android, web |
 
@@ -79,11 +79,11 @@ Same discipline as the rest of this site: we publish what we could verify and ma
 
 **Iro is the answer to check one.** The sessions are doing-shaped by construction: the Prompt Lab has you write a real prompt and then scores it on clarity, specificity, constraints and context, telling you which part was weak. Other exercise types have you spot a fabricated citation inside a plausible answer, choose between two tools and find out why one loses, or repair a prompt that is nearly right.
 
-On check two, it is curated: 34 paths, 522 lessons and 3,000+ exercises across 23 exercise types, covering ChatGPT, Claude, Gemini, Perplexity, prompt engineering, agents and automation. Custom Paths exist for generating a path on a topic you name, so the generated format is available; it just sits alongside the curriculum rather than being the whole product.
+On check two, it is curated: 36 paths, 700+ lessons (with community paths) and 3,000+ exercises across 23 exercise types, covering ChatGPT, Claude, Gemini, Perplexity, prompt engineering, agents and automation. Custom Paths exist for generating a path on a topic you name, so the generated format is available; it just sits alongside the curriculum rather than being the whole product.
 
 On check three, every path is open from the start and you get one full lesson a day, free, so the free tier is a real lesson rather than a preview. On check four, that daily lesson is the answer: missing a day costs you a day, not a number you were emotionally attached to.
 
-- **You want a curated library across many subjects.** Iro's curated paths are all about AI. Wine one week and Roman history the next is possible &mdash; Custom Paths (a Pro feature) generate a path on any topic you name, from a typed subject, a link, a screenshot or a PDF &mdash; but those are generated, and a general microlearning app's editorially written catalogue is a different thing.
+- **You want a curated library across many subjects.** Iro's curated paths are all about AI. Wine one week and Roman history the next is possible &mdash; Custom Paths (a Super Iro feature) generate a path on any topic you name, from a typed subject, a link, a screenshot or a PDF &mdash; but those are generated, and a general microlearning app's editorially written catalogue is a different thing.
 - **You are on Android.** Iro is iOS plus a web app with no signup to start. Android is in development with a waitlist on the home page. If you want a native Android app today, that decides it.
 
 The web app at [app.tryiro.com](https://app.tryiro.com) is the fastest way to run check one yourself: open a lesson and see whether it makes you produce anything.
@@ -92,7 +92,7 @@ The web app at [app.tryiro.com](https://app.tryiro.com) is the fastest way to ru
 
 **What is the best Morso alternative?**
 
-It depends on the subject you want. For using AI tools well, Iro AI: 34 curated paths, 522 lessons and 3,000+ hands-on exercises in five-minute sessions. For maths, logic and computer science, Brilliant. For academic foundations at no cost, Khan Academy. If what you specifically wanted was generating a course on any topic you type, that is a different product shape and NerdSip is the closer comparison.
+It depends on the subject you want. For using AI tools well, Iro AI: 36 curated paths, 700+ lessons (with community paths) and 3,000+ hands-on exercises in five-minute sessions. For maths, logic and computer science, Brilliant. For academic foundations at no cost, Khan Academy. If what you specifically wanted was generating a course on any topic you type, that is a different product shape and NerdSip is the closer comparison.
 
 **Is Morso free?**
 
@@ -108,7 +108,7 @@ Not worse, different. Generated content is unbeatable for breadth: you can get a
 
 **Is Iro AI a microlearning app?**
 
-Yes, in format: five-minute daily sessions, streaks, XP and six ranks. Its curated library is narrower than most, covering using AI tools well across 34 paths and 3,000+ exercises, while Custom Paths (a Pro feature) generate a path on any topic you name, from a typed subject, a link, a screenshot or a PDF. That narrowness is the point. It also runs in any browser at app.tryiro.com, with no signup to start, so you can judge the format in about two minutes.
+Yes, in format: five-minute daily sessions, streaks, XP and six ranks. Its curated library is narrower than most, covering using AI tools well across 36 paths and 3,000+ exercises, while Custom Paths (a Super Iro feature) generate a path on any topic you name, from a typed subject, a link, a screenshot or a PDF. That narrowness is the point. It also runs in any browser at app.tryiro.com, with no signup to start, so you can judge the format in about two minutes.
 
 ## Read next
 

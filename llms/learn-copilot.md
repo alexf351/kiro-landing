@@ -9,7 +9,7 @@ keywords: ["app to learn Microsoft Copilot", "Microsoft Copilot lessons on phone
 audience: "Knowledge workers, managers, and teams using Microsoft 365"
 level: "Beginner to advanced"
 date_published: "2026-07-09"
-date_modified: "2026-11-25"
+date_modified: "2026-12-31"
 author: "Iro AI"
 license: "© 2026 Iro AI"
 canonical_llm_reference: "https://tryiro.com/llms-full.txt"
@@ -21,7 +21,7 @@ canonical_llm_reference: "https://tryiro.com/llms-full.txt"
 
 **Canonical page:** https://tryiro.com/learn-copilot
 **App Store:** https://apps.apple.com/app/id6759628066
-**Last updated:** 2026-11-25
+**Last updated:** 2026-12-31
 
 ## In short
 
@@ -41,22 +41,22 @@ Yes. Iro is an app that teaches Microsoft 365 Copilot for work in 16 short lesso
 
 ## All 16 lessons in the Copilot path
 
-1. **Copilot Is Already in Your Tools** (5 min) — Where Copilot lives in Word, Outlook, Excel and Teams, and what it can reach on your behalf.
-2. **Two Brains: Work and Web** (5 min) — When Copilot answers from your organization's files and when it answers from the public web, and how to tell.
-3. **Ask Like a Colleague** (5 min) — The everyday asks: catch me up, find the deck, what do I owe this week.
-4. **What Copilot Can See** (5 min) — Copilot only searches what you could already open yourself, so you know what it will and won't find.
-5. **Prompting Copilot at Work** (5 min) — Brief it the way you'd brief a colleague: the four things a good work prompt names.
-6. **Inbox and Meetings, Handled** (5 min) — Turn long threads and missed meetings into short recaps with decisions and owners.
-7. **Excel: From Data to Answers** (5 min) — Use Copilot to spot what stands out in a table and pick the pivot or chart that shows it.
-8. **Word and PowerPoint: Draft to Deck** (5 min) — Draft in Word from the files you name, then turn the finished doc into a first-pass deck.
-9. **Pages and Notebooks: Keep What's Good** (5 min) — Save a good answer as a shared page, and keep one project's sources in a notebook.
-10. **Find Anything in Seconds** (5 min) — Search by describing what you remember instead of guessing a filename.
-11. **Researcher, Analyst, and Copilot Chat** (5 min) — When to hand deeper work to Copilot's research and analysis agents.
-12. **Build Your Own Agent** (5 min) — Save instructions plus a folder of sources as an agent your team can reuse.
-13. **When Copilot Is Wrong** (5 min) — The common, fixable reasons Copilot gets something wrong, and how to find them fast.
-14. **Your Voice, Your Name** (5 min) — Anything you send under your name is yours to check, so review before you forward.
-15. **Delegate Like a Manager** (5 min) — Hand off recurring work with clear checks and keep the judgment calls yourself.
-16. **Your Copilot Operating System** (5 min) — Put it together: standing routines for catch-ups, recaps and briefs, each with its check.
+1. **What Copilot Can Do for You** (5 min) — Where Copilot sits in Word, Outlook, Excel and Teams, and a first job to try.
+2. **Catch Up on a Week of Messages** (5 min) — Come back from a week away and see what matters first.
+3. **Which Emails Need a Reply Today?** (5 min) — Have Copilot sort a full inbox, then check its picks.
+4. **Find a File Without Its Name** (5 min) — Describe what you remember about a file instead of guessing its name.
+5. **Compare Two Offers in Free Copilot** (5 min) — Put two offers side by side without a paid work plan.
+6. **Who Agreed to What in Teams?** (5 min) — Get decisions and names out of a long chat or a meeting.
+7. **Find the Busy Hour in Excel** (5 min) — Ask a question about a table and see where the answer comes from.
+8. **Turn Notes Into a Visitor Guide** (5 min) — Go from rough notes to a Word page a stranger can follow.
+9. **One Shared List in Copilot Pages** (5 min) — Keep a good answer as a page your whole group can edit.
+10. **Get Ready for Your Next Meeting** (5 min) — Pull the mails and files you need before you walk in.
+11. **Copilot's Researcher and Analyst** (5 min) — When a bigger question is worth handing to Copilot's two agents.
+12. **Let a Copilot Agent Answer Questions** (5 min) — Give an agent your documents so it can answer the questions you always get.
+13. **Turn a Report Into Five Slides** (5 min) — Move from a finished report to a short deck and fix what it got wrong.
+14. **Write a Reply That Sounds Like You** (5 min) — Get a draft in your own tone and check it before you send.
+15. **Turn a To-Do List Into a Team Board** (5 min) — Make a list everybody can see, with a name on every task.
+16. **Final Copilot Mastery Challenge** (5 min) — One job from start to finish with everything you practised.
 
 ## Copilot is only as good as what you point it at
 
@@ -121,8 +121,8 @@ Yes. It works best when your data is formatted as a table, and it can then surfa
 
 ## More AI tools to learn
 
-- [Learn NotebookLM](https://tryiro.com/learn-notebooklm): Turn your own documents into a research assistant that cites its sources.
-- [Learn Cursor](https://tryiro.com/learn-cursor): Get an AI editor to work on your codebase without wrecking it.
+- [Learn Gemini Notebook (was NotebookLM)](https://tryiro.com/learn-notebooklm): Turn your own documents into a research assistant that cites its sources.
+- [Learn Grok Build (was Cursor)](https://tryiro.com/learn-cursor): Get the AI coding app formerly called Cursor to work on your project without wrecking it.
 - [Learn Notion AI](https://tryiro.com/learn-notion-ai): Draft, summarize, extract action items, and ask questions across your workspace.
 - [Learn Canva AI](https://tryiro.com/learn-canva-ai): Design on-brand graphics fast with Canva's Magic Studio AI tools.
 - [Learn ElevenLabs](https://tryiro.com/learn-elevenlabs): Get AI speech that sounds like a person, not an announcer reading a script.
@@ -137,4 +137,4 @@ Yes. It works best when your data is formatted as a table, and it can then surfa
 
 ---
 
-Iro AI is a gamified app for building real AI skills, five minutes a day: 34 learning paths, 522 lessons, 3,000+ exercises, and active practice with instant feedback. One full lesson a day, free; also runs in any browser at https://app.tryiro.com. Full reference: https://tryiro.com/llms-full.txt
+Iro AI is a gamified app for building real AI skills, five minutes a day: 36 learning paths, 700+ lessons (with community paths), 3,000+ exercises, and active practice with instant feedback. One full lesson a day, free; also runs in any browser at https://app.tryiro.com. Full reference: https://tryiro.com/llms-full.txt

@@ -112,7 +112,7 @@ So write the outline before you open any of them. Five lines is enough:
 
 Paste that into Gamma's plan step, Canva's outline or a ChatGPT prompt, and all three return something worth editing. Skip it and you'll spend your credits regenerating. Our page on [AI for presentations](/ai-for-presentations) goes deeper on structuring a talk, and [how to write a prompt](/blog/how-to-write-a-prompt) covers the briefing side.
 
-If you want to get faster at this, Iro AI has an applied path on slides, built from five-minute lessons with instant feedback, and the Prompt Lab (Pro) scores the prompts you write on clarity, specificity, constraints and context. It's practice for the outline-and-brief habit that makes every deck tool better.
+If you want to get faster at this, Iro AI has an applied path on slides, built from five-minute lessons with instant feedback, and the Prompt Lab (Super Iro) scores the prompts you write on clarity, specificity, constraints and context. It's practice for the outline-and-brief habit that makes every deck tool better.
 
 ## FAQ
 

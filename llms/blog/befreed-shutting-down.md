@@ -7,7 +7,7 @@ app_store: "https://apps.apple.com/app/id6759628066"
 language: en-US
 keywords: ["BeFreed shutting down", "is BeFreed shutting down", "BeFreed closing", "BeFreed closed", "BeFreed shut down", "BeFreed export data", "BeFreed refund", "BeFreed not on App Store", "BeFreed review", "is BeFreed worth it", "BeFreed alternatives", "what happened to BeFreed"]
 date_published: "2026-12-03"
-date_modified: "2026-12-03"
+date_modified: "2026-12-31"
 reading_time_minutes: 5
 author: "Alex Furukawa"
 license: "© 2026 Iro AI"
@@ -21,6 +21,7 @@ pillar: "ai-learning-apps"
 
 **Canonical:** https://tryiro.com/blog/befreed-shutting-down
 **Published:** 2026-12-03
+**Updated:** 2026-12-31
 **Reading time:** ~5 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
@@ -86,7 +87,7 @@ That is mainly useful for running the export if you deleted the app.
 
 Pick by the job BeFreed was doing for you. Most people used it for one of three things.
 
-- **Book and talk summaries:** [Blinkist](/blog/blinkist-alternatives) and [Headway](/blog/headway-alternatives) are the direct swaps. Blinkist has a free plan with one hand-picked title a day; Headway starts with a free trial before Premium.
+- **Book and talk summaries:** [Blinkist](/blog/blinkist-alternatives) and [Headway](/blog/headway-alternatives) are the direct swaps. Blinkist has a free plan with one hand-picked title a day; Headway's free plan gives you one summary a day, in text and audio.
 - **Learning on no budget:** Khan Academy is entirely free, from a non-profit, with no paid tier.
 - **A goal about AI:** if the plan you built in BeFreed was about ChatGPT, prompting or AI at work, a practice app teaches it faster than summaries do. That is what Iro AI does.
 
@@ -98,12 +99,12 @@ The full comparison, with prices and free tiers, is in [the best BeFreed alterna
 
 Iro AI is our app, so weigh this accordingly. It teaches one thing: using AI tools well, for any job. Instead of a summary, each five-minute lesson has you do something: write a real prompt and get it scored, catch an AI mistake, or pick the right tool for a task, across ChatGPT, Claude, Gemini, Perplexity, prompting, agents and automation.
 
-- **Scale:** **34 learning paths, 522 lessons and 3,000+ exercises across 23 exercise types**.
+- **Scale:** **36 learning paths, 700+ lessons (with community paths) and 3,000+ exercises across 23 exercise types**.
 - **Free:** one full lesson a day, with every path open.
-- **Pro:** one price, **$9.99 a month or $49.99 a year**, with a 7-day free trial on the annual plan, billed by Apple in the iPhone app and cancellable in Settings.
-- **Platforms:** iPhone and the web, with no Android app yet. Rated 4.7 on the US App Store, with 100+ ratings worldwide.
+- **Super Iro:** one price, **$9.99 a month or $59.99 a year**, with a 7-day free trial on the annual plan, billed by Apple in the iPhone app and cancellable in Settings.
+- **Platforms:** iPhone and the web, with no Android app yet. Rated 4.7 on the US App Store, with 178 ratings worldwide.
 
-If you mostly listened to BeFreed, Iro's lessons also play as two to three minute podcasts on Pro, though its library is about AI rather than every subject.
+If you mostly listened to BeFreed, Iro's lessons also play as two to three minute podcasts on Super Iro, though its library is about AI rather than every subject.
 
 ## Sources
 
@@ -136,7 +137,7 @@ Because BeFreed is closing and no longer takes new users on the App Store or Goo
 
 **What is the best alternative to BeFreed?**
 
-For book and talk summaries, Blinkist and Headway are the closest swaps. Khan Academy is fully free. If your BeFreed goal was about AI, Iro AI teaches it through hands-on practice, one full lesson a day, free, with Pro at $9.99 a month or $49.99 a year.
+For book and talk summaries, Blinkist and Headway are the closest swaps. Khan Academy is fully free. If your BeFreed goal was about AI, Iro AI teaches it through hands-on practice, one full lesson a day, free, with Super Iro at $9.99 a month or $59.99 a year.
 
 ## Read next
 

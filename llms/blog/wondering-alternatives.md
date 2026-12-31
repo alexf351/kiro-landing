@@ -31,7 +31,7 @@ pillar: "ai-learning-apps"
 - NotebookLM is free and does the source-material job, without the course structure or the habit loop.
 - Brilliant is the closest premium alternative for maths, science and computing, with real interactivity and a much larger catalogue.
 - If you only wanted the any-topic generator, several apps now include one, so that feature alone should not decide your subscription.
-- On price, Wondering Pro is $90 a year on annual billing against Iro Pro at $49.99, and the quoted monthly figure is an early-supporter rate rather than the standing one.
+- On price, Wondering Super Iro is $90 a year on annual billing against Super Iro at $59.99, and the quoted monthly figure is an early-supporter rate rather than the standing one.
 
 ## Why people look for an alternative
 
@@ -49,7 +49,7 @@ We make one of the apps below, so read this with that in mind. It is flagged whe
 
 ## The alternatives, honestly
 
-**Iro AI (ours).** A single-subject app for getting good at using AI: 34 paths, 522 lessons and 3,000+ hands-on exercises across ChatGPT, Claude, Gemini, Perplexity, prompting, agents, automation and AI for specific jobs. You write real prompts and get them graded against a live model, spot hallucinations, and duel a skill-matched opponent. It also builds a course from a topic you type, a TikTok, YouTube or Reddit link, any web page, a post shared straight from TikTok or Instagram, a screenshot or a PDF, so it covers Wondering's source-material ground too — and for TikTok and YouTube it works from what is actually said in the video, not just the caption. Free tier with every path open; Pro is $49.99 a year, about $4.17 a month, or $9.99 monthly. That undercuts Wondering Pro, which is $7.50 a month on annual billing, or $90 a year, by roughly 45%. iOS and web, Android in development.
+**Iro AI (ours).** A single-subject app for getting good at using AI: 36 paths, 700+ lessons (with community paths) and 3,000+ hands-on exercises across ChatGPT, Claude, Gemini, Perplexity, prompting, agents, automation and AI for specific jobs. You write real prompts and get them graded against a live model, spot hallucinations, and duel a skill-matched opponent. It also builds a course from a topic you type, a TikTok, YouTube or Reddit link, any web page, a post shared straight from TikTok or Instagram, a screenshot or a PDF, so it covers Wondering's source-material ground too — and for TikTok and YouTube it works from what is actually said in the video, not just the caption. Free tier with every path open; Super Iro is $59.99 a year, about $5 a month, or $9.99 monthly. That undercuts Wondering Super Iro, which is $7.50 a month on annual billing, or $90 a year, by about a third. iOS and web, Android in development.
 
 **Brilliant.** The strongest premium alternative for breadth with real interactivity, particularly maths, science, computer science and logic. Much larger catalogue than any new app, genuinely well-made problems rather than explanations with a quiz attached. Weaker if your interests are outside its subject range, and it will not build a course from a document you supply.
 
@@ -113,9 +113,9 @@ Not at the time of writing. It is in early access on iOS and the web. If you are
 
 Three things: a structure that decides what comes next so you are not choosing, feedback on work you produced rather than only explanation, and a reason to return tomorrow. Apps that supply explanation alone tend to be enjoyed once and abandoned, which is the same failure mode as a saved video playlist.
 
-**Is there a cheaper alternative to Wondering Pro?**
+**Is there a cheaper alternative to Wondering Super Iro?**
 
-Yes. Wondering Pro is $7.50 a month on annual billing, which is $90 a year, and that figure is an early-supporter founding rate. Iro AI, which is ours, is $49.99 a year or $9.99 a month, roughly 45% less annually, with every learning path open on the free tier. NotebookLM is free if you only need your own documents turned into something usable.
+Yes. Wondering Super Iro is $7.50 a month on annual billing, which is $90 a year, and that figure is an early-supporter founding rate. Iro AI, which is ours, is $59.99 a year or $9.99 a month, about a third less a year, with every learning path open on the free tier. NotebookLM is free if you only need your own documents turned into something usable.
 
 ## Read next
 

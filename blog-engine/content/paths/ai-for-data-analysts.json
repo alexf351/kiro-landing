@@ -142,7 +142,7 @@
     },
     {
       "q": "Is it safe to paste company data into AI?",
-      "a": "Be careful with sensitive or personal data. Check your company's policy and the tool's data settings. You usually get the same help by pasting the schema and a small, anonymized sample instead of the full dataset. Iro covers this in its AI-at-work lessons."
+      "a": "Be careful with sensitive or personal data. Check your company's policy and the tool's data settings. You usually get the same help by pasting the schema and a small, anonymized sample instead of the full dataset. Iro teaches you to take names out before you paste."
     },
     {
       "q": "What's the best way for a data analyst to learn AI?",

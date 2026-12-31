@@ -88,7 +88,7 @@ Iro AI's [ChatGPT path](/learn-chatgpt) is built around exactly this loop, just 
 
 Pick one real task. Run it through the five-step loop above. Compare against one other model. Edit before you ship.
 
-If you want a structured version of this, Iro AI's [ChatGPT path](/learn-chatgpt) has the curriculum, the feedback, and the streaks built in. One full lesson a day, free; Pro from $4.17 a month ($49.99 a year) with a 7-day free trial.
+If you want a structured version of this, Iro AI's [ChatGPT path](/learn-chatgpt) has the curriculum, the feedback, and the streaks built in. One full lesson a day, free; Super Iro from $5 a month ($59.99 a year) with a 7-day free trial.
 
 Or warm up with the [free AI IQ test](/quiz): 10 questions, about 4 minutes, tells you exactly where your weakest topic is.
 

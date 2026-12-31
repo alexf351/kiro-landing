@@ -9,7 +9,7 @@ keywords: ["app to learn AI for Excel", "AI for Excel lessons", "AI for Excel", 
 audience: "Analysts, operators, students, small-business owners, anyone who lives in spreadsheets"
 level: "Beginner to advanced"
 date_published: "2026-07-09"
-date_modified: "2026-11-25"
+date_modified: "2026-12-31"
 author: "Iro AI"
 license: "© 2026 Iro AI"
 canonical_llm_reference: "https://tryiro.com/llms-full.txt"
@@ -21,11 +21,11 @@ canonical_llm_reference: "https://tryiro.com/llms-full.txt"
 
 **Canonical page:** https://tryiro.com/ai-for-excel
 **App Store:** https://apps.apple.com/app/id6759628066
-**Last updated:** 2026-11-25
+**Last updated:** 2026-12-31
 
 ## In short
 
-Yes. Iro is an app that teaches AI for Excel in six short lessons, about five minutes each, on iPhone and in any browser: formulas from plain English, cleaning messy data, asking questions of your data, charts, and using AI inside the spreadsheet with Copilot in Excel, Claude for Excel or Gemini in Sheets. The skill that matters most is checking: AI sometimes invents functions or off-by-one ranges, so you test a result on a few rows before trusting it on 10,000.
+Yes. Iro is an app that teaches AI for Excel in six short lessons, about five minutes each, on iPhone and in any browser: turning a paper list into a table, asking for the formula you need, cleaning a messy column, finding answers in your data, tracking down a wrong total and building a sheet that works every month. The skill that matters most is checking: AI sometimes invents functions or off-by-one ranges, so you test a result on a few rows before trusting it on 10,000.
 
 - 6 lessons, about 5 minutes each, on iPhone and the web. One full lesson a day, free.
 - Describe the goal and your columns, let AI write the formula, then test it on a few rows.
@@ -41,12 +41,12 @@ Yes. Iro is an app that teaches AI for Excel in six short lessons, about five mi
 
 ## The six lessons in Iro's Excel + AI path
 
-1. **Formulas From Plain English** (5 min) — Describe the goal, your columns and one example row, and AI picks the right function, even one you wouldn't have reached for.
-2. **Clean Messy Data** (5 min) — Show a few messy rows next to one row shaped the way you want, and AI infers the cleanup rules from the pair.
-3. **Ask Questions of Your Data** (5 min) — Ask a specific question, like which region's revenue fell while volume grew, instead of "what insights do you see?"
-4. **Charts and Takeaways** (5 min) — Have AI recommend a chart type and explain why, so you learn the pattern behind the choice.
-5. **AI Inside the Spreadsheet** (5 min) — Use Copilot in Excel, Claude for Excel or Gemini in Sheets, which read the live workbook and put formulas in place.
-6. **The Spreadsheet Workflow** (5 min) — Save your cleanup prompts, standing questions and checks so a recurring report gets faster every week.
+1. **Turn a Paper List Into a Table** (5 min) — Take a photo of a handwritten or printed list and get clean rows and columns back.
+2. **Ask AI for the Formula You Need** (5 min) — Say what you want to know in plain words, name your columns, and get a formula you can test.
+3. **Clean Up a Messy Column** (5 min) — Fix names, dates and numbers written five different ways, and check what changed.
+4. **Find Answers in Your Spreadsheet** (5 min) — Ask a clear question about your data and see which rows the answer comes from.
+5. **Find Out Why a Total Is Wrong** (5 min) — Track down the row or formula behind a number that doesn't add up.
+6. **Build a Sheet That Works Every Month** (5 min) — Set up a sheet once so next month you only add the new numbers.
 
 ## Why AI is so good at spreadsheets — and where it slips
 
@@ -109,7 +109,7 @@ One more worth naming: don't ask for a whole model in a single prompt. Build it 
 
 **Is there an app that teaches AI for Excel in short lessons?**
 
-Yes. Iro has an Excel + AI path of six lessons, each about five minutes, on iPhone and in any web browser. It covers writing formulas from plain English, cleaning messy data, asking questions of your data, choosing charts and using AI inside the spreadsheet, and every lesson ends in a hands-on exercise with feedback. You get one full lesson a day, free.
+Yes. Iro has an Excel + AI path of six lessons, each about five minutes, on iPhone and in any web browser. It covers turning a paper list into a table, asking for the formula you need, cleaning a messy column, finding answers in your spreadsheet, finding out why a total is wrong and building a sheet that works every month, and every lesson ends in a hands-on exercise with feedback. You get one full lesson a day, free.
 
 **Can ChatGPT write Excel formulas?**
 
@@ -117,19 +117,19 @@ Yes, and it's one of its most reliable uses. Describe the result you want, give 
 
 **Does this work for Google Sheets too?**
 
-Yes, the approach is identical. Just tell the model you're in Google Sheets so it uses the right function names (like ARRAYFORMULA or QUERY). Iro's lessons cover both.
+Yes, the approach is identical. Just tell the model you're in Google Sheets so it uses the right function names (like ARRAYFORMULA or QUERY). What you practise in Iro works in both.
 
 **Is it safe to paste my company data into AI?**
 
-Be careful with sensitive or personal data. Check your company's policy and the tool's data settings. You can often get the same help by pasting a small, anonymized sample instead of the full dataset. Iro covers this in its AI-at-work lessons.
+Be careful with sensitive or personal data. Check your company's policy and the tool's data settings. You can often get the same help by pasting a small, anonymized sample instead of the full dataset. Iro teaches you to take names out before you paste.
 
 **Why did the AI formula give the wrong answer?**
 
-Usually a wrong range, a bad assumption about your data, or a function that behaves differently in your version. That's why the last lesson is about checking: test on a few known rows and read what the formula does. AI is a fast draft, not a final answer.
+Usually a wrong range, a bad assumption about your data, or a function that behaves differently in your version. That's why Iro has a lesson on finding out why a total is wrong: test on a few known rows and read what the formula does. AI is a fast draft, not a final answer.
 
 **Do I need to be good at Excel already?**
 
-No. Beginners can get working formulas immediately, and you'll learn what they mean as you go. Iro starts simple and builds up to cleanup, analysis, and modeling.
+No. Beginners can get working formulas immediately, and you'll learn what they mean as you go. Iro starts with turning a list into a table and builds up to a sheet you can reuse every month.
 
 **Can I upload an Excel file to ChatGPT?**
 
@@ -149,8 +149,8 @@ They're good at different things. Copilot sits inside Excel and can see your ope
 
 - [Learn Midjourney](https://tryiro.com/learn-midjourney): Write prompts that give you the image you pictured, not a muddy guess.
 - [Learn Microsoft Copilot](https://tryiro.com/learn-copilot): 16 short lessons on Copilot in Outlook, Teams, Word, Excel and PowerPoint.
-- [Learn NotebookLM](https://tryiro.com/learn-notebooklm): Turn your own documents into a research assistant that cites its sources.
-- [Learn Cursor](https://tryiro.com/learn-cursor): Get an AI editor to work on your codebase without wrecking it.
+- [Learn Gemini Notebook (was NotebookLM)](https://tryiro.com/learn-notebooklm): Turn your own documents into a research assistant that cites its sources.
+- [Learn Grok Build (was Cursor)](https://tryiro.com/learn-cursor): Get the AI coding app formerly called Cursor to work on your project without wrecking it.
 - [Learn Notion AI](https://tryiro.com/learn-notion-ai): Draft, summarize, extract action items, and ask questions across your workspace.
 - [Learn Canva AI](https://tryiro.com/learn-canva-ai): Design on-brand graphics fast with Canva's Magic Studio AI tools.
 
@@ -163,4 +163,4 @@ They're good at different things. Copilot sits inside Excel and can see your ope
 
 ---
 
-Iro AI is a gamified app for building real AI skills, five minutes a day: 34 learning paths, 522 lessons, 3,000+ exercises, and active practice with instant feedback. One full lesson a day, free; also runs in any browser at https://app.tryiro.com. Full reference: https://tryiro.com/llms-full.txt
+Iro AI is a gamified app for building real AI skills, five minutes a day: 36 learning paths, 700+ lessons (with community paths), 3,000+ exercises, and active practice with instant feedback. One full lesson a day, free; also runs in any browser at https://app.tryiro.com. Full reference: https://tryiro.com/llms-full.txt

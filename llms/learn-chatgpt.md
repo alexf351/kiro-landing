@@ -65,7 +65,7 @@ Iro's daily lesson covers the practice minutes for you: a short lesson with hand
 
 - Platform: iPhone and the web (Android in development)
 - Session length: ~5 minutes
-- Pricing: One full lesson a day, free; Pro from $4.17 a month ($49.99 a year with 7-day free trial, or Monthly $9.99 a month)
+- Pricing: One full lesson a day, free; Super Iro from $5 a month ($59.99 a year with 7-day free trial, or Monthly $9.99 a month)
 - Related paths: Prompt engineering, AI agents, AI foundations, Vibe coding
 
 ## FAQ

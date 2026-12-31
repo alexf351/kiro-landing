@@ -22,9 +22,9 @@ canonical_llm_reference: "https://tryiro.com/llms-full.txt"
 
 ## Is there an app to learn Perplexity AI for research?
 
-**Yes. Iro teaches Perplexity for research in 16 lessons of about five minutes each**, on iPhone and in any browser. Each lesson ends in a hands-on exercise with instant feedback.
+**Yes. Iro teaches Perplexity for research in 5 lessons of about five minutes each**, on iPhone and in any browser. Each lesson ends in a hands-on exercise with instant feedback.
 
-Lessons include: What AI Search Is Best For, Perplexity vs Chatbots vs Google, Asking Searchable Questions, Reading Citations Critically, Modes and Models in Perplexity, Checking Source Quality, Finding Recent Information, Researching a Market, Summarizing Multiple Sources, Avoiding Research Traps and Hallucinations.
+The five lessons are: What Perplexity Can Do for You, Check What the Source Really Says, Tell Perplexity Where to Look, Research Before You Spend Real Money, Decide on a Job in Another City.
 
 Iro builds research habits in short daily reps. One full lesson a day, free.
 
@@ -41,10 +41,10 @@ AI search can speed up research, but it does not remove the need to evaluate sou
 ## FAQ
 
 **Is there an app to learn Perplexity AI for research?**  
-Yes. Iro has a Perplexity path of 16 lessons, each about five minutes, on iPhone and the web. It covers asking searchable questions, reading citations critically, checking source quality, finding recent information, summarizing multiple sources and avoiding research traps, and every lesson ends in a hands-on exercise with feedback. Iro gives you one full lesson a day, free.
+Yes. Iro has a Perplexity path of 5 lessons, each about five minutes, on iPhone and the web. It covers what Perplexity is good at, checking what a source really says, telling it where to look, researching a big purchase and weighing up a job in another city, and every lesson ends in a hands-on exercise with feedback. Iro gives you one full lesson a day, free.
 
 **How long does it take to learn Perplexity?**  
-At one five-minute lesson a day, Iro's 16-lesson Perplexity path takes a little over two weeks. The lessons on searchable questions and reading citations pay off from the first few days.
+At one five-minute lesson a day, Iro's 5-lesson Perplexity path takes a week. The lesson on checking what a source really says comes second, so it pays off right away.
 
 **Does Iro cover Perplexity?**  
 Yes. Perplexity is included in Iro’s AI tool coverage.
