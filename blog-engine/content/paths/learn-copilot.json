@@ -53,84 +53,84 @@
   ],
   "lessons": [
     {
-      "t": "Copilot Is Already in Your Tools",
+      "t": "What Copilot Can Do for You",
       "dur": "5 min",
-      "blurb": "Where Copilot lives in Word, Outlook, Excel and Teams, and what it can reach on your behalf."
+      "blurb": "Where Copilot sits in Word, Outlook, Excel and Teams, and a first job to try."
     },
     {
-      "t": "Two Brains: Work and Web",
+      "t": "Catch Up on a Week of Messages",
       "dur": "5 min",
-      "blurb": "When Copilot answers from your organization's files and when it answers from the public web, and how to tell."
+      "blurb": "Come back from a week away and see what matters first."
     },
     {
-      "t": "Ask Like a Colleague",
+      "t": "Which Emails Need a Reply Today?",
       "dur": "5 min",
-      "blurb": "The everyday asks: catch me up, find the deck, what do I owe this week."
+      "blurb": "Have Copilot sort a full inbox, then check its picks."
     },
     {
-      "t": "What Copilot Can See",
+      "t": "Find a File Without Its Name",
       "dur": "5 min",
-      "blurb": "Copilot only searches what you could already open yourself, so you know what it will and won't find."
+      "blurb": "Describe what you remember about a file instead of guessing its name."
     },
     {
-      "t": "Prompting Copilot at Work",
+      "t": "Compare Two Offers in Free Copilot",
       "dur": "5 min",
-      "blurb": "Brief it the way you'd brief a colleague: the four things a good work prompt names."
+      "blurb": "Put two offers side by side without a paid work plan."
     },
     {
-      "t": "Inbox and Meetings, Handled",
+      "t": "Who Agreed to What in Teams?",
       "dur": "5 min",
-      "blurb": "Turn long threads and missed meetings into short recaps with decisions and owners."
+      "blurb": "Get decisions and names out of a long chat or a meeting."
     },
     {
-      "t": "Excel: From Data to Answers",
+      "t": "Find the Busy Hour in Excel",
       "dur": "5 min",
-      "blurb": "Use Copilot to spot what stands out in a table and pick the pivot or chart that shows it."
+      "blurb": "Ask a question about a table and see where the answer comes from."
     },
     {
-      "t": "Word and PowerPoint: Draft to Deck",
+      "t": "Turn Notes Into a Visitor Guide",
       "dur": "5 min",
-      "blurb": "Draft in Word from the files you name, then turn the finished doc into a first-pass deck."
+      "blurb": "Go from rough notes to a Word page a stranger can follow."
     },
     {
-      "t": "Pages and Notebooks: Keep What's Good",
+      "t": "One Shared List in Copilot Pages",
       "dur": "5 min",
-      "blurb": "Save a good answer as a shared page, and keep one project's sources in a notebook."
+      "blurb": "Keep a good answer as a page your whole group can edit."
     },
     {
-      "t": "Find Anything in Seconds",
+      "t": "Get Ready for Your Next Meeting",
       "dur": "5 min",
-      "blurb": "Search by describing what you remember instead of guessing a filename."
+      "blurb": "Pull the mails and files you need before you walk in."
     },
     {
-      "t": "Researcher, Analyst, and Copilot Chat",
+      "t": "Copilot's Researcher and Analyst",
       "dur": "5 min",
-      "blurb": "When to hand deeper work to Copilot's research and analysis agents."
+      "blurb": "When a bigger question is worth handing to Copilot's two agents."
     },
     {
-      "t": "Build Your Own Agent",
+      "t": "Let a Copilot Agent Answer Questions",
       "dur": "5 min",
-      "blurb": "Save instructions plus a folder of sources as an agent your team can reuse."
+      "blurb": "Give an agent your documents so it can answer the questions you always get."
     },
     {
-      "t": "When Copilot Is Wrong",
+      "t": "Turn a Report Into Five Slides",
       "dur": "5 min",
-      "blurb": "The common, fixable reasons Copilot gets something wrong, and how to find them fast."
+      "blurb": "Move from a finished report to a short deck and fix what it got wrong."
     },
     {
-      "t": "Your Voice, Your Name",
+      "t": "Write a Reply That Sounds Like You",
       "dur": "5 min",
-      "blurb": "Anything you send under your name is yours to check, so review before you forward."
+      "blurb": "Get a draft in your own tone and check it before you send."
     },
     {
-      "t": "Delegate Like a Manager",
+      "t": "Turn a To-Do List Into a Team Board",
       "dur": "5 min",
-      "blurb": "Hand off recurring work with clear checks and keep the judgment calls yourself."
+      "blurb": "Make a list everybody can see, with a name on every task."
     },
     {
-      "t": "Your Copilot Operating System",
+      "t": "Final Copilot Mastery Challenge",
       "dur": "5 min",
-      "blurb": "Put it together: standing routines for catch-ups, recaps and briefs, each with its check."
+      "blurb": "One job from start to finish with everything you practised."
     }
   ],
   "practice": {
@@ -231,7 +231,7 @@
   "ctaHeading": "Practice Microsoft Copilot prompts.",
   "ctaBody": "Iro turns grounded prompting across Word, Excel, Outlook, and Teams into five-minute reps with feedback, so Copilot saves you time instead of generating filler.",
   "datePublished": "2026-07-09",
-  "dateModified": "2026-11-25",
+  "dateModified": "2026-12-31",
   "lessonsHeading": "All 16 lessons in the Copilot path",
   "hero": {
     "slug": "learn-copilot-guide",

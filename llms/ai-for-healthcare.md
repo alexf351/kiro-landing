@@ -22,9 +22,9 @@ canonical_llm_reference: "https://tryiro.com/llms-full.txt"
 
 ## How can nurses learn to use AI at work? Is there an app for that?
 
-**Yes. Iro's AI for Healthcare path teaches nurses and other clinicians to use AI in 15 lessons of about five minutes each**, on iPhone and in any browser. Every lesson ends in a hands-on exercise on made-up scenarios, never real patient data.
+**Yes. Iro's AI for Healthcare path has 6 lessons of about five minutes each on using AI around a doctor's visit, for people who work in a practice and for patients**, on iPhone and in any browser. Every lesson ends in a hands-on exercise on made-up scenarios, never real patient data.
 
-Clinical scribe and documentation tools are things your employer provides. Iro teaches the judgment to use them, and general assistants like ChatGPT and Claude, safely. Lessons include: Clinical Documentation AI, Patient Communication AI, Healthcare Data & Privacy, Healthcare AI Hallucinations, Clinical Decision Support, Medical Billing & Coding AI, Clinical AI Safety.
+Clinical scribe and documentation tools are things your employer provides, and Iro doesn't teach them. It teaches everyday uses of general assistants like ChatGPT and Claude, and where to stop and ask a person. Lessons include: What AI Can Do Around a Doctor's Visit, Get a Medical Letter in Plain Words, Use Your Ten Minutes With the Doctor, Write a Notice Patients Understand, Practice Calming an Upset Visitor, Take Your Mother to Her Appointment.
 
 Iro is not medical advice or clinical training; your organization's policies come first. One full lesson a day, free.
 
@@ -47,10 +47,10 @@ The healthcare path is built for clinicians, residents, medical students, nurses
 ## FAQ
 
 **How can nurses learn to use AI at work?**  
-Start with low-risk uses like drafting patient education material, summarizing guidelines and handling admin, and learn the checks before anything clinical. Iro's AI for Healthcare path covers documentation, patient communication, privacy, hallucinations and clinical AI safety in 15 five-minute lessons on iPhone and the web. Follow your employer's AI policy, and never paste identifiable patient information into a public chatbot.
+Start with low-risk uses like drafting patient education material, summarizing guidelines and handling admin, and learn the checks before anything clinical. Iro's AI for Healthcare path covers putting medical letters into plain words, writing notices patients understand, practising a calm answer to an upset visitor and preparing for an appointment, in 6 five-minute lessons on iPhone and the web. Follow your employer's AI policy, and never paste identifiable patient information into a public chatbot.
 
 **Is there an app to help nurses learn AI?**  
-Yes. Iro is an app with an AI for Healthcare path of 15 short lessons, about five minutes each, that works on iPhone and in a browser. It teaches AI skills, not medicine, and you get one full lesson a day, free.
+Yes. Iro is an app with an AI for Healthcare path of 6 short lessons, about five minutes each, that works on iPhone and in a browser. It teaches AI skills, not medicine, and you get one full lesson a day, free.
 
 **Is Iro medical advice?**  
 No. Iro teaches AI skills. It does not provide medical advice, diagnosis, or treatment recommendations. Always follow your organization's clinical policies and applicable regulations.

@@ -42,9 +42,9 @@ The most common mistake is assuming "learning AI" means studying neural networks
 
 ## The lowest-effort way to start
 
-If you are convinced it is worth it, do not over-invest up front. Start with a 4-minute free AI IQ test to see where you stand, then build the habit with Iro — the Duolingo for AI. It teaches practical AI fluency in 5-minute daily lessons across 34 paths (ChatGPT, Claude, Gemini, Perplexity, prompting, agents, automation), with a Prompt Lab, streaks, XP, and timed duels to keep you going.
+If you are convinced it is worth it, do not over-invest up front. Start with a 4-minute free AI IQ test to see where you stand, then build the habit with Iro — the Duolingo for AI. It teaches practical AI fluency in 5-minute daily lessons across 36 paths (ChatGPT, Claude, Gemini, Perplexity, prompting, agents, automation), with a Prompt Lab, streaks, XP, and timed duels to keep you going.
 
-One full lesson a day, free; Pro is $49.99 a year (about $4.17 a month, 7-day free trial) or $9.99 a month. The worth-it test is simple: try a week of 5-minute lessons and see how much time AI starts saving you.
+One full lesson a day, free; Super Iro is $59.99 a year (about $5 a month, 7-day free trial) or $9.99 a month. The worth-it test is simple: try a week of 5-minute lessons and see how much time AI starts saving you.
 
 ## FAQ
 

@@ -81,11 +81,11 @@ We included consumer apps built around short daily sessions that you can use on 
 
 | App | Job it does | Best for | Free tier | Price (US) | Platforms |
 | --- | --- | --- | --- | --- | --- |
-| Iro AI _(ours)_ | Practice | Using AI tools well: ChatGPT, Claude, Gemini, Perplexity, prompting, agents. See [the best AI learning apps](/best-ai-learning-app). | All 34 paths open; one full lesson a day, free | $49.99/yr or $9.99/mo; 7-day free trial | iOS, plus any browser with no signup to start. Android in development. |
+| Iro AI _(ours)_ | Practice | Using AI tools well: ChatGPT, Claude, Gemini, Perplexity, prompting, agents. See [the best AI learning apps](/best-ai-learning-app). | All 36 paths open; one full lesson a day, free | $59.99/yr or $9.99/mo; 7-day free trial | iOS, plus any browser with no signup to start. Android in development. |
 | [Duolingo](/blog/does-duolingo-teach-ai) | Practice | Languages, plus maths and music. The benchmark for habit design. | Full courses with ads | Varies; see app (Super Duolingo has a 14-day free trial) | iOS, Android, web |
 | [Brilliant](/blog/iro-ai-vs-brilliant) | Concept course | Maths, logic, computer science. The strongest interactive teaching in this list. | Free to start | Premium plans $19.99 to $149.99 in the App Store | iOS, Android, web |
 | Khan Academy | Concept course | Academic foundations on no budget. Non-profit. | Entirely free, no paid tier | Free | iOS, Android, web |
-| [NerdSip](/blog/nerdsip-alternatives) | Concept course, generated | Short AI-generated courses on topics you pick. See [NerdSip's own microlearning roundup](https://nerdsip.com/blog/best-microlearning-apps-2026-nerdsip). | One course a day; 7-day Gold trial | Gold $7.99/mo or $49.99/yr | iPhone |
+| [NerdSip](/blog/nerdsip-alternatives) | Concept course, generated | Short AI-generated courses on topics you pick. See [NerdSip's own microlearning roundup](https://nerdsip.com/blog/best-microlearning-apps-2026-nerdsip). | One course a day; 7-day Gold trial | Gold $7.99/mo or $59.99/yr | iPhone |
 | [Nibble](/blog/nibble-alternatives) | Concept course | Short daily lessons and quizzes on general knowledge. | Free trial, then paid | $19.99/mo; annual plans $12.99 to $89.99 | iPhone (site also lists Android and web) |
 | [Chunks](/blog/chunks-alternatives) | Concept course | Short illustrated lessons on big ideas. | Some free stories | $9.99/mo or $49.99/yr | iPhone, iPad |
 | [Kinnu](/blog/kinnu-alternatives) | Concept course | Broad general knowledge in structured paths. | Free, with an optional subscription | Optional subscription from $1.99/mo | iPhone, iPad, Android |
@@ -105,7 +105,7 @@ Prices, free tiers and platforms come from each app's own US App Store listing, 
 If you don't want to pay, the free tier matters more than the feature list. The test is simple: can you finish one full session, with feedback, without paying? Going by the Free tier column in the table above:
 
 - **Khan Academy:** entirely free, with no paid tier. Best for school-level maths, science and economics.
-- **Iro AI (ours):** one full lesson a day, free, with all 34 paths open, on iPhone and on the web. Pro is $9.99 a month or $49.99 a year.
+- **Iro AI (ours):** one full lesson a day, free, with all 36 paths open, on iPhone and on the web. Super Iro is $9.99 a month or $59.99 a year.
 - **Duolingo:** full courses are free, with ads.
 - **Kinnu:** free, with an optional subscription.
 - **Brilliant:** free to start, with paid Premium plans.
@@ -124,14 +124,14 @@ This list is for people learning on their own phone. If you're choosing a microl
 
 **Iro AI is the practice app for one subject: using AI tools well.** Five-minute sessions built on exercises rather than reading — you write a real prompt and get told which part was weak, you spot the fabricated citation inside an answer that reads perfectly well, you choose between two tools and learn why the other loses.
 
-**Where it genuinely wins:** if the thing you want is to get good at AI specifically, a dedicated practice app beats a general catalogue with an AI chapter in it. Every one of the 34 paths is open, with one full lesson a day, free, on iPhone and in any browser at [app.tryiro.com](https://app.tryiro.com). You do not need to sign up to start in the browser, so you can run the ten-minute test above without giving anyone an email address.
+**Where it genuinely wins:** if the thing you want is to get good at AI specifically, a dedicated practice app beats a general catalogue with an AI chapter in it. Every one of the 36 paths is open, with one full lesson a day, free, on iPhone and in any browser at [app.tryiro.com](https://app.tryiro.com). You do not need to sign up to start in the browser, so you can run the ten-minute test above without giving anyone an email address.
 
 **Where something else is the better answer, honestly:**
 
-- **You want breadth across many subjects, curated by people.** Iro's Custom Paths generate a path on any topic from a subject, link, screenshot or PDF, and Community Paths add ones other learners built — but both are Pro, and a generated path is not the same as a catalogue written and tested by a team. If curated breadth is the goal, Kinnu or a summary library is the better fit.
+- **You want breadth across many subjects, curated by people.** Iro's Custom Paths generate a path on any topic from a subject, link, screenshot or PDF, and Community Paths add ones other learners built — but both are Super Iro, and a generated path is not the same as a catalogue written and tested by a team. If curated breadth is the goal, Kinnu or a summary library is the better fit.
 - **You want maths, logic or how models work internally.** Brilliant or Khan Academy, without hesitation. Iro teaches using AI, not building it.
 - **You need a native Android app today.** We are iOS and web, with Android in development. The web app works in any mobile browser, but if you want it in the Play Store, that decides it.
-- **Audio-first is the only way you will learn.** Any lesson plays as a two-to-three-minute podcast with two hosts, which covers a commute — but that is Pro, and a summary library still has the larger audio catalogue.
+- **Audio-first is the only way you will learn.** Any lesson plays as a two-to-three-minute podcast with two hosts, which covers a commute — but that is part of Super Iro, and a summary library still has the larger audio catalogue.
 
 If you want a longer version of the choosing framework, [how to choose an AI learning app](/blog/how-to-choose-an-ai-learning-app) goes deeper on the free-tier question specifically.
 
@@ -176,7 +176,7 @@ Short, consistent practice with feedback is well supported as a way to build a s
 
 **Is there a free microlearning app?**
 
-Khan Academy is entirely free with no paid tier. Duolingo's full courses are free with ads. Kinnu is free, with an optional subscription. Iro AI opens all 34 paths and gives you one full lesson a day, free, on iPhone and on the web. Compare what each free tier lets you actually finish, since the word covers very different offers here.
+Khan Academy is entirely free with no paid tier. Duolingo's full courses are free with ads. Kinnu is free, with an optional subscription. Iro AI opens all 36 paths and gives you one full lesson a day, free, on iPhone and on the web. Compare what each free tier lets you actually finish, since the word covers very different offers here.
 
 **What is a microlearning app?**
 

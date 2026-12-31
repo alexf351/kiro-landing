@@ -88,13 +88,13 @@ Also worth two minutes before you pay anything: find the renewal price and the c
 
 ## Where Iro fits, honestly
 
-**Iro AI does one subject: using AI tools well.** Five-minute sessions built on exercises rather than reading — write a real prompt and get told which part was weak, spot the fabricated citation inside an answer that reads perfectly well, choose between two tools and learn why the other loses. 34 paths across ChatGPT, Claude, Gemini, Perplexity, prompting, agents and automation.
+**Iro AI does one subject: using AI tools well.** Five-minute sessions built on exercises rather than reading — write a real prompt and get told which part was weak, spot the fabricated citation inside an answer that reads perfectly well, choose between two tools and learn why the other loses. 36 paths across ChatGPT, Claude, Gemini, Perplexity, prompting, agents and automation.
 
 **It is the right pick if** the thing you want to learn is AI, and you have decided that reading about it has not worked. Every path is open, with one full lesson a day, free, on iPhone and in any browser at [app.tryiro.com](https://app.tryiro.com). You do not need to sign up to start in the browser, so you can run both tests above without giving anyone an email address.
 
 **It is the wrong pick if** you came here to learn a language, maths, or a school subject. Duolingo, Brilliant and Khan Academy are better at those than we will ever be, and recommending ourselves into rows where we do not belong would make this page worthless to you and to us.
 
-Two more honest limits: we are **iOS and web**, with Android in development — the web app works in any mobile browser, but there is no Play Store listing today. And our curated library is AI-focused; Custom Paths generate a path on any topic from a subject, link, screenshot or PDF, and Community Paths add ones other learners built, but both are Pro and a generated path is not a catalogue written and tested by a team.
+Two more honest limits: we are **iOS and web**, with Android in development — the web app works in any mobile browser, but there is no Play Store listing today. And our curated library is AI-focused; Custom Paths generate a path on any topic from a subject, link, screenshot or PDF, and Community Paths add ones other learners built, but both are Super Iro and a generated path is not a catalogue written and tested by a team.
 
 If you want to go deeper on either branch: [the best microlearning apps](/blog/best-microlearning-apps) compares this whole category by the job each app does, and [the best AI learning app](/best-ai-learning-app) covers the AI-specific choice in detail.
 
@@ -114,7 +114,7 @@ They solve different problems. A course is better when you need structured, sequ
 
 **What is the best free learning app?**
 
-Khan Academy is entirely free with no paid tier at all, which is genuinely rare here. Duolingo's full courses are free with ads. Kinnu has a real free tier. Iro AI opens all 34 paths and gives you one full lesson a day, free, on iPhone and on the web. Check what each free tier lets you finish rather than whether one exists.
+Khan Academy is entirely free with no paid tier at all, which is genuinely rare here. Duolingo's full courses are free with ads. Kinnu has a real free tier. Iro AI opens all 36 paths and gives you one full lesson a day, free, on iPhone and on the web. Check what each free tier lets you finish rather than whether one exists.
 
 **Can a learning app give me a real qualification?**
 

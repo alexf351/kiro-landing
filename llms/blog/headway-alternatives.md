@@ -61,7 +61,7 @@ Grouped by job. The first row is a like-for-like swap; the rest are different pr
 | --- | --- | --- | --- | --- |
 | Headway _(for reference)_ | Book ideas in about 15 minutes | Book summaries in text and audio | Free trial, then Premium $12.99 to $89.99 (App Store) | iOS (rated 4.6 from 117K), Android |
 | Blinkist | The same job as Headway | 9,000+ book summaries in text and audio, about 15 minutes each | One hand-picked title a day free; Premium about $80 to $120 a year | iOS (rated 4.8 from 160K), Android, web |
-| Iro AI _(ours)_ | Using AI tools well | 34 curated paths, 522 lessons, 3,000+ exercises across 23 exercise types. Any lesson also plays as a 2&ndash;3 minute podcast (Pro) | Every path open, one full lesson a day, free | iOS, plus any browser with no signup to start. Android in development. |
+| Iro AI _(ours)_ | Using AI tools well | 36 curated paths, 700+ lessons (with community paths), 3,000+ exercises across 23 exercise types. Any lesson also plays as a 2&ndash;3 minute podcast (Super Iro) | Every path open, one full lesson a day, free | iOS, plus any browser with no signup to start. Android in development. |
 | Brilliant | Maths, logic, CS foundations | Curated interactive problem sets | Not verified by us | iOS, Android, web |
 | Khan Academy | Academic foundations on no budget | Curated courses and exercises, from a non-profit | Free, with no paid tier | iOS, Android, web |
 
@@ -73,10 +73,10 @@ Blinkist and Headway figures are from their US App Store listings and Blinkist's
 
 **Iro is the alternative if the summaries you kept opening were about AI.** The daily commitment is the same five minutes. What changes is what happens inside it: you write a prompt and get told which part was weak, you spot the fabricated citation in an otherwise plausible answer, you pick between two tools and learn why one loses.
 
-It is a curriculum rather than a library: 34 paths across ChatGPT, Claude, Gemini, Perplexity, prompt engineering, agents and automation, 3,000+ exercises across 23 exercise types, with streaks and six ranks doing the same habit work that keeps people opening a summary app.
+It is a curriculum rather than a library: 36 paths across ChatGPT, Claude, Gemini, Perplexity, prompt engineering, agents and automation, 3,000+ exercises across 23 exercise types, with streaks and six ranks doing the same habit work that keeps people opening a summary app.
 
-- **Editorially produced range.** Thousands of professionally summarised titles against a curated AI library. Iro is not limited to AI &mdash; Custom Paths (a Pro feature) generate a path on any topic you name, from a typed subject, a link, a screenshot or a PDF &mdash; but a generated path is not the same as a book condensed by an editor.
-- **Hands-free.** Audio works while you drive or cook, and graded practice needs your hands. Iro closes part of this: lesson podcasts play any lesson as a two-to-three-minute episode with two hosts, so you can take the lesson on a commute and do the practice later. They are Pro, live on iOS and the web, and Headway's catalogue of narrated summaries is still bigger. If listening is the only slot you will ever have, that is a genuine argument for staying.
+- **Editorially produced range.** Thousands of professionally summarised titles against a curated AI library. Iro is not limited to AI &mdash; Custom Paths (a Super Iro feature) generate a path on any topic you name, from a typed subject, a link, a screenshot or a PDF &mdash; but a generated path is not the same as a book condensed by an editor.
+- **Hands-free.** Audio works while you drive or cook, and graded practice needs your hands. Iro closes part of this: lesson podcasts play any lesson as a two-to-three-minute episode with two hosts, so you can take the lesson on a commute and do the practice later. They are part of Super Iro, live on iOS and the web, and Headway's catalogue of narrated summaries is still bigger. If listening is the only slot you will ever have, that is a genuine argument for staying.
 
 Iro also runs in any browser at [app.tryiro.com](https://app.tryiro.com), with no signup to start, which is the quickest way to find out whether the format fits.
 
@@ -112,7 +112,7 @@ Because a summary transfers an argument, and arguments do not become habits by t
 
 **Is Iro AI like Headway?**
 
-Only in session length. Both ask about five minutes a day. Headway gives you a compressed book; Iro gives you an exercise with instant feedback, across 34 curated paths about using AI tools. If your goal is broad reading through professionally condensed books, Headway is the better fit. Iro is not confined to AI &mdash; Custom Paths (a Pro feature) generate a path on any topic you name, from a typed subject, a link, a screenshot or a PDF &mdash; but it is a practice product, not a reading library.
+Only in session length. Both ask about five minutes a day. Headway gives you a compressed book; Iro gives you an exercise with instant feedback, across 36 curated paths about using AI tools. If your goal is broad reading through professionally condensed books, Headway is the better fit. Iro is not confined to AI &mdash; Custom Paths (a Super Iro feature) generate a path on any topic you name, from a typed subject, a link, a screenshot or a PDF &mdash; but it is a practice product, not a reading library.
 
 ## Read next
 

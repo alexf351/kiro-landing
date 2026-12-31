@@ -137,18 +137,24 @@ app's screenshot-panel labels like `de-01-learn.png`, or `<locale>-<name>`) with
 `bash blog-engine/capture-app-screens.sh <Kiro-App checkout>` does the whole run headless
 (the app's own capture tool, all 8 scenes x 7 languages, then import + generator).
 
-**Social proof and "free" claims:** the star rating shown is the US App Store's (4.7); the ratings count (100+) is
-worldwide; learners are 3,000+. Keep the US rating and the worldwide count as separate statements. **"3,000+
-learners" is the owner's number and wording (set 2026-12-24).** Never dress it up as active or verified users, and
+**Social proof and "free" claims:** the star rating shown is the US App Store's (4.7); the ratings count (178) is
+worldwide; learners are 4,500+. Keep the US rating and the worldwide count as separate statements. **"4,500+
+learners" and the 178 ratings are the owner's numbers (set 2026-12-30).** Never dress it up as active or verified users, and
 check with the owner before changing it or using it anywhere new.
 
 **Free access (owner's wording, set 2026-12-24):** the paywall is off on iPhone and on the web, so both get the same
 free plan. Describe it as "one full lesson a day, free" on every page that mentions free access. Say all paths are
 open; never say that all lessons are free. Ask Iro is "10 free Ask Iro questions". Do not say the web app may ask
-people to go Pro after the first lesson, and do not say the Daily Challenge earns an extra lesson charge (a friend
-invite or gems can). The AI quiz takes about four minutes. The shared banner line and headlines live in
+people to go Super after the first lesson, and do not say the Daily Challenge or a friend invite earns an extra
+lesson charge (only 300 gems do). The AI quiz takes about four minutes. The shared banner line and headlines live in
 `blog-engine/partials/bottom-banner.mjs`, and the translated ones in `blog-engine/i18n/blog-ui.json`. If the paywall
 comes back, every one of these lines has to change again.
+
+**Super Iro (since app version 4.0.5):** the paid plan is Super Iro, never "Pro"; $59.99 a year from 1 January 2027 (about
+$5 a month, 50% below twelve months at $9.99). Mention "formerly Iro Pro" only on fact pages. Catalog: 36 paths and "700+
+lessons (with community paths)", which is 464 of our own plus 304 in public community paths. Outfits for Iro cost gems
+or are won by learning, never money. Duels are against simulated opponents, never live. When the app's courses change,
+the topic pages, `blog-engine/content/paths/*.json` and `llms/*.md` that list lesson titles must change with them.
 
 OG/Twitter meta images use the absolute URL `https://www.tryiro.com/assets/...` for social preview cards.
 
@@ -176,7 +182,7 @@ Bold, playful, smart, sleek, ambitious, futuristic. High energy and game-like wi
 ### Design Principles
 1. **Game, not classroom** — lean into competitive gamification
 2. **Premium darkness** — depth through layered flat surfaces; glow belongs to the art and the rewards, not to a card
-   (the homepage's gold Pro plan is the one exception)
+   (the homepage's Super Iro plan is the one exception)
 3. **Motion with purpose** — animations reinforce feedback loops
 4. **Bold simplicity** — large type, clear hierarchy, one focal point per screen
 5. **Accessible energy** — WCAG AA contrast, keyboard nav, reduced-motion support

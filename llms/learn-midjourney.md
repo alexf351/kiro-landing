@@ -103,8 +103,8 @@ It helps but it isn't required. Words like "golden hour lighting," "wide-angle s
 ## More AI tools to learn
 
 - [Learn Microsoft Copilot](https://tryiro.com/learn-copilot): 16 short lessons on Copilot in Outlook, Teams, Word, Excel and PowerPoint.
-- [Learn NotebookLM](https://tryiro.com/learn-notebooklm): Turn your own documents into a research assistant that cites its sources.
-- [Learn Cursor](https://tryiro.com/learn-cursor): Get an AI editor to work on your codebase without wrecking it.
+- [Learn Gemini Notebook (was NotebookLM)](https://tryiro.com/learn-notebooklm): Turn your own documents into a research assistant that cites its sources.
+- [Learn Grok Build (was Cursor)](https://tryiro.com/learn-cursor): Get the AI coding app formerly called Cursor to work on your project without wrecking it.
 - [Learn Notion AI](https://tryiro.com/learn-notion-ai): Draft, summarize, extract action items, and ask questions across your workspace.
 - [Learn Canva AI](https://tryiro.com/learn-canva-ai): Design on-brand graphics fast with Canva's Magic Studio AI tools.
 - [Learn ElevenLabs](https://tryiro.com/learn-elevenlabs): Get AI speech that sounds like a person, not an announcer reading a script.
@@ -118,4 +118,4 @@ It helps but it isn't required. Words like "golden hour lighting," "wide-angle s
 
 ---
 
-Iro AI is a gamified app for building real AI skills, five minutes a day: 34 learning paths, 522 lessons, 3,000+ exercises, and active practice with instant feedback. One full lesson a day, free; also runs in any browser at https://app.tryiro.com. Full reference: https://tryiro.com/llms-full.txt
+Iro AI is a gamified app for building real AI skills, five minutes a day: 36 learning paths, 700+ lessons (with community paths), 3,000+ exercises, and active practice with instant feedback. One full lesson a day, free; also runs in any browser at https://app.tryiro.com. Full reference: https://tryiro.com/llms-full.txt

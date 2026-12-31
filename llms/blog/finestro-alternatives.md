@@ -28,7 +28,7 @@ pillar: "ai-learning-apps"
 ## TL;DR
 
 - The best Finestro alternative depends on how you learn: Iro AI for active, gamified practice, Brilliant or Khan Academy for foundations, DataCamp for data skills.
-- Finestro: AI Tools Mastery runs roughly $10 for a one-week paid trial, then about $49.99 a month.
+- Finestro: AI Tools Mastery runs roughly $10 for a one-week paid trial, then about $59.99 a month.
 - Its refund policy, rewritten on 29 October 2026, decides refunds case by case; the earlier version ruled out forgetting to cancel. Reviewers and BBB complainants also report charges continuing after cancellation requests.
 - Whichever app you pick, including ours, find the renewal date and the renewal price before you enter a card.
 
@@ -49,13 +49,13 @@ The two reasons people go looking for something else:
 
 ## The billing question, stated fairly
 
-Finestro's pricing runs about **$10 for a one-week paid trial, then roughly $49.99 a month**. That structure is legal, common, and easy to misread: the price you agree to is not the price you pay in week two.
+Finestro's pricing runs about **$10 for a one-week paid trial, then roughly $59.99 a month**. That structure is legal, common, and easy to misread: the price you agree to is not the price you pay in week two.
 
 Two things are worth knowing before you subscribe, and they sit at different levels of certainty.
 
 **From Finestro's own refund policy:** Finestro's refund policy was rewritten on 29 October 2026. It now says refund requests are **reviewed case by case** and may be granted in full or in part, and it treats a charge **taken after a proper cancellation** as a billing error to be refunded or credited. The earlier version listed forgetting to cancel and not knowing about auto-renewal as reasons that did not qualify, and the new subscription terms still say a trial converts to a paid plan automatically unless you cancel before it ends.
 
-**From user reports:** App Store reviews and complaints filed with the Better Business Bureau describe charges continuing after cancellation requests, refunds being refused, and difficulty reaching support. One documented account describes a $10.43 trial, a cancellation email sent two days in, and two subsequent $49.99 charges that were not refunded. These are user accounts rather than findings, and Finestro's high average rating shows plenty of customers have no complaint at all.
+**From user reports:** App Store reviews and complaints filed with the Better Business Bureau describe charges continuing after cancellation requests, refunds being refused, and difficulty reaching support. One documented account describes a $10.43 trial, a cancellation email sent two days in, and two subsequent $59.99 charges that were not refunded. These are user accounts rather than findings, and Finestro's high average rating shows plenty of customers have no complaint at all.
 
 The practical takeaway applies to every subscription app, including ours: before you enter a card, find the renewal date, find the renewal price, and know where the cancel button lives. If an app makes those three things hard to find, that is the answer.
 
@@ -67,7 +67,7 @@ For who runs Finestro and what its reviews and BBB complaints say, see our [Fine
 
 | App | Best for | How you learn | Pricing shape |
 | --- | --- | --- | --- |
-| **Iro AI** | Using AI tools well, plus generated paths on any topic | Active, gamified practice with feedback and an AI coach | One full lesson a day, free; $49.99 a year or $9.99 a month |
+| **Iro AI** | Using AI tools well, plus generated paths on any topic | Active, gamified practice with feedback and an AI coach | One full lesson a day, free; $59.99 a year or $9.99 a month |
 | Brilliant | Maths, logic and CS foundations | Interactive lessons | Subscription, limited free tier |
 | Khan Academy | Free foundational learning | Video and practice, plus the Khanmigo tutor | Free |
 | DataCamp | Data science and coding | In-browser coding exercises | Subscription, limited free tier |
@@ -81,11 +81,11 @@ Plans change often. Check each app's current pricing and renewal terms, includin
 
 If what drew you to Finestro was learning to use AI in a few minutes a day, Iro AI does the same job by a different method: active practice instead of guided reading. You write real prompts in a Prompt Lab and get instant feedback, spot AI mistakes, and duel a skill-matched opponent across ChatGPT, Claude, Gemini, Perplexity, prompting, and agents. It is often called [the Duolingo for AI](/duolingo-for-ai).
 
-On the billing question specifically, since that is why you are here: Iro gives you one full lesson a day, free, and Pro is $49.99 a year or $9.99 a month, the annual plan includes a 7-day free trial, and everything is billed through the Apple App Store, so cancelling takes two taps in your iPhone subscription settings. There is no discounted intro week that converts to a higher monthly rate. To see how that compares with the other free options, read our pick for the best [free AI learning app](/free-ai-learning-app).
+On the billing question specifically, since that is why you are here: Iro gives you one full lesson a day, free, and Super Iro is $59.99 a year or $9.99 a month, the annual plan includes a 7-day free trial, and everything is billed through the Apple App Store, so cancelling takes two taps in your iPhone subscription settings. There is no discounted intro week that converts to a higher monthly rate. To see how that compares with the other free options, read our pick for the best [free AI learning app](/free-ai-learning-app).
 
 Two 2026 additions widen the gap on the learning side. **Custom Paths** turn any topic you type into a structured path in seconds, five short lessons, a quiz, and a recap card. **Ask Iro**, the built-in AI coach, explains graded answers by chat or voice. There is also a web app, so you can start on any device and your progress syncs to iOS.
 
-The numbers, since a drill app can sound slighter than a video course when it is the reverse: **34 paths, 522 lessons and 3,000+ exercises across 23 exercise types**, with a Prompt Lab that grades real prompts, Ask Iro for chat and voice coaching, an Image Lab, timed duels, Custom Paths and claimable certificates.
+The numbers, since a drill app can sound slighter than a video course when it is the reverse: **36 paths, 700+ lessons (with community paths) and 3,000+ exercises across 23 exercise types**, with a Prompt Lab that grades real prompts, Ask Iro for chat and voice coaching, an Image Lab, timed duels, Custom Paths and claimable certificates.
 
 For the full head-to-head, see [Iro vs Finestro](/blog/iro-ai-vs-finestro).
 
@@ -107,7 +107,7 @@ It depends on how you learn. For active practice with AI tools, Iro AI is the cl
 
 **How much does Finestro cost?**
 
-Finestro: AI Tools Mastery runs approximately $10 for a one-week paid trial, converting to around $49.99 a month afterwards. The trial price is not the ongoing price, so check the renewal date and amount before subscribing.
+Finestro: AI Tools Mastery runs approximately $10 for a one-week paid trial, converting to around $59.99 a month afterwards. The trial price is not the ongoing price, so check the renewal date and amount before subscribing.
 
 **Why do people have trouble cancelling Finestro?**
 

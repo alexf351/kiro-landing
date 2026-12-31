@@ -8,12 +8,12 @@
 // the visitor has accepted, because PostHog is never loaded before that.
 
 export const BANNER_SUB =
-  'One full lesson a day, free · iPhone and any browser · ★ 4.7 on the US App Store · 100+ ratings worldwide · 3,000+ learners';
+  'One full lesson a day, free · iPhone and any browser · ★ 4.7 on the US App Store · 178 ratings worldwide · 4,500+ learners';
 
 // The star rating is the US App Store's (4.7 when checked on 2026-12-23); the count is ratings
-// across all storefronts (100+). Keep the two apart: never write the US rating next to the
+// across all storefronts (178 on 2026-12-30). Keep the two apart: never write the US rating next to the
 // worldwide count as if one produced the other.
-// "3,000+ learners" is Alex's number and wording (set 2026-12-24). Do not present it as active or
+// "4,500+ learners" is Alex's number and wording (set 2026-12-30). Do not present it as active or
 // verified users, and check with Alex before changing it or using it anywhere new.
 // "One full lesson a day, free" is Alex's wording for free access on iPhone and on the web
 // (set 2026-12-24). All paths are open; never write that all lessons are free.

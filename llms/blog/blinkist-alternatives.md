@@ -31,7 +31,7 @@ pillar: "ai-learning-apps"
 - Blinkist vs YouTube: YouTube is free and better when you want to see something done; Blinkist (free for one title a day, Premium about $80 to $120 a year) is better for a book's argument in 15 minutes.
 - A summary is a knowledge product. Reading one gives you the argument of a book, which is real value, but it is not the same as practising something until you can do it.
 - If you keep finishing summaries and not changing anything you do, the format is the problem, not your discipline.
-- Iro AI is the closest alternative if the skill you want is using AI well: 34 curated paths, 522 lessons and 3,000+ hands-on exercises, in five-minute sessions.
+- Iro AI is the closest alternative if the skill you want is using AI well: 36 curated paths, 700+ lessons (with community paths) and 3,000+ hands-on exercises, in five-minute sessions.
 
 **Updated for 2027.** We rechecked Blinkist and Headway at the source on December 12, 2026. Blinkist is now rated 4.8 from 160K on the US App Store, and its Premium plans run about $80 to $120 a year.
 
@@ -60,7 +60,7 @@ Grouped by the job rather than by category, because the category is what people 
 | --- | --- | --- | --- | --- |
 | Blinkist _(for reference)_ | Book ideas in 15 minutes | 9,000+ book summaries in text and audio | One hand-picked title a day free; Premium about $80 to $120 a year | iOS (rated 4.8 from 160K), Android, web |
 | Headway | The same job as Blinkist | Book summaries in text and audio | Free trial, then Premium $12.99 to $89.99 (App Store) | iOS (rated 4.6 from 117K), Android |
-| Iro AI _(ours)_ | Using AI tools well | 34 curated paths, 522 lessons, 3,000+ exercises across 23 exercise types. Any lesson also plays as a 2&ndash;3 minute podcast (Pro) | Every path open, one full lesson a day, free | iOS, plus any browser with no signup to start. Android in development. |
+| Iro AI _(ours)_ | Using AI tools well | 36 curated paths, 700+ lessons (with community paths), 3,000+ exercises across 23 exercise types. Any lesson also plays as a 2&ndash;3 minute podcast (Super Iro) | Every path open, one full lesson a day, free | iOS, plus any browser with no signup to start. Android in development. |
 | Brilliant | Maths, logic, CS foundations | Curated interactive problem sets | Not verified by us | iOS, Android, web |
 | Khan Academy | Academic foundations | Curated courses and exercises, from a non-profit | Free, with no paid tier | iOS, Android, web |
 
@@ -87,12 +87,12 @@ If the subject you keep watching tutorials about is ChatGPT or Claude, that is t
 
 **Iro is the alternative if the thing you kept reading summaries about was AI.** Same five-minute daily commitment as a summary, but the session is an exercise rather than a chapter: write a prompt and get told which part was weak, spot the hallucination in a plausible answer, pick the right tool for a task and find out why the other one loses.
 
-The structure is a curriculum, not a library. 34 paths across ChatGPT, Claude, Gemini, Perplexity, prompt engineering, agents and automation, with 3,000+ exercises across 23 exercise types. Streaks, XP and six ranks keep the habit going, which is the part Blinkist gets right and most educational apps get wrong.
+The structure is a curriculum, not a library. 36 paths across ChatGPT, Claude, Gemini, Perplexity, prompt engineering, agents and automation, with 3,000+ exercises across 23 exercise types. Streaks, XP and six ranks keep the habit going, which is the part Blinkist gets right and most educational apps get wrong.
 
 Two things, said plainly.
 
-- **Editorially produced range.** Blinkist's library is thousands of books summarised by people. Iro's _curated_ library is AI-focused, though Custom Paths (a Pro feature) generate a path on any topic you name, from a typed subject, a link, a screenshot or a PDF, so breadth is available &mdash; it is generated rather than editorially written. If you specifically want professionally condensed books, that is a real difference.
-- **Passive consumption.** Summaries work while you are driving or washing up, and practice does not. This gap is narrower than it was: Iro's lesson podcasts play any lesson as a two-to-three-minute episode with two hosts talking it through, so a hands-busy slot is no longer dead time. They are a Pro feature, live on iOS and the web, and a summary library is still the larger audio catalogue. If audio is the _only_ way you will ever learn, that remains a fair reason to stay.
+- **Editorially produced range.** Blinkist's library is thousands of books summarised by people. Iro's _curated_ library is AI-focused, though Custom Paths (a Super Iro feature) generate a path on any topic you name, from a typed subject, a link, a screenshot or a PDF, so breadth is available &mdash; it is generated rather than editorially written. If you specifically want professionally condensed books, that is a real difference.
+- **Passive consumption.** Summaries work while you are driving or washing up, and practice does not. This gap is narrower than it was: Iro's lesson podcasts play any lesson as a two-to-three-minute episode with two hosts talking it through, so a hands-busy slot is no longer dead time. They are a Super Iro feature, live on iOS and the web, and a summary library is still the larger audio catalogue. If audio is the _only_ way you will ever learn, that remains a fair reason to stay.
 
 Iro runs in any browser at [app.tryiro.com](https://app.tryiro.com), with no signup to start, so you can see whether the exercise format suits you before installing anything.
 
@@ -130,7 +130,7 @@ They work for what they are: transferring the argument of a book in fifteen minu
 
 **Is Iro AI a Blinkist alternative?**
 
-Only if the subject you care about is AI. Iro is not a summary library; it is a curriculum of 34 paths, 522 lessons and 3,000+ hands-on exercises about using AI tools well, in five-minute sessions with instant feedback. If you want broad coverage across every subject, a summary app is the better fit and Iro is not trying to replace it.
+Only if the subject you care about is AI. Iro is not a summary library; it is a curriculum of 36 paths, 700+ lessons (with community paths) and 3,000+ hands-on exercises about using AI tools well, in five-minute sessions with instant feedback. If you want broad coverage across every subject, a summary app is the better fit and Iro is not trying to replace it.
 
 **What should I check before switching subscriptions?**
 

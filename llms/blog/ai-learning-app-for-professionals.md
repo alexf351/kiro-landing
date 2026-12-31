@@ -46,7 +46,7 @@ We judged each app on what matters for someone learning on the job: whether you 
 
 | App | Best for at work | How you learn | Free tier | Price (US) | Platforms |
 | --- | --- | --- | --- | --- | --- |
-| Iro AI _(ours)_ | Using ChatGPT, Claude and Gemini on real tasks, with role paths for business, marketing, finance and managers | 5-minute practice: write prompts, judge output, get feedback | All 34 paths open; one full lesson a day, free | $49.99/yr or $9.99/mo; 7-day free trial | iOS, web |
+| Iro AI _(ours)_ | Using ChatGPT, Claude and Gemini on real tasks, with role paths for business, marketing, finance and managers | 5-minute practice: write prompts, judge output, get feedback | All 36 paths open; one full lesson a day, free | $59.99/yr or $9.99/mo; 7-day free trial | iOS, web |
 | Synapse | AI literacy and prompting, with "AI for your job" courses and labs in tools like Claude and ChatGPT | Short lessons, practice questions and labs | 14-day free trial; 3 lessons free on the web | $2.99/week | iPhone, iPad |
 | [Coursiv](/blog/iro-ai-vs-coursiv) | Guided courses on AI tools for work, in a challenge format | Daily guided lessons | None stated; paid access | App Store items $29.99 to $79.99; plans of 1, 4 or 12 weeks | iPhone, Android, web |
 | [Learnova](/blog/iro-ai-vs-learnova) | Step-by-step courses on AI tools | Bite-sized lessons with quizzes | Not verified by us | App Store items $9.99 to $59.99; billing periods not stated | iPhone |
@@ -72,7 +72,7 @@ Watching a video feels productive and teaches almost nothing that sticks. Retent
 
 A marketer, an analyst, and a manager need different AI moves. Generic "intro to AI" content leaves you to translate it into your job yourself. Look for role- and use-case-specific tracks, for example, [AI for work](/ai-for-work) or [AI for marketing](/ai-for-marketing), so the examples already match what you do.
 
-Being visibly the AI-fluent person on your team is worth something. Certificates you can post to LinkedIn help — you earn one free for each path you finish, and claiming it with your name is a Pro feature. Be honest about what they are: proof that you've done the practice, not a university credential, but a real signal that you're building the skill on purpose.
+Being visibly the AI-fluent person on your team is worth something. Certificates you can post to LinkedIn help — you earn one free for each path you finish, and claiming it with your name is part of Super Iro. Be honest about what they are: proof that you've done the practice, not a university credential, but a real signal that you're building the skill on purpose.
 
 ## How Iro fits a professional's day
 
@@ -109,11 +109,11 @@ No. The skills that pay off at work are tool skills, not programming: writing cl
 
 **Can an AI learning app actually help my career?**
 
-Yes, if it teaches applied skills you use on real tasks rather than AI theory. Being the person on your team who can draft, analyze, and automate faster with AI is a visible advantage. Iro also issues a certificate for each path, with its own credential ID: earned free by finishing every lesson, claimed with your name on Pro, then posted to LinkedIn. Honest proof that you've practiced the skill, not a university credential, but a real signal you're building it.
+Yes, if it teaches applied skills you use on real tasks rather than AI theory. Being the person on your team who can draft, analyze, and automate faster with AI is a visible advantage. Iro also issues a certificate for each path, with its own credential ID: earned free by finishing every lesson, claimed with your name on Super Iro, then posted to LinkedIn. Honest proof that you've practiced the skill, not a university credential, but a real signal you're building it.
 
 **Should professionals use a free or paid AI app?**
 
-Start free. Iro gives you one full lesson a day, free, with every path open, and the free AI IQ test needs no signup. Upgrade to Pro only once the daily habit sticks: it's $49.99 a year (about $4.17 a month) with a 7-day free trial, or $9.99 a month, and unlocks every path, unlimited Custom Paths, and unlimited Ask Iro.
+Start free. Iro gives you one full lesson a day, free, with every path open, and the free AI IQ test needs no signup. Upgrade to Super Iro only once the daily habit sticks: it's $59.99 a year (about $5 a month) with a 7-day free trial, or $9.99 a month, and unlocks every path, unlimited Custom Paths, and unlimited Ask Iro.
 
 ## Read next
 

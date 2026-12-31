@@ -68,9 +68,9 @@ Iro AI is our app, so read this as an interested party. If what drew you to Skil
 
 On the three reasons above:
 
-- **Price.** One full lesson a day, free. Pro is **$9.99 a month or $49.99 a year**, with a 7-day free trial on the annual plan: about half Skilario's App Store monthly price, and $30 a year less.
-- **Billing.** Pro is billed by Apple in the iPhone app, so cancelling is two taps in Settings and refunds go through Apple. No intro rate that converts to a higher one.
-- **Method.** **34 paths, 522 lessons and 3,000+ exercises across 23 exercise types**, plus Ask Iro by chat and voice, an Image Lab, timed duels, Custom Paths built from a topic, link, screenshot or PDF, and certificates earned free and claimed with Pro.
+- **Price.** One full lesson a day, free. Super Iro is **$9.99 a month or $59.99 a year**, with a 7-day free trial on the annual plan: about half Skilario's App Store monthly price, and $20 a year less.
+- **Billing.** Super Iro is billed by Apple in the iPhone app, so cancelling is two taps in Settings and refunds go through Apple. No intro rate that converts to a higher one.
+- **Method.** **36 paths, 700+ lessons (with community paths) and 3,000+ exercises across 23 exercise types**, plus Ask Iro by chat and voice, an Image Lab, timed duels, Custom Paths built from a topic, link, screenshot or PDF, and certificates earned free and claimed with Super Iro.
 
 ## A note on Coursiv
 
@@ -98,7 +98,7 @@ Yes. Khan Academy is free, and Iro AI gives you one full lesson a day, free. Bri
 
 **Is Iro AI cheaper than Skilario?**
 
-On the App Store, yes. Iro Pro is $9.99 a month or $49.99 a year, with a 7-day free trial on the annual plan. Skilario lists $19.99 a month or $79.99 a year. Iro also gives you one full lesson a day, free.
+On the App Store, yes. Super Iro is $9.99 a month or $59.99 a year, with a 7-day free trial on the annual plan. Skilario lists $19.99 a month or $79.99 a year. Iro also gives you one full lesson a day, free.
 
 **Is Coursiv a good alternative to Skilario?**
 

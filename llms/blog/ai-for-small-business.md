@@ -45,7 +45,7 @@ pillar: "ai-at-work"
 - **[ChatGPT](/learn-chatgpt) (26 lessons):** everyday writing, planning and customer replies, and how to avoid wrong answers.
 - **[Excel + AI](/ai-for-excel) (6 lessons):** formulas from plain English, cleaning messy data and charts.
 
-Every lesson ends in a hands-on exercise with instant feedback, and five minutes a day fits around running a business. Iro gives you one full lesson a day, free, and Pro adds Custom Paths, which build a short course on any topic you type, like pricing a service or writing a refund policy.
+Every lesson ends in a hands-on exercise with instant feedback, and five minutes a day fits around running a business. Iro gives you one full lesson a day, free, and Super Iro adds Custom Paths, which build a short course on any topic you type, like pricing a service or writing a refund policy.
 
 ## The highest-value uses for small business
 

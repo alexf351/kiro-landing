@@ -71,7 +71,7 @@ Go through this out loud with them. It matters more than any prompt.
 
 ChatGPT won't teach your parents how to use ChatGPT well. It will answer whatever they ask, and most people get stuck asking the same few things. Short lessons fill that gap.
 
-Iro's ChatGPT path is 26 lessons of about five minutes each, on iPhone and in any web browser. It starts with **What ChatGPT Is Best For** and **Writing Clear Instructions**, includes **Talking to ChatGPT: Voice Mode**, and covers **Avoiding Hallucinations and Bad Answers**. Each lesson ends with a small exercise and instant feedback, and a daily streak gives a gentle reason to come back. You get one full lesson a day, free.
+Iro's ChatGPT path is 26 lessons of about five minutes each, on iPhone and in any web browser. It starts with **What ChatGPT Can Do for You** and **The Message You Keep Putting Off**, includes **Talk to ChatGPT Out Loud**, and covers **What Not to Tell ChatGPT**. Each lesson ends with a small exercise and instant feedback, and a daily streak gives a gentle reason to come back. You get one full lesson a day, free.
 
 Iro is game-like, with points and ranks. Some parents love that and some don't. If yours would rather not learn from another app, a fifteen-minute call once a week where you try one new thing together works well too.
 
