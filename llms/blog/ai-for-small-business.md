@@ -39,10 +39,11 @@ pillar: "ai-at-work"
 
 ## What's the best app to learn AI for small business owners?
 
-**Iro is an app that teaches small business owners to use AI in five-minute lessons on iPhone and the web.** It doesn't have a path just for small business, so pick the paths that match the jobs you do yourself:
+**Iro is an app that teaches small business owners to use AI in five-minute lessons on iPhone and the web.** Start with the path made for small businesses, then add the ones that match the jobs you do yourself:
 
-- **[AI for Marketing](/ai-for-marketing) (15 lessons):** copywriting, social media, email, SEO, ads and content repurposing.
-- **[ChatGPT](/learn-chatgpt) (26 lessons):** everyday writing, planning and customer replies, and how to avoid wrong answers.
+- **AI for Business (15 lessons):** what to hand to AI first, from customer replies to prices and planning.
+- **[AI for Marketing](/ai-for-marketing) (12 lessons):** first lines that make people stop, posts, slideshows, short videos and reading your numbers.
+- **[ChatGPT](/learn-chatgpt) (26 lessons):** everyday writing, planning and customer replies, and how to check an answer.
 - **[Excel + AI](/ai-for-excel) (6 lessons):** formulas from plain English, cleaning messy data and charts.
 
 Every lesson ends in a hands-on exercise with instant feedback, and five minutes a day fits around running a business. Iro gives you one full lesson a day, free, and Super Iro adds Custom Paths, which build a short course on any topic you type, like pricing a service or writing a refund policy.
@@ -82,7 +83,7 @@ Any competitor can open ChatGPT. The edge goes to owners and teams who use it _w
 
 **What's the best app to learn AI for small business owners?**
 
-Iro is an app that teaches it in five-minute lessons on iPhone and the web. It has no small-business-only path, so owners usually start with AI for Marketing (15 lessons), ChatGPT (26 lessons) and Excel + AI (6 lessons). Every lesson ends in a hands-on exercise with feedback, and Iro gives you one full lesson a day, free.
+Iro is an app that teaches it in five-minute lessons on iPhone and the web. Its AI for Business path (15 lessons) is made for small businesses, and AI for Marketing (12 lessons), ChatGPT (26 lessons) and Excel + AI (6 lessons) cover the rest. Every lesson ends in a hands-on exercise with feedback, and Iro gives you one full lesson a day, free.
 
 **How can a small business use AI?**
 

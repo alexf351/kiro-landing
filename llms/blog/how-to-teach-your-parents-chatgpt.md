@@ -86,7 +86,7 @@ Iro is game-like, with points and ranks. Some parents love that and some don't. 
 
 **What app can my parents use to learn ChatGPT step by step?**
 
-They'll use ChatGPT in the free official ChatGPT app from OpenAI, and a short-lesson app like Iro can teach the basics step by step in about five minutes a day. Iro's ChatGPT path has 26 lessons, including one on voice mode and one on avoiding wrong answers, on iPhone and the web, and you get one full lesson a day, free.
+They'll use ChatGPT in the free official ChatGPT app from OpenAI, and a short-lesson app like Iro can teach the basics step by step in about five minutes a day. Iro's ChatGPT path has 26 lessons, including one on talking out loud and one on checking what it finds, on iPhone and the web, and you get one full lesson a day, free.
 
 **Is ChatGPT safe for older adults to use?**
 

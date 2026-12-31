@@ -68,7 +68,7 @@
     {
       "id": "topics",
       "heading": "What you can listen to",
-      "html": "<p>Iro has 36 learning paths and 700+ lessons (with community paths), and any lesson can be an episode. Paths include tool courses for <a href=\"/learn-chatgpt\">ChatGPT</a>, <a href=\"/learn-claude\">Claude</a>, <a href=\"/learn-gemini\">Gemini</a>, <a href=\"/learn-copilot\">Microsoft Copilot</a>, <a href=\"/learn-perplexity\">Perplexity</a> and <a href=\"/learn-cursor\">Cursor</a>, a 30-lesson <a href=\"/prompt-engineering-app\">prompt engineering</a> path, a 33-lesson AI Foundations path for complete beginners, and role paths for <a href=\"/ai-for-marketing\">marketing</a>, <a href=\"/ai-for-managers\">managers</a>, <a href=\"/ai-for-finance\">finance</a> and more.</p>"
+      "html": "<p>Iro has 36 learning paths and 700+ lessons (with community paths), and any lesson can be an episode. Paths include tool courses for <a href=\"/learn-chatgpt\">ChatGPT</a>, <a href=\"/learn-claude\">Claude</a>, <a href=\"/learn-gemini\">Gemini</a>, <a href=\"/learn-copilot\">Microsoft Copilot</a>, <a href=\"/learn-perplexity\">Perplexity</a> and <a href=\"/learn-cursor\">Grok Build</a>, a 34-lesson <a href=\"/prompt-engineering-app\">prompt engineering</a> path, a 33-lesson AI Foundations path for complete beginners, and role paths for <a href=\"/ai-for-marketing\">marketing</a>, <a href=\"/ai-for-managers\">managers</a>, <a href=\"/ai-for-finance\">finance</a> and more.</p>"
     },
     {
       "id": "listen-vs-practise",

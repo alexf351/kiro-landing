@@ -46,7 +46,7 @@ That pairing is the point. You can listen on a walk or a commute, then practise 
 
 ## What you can listen to
 
-Iro has 36 learning paths and 700+ lessons (with community paths), and any lesson can be an episode. Paths include tool courses for [ChatGPT](/learn-chatgpt), [Claude](/learn-claude), [Gemini](/learn-gemini), [Microsoft Copilot](/learn-copilot), [Perplexity](/learn-perplexity) and [Cursor](/learn-cursor), a 30-lesson [prompt engineering](/prompt-engineering-app) path, a 33-lesson AI Foundations path for complete beginners, and role paths for [marketing](/ai-for-marketing), [managers](/ai-for-managers), [finance](/ai-for-finance) and more.
+Iro has 36 learning paths and 700+ lessons (with community paths), and any lesson can be an episode. Paths include tool courses for [ChatGPT](/learn-chatgpt), [Claude](/learn-claude), [Gemini](/learn-gemini), [Microsoft Copilot](/learn-copilot), [Perplexity](/learn-perplexity) and [Grok Build](/learn-cursor), a 34-lesson [prompt engineering](/prompt-engineering-app) path, a 33-lesson AI Foundations path for complete beginners, and role paths for [marketing](/ai-for-marketing), [managers](/ai-for-managers), [finance](/ai-for-finance) and more.
 
 ## Why listening is not enough
 
