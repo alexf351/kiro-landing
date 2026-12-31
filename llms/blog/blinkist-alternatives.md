@@ -7,7 +7,7 @@ app_store: "https://apps.apple.com/app/id6759628066"
 language: en-US
 keywords: ["Blinkist alternatives", "Blinkist alternative", "apps like Blinkist", "better than Blinkist", "Blinkist vs", "alternative to Blinkist", "Blinkist vs YouTube", "YouTube vs Blinkist", "is Blinkist worth it", "Blinkist free", "Blinkist alternatives 2027", "free alternative to Blinkist"]
 date_published: "2026-08-18"
-date_modified: "2026-12-12"
+date_modified: "2026-12-31"
 reading_time_minutes: 6
 author: "Alex Furukawa"
 license: "© 2026 Iro AI"
@@ -21,7 +21,7 @@ pillar: "ai-learning-apps"
 
 **Canonical:** https://tryiro.com/blog/blinkist-alternatives
 **Published:** 2026-08-18
-**Updated:** 2026-12-12
+**Updated:** 2026-12-31
 **Reading time:** ~6 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
@@ -59,14 +59,14 @@ Grouped by the job rather than by category, because the category is what people 
 | App | Best for | What you get | Free tier | Platforms |
 | --- | --- | --- | --- | --- |
 | Blinkist _(for reference)_ | Book ideas in 15 minutes | 9,000+ book summaries in text and audio | One hand-picked title a day free; Premium about $80 to $120 a year | iOS (rated 4.8 from 160K), Android, web |
-| Headway | The same job as Blinkist | Book summaries in text and audio | Free trial, then Premium $12.99 to $89.99 (App Store) | iOS (rated 4.6 from 117K), Android |
+| Headway | The same job as Blinkist | Book summaries in text and audio | One summary a day free, in text and audio; Premium $12.99 a month, $29.99 a quarter or $89.99 a year after a 7-day trial | iOS (rated 4.6 from 117K), Android |
 | Iro AI _(ours)_ | Using AI tools well | 36 curated paths, 700+ lessons (with community paths), 3,000+ exercises across 23 exercise types. Any lesson also plays as a 2&ndash;3 minute podcast (Super Iro) | Every path open, one full lesson a day, free | iOS, plus any browser with no signup to start. Android in development. |
 | Brilliant | Maths, logic, CS foundations | Curated interactive problem sets | Not verified by us | iOS, Android, web |
 | Khan Academy | Academic foundations | Curated courses and exercises, from a non-profit | Free, with no paid tier | iOS, Android, web |
 
 
 
-Blinkist and Headway figures are from their US App Store listings and Blinkist's own site, checked December 12, 2026. **About the blank cells.** Anything marked "not verified by us" is something we could not confirm from the company's own store listing or website at the time of writing. Most comparison pages fill those cells from affiliate sites, which is how a wrong price ends up repeated on twenty pages. We would rather leave a gap and send you to the listing. Check the renewal price and the cancel path before you enter a card, on any app here, including ours.
+Blinkist and Headway figures are from their US App Store listings and Blinkist's own site, checked December 12, 2026. Headway's free plan and prices are from its own site, checked December 31, 2026. **About the blank cells.** Anything marked "not verified by us" is something we could not confirm from the company's own store listing or website at the time of writing. Most comparison pages fill those cells from affiliate sites, which is how a wrong price ends up repeated on twenty pages. We would rather leave a gap and send you to the listing. Check the renewal price and the cancel path before you enter a card, on any app here, including ours.
 
 ## Blinkist vs YouTube: which is better?
 
