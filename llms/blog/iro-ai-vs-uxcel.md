@@ -5,7 +5,7 @@ site: "Iro AI"
 site_url: "https://tryiro.com"
 app_store: "https://apps.apple.com/app/id6759628066"
 language: en-US
-keywords: ["Iro AI vs Uxcel", "Uxcel vs Iro", "Uxcel vs Iro AI", "Uxcel comparison", "best app to learn AI", "Uxcel Pro vs Iro Pro"]
+keywords: ["Iro AI vs Uxcel", "Uxcel vs Iro", "Uxcel vs Iro AI", "Uxcel comparison", "best app to learn AI", "Uxcel Pro vs Super Iro"]
 date_published: "2026-12-01"
 date_modified: "2026-12-01"
 reading_time_minutes: 6
@@ -28,7 +28,7 @@ pillar: "ai-learning-apps"
 
 - Uxcel teaches AI for designers and product managers, alongside 60+ UX and product courses. Iro AI teaches one thing: using ChatGPT, Claude, Gemini and other AI tools well.
 - Both start free: Uxcel opens the first level of every course, Iro opens every path, with one full lesson a day, free.
-- Uxcel Pro lists $24.99 to $38.99 a month and $71.99 to $284.99 a year on the US App Store. Iro AI Pro is $9.99 a month or $49.99 a year.
+- Uxcel Pro lists $24.99 to $38.99 a month and $71.99 to $284.99 a year on the US App Store. Super Iro is $9.99 a month or $59.99 a year.
 - Pick Uxcel if you work in design or product and want certificates. Pick Iro AI to get good at AI tools for any kind of work.
 
 ## How do Iro AI and Uxcel compare at a glance?
@@ -41,7 +41,7 @@ Both are short daily learning apps with a free tier and a game-like habit loop. 
 | What it teaches | One subject: using AI tools well, for any job | AI for UX and product, vibe coding, plus 60+ UX and product courses |
 | How you learn | Five-minute lessons; you write prompts and get them scored | Five-minute interactive lessons, assessments and arcade games |
 | Free tier | Every path open, one full lesson a day, free | First level of every course |
-| Paid tier | Pro: $9.99/mo or $49.99/yr, 7-day free trial on annual | Pro: US App Store lists $24.99 or $38.99/mo and $71.99 to $284.99/yr; Lifetime Pro on the web |
+| Paid tier | Super Iro: $9.99/mo or $59.99/yr, 7-day free trial on annual | Super Iro: US App Store lists $24.99 or $38.99/mo and $71.99 to $284.99/yr; Lifetime Pro on the web |
 | Billing | Apple; cancel in iPhone Settings | Apple, Google or Uxcel's website |
 | Platforms | iPhone and web; Android in development | iPhone, Android and web (no iPad app) |
 
@@ -64,17 +64,17 @@ Our [Uxcel review](/blog/uxcel-review) goes through its prices and refund terms.
 
 Iro AI is our app. It does one job: making you good at using AI tools for real work, whatever your work is. It is built as a practice loop. You write a prompt, the Prompt Lab sends it to a live model and grades it, and you see what made it weak. Other lessons have you catch a fabricated citation, compare two tools on the same task, or fix an output that sounds right and isn't.
 
-The scale is **34 learning paths, 522 lessons and 3,000+ exercises across 23 exercise types** on ChatGPT, Claude, Gemini, Perplexity, prompting, agents and automation. Streaks, ranks and timed duels against a skill-matched opponent keep the habit going. It is rated 4.7 on the US App Store, with 100+ ratings worldwide.
+The scale is **36 learning paths, 700+ lessons (with community paths) and 3,000+ exercises across 23 exercise types** on ChatGPT, Claude, Gemini, Perplexity, prompting, agents and automation. Streaks, ranks and timed duels against a skill-matched opponent keep the habit going. It is rated 4.7 on the US App Store, with 178 ratings worldwide.
 
 If you want AI skills for writing, research, analysis or day-to-day admin, Iro goes deeper on that than a design school can. If you want UX skills as well, Uxcel covers more.
 
 ## How much do Iro AI and Uxcel cost?
 
-Both start free, but the free tiers differ. Uxcel's Starter plan opens the first level of every course; the rest needs Pro. Iro opens every path and gives you one full lesson a day, free.
+Both start free, but the free tiers differ. Uxcel's Starter plan opens the first level of every course; the rest needs Super Iro. Iro opens every path and gives you one full lesson a day, free.
 
 **Uxcel Pro** is listed on the US App Store at **$24.99 and $38.99 a month** and **$71.99 to $284.99 a year**, without naming which you get. Its website also sells Lifetime Pro and runs rotating discounts, and shows a 14-day money-back guarantee.
 
-**Iro AI Pro** is one price: **$9.99 a month or $49.99 a year**, with a 7-day free trial on the annual plan. Apple bills it in the iPhone app, so you can cancel any time in Settings, then your name, then Subscriptions.
+**Super Iro** is one price: **$9.99 a month or $59.99 a year**, with a 7-day free trial on the annual plan. Apple bills it in the iPhone app, so you can cancel any time in Settings, then your name, then Subscriptions.
 
 ## Should you choose Iro AI or Uxcel?
 
@@ -95,7 +95,7 @@ If you work in UX or product design, Uxcel teaches AI through that work. If you 
 
 **Which is cheaper, Iro AI or Uxcel?**
 
-Both have free tiers. For the paid tier, Iro AI Pro is $9.99 a month or $49.99 a year. Uxcel Pro is listed on the US App Store at $24.99 or $38.99 a month and $71.99 to $284.99 a year.
+Both have free tiers. For the paid tier, Super Iro is $9.99 a month or $59.99 a year. Uxcel Pro is listed on the US App Store at $24.99 or $38.99 a month and $71.99 to $284.99 a year.
 
 **Which one works on Android?**
 
@@ -105,7 +105,7 @@ Uxcel has an Android app on Google Play and a web version. Iro AI runs on iPhone
 
 Yes. Both have free tiers, so you can use Uxcel for UX and product skills and Iro for everyday AI tool skills.
 
-**How do I cancel Uxcel Pro or Iro AI Pro?**
+**How do I cancel Uxcel Pro or Super Iro?**
 
 On iPhone, both are App Store subscriptions: open Settings, tap your name, then Subscriptions, and pick the app. If you bought Uxcel on its website, cancel in Uxcel's Account settings, then Subscription. Deleting the app does not cancel either one.
 

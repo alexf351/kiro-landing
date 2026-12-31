@@ -74,7 +74,7 @@ That orphan list is worth reading twice. The finding nobody expected usually sit
 
 **Then try to break it.** Ask which themes rest on a single source, where interviewees contradict each other, and what a skeptic would say is missing. Those are the first questions in a partner review, so you'd rather hear them from a model on Tuesday.
 
-The so-what is still yours to write. Iro's Prompt Lab, part of Pro, is where you practice multi-pass prompting like this and get feedback at each step instead of discovering the gaps on a live engagement.
+The so-what is still yours to write. Iro's Prompt Lab, part of Super Iro, is where you practice multi-pass prompting like this and get feedback at each step instead of discovering the gaps on a live engagement.
 
 ## Where consultants hand AI too much of the thinking
 
@@ -164,4 +164,4 @@ Check the contract first. Client agreements and firm policies increasingly carry
 
 ---
 
-Iro AI is a gamified app for building real AI skills, five minutes a day: 34 learning paths, 522 lessons, 3,000+ exercises, and active practice with instant feedback. One full lesson a day, free; also runs in any browser at https://app.tryiro.com. Full reference: https://tryiro.com/llms-full.txt
+Iro AI is a gamified app for building real AI skills, five minutes a day: 36 learning paths, 700+ lessons (with community paths), 3,000+ exercises, and active practice with instant feedback. One full lesson a day, free; also runs in any browser at https://app.tryiro.com. Full reference: https://tryiro.com/llms-full.txt

@@ -45,7 +45,7 @@ Yes. Iro's beginner path assumes zero prior AI experience.
 About 5 minutes a session. Most people use it once a day.
 
 **Is it really free?**  
-Yes. You get one full lesson a day, free, with every path open. Pro from $4.17 a month ($49.99 a year with 7-day free trial, or Monthly $9.99 a month) removes the limits and unlocks the full library and Prompt Lab.
+Yes. You get one full lesson a day, free, with every path open. Super Iro from $5 a month ($59.99 a year with 7-day free trial, or Monthly $9.99 a month) removes the limits and unlocks the full library and Prompt Lab.
 
 **Will it make me feel dumb?**  
 No. The tone is encouraging and the difficulty ramps gradually. Mistakes turn into short feedback, not penalties.

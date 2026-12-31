@@ -104,7 +104,7 @@ It depends on where you start. Prices below are at time of writing (October 2026
 
 Notion AI and ChatGPT fail the same way: vague request, generic output. Both get sharp when you hand them the source material and say exactly what you want back, such as "action items as a table with owner, task and due date" instead of "summarize this." That extract-to-format habit is the core of [using Notion AI well](/learn-notion-ai), and it carries straight over to ChatGPT, Claude or Copilot.
 
-It's also a habit you can practice. Iro AI teaches it in five-minute lessons with instant feedback, through a ChatGPT course and a productivity path, and the Prompt Lab (Pro) scores the prompts you write on clarity, specificity, constraints and context. If you want a path on Notion itself, Custom Paths (Pro) builds one on any topic. Drills on spotting hallucinations cover the other half of the job: checking that a summary says what the meeting actually said.
+It's also a habit you can practice. Iro AI teaches it in five-minute lessons with instant feedback, through a ChatGPT course and a productivity path, and the Prompt Lab (Super Iro) scores the prompts you write on clarity, specificity, constraints and context. If you want a path on Notion itself, Custom Paths (Super Iro) builds one on any topic. Drills on spotting hallucinations cover the other half of the job: checking that a summary says what the meeting actually said.
 
 ## FAQ
 

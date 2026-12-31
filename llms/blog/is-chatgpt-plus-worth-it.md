@@ -100,7 +100,7 @@ Here is the pattern behind most upgrade decisions. Someone asks ChatGPT a broad 
 
 The variable that moved the result was never the tier. It was the amount of context in the question. A prompt that names the audience, the format, the constraints and what a good answer looks like will get more out of the free tier than a one-line question gets out of Pro. This is measurable and you can test it yourself in ten minutes: take your last disappointing prompt, add those four things, and rerun it on the same model.
 
-That is what [most prompting problems](/blog/why-your-ai-prompts-arent-working) come down to, and it is why we built Iro AI, which is our app, so weigh this accordingly. Instead of reading about prompting, you write real prompts in a Prompt Lab and get them graded, learn to spot where models go wrong, and build the habit with short daily drills. You get one full lesson a day, free, and Pro is $49.99 a year, which is less than three months of ChatGPT Plus.
+That is what [most prompting problems](/blog/why-your-ai-prompts-arent-working) come down to, and it is why we built Iro AI, which is our app, so weigh this accordingly. Instead of reading about prompting, you write real prompts in a Prompt Lab and get them graded, learn to spot where models go wrong, and build the habit with short daily drills. You get one full lesson a day, free, and Super Iro is $59.99 a year, about the price of three months of ChatGPT Plus.
 
 The point is not to sell you a different subscription. It is that the skill transfers across every model you will ever use, and the subscription does not.
 

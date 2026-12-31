@@ -54,9 +54,9 @@ Keep the rule simple: one tiny rep, every day, even on busy days. Momentum matte
 
 ## How Iro makes the 5-minute habit automatic
 
-Iro is the Duolingo for AI — built around exactly this five-minute loop. Each lesson is short and hands-on: you write prompts in a Prompt Lab that gives feedback, evaluate AI answers, and learn one concept at a time across 34 learning paths (522 lessons, 3,000+ exercises) covering ChatGPT, Claude, Gemini, Perplexity, prompt engineering, AI agents, automation, and more.
+Iro is the Duolingo for AI — built around exactly this five-minute loop. Each lesson is short and hands-on: you write prompts in a Prompt Lab that gives feedback, evaluate AI answers, and learn one concept at a time across 36 learning paths (700+ lessons (with community paths), 3,000+ exercises) covering ChatGPT, Claude, Gemini, Perplexity, prompt engineering, AI agents, automation, and more.
 
-Streaks, XP, six ranks, and timed duels do the hard part — getting you to come back tomorrow. You get one full lesson a day, free; Pro unlocks everything for $49.99 a year (about $4.17 a month, with a 7-day free trial) or $9.99 a month. Want a 4-minute baseline first? Take the free AI IQ test.
+Streaks, XP, six ranks, and timed duels do the hard part — getting you to come back tomorrow. You get one full lesson a day, free; Super Iro unlocks everything for $59.99 a year (about $5 a month, with a 7-day free trial) or $9.99 a month. Want a 4-minute baseline first? Take the free AI IQ test.
 
 ## FAQ
 

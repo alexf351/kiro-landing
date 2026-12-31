@@ -64,7 +64,7 @@
   </url>
   <url>
     <loc>https://tryiro.com/blog/ai-at-work</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.88</priority>
     <image:image>
@@ -974,7 +974,7 @@
   </url>
   <url>
     <loc>https://tryiro.com/blog/blinkist-alternatives</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
     <image:image>
@@ -1039,7 +1039,7 @@
   </url>
   <url>
     <loc>https://tryiro.com/blog/headway-alternatives</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
     <image:image>
@@ -1159,7 +1159,7 @@
   </url>
   <url>
     <loc>https://tryiro.com/blog/best-microlearning-apps</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
     <image:image>
@@ -1169,7 +1169,7 @@
   </url>
   <url>
     <loc>https://tryiro.com/blog/befreed-alternatives</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
     <image:image>
@@ -1439,7 +1439,7 @@
   </url>
   <url>
     <loc>https://tryiro.com/blog/best-ai-literacy-resources-for-teachers</loc>
-    <lastmod>2026-11-06</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
     <image:image>
@@ -1509,6 +1509,9 @@
   </url>
   <url>
     <loc>https://tryiro.com/blog/nexera-review</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tryiro.com/blog/nexera-review"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tryiro.com/de/blog/nexera-review"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tryiro.com/blog/nexera-review"/>
     <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
@@ -1599,6 +1602,9 @@
   </url>
   <url>
     <loc>https://tryiro.com/blog/finestro-review</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tryiro.com/blog/finestro-review"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://tryiro.com/it/blog/finestro-review"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tryiro.com/blog/finestro-review"/>
     <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
@@ -1739,7 +1745,7 @@
   </url>
   <url>
     <loc>https://tryiro.com/blog/befreed-shutting-down</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
     <image:image>
@@ -1835,6 +1841,16 @@
     <image:image>
       <image:loc>https://tryiro.com/assets/og/outskill-review.png</image:loc>
       <image:title>Is Outskill legit? What it costs and how refunds work</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tryiro.com/blog/ai-training-for-employees</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://tryiro.com/assets/og/ai-training-for-employees.png</image:loc>
+      <image:title>AI training for employees: a four-week plan that takes five minutes a day</image:title>
     </image:image>
   </url>
   <url>
@@ -1970,6 +1986,32 @@
     <image:image>
       <image:loc>https://tryiro.com/assets/og/coursiv-alternatives-2027-it.png</image:loc>
       <image:title>Le migliori alternative a Coursiv nel 2027</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tryiro.com/de/blog/nexera-review</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tryiro.com/blog/nexera-review"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tryiro.com/de/blog/nexera-review"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tryiro.com/blog/nexera-review"/>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://tryiro.com/assets/og/nexera-legit-review-de.png</image:loc>
+      <image:title>Nexera-Erfahrungen: Ist die App seriös und was kostet sie?</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tryiro.com/it/blog/finestro-review</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tryiro.com/blog/finestro-review"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://tryiro.com/it/blog/finestro-review"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tryiro.com/blog/finestro-review"/>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://tryiro.com/assets/og/finestro-legit-review-it.png</image:loc>
+      <image:title>Finestro: recensioni, prezzi e rimborsi. È affidabile?</image:title>
     </image:image>
   </url>
 </urlset>

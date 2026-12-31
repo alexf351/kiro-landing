@@ -28,7 +28,7 @@ pillar: "ai-learning-apps"
 ## TL;DR
 
 - Finestro is legit in the sense that matters: a real, working app with published terms, rated 4.7 on both the App Store and Google Play and 4.5 on Trustpilot.
-- Where you buy changes the price. The US App Store lists $8.99 a month or $59.99 a year. Users who bought on the website report a one-week trial of about $10, then about $49.99 a month.
+- Where you buy changes the price. The US App Store lists $8.99 a month or $59.99 a year. Users who bought on the website report a one-week trial of about $10, then about $59.99 a month.
 - Finestro's terms say the trial converts to a paid subscription automatically, and web plans must be cancelled before the billing period ends. Deleting the app does not cancel.
 - The Better Business Bureau rates Finestro F, citing failure to respond to complaints: 24 in the past year, 23 unanswered when we checked on December 23, 2026. Most describe charges after cancelling.
 - If you want it, buy through the App Store or Google Play: it is cheaper there, and you cancel in your phone settings.
@@ -68,7 +68,7 @@ Finestro's own pages make no income promises: the homepage talks about practical
 This is the most useful thing to know before you pay, because the two routes are priced very differently.
 
 - **US App Store:** Monthly Premium **$8.99**, Yearly Premium **$59.99**.
-- **Website:** Finestro does not publish web prices on a page we could read. Customers who bought on the web report a **one-week trial of about $10, then about $49.99 a month**, and complaints filed with the BBB cite a range of amounts. Treat these as user reports, not list prices.
+- **Website:** Finestro does not publish web prices on a page we could read. Customers who bought on the web report a **one-week trial of about $10, then about $59.99 a month**, and complaints filed with the BBB cite a range of amounts. Treat these as user reports, not list prices.
 
 Finestro's Subscription Terms say a one-week introductory trial, free or discounted, **converts automatically to a paid subscription** unless you cancel before it ends. On the web, you cancel with the Cancel Subscription option in your account profile or by email, and either must arrive before the end of the current billing period. The terms also say **deleting the app does not cancel** your subscription.
 
@@ -111,9 +111,9 @@ These are customer accounts, not findings, and most users have no complaint. But
 
 ## The alternative we make
 
-Iro AI is our app, so weigh this accordingly. If you want to get good with AI tools in a few minutes a day, Iro does it by practice: you write real prompts and get them graded, fix weak outputs, and keep the habit with streaks, ranks and duels. It has **34 learning paths, 522 lessons and 3,000+ exercises across 23 exercise types**.
+Iro AI is our app, so weigh this accordingly. If you want to get good with AI tools in a few minutes a day, Iro does it by practice: you write real prompts and get them graded, fix weak outputs, and keep the habit with streaks, ranks and duels. It has **36 learning paths, 700+ lessons (with community paths) and 3,000+ exercises across 23 exercise types**.
 
-Iro gives you **one full lesson a day, free**, with every path open. Pro is **$9.99 a month or $49.99 a year**, one price with no intro rate that steps up later, and the annual plan includes a 7-day free trial. On iPhone it is billed by Apple, so you cancel anytime in Settings in two taps. There is no web trial that converts to a higher rate. To be fair on price, Finestro's App Store monthly plan ($8.99) is a dollar cheaper than Iro's monthly; Iro's yearly plan ($49.99) is $10 cheaper than Finestro's. See the full side-by-side in [Iro vs Finestro](/blog/iro-ai-vs-finestro), or more options in [the best Finestro alternatives](/blog/finestro-alternatives).
+Iro gives you **one full lesson a day, free**, with every path open. Super Iro is **$9.99 a month or $59.99 a year**, one price with no intro rate that steps up later, and the annual plan includes a 7-day free trial. On iPhone it is billed by Apple, so you cancel anytime in Settings in two taps. There is no web trial that converts to a higher rate. To be fair on price, Finestro's App Store monthly plan ($8.99) is a dollar cheaper than Iro's monthly; the yearly plans cost the same, $59.99. See the full side-by-side in [Iro vs Finestro](/blog/iro-ai-vs-finestro), or more options in [the best Finestro alternatives](/blog/finestro-alternatives).
 
 ## Sources
 
@@ -131,7 +131,7 @@ Nothing we found suggests a scam: it is a working app with real content. The con
 
 **How much does Finestro cost?**
 
-On the US App Store, $8.99 a month or $59.99 a year. Finestro does not publish web prices; customers who bought on the website report a one-week trial of about $10, then about $49.99 a month.
+On the US App Store, $8.99 a month or $59.99 a year. Finestro does not publish web prices; customers who bought on the website report a one-week trial of about $10, then about $59.99 a month.
 
 **Who owns Finestro?**
 

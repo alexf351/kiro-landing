@@ -27,8 +27,8 @@ pillar: "ai-learning-apps"
 ## TL;DR
 
 - Sololearn's Learn AI app and Iro AI both teach prompting and AI tools through short lessons with practice, not coding.
-- Iro AI has a larger AI-only curriculum (34 paths, 522 lessons) and a web app; Sololearn's Learn AI is an iOS app with a built-in prompting playground.
-- On the US App Store, Sololearn's paid plan for Learn AI is $34.99 a month; Iro AI Pro is $9.99 a month or $49.99 a year.
+- Iro AI has a larger AI-only curriculum (36 paths, 700+ lessons (with community paths)) and a web app; Sololearn's Learn AI is an iOS app with a built-in prompting playground.
+- On the US App Store, Sololearn's paid plan for Learn AI is $34.99 a month; Super Iro is $9.99 a month or $59.99 a year.
 - If you also want to learn to code, Sololearn's main app covers that and Iro does not.
 
 ## The verdict
@@ -43,9 +43,9 @@ These two apps are closer than most comparisons on this blog. Both teach people 
 | --- | --- | --- |
 | What it teaches | Prompting, ChatGPT, Claude, Gemini, Perplexity, agents and AI for work | Prompting and generative AI tools, per its App Store listing |
 | Format | 5-minute lessons on a path map, 3,000+ exercises across 23 exercise types, streaks, ranks and duels | Bite-sized micro-lessons and a hands-on playground with instant feedback |
-| Curriculum size | 34 paths, 522 lessons | Not verified by us |
+| Curriculum size | 36 paths, 700+ lessons (with community paths) | Not verified by us |
 | Free tier | Every path open, one full lesson a day, free | Free to download, with in-app purchases |
-| Paid plan (US) | Pro: $9.99/month or $49.99/year, 7-day trial | MAX Monthly $34.99 or MAX Weekly $11.99 |
+| Paid plan (US) | Super Iro: $9.99/month or $59.99/year, 7-day trial | MAX Monthly $34.99 or MAX Weekly $11.99 |
 | Platforms | iPhone, plus a web app at app.tryiro.com. Android in development. | iPhone, iPad and Apple Vision. Android: Not verified by us |
 | Also teaches coding | No | Sololearn's separate main app does |
 
@@ -61,9 +61,9 @@ It also sits next to a big ecosystem. Sololearn's main app is a coding school, a
 
 ## What Iro AI is for
 
-Iro AI does one subject in more depth: using AI well at work and in daily life. There are 34 learning paths and 522 lessons, with named paths for ChatGPT, Claude, Gemini, Copilot and Perplexity, plus judgment skills like spotting hallucinations and improving weak outputs. Every lesson is about five minutes and built around exercises where you write and fix real prompts.
+Iro AI does one subject in more depth: using AI well at work and in daily life. There are 36 learning paths and 700+ lessons (with community paths), with named paths for ChatGPT, Claude, Gemini, Copilot and Perplexity, plus judgment skills like spotting hallucinations and improving weak outputs. Every lesson is about five minutes and built around exercises where you write and fix real prompts.
 
-Every path is open on the free tier. Pro adds unlimited Custom Paths, more Image Lab use and more, for $9.99 a month or $49.99 a year. It runs on iPhone and in the browser at [app.tryiro.com](https://app.tryiro.com), with progress synced between the two. There is no Android app yet.
+Every path is open on the free tier. Super Iro adds unlimited Custom Paths, more Image Lab use and more, for $9.99 a month or $59.99 a year. It runs on iPhone and in the browser at [app.tryiro.com](https://app.tryiro.com), with progress synced between the two. There is no Android app yet.
 
 We make Iro, so weigh this section accordingly. The table above uses each app's own listing for its facts.
 
@@ -88,7 +88,7 @@ No. The Learn AI app teaches prompting and generative AI tools. Sololearn's sepa
 
 **Is Iro AI cheaper than Sololearn?**
 
-On the US App Store, yes. Iro AI Pro is $9.99 a month or $49.99 a year, and Sololearn's MAX Monthly for the Learn AI app is $34.99. Both are free to start.
+On the US App Store, yes. Super Iro is $9.99 a month or $59.99 a year, and Sololearn's MAX Monthly for the Learn AI app is $34.99. Both are free to start.
 
 **Can I use Iro AI or Sololearn Learn AI on a computer?**
 

@@ -126,7 +126,7 @@ These triggers should hand a conversation to a human, whether a bot or an agent 
 
 A checklist catches the errors you look for. Noticing that a smooth, confident answer has no source behind it is a reflex, and reflexes come from repetition.
 
-Iro AI trains that habit in about five minutes a day. Spot-the-hallucination exercises put a confident wrong answer in front of you, a 0 to 100 trust-calibration dial asks how far you'd actually rely on an output, and guardrail-writing drills practice telling a model what it must not do. The [AI for customer support](/ai-for-customer-support) page covers the support side: brand-voice replies, ticket summaries, triage and the never-invent-policy rule. On Pro, you can also generate a Custom Path from a link to your own public help-center page, so you practice on your actual rules.
+Iro AI trains that habit in about five minutes a day. Spot-the-hallucination exercises put a confident wrong answer in front of you, a 0 to 100 trust-calibration dial asks how far you'd actually rely on an output, and guardrail-writing drills practice telling a model what it must not do. The [AI for customer support](/ai-for-customer-support) page covers the support side: brand-voice replies, ticket summaries, triage and the never-invent-policy rule. On Super Iro, you can also generate a Custom Path from a link to your own public help-center page, so you practice on your actual rules.
 
 ## FAQ
 

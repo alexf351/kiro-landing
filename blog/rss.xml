@@ -9,7 +9,7 @@
     <description>Short, practical writing on AI fluency, prompting, AI tools, and the active-practice method that beats endless video courses.</description>
     <language>en-US</language>
     <atom:link href="https://tryiro.com/blog/rss.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sat, 26 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 00:00:00 GMT</lastBuildDate>
     <generator>tryiro.com</generator>
     <copyright>© 2026 Iro AI</copyright>
     <image>
@@ -870,7 +870,7 @@
       <pubDate>Tue, 18 Aug 2026 00:00:00 GMT</pubDate>
       <dc:creator>Iro AI</dc:creator>
       <category>AI fluency</category>
-      <description>Headway Premium runs $12.99 to $89.99 after a trial. Apps like Headway compared: Blinkist (one free title a day), Iro AI for AI skills, free Khan Academy.</description>
+      <description>Headway gives one free summary a day; Premium is $89.99 a year. Apps like Headway compared: Blinkist, Iro AI for AI skills and free Khan Academy.</description>
     </item>
     <item>
       <title>How to choose an AI learning app</title>
@@ -1338,7 +1338,7 @@
       <pubDate>Sat, 21 Nov 2026 00:00:00 GMT</pubDate>
       <dc:creator>Iro AI</dc:creator>
       <category>AI learning apps</category>
-      <description>Iro AI vs Cosmo compared: what each app teaches, how lessons work, Cosmo+ vs Iro Pro pricing, platforms, and which to pick if you want to learn AI.</description>
+      <description>Iro AI vs Cosmo compared: what each app teaches, how lessons work, Cosmo+ vs Super Iro pricing, platforms, and which to pick if you want to learn AI.</description>
     </item>
     <item>
       <title>The best Jobescape alternatives in 2026</title>
@@ -1455,7 +1455,7 @@
       <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
       <dc:creator>Iro AI</dc:creator>
       <category>AI learning apps</category>
-      <description>Iro AI vs Uxcel compared: what each app teaches about AI, how lessons work, Uxcel Pro vs Iro Pro pricing, platforms and which to pick.</description>
+      <description>Iro AI vs Uxcel compared: what each app teaches about AI, how lessons work, Uxcel Pro vs Super Iro pricing, platforms and which to pick.</description>
     </item>
     <item>
       <title>Enki review: what it teaches, what it costs, and its AI coach</title>
@@ -1482,7 +1482,7 @@
       <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
       <dc:creator>Iro AI</dc:creator>
       <category>AI learning apps</category>
-      <description>Iro AI vs Enki compared: what each app teaches, coding vs AI tools, lesson format, Enki vs Iro Pro pricing, platforms and which to pick.</description>
+      <description>Iro AI vs Enki compared: what each app teaches, coding vs AI tools, lesson format, Enki vs Super Iro pricing, platforms and which to pick.</description>
     </item>
     <item>
       <title>Why is Claude lazy? 5 fixes for short, unfinished answers</title>
@@ -1582,6 +1582,15 @@
       <dc:creator>Iro AI</dc:creator>
       <category>AI fluency</category>
       <description>Outskill is a real company with free AI workshops. What the paid programs cost, how the refund rules work, and what to check before you buy.</description>
+    </item>
+    <item>
+      <title>AI training for employees: a four-week plan that takes five minutes a day</title>
+      <link>https://tryiro.com/blog/ai-training-for-employees</link>
+      <guid isPermaLink="true">https://tryiro.com/blog/ai-training-for-employees</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+      <dc:creator>Iro AI</dc:creator>
+      <category>AI fluency</category>
+      <description>A free four-week AI training plan for any team. One shared task a day, what to measure, and when a workshop is the better choice.</description>
     </item>
   </channel>
 </rss>

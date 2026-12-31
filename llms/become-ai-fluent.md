@@ -62,9 +62,9 @@ The meta-skill is consistency. Short daily practice moves you up the levels far 
 
 ## How Iro builds AI fluency
 
-Iro is built to take you from Aware to Fluent through active, gamified practice. Its 34 learning paths (522 lessons, 3,000+ exercises) map directly onto the four pillars — a Prompt Lab gives feedback on your real prompts, lessons train verification and tool choice, and dedicated paths cover agents and automation for the agentic level. Streaks, XP, six ranks, and timed duels keep the daily habit alive.
+Iro is built to take you from Aware to Fluent through active, gamified practice. Its 36 learning paths (700+ lessons (with community paths), 3,000+ exercises) map directly onto the four pillars — a Prompt Lab gives feedback on your real prompts, lessons train verification and tool choice, and dedicated paths cover agents and automation for the agentic level. Streaks, XP, six ranks, and timed duels keep the daily habit alive.
 
-One full lesson a day, free; Pro unlocks everything for $49.99 a year (about $4.17 a month, 7-day free trial) or $9.99 a month. See your current fluency level in about 4 minutes with the free AI IQ test.
+One full lesson a day, free; Super Iro unlocks everything for $59.99 a year (about $5 a month, 7-day free trial) or $9.99 a month. See your current fluency level in about 4 minutes with the free AI IQ test.
 
 ## FAQ
 

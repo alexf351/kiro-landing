@@ -90,7 +90,7 @@ Because AI fluency is a skill, and skills stick through active practice and reca
 
 **Is there a free version of the "Duolingo for AI"?**
 
-Yes. Iro AI gives you one full lesson a day, free, with every path open, plus XP, streaks, and ranks at no cost. See the full breakdown of free ways to learn AI; an optional Pro plan ($49.99 a year or $9.99 a month, with a 7-day free trial) is unlimited lessons, the Prompt Lab, Image Lab and AI duels.
+Yes. Iro AI gives you one full lesson a day, free, with every path open, plus XP, streaks, and ranks at no cost. See the full breakdown of free ways to learn AI; an optional Super Iro plan ($59.99 a year or $9.99 a month, with a 7-day free trial) is unlimited lessons, the Prompt Lab, Image Lab and AI duels.
 
 ## Read next
 

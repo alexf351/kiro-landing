@@ -6,7 +6,7 @@ site_url: "https://tryiro.com"
 app_store: "https://apps.apple.com/app/id6759628066"
 language: en-US
 keywords: ["Iro app updates", "Iro 4.0", "product updates", "site updates"]
-last_updated: "2026-12-14"
+last_updated: "2026-12-31"
 author: "Iro AI"
 license: "© 2026 Iro AI"
 canonical_llm_reference: "https://tryiro.com/llms-full.txt"
@@ -18,7 +18,16 @@ canonical_llm_reference: "https://tryiro.com/llms-full.txt"
 
 **Canonical page:** https://tryiro.com/changelog
 **App Store:** https://apps.apple.com/app/id6759628066
-**Last updated:** 2026-12-14
+**Last updated:** 2026-12-31
+
+## January 2027 — Iro 4.0.5: rewritten lessons, outfits, league levels, and Super Iro (iPhone app)
+
+- **Rewritten lessons.** The whole course library was rewritten around everyday jobs, like an email, a trip or a bill, and every lesson works on its own. There are 36 paths, with 464 lessons of our own and more than 300 in public community paths.
+- **Two new paths.** Learn a Language With AI, and Spot AI Fakes and Scams. The Cursor path is now called Grok Build and the NotebookLM path Gemini Notebook, because those products were renamed.
+- **30 ways to finish a lesson.** Iro ends each lesson with a short animated scene.
+- **Outfits for Iro.** 18 outfits: nine for gems you earn by learning, nine you win by learning. None are sold for money.
+- **League levels.** The weekly league now climbs from Snowball through Iceberg to Aurora, and the top three still win gems.
+- **Iro Pro is now Super Iro.** Same subscription, new name. From January 1, 2027, Super Iro Annual is $59.99 a year for new subscribers; everyone who already subscribes keeps their price. Monthly stays $9.99.
 
 ## 2026-12-14 — Iro 4.0 artwork across the site, a quiz scorecard, and a learning-map hero (Website)
 

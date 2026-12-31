@@ -29,7 +29,7 @@ pillar: "ai-learning-apps"
 - Iro's Custom Paths turn a YouTube link, a PDF up to 10MB, a web page, a TikTok or Reddit link, or up to 4 screenshots into a short course.
 - You pick the depth (3, 5 or 7 lessons) and your starting level.
 - For YouTube it reads the video's captions, so the course is built on what was actually said.
-- Custom Paths are part of Iro Pro and unlimited; Instagram links are not supported, so use a screenshot instead.
+- Custom Paths are part of Super Iro and unlimited; Instagram links are not supported, so use a screenshot instead.
 
 ## The short answer
 
@@ -61,17 +61,17 @@ Instagram links can't be read. Share the post as a screenshot instead. Sources a
 
 The course can only be as good as the source. A long video with clear captions or a well-structured PDF gives the best result. For a short clip, pick the quick depth; for a long lecture or a dense report, go deep.
 
-If you want to learn AI itself rather than a topic of your own, you don't need a Custom Path: Iro's 34 built-in paths cover tools like [ChatGPT](/learn-chatgpt), [Claude](/learn-claude) and [Gemini](/learn-gemini), and you get one full lesson a day, free.
+If you want to learn AI itself rather than a topic of your own, you don't need a Custom Path: Iro's 36 built-in paths cover tools like [ChatGPT](/learn-chatgpt), [Claude](/learn-claude) and [Gemini](/learn-gemini), and you get one full lesson a day, free.
 
 ## What it costs
 
-Custom Paths are part of Iro Pro, which is $49.99 a year or $9.99 a month, with a 7-day trial, and Pro makes them unlimited. The 34 built-in AI paths are open without Pro, with one full lesson a day, free.
+Custom Paths are part of Super Iro, which is $59.99 a year or $9.99 a month, with a 7-day trial, and Super Iro makes them unlimited. The 36 built-in AI paths are open without Super Iro, with one full lesson a day, free.
 
 ## FAQ
 
 **Is there an app that turns a YouTube video or PDF into a short course I can study?**
 
-Yes. Iro's Custom Paths, on iPhone and the web, turn a YouTube link, a PDF up to 10MB, a web page, a TikTok or Reddit link, or up to 4 screenshots into a short course of 3, 5 or 7 lessons at the level you choose. For YouTube it reads the captions. Custom Paths are part of Iro Pro and unlimited.
+Yes. Iro's Custom Paths, on iPhone and the web, turn a YouTube link, a PDF up to 10MB, a web page, a TikTok or Reddit link, or up to 4 screenshots into a short course of 3, 5 or 7 lessons at the level you choose. For YouTube it reads the captions. Custom Paths are part of Super Iro and unlimited.
 
 **Can Iro turn an Instagram post into a course?**
 

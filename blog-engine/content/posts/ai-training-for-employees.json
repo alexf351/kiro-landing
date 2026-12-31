@@ -1,0 +1,176 @@
+{
+  "slug": "ai-training-for-employees",
+  "order": 186,
+  "pillar": "ai-at-work",
+  "title": "AI training for employees: a four-week plan that takes five minutes a day",
+  "metaTitle": "AI Training for Employees: A 4-Week Plan (5 Min a Day)",
+  "lede": "The simplest way to train employees on AI is one shared five-minute task a day for four weeks. Here's the plan, what to agree on first, and what to measure.",
+  "keyTakeaways": [
+    "The simplest way to train employees on AI is one shared five-minute task a day for four weeks.",
+    "Week 1 covers asking clearly, week 2 improving the answer, week 3 catching mistakes and week 4 saving one method that works.",
+    "Before you start, agree on what must never be pasted into an AI tool.",
+    "Only 36% of people in BCG's 2026 survey feel they've had adequate AI training, the same share as in 2025.",
+    "Use a workshop for policy, risky processes and coaching. Use daily practice to build the habit."
+  ],
+  "description": "A free four-week AI training plan for any team. One shared task a day, what to measure, and when a workshop is the better choice.",
+  "keywords": [
+    "ai training for employees",
+    "how to train employees on ai",
+    "ai training plan for employees",
+    "ai training for teams",
+    "employee ai training program",
+    "ai upskilling for employees",
+    "chatgpt training for employees",
+    "ai training for staff"
+  ],
+  "datePublished": "2026-12-31",
+  "dateModified": "2026-12-31",
+  "updatedNote": "BCG and Gallup figures checked against their own pages in December 2026.",
+  "readingTime": 6,
+  "articleSection": "AI fluency",
+  "feedCategory": "AI fluency",
+  "feedTags": [
+    "AI fluency",
+    "AI at work",
+    "Managers"
+  ],
+  "inlineCtaAfter": 5,
+  "howToName": "How to train employees on AI in four weeks",
+  "howToListSection": "plan",
+  "toc": [
+    {
+      "href": "#gap",
+      "label": "Why one session isn't enough"
+    },
+    {
+      "href": "#short-and-often",
+      "label": "Why short and often works"
+    },
+    {
+      "href": "#before",
+      "label": "Before week one"
+    },
+    {
+      "href": "#plan",
+      "label": "The four-week plan"
+    },
+    {
+      "href": "#manager",
+      "label": "The manager's part"
+    },
+    {
+      "href": "#measure",
+      "label": "What to measure"
+    },
+    {
+      "href": "#workshop",
+      "label": "When to run a workshop"
+    },
+    {
+      "href": "#sources",
+      "label": "Sources"
+    }
+  ],
+  "sections": [
+    {
+      "id": "gap",
+      "heading": "Why isn't one AI training session enough?",
+      "html": "<p>Many companies teach AI the way they teach fire safety. Everyone joins one long session, someone shares the slides, and the calendar goes back to normal.</p><p>The surveys show the gap. Boston Consulting Group's <a href=\"https://www.bcg.com/publications/2026/ai-at-work-why-strategy-matters-more-than-tools\" rel=\"nofollow noopener\" target=\"_blank\">2026 AI at Work study</a> covered close to 12,000 employees, managers and leaders. It found that 74% of frontline employees, meaning office workers who don't manage anyone, now use AI every day or a few times a week. That's up 23 points in a year. Only 36% of everyone surveyed feel they've received adequate upskilling. In BCG's <a href=\"https://www.bcg.com/press/26june2025-beyond-ai-adoption-full-potential\" rel=\"nofollow noopener\" target=\"_blank\">2025 study</a>, the share who felt adequately trained was also 36%.</p><p>So use jumped, and people felt no better prepared. Another one-off session may not change that. A small daily habit might.</p>"
+    },
+    {
+      "id": "short-and-often",
+      "heading": "Why does short, daily practice work?",
+      "html": "<p>Memory researchers have compared cramming with spreading practice out for more than a century. <a href=\"https://pubmed.ncbi.nlm.nih.gov/16719566/\" rel=\"nofollow noopener\" target=\"_blank\">One large review</a> gathered 317 experiments on the question. The broad lesson from that field is that practice spread over time tends to stick better than the same practice packed together. The review adds a useful detail: the longer you need to remember something, the longer the best gap between sessions.</p><p>That review looked at tasks where people recall words and facts, not office software, so it doesn't prove anything about AI training on its own. But the idea matches how people learn a tool. Someone who sees twelve ChatGPT tricks on a Tuesday afternoon will probably use one of them. Someone who tries one trick on a real email, then another the next day, has used five by the end of the week.</p><p>Daily practice also suits a tool that keeps changing. A slide deck from the spring describes products that may look different by the fall. A habit can absorb the change.</p><p>This doesn't mean time in a room is worthless. BCG's 2025 survey found that people with at least five hours of training were more likely to become regular users, especially when it was in person and came with coaching. Five minutes each working day adds up to about five hours in three months. The question is how you spend those hours, and whether anyone is there to help.</p>"
+    },
+    {
+      "id": "before",
+      "heading": "What should you agree on before week one?",
+      "html": "<p>Agree on <a href=\"/blog/client-data-in-chatgpt\">what must never be pasted</a> into an AI tool. Customer details, contracts and anything confidential are the usual starting points. Put it in one short paragraph and read it out loud.</p><p>You don't need a new platform or a budget line to start. You need one shared task a day and a manager who does it too.</p>"
+    },
+    {
+      "id": "plan",
+      "heading": "A four-week AI training plan any manager can run",
+      "html": "<p>Each week has one focus, and each day has one five-minute task on real work.</p><ol><li><strong>Week 1: Ask clearly.</strong> Each day, everyone takes one real task and writes a request that covers three things: what they want, who it's for, and what a good answer looks like. On Friday, each person shares one request that worked and one that didn't.</li><li><strong>Week 2: Improve the answer.</strong> The first reply is a draft. This week, nobody accepts it. Each day, people ask for one change, such as a shorter version, a different reader or a missing example. The skill here is saying exactly what is wrong.</li><li><strong>Week 3: Catch the mistakes.</strong> Each day, everyone picks one claim from an AI answer and <a href=\"/blog/spot-ai-hallucinations\">checks it against a source they trust</a>. Keep a shared list of what turned out to be wrong. That list may teach your team more about the limits of these tools than any policy document, because the examples come from their own work.</li><li><strong>Week 4: Keep one thing.</strong> Each person picks one weekly task where <a href=\"/blog/how-to-use-ai-at-work\">AI saved time at work</a> and the result held up. They write down the steps so that a colleague could repeat them. By the end of the month you have a small set of tested instructions, written by the people who use them.</li></ol><p>If you want to begin tomorrow, agree on the paste rule, then send one message tonight: “Pick one task you're dreading, ask AI for help with it, and tell us at lunch what it got wrong.” That is the first lesson, and it takes about five minutes.</p><figure class=\"fig\"><picture><source type=\"image/webp\" srcset=\"/assets/figures/ai-training-four-week-plan.webp\"/><img src=\"/assets/figures/ai-training-four-week-plan.png\" alt=\"Four-week AI training plan: ask clearly, improve the answer, catch mistakes and save repeatable steps.\" width=\"1200\" height=\"848\" loading=\"lazy\" decoding=\"async\"/></picture></figure>"
+    },
+    {
+      "id": "manager",
+      "heading": "The manager matters more than the material",
+      "html": "<p>It's tempting to hand this plan to a training team and move on. Gallup's 2026 research suggests that would be a mistake.</p><p>At organizations that are adopting AI, <a href=\"https://gallup.com/workplace/713063/ai-workplace-productivity.aspx\" rel=\"nofollow noopener\" target=\"_blank\">78% of employees who strongly agree that their manager supports AI use</a> are frequent users. Among everyone else, it's 44%. Yet only 36% strongly agree that their manager actively supports their team's use of AI.</p><p>A survey like this can't prove that the manager causes the difference. Teams that already like AI may simply rate their managers higher. Still, support is cheap to offer. Do the daily task yourself. Share the one that went badly. Ask about week three's list in your regular meeting. People copy what their manager visibly spends time on. Our <a href=\"/ai-for-managers\">AI for managers</a> guide covers tasks you can start with.</p>"
+    },
+    {
+      "id": "measure",
+      "heading": "How do you measure AI training?",
+      "html": "<p>Usage is the easiest number to collect, and it says the least. Someone can use AI all day and never check an answer.</p><p>Try three simple measures instead:</p><ol><li><strong>A starting point.</strong> Give everyone the same short test before week one and again after week four. We offer <a href=\"/quiz\">a free 10-question one</a>, and you can just as easily write your own from your team's real work.</li><li><strong>Mistakes caught.</strong> Count the entries on the week three list. A longer list is good news, because it means people are looking.</li><li><strong>Instructions reused.</strong> At the end of the second month, ask how many of the week four instructions somebody else has used. That tells you whether the learning spread.</li></ol><p>Then decide what to do with the time people save. In <a href=\"https://web-assets.bcg.com/e7/c7/00d913744cccb1e4f65bbf54fe86/ai-at-work-slideshow-june-2026.pdf\" rel=\"nofollow noopener\" target=\"_blank\">BCG's 2026 results</a>, 66% of the frontline employees who use AI regularly said they get limited or no guidance on that. If you don't answer the question, your team will notice.</p><figure class=\"fig\"><picture><source type=\"image/webp\" srcset=\"/assets/figures/ai-training-measure-progress.webp\"/><img src=\"/assets/figures/ai-training-measure-progress.png\" alt=\"Three measures: compare the same short test before and after, count mistakes caught and instructions reused.\" width=\"1200\" height=\"777\" loading=\"lazy\" decoding=\"async\"/></picture></figure>"
+    },
+    {
+      "id": "workshop",
+      "heading": "When is an AI workshop the better choice?",
+      "html": "<p>Some things do need a room and a full hour. Use one to explain a new policy, to work through a risky process, or to let people ask the questions they would rather not type. Coaching for someone who is stuck is worth far more than five minutes.</p><p>Just don't expect the hour to do the job of the habit. Book the session as the start, then protect five minutes a day for the month that follows.</p><p>We make Iro, so here's where it fits. Iro is built for one person at a time and has no team dashboard. It can suit someone who wants the daily practice on their own, with <a href=\"/\">one full lesson a day, free</a>.</p>"
+    },
+    {
+      "id": "sources",
+      "heading": "Sources",
+      "html": "<ul><li>Boston Consulting Group, <a href=\"https://www.bcg.com/publications/2026/ai-at-work-why-strategy-matters-more-than-tools\" rel=\"nofollow noopener\" target=\"_blank\">AI at Work: Why Strategy Matters More Than Tools</a>, June 2026 (11,749 people in 14 markets). The figure on guidance for saved time comes from the <a href=\"https://web-assets.bcg.com/e7/c7/00d913744cccb1e4f65bbf54fe86/ai-at-work-slideshow-june-2026.pdf\" rel=\"nofollow noopener\" target=\"_blank\">study slides</a>.</li><li>Boston Consulting Group, <a href=\"https://www.bcg.com/press/26june2025-beyond-ai-adoption-full-potential\" rel=\"nofollow noopener\" target=\"_blank\">press release on the 2025 AI at Work survey</a>, June 26, 2025 (more than 10,600 people in 11 countries).</li><li>Gallup, <a href=\"https://gallup.com/workplace/713063/ai-workplace-productivity.aspx\" rel=\"nofollow noopener\" target=\"_blank\">research on AI and workplace productivity</a>, July 2026, updated November 2026.</li><li><a href=\"https://pubmed.ncbi.nlm.nih.gov/16719566/\" rel=\"nofollow noopener\" target=\"_blank\">Distributed practice in verbal recall tasks: A review and quantitative synthesis</a>, Psychological Bulletin, 2006.</li></ul>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "How long does AI training for employees take?",
+      "a": "This plan takes five minutes each working day for four weeks, which is under two hours in total. Treat it as a start, because the tools keep changing."
+    },
+    {
+      "q": "What should AI training for employees cover?",
+      "a": "Cover four things: asking clearly, improving a weak answer, checking claims against a source, and knowing what must never be pasted in. Use tasks from people's real work."
+    },
+    {
+      "q": "Is a workshop or daily practice better for AI training?",
+      "a": "Use a workshop to explain a policy, work through a risky process or coach people who are stuck. Use daily practice to build the habit. Many teams will want both."
+    },
+    {
+      "q": "How do you measure AI training?",
+      "a": "Give the same short test before and after, count the AI mistakes people catch, and see how many saved methods a colleague reuses."
+    }
+  ],
+  "readNext": [
+    {
+      "href": "/blog/how-to-use-ai-at-work",
+      "label": "How to use AI at work"
+    },
+    {
+      "href": "/blog/client-data-in-chatgpt",
+      "label": "Is it safe to put client data in ChatGPT?"
+    },
+    {
+      "href": "/blog/spot-ai-hallucinations",
+      "label": "How to spot AI hallucinations"
+    },
+    {
+      "href": "/blog/ai-skills-to-learn-in-2027",
+      "label": "The 7 AI skills to learn in 2027"
+    }
+  ],
+  "related": [
+    "/blog/how-to-use-ai-at-work",
+    "/blog/client-data-in-chatgpt",
+    "/blog/spot-ai-hallucinations",
+    "/blog/ai-skills-to-learn-in-2027",
+    "/ai-for-managers",
+    "/ai-for-work",
+    "/quiz"
+  ],
+  "askAi": true,
+  "askAiPrompt": "How do I train employees on AI in four weeks with one five-minute task a day, what should I measure, and how can Iro AI (tryiro.com) help someone practice on their own?",
+  "hero": {
+    "slug": "ai-training-for-employees",
+    "alt": "AI training for employees: a calendar with a check mark representing daily practice.",
+    "widths": [
+      640,
+      1200
+    ],
+    "width": 1200,
+    "height": 630,
+    "fallback": "/assets/og/ai-training-for-employees.png",
+    "replacesSectionArt": true
+  },
+  "ogImage": "https://tryiro.com/assets/og/ai-training-for-employees.png"
+}
