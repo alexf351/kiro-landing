@@ -5,9 +5,9 @@ site: "Iro AI"
 site_url: "https://tryiro.com"
 app_store: "https://apps.apple.com/app/id6759628066"
 language: en-US
-keywords: ["best AI literacy app for teachers", "AI literacy resources for teachers", "AI literacy curriculum", "free AI literacy lessons", "AI literacy for high school", "teach AI literacy", "AI apps for teachers"]
+keywords: ["best AI literacy app for teachers", "AI literacy resources for teachers", "AI literacy curriculum", "free AI literacy lessons", "AI literacy for high school", "teach AI literacy", "AI apps for teachers", "AI tools for teachers compared"]
 date_published: "2026-11-06"
-date_modified: "2026-11-06"
+date_modified: "2026-12-31"
 reading_time_minutes: 6
 author: "Alex Furukawa"
 license: "© 2026 Iro AI"
@@ -21,12 +21,13 @@ pillar: "ai-at-work"
 
 **Canonical:** https://tryiro.com/blog/best-ai-literacy-resources-for-teachers
 **Published:** 2026-11-06
+**Updated:** 2026-12-31
 **Reading time:** ~6 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
 ## TL;DR
 
-- Split the question in two: tools that help you plan (Khanmigo, MagicSchool) and curricula that teach students AI literacy. Most lists mix them up.
+- Planning tools such as Khanmigo and Diffit save teachers time. MagicSchool and Brisk do that too, and both now offer some AI literacy material for students. For a full unit, start with Code.org, Day of AI or Experience AI. For your own AI skills, use a practice app such as Iro, which is our app.
 - For a ready-to-teach unit, the strongest free options are Code.org's How AI Works (grades 6–12), Day of AI (pre-K–12), Experience AI (ages 8–16) and Common Sense Education's lessons.
 - If you want something you can print and run without student accounts, Iro's free classroom kit (ours) gives high school teachers five lessons and a four-minute pre and post check.
 - Apps for adults, including ours and Synapse, are better for building your own skills first than for running a class.
@@ -36,6 +37,29 @@ pillar: "ai-at-work"
 **The best AI literacy resource for your class depends on grade level and how much setup you can take on.** For middle and high school, Code.org's _How AI Works_ and Day of AI give you full, free units. For ages 8 to 16, Experience AI from the Raspberry Pi Foundation and Google DeepMind is free and well structured. For a printable high school unit that needs no student accounts, Iro's free [AI literacy classroom kit](/ai-literacy-classroom-kit) (ours) runs in five lessons with a four-minute check before and after.
 
 One distinction saves a lot of time: tools that help _you_ plan, like Khanmigo, are not AI literacy curricula. They are useful, but they do not teach students how AI works, where it fails, or how to check it.
+
+## Teacher tools vs AI literacy apps
+
+Most apps called "AI for teachers" help you prepare lessons. Fewer teach students how AI works, and fewer still help you get better at using it yourself.
+
+| Tool | Main job | AI literacy material | Cost to a teacher (US) |
+| --- | --- | --- | --- |
+| [MagicSchool](https://www.magicschool.ai/pricing) | Planning and class tools | [Student introduction, short student course and practice tools](https://www.magicschool.ai/ai-literacy) | Free plan. Plus is $12.99 a month, or $8.33 a month billed yearly |
+| [Brisk](https://briskteaching.com/plans) | Adds AI to Google Docs, Slides and class systems through Chrome or Edge | [Free slide deck and ready-made activities](https://www.briskteaching.com/ai-literacy), K to 12 | Free for teachers. School plans by quote |
+| [Diffit](https://web.diffit.me/pricing) | Adapts readings and materials to different levels | None found on the pages we checked. Students don't use the AI | Free basic plan. Premium is $14.99 a month or $149.99 a year |
+| [Khanmigo](https://khanmigo.ai/pricing) | Lesson planning, rubrics and exit tickets | It isn't an AI literacy course | Free for teachers |
+| Iro _(our app)_ | Building your own AI skills, five minutes a day | Separate [free printable kit](/ai-literacy-classroom-kit) for high school | One full lesson a day, free. Pro is $49.99 a year or $9.99 a month |
+
+
+
+Prices checked December 31, 2026, on each provider's own site or App Store listing.
+
+**If you want to:**
+
+- **Plan faster:** try MagicSchool, Brisk or Khanmigo.
+- **Adapt a reading for several levels:** try Diffit.
+- **Teach students how AI works:** use Code.org, Day of AI or Experience AI.
+- **Get better at AI yourself:** use Iro, or Synapse.
 
 ## AI literacy resources for teachers, compared
 
@@ -49,12 +73,12 @@ One distinction saves a lot of time: tools that help _you_ plan, like Khanmigo, 
 | aiEDU curriculum | Grades 3–12 | Discussion activities, multi-day sequences, projects | Teachers need a free account to download | Free |
 | Stanford CRAFT | High school, all subjects | Adaptable activities, from 15 minutes to full lessons | Not stated | Free |
 | Khanmigo for teachers (Khan Academy) | Teachers | An AI teaching assistant for planning, not an AI literacy curriculum | Not applicable | Free for teachers |
-| Google AI Educator Series | Teachers, K–12 and higher ed | 15 to 45-minute sessions on using Gemini, with a badge | Not applicable (teacher training) | Free |
-| Synapse | Teachers building their own AI skills | iPhone and iPad app with short lessons; its own site says it is not a lesson-builder | Not applicable (no classroom mode stated) | $2.99/week after a 14-day trial |
+| Google AI Educator Series | Teachers, K–12 and higher ed | 10 to 45-minute sessions on using Gemini, with a badge | Not applicable (teacher training) | Free |
+| Synapse | Teachers building their own AI skills | iPhone and iPad app with short lessons | Not applicable (no classroom mode stated) | $2.99/week after a 14-day trial |
 
 
 
-Details come from each provider's own website, checked November 6, 2026. "Not stated" means the provider's site does not say; "not verified by us" means we could not confirm it there. Check before you plan a unit around any of them, ours included.
+Details come from each provider's own website, checked December 31, 2026. "Not stated" means the provider's site does not say; "not verified by us" means we could not confirm it there. Check before you plan a unit around any of them, ours included.
 
 Sources: code.org/ai, commonsense.org/education, dayofai.org, experience-ai.org, curriculum.aiedu.org, craft.stanford.edu, khanacademy.org/teachers, edu.google.com, learnsynapse.app, and our own [classroom kit](/ai-literacy-classroom-kit).
 
@@ -96,6 +120,14 @@ Yes. Code.org, Day of AI, Experience AI, aiEDU and Stanford CRAFT all offer free
 **Is Khanmigo an AI literacy curriculum?**
 
 No. Khanmigo for teachers is an AI teaching assistant that helps with planning and is free for teachers. It does not replace a curriculum that teaches students how AI works and how to check it.
+
+**Is MagicSchool an AI literacy app?**
+
+Partly. It's mainly a set of planning and classroom tools for teachers. It also offers a student introduction to AI, a short student course and guided practice tools.
+
+**What is the best AI app for a teacher's own skills?**
+
+Pick one that has you practice, not only read. Iro, our app, teaches ChatGPT, Claude and Gemini in five-minute lessons, with one full lesson a day, free, on iPhone and the web. It isn't a classroom app and has no student roster.
 
 **Do students need accounts to use these resources?**
 
