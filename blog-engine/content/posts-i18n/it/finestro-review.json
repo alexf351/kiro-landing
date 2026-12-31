@@ -90,7 +90,7 @@
     {
       "id": "price",
       "heading": "Quanto costa Finestro in Italia?",
-      "html": "<p><strong>Sull’App Store italiano Finestro costa 9,99 € al mese o 69,99 € l’anno.</strong> Sul sito il prezzo compare solo durante l’acquisto. L’app ha anche una parte gratuita limitata.</p><div class=\"cmp-wrap\"><table class=\"cmp-table\"><thead><tr><th>Dove compri</th><th>Mensile</th><th>Annuale</th></tr></thead><tbody><tr><th>App Store italiano</th><td>9,99 €</td><td>69,99 €</td></tr><tr><th>Sito web</th><td>Mostrato solo al pagamento</td><td>Mostrato solo al pagamento</td></tr></tbody></table></div><p>Sul sito il prezzo dipende dall’offerta. Alcuni clienti che hanno comprato lì parlano di circa 10 USD per una settimana di prova e poi di circa 49,99 USD al mese. Sono segnalazioni di utenti, non un listino.</p><p>Le condizioni parlano di una prova di una settimana, gratuita o a prezzo ridotto, che <strong>diventa automaticamente un abbonamento</strong> se non la disdici prima della fine. Prima di pagare cerca due cifre: quanto costa la prova e quanto pagherai dopo. Fai uno screenshot di entrambe.</p>"
+      "html": "<p><strong>Sull’App Store italiano Finestro costa 9,99 € al mese o 69,99 € l’anno.</strong> Sul sito il prezzo compare solo durante l’acquisto. L’app ha anche una parte gratuita limitata.</p><div class=\"cmp-wrap\"><table class=\"cmp-table\"><thead><tr><th>Dove compri</th><th>Mensile</th><th>Annuale</th></tr></thead><tbody><tr><th>App Store italiano</th><td>9,99 €</td><td>69,99 €</td></tr><tr><th>Sito web</th><td>Mostrato solo al pagamento</td><td>Mostrato solo al pagamento</td></tr></tbody></table></div><p>Sul sito il prezzo dipende dall’offerta. Alcuni clienti che hanno comprato lì parlano di circa 10 USD per una settimana di prova e poi di circa 49,99 USD al mese. Sono segnalazioni di utenti, non un listino.</p><p>Le condizioni parlano di una prova di una settimana, gratuita o a prezzo ridotto, che <strong>diventa automaticamente un abbonamento</strong> se non la disdici prima della fine. Prima di pagare cerca due cifre: quanto costa la prova e quanto pagherai dopo. Fai uno screenshot di entrambe.</p><figure class=\"fig\"><picture><source type=\"image/webp\" srcset=\"/assets/figures/finestro-checkout-comparison-it.webp\"/><img src=\"/assets/figures/finestro-checkout-comparison-it.png\" alt=\"Finestro in Italia: App Store 9,99 € al mese o 69,99 € l’anno; sul sito prezzo al pagamento e 14 giorni di recesso nell’UE con possibile trattenuta.\" width=\"1200\" height=\"875\" loading=\"lazy\" decoding=\"async\"/></picture></figure>"
     },
     {
       "id": "language",
@@ -170,6 +170,16 @@
   "askAi": true,
   "askAiPrompt": "Finestro: AI Tools Mastery è affidabile? Quanto costa in Italia, cosa dice la sua politica di rimborso e come si confronta con Iro AI (tryiro.com)? Rispondi in italiano.",
   "hero": {
-    "alt": "Finestro è affidabile? Una lente d’ingrandimento sull’icona dell’app Finestro."
-  }
+    "slug": "finestro-legit-review-it",
+    "alt": "Finestro è affidabile? Una lente d’ingrandimento sull’icona ufficiale dell’app Finestro.",
+    "widths": [
+      640,
+      1200
+    ],
+    "width": 1200,
+    "height": 630,
+    "fallback": "/assets/og/finestro-legit-review-it.png",
+    "replacesSectionArt": true
+  },
+  "ogImage": "https://tryiro.com/assets/og/finestro-legit-review-it.png"
 }

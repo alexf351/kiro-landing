@@ -97,7 +97,7 @@
     {
       "id": "refunds",
       "heading": "Bekommst du dein Geld zurück?",
-      "html": "<p><strong>Kauf auf der Website:</strong> Schreib innerhalb von 28 Kalendertagen eine E-Mail an <strong>support@nexera-app.com</strong> und nenne die E-Mail-Adresse deines Kontos. Die Frist beginnt mit der ersten Zahlung, auch wenn das die Zahlung für die Testphase ist. Nexera erstattet nach eigenen Angaben innerhalb von zwei Werktagen. Es kann bis zu zehn Werktage dauern, bis das Geld auf deiner Karte ist.</p><p><strong>Kauf im App Store oder bei Google Play:</strong> Hier entscheidet Apple oder Google. Die 28-Tage-Garantie gilt nicht. Bei Apple stellst du den Antrag unter reportaproblem.apple.com.</p>"
+      "html": "<p><strong>Kauf auf der Website:</strong> Schreib innerhalb von 28 Kalendertagen eine E-Mail an <strong>support@nexera-app.com</strong> und nenne die E-Mail-Adresse deines Kontos. Die Frist beginnt mit der ersten Zahlung, auch wenn das die Zahlung für die Testphase ist. Nexera erstattet nach eigenen Angaben innerhalb von zwei Werktagen. Es kann bis zu zehn Werktage dauern, bis das Geld auf deiner Karte ist.</p><p><strong>Kauf im App Store oder bei Google Play:</strong> Hier entscheidet Apple oder Google. Die 28-Tage-Garantie gilt nicht. Bei Apple stellst du den Antrag unter reportaproblem.apple.com.</p><figure class=\"fig\"><picture><source type=\"image/webp\" srcset=\"/assets/figures/nexera-refunds-by-seller-de.webp\"/><img src=\"/assets/figures/nexera-refunds-by-seller-de.png\" alt=\"Nexera-Erstattung: Website innerhalb von 28 Kalendertagen nach erster Zahlung per E-Mail, App Store über Apple und Google Play über Google.\" width=\"1200\" height=\"913\" loading=\"lazy\" decoding=\"async\"/></picture></figure>"
     },
     {
       "id": "cancel",
@@ -162,6 +162,16 @@
   "askAi": true,
   "askAiPrompt": "Ist die KI-Lern-App Nexera seriös, was kostet sie in Deutschland, wie läuft die Erstattung und wie schneidet Iro AI (tryiro.com) im Vergleich ab? Antworte auf Deutsch.",
   "hero": {
-    "alt": "Ist Nexera seriös? Das App-Symbol von Nexera unter einer Lupe."
-  }
+    "slug": "nexera-legit-review-de",
+    "alt": "Ist Nexera seriös? Das offizielle App-Symbol von Nexera unter einer Lupe.",
+    "widths": [
+      640,
+      1200
+    ],
+    "width": 1200,
+    "height": 630,
+    "fallback": "/assets/og/nexera-legit-review-de.png",
+    "replacesSectionArt": true
+  },
+  "ogImage": "https://tryiro.com/assets/og/nexera-legit-review-de.png"
 }
