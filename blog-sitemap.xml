@@ -1509,6 +1509,9 @@
   </url>
   <url>
     <loc>https://tryiro.com/blog/nexera-review</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tryiro.com/blog/nexera-review"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tryiro.com/de/blog/nexera-review"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tryiro.com/blog/nexera-review"/>
     <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
@@ -1599,6 +1602,9 @@
   </url>
   <url>
     <loc>https://tryiro.com/blog/finestro-review</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tryiro.com/blog/finestro-review"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://tryiro.com/it/blog/finestro-review"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tryiro.com/blog/finestro-review"/>
     <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
@@ -1980,6 +1986,32 @@
     <image:image>
       <image:loc>https://tryiro.com/assets/og/coursiv-alternatives-2027-it.png</image:loc>
       <image:title>Le migliori alternative a Coursiv nel 2027</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tryiro.com/de/blog/nexera-review</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tryiro.com/blog/nexera-review"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tryiro.com/de/blog/nexera-review"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tryiro.com/blog/nexera-review"/>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://tryiro.com/assets/og/nexera-legit-review-de.png</image:loc>
+      <image:title>Nexera-Erfahrungen: Ist die App seriös und was kostet sie?</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tryiro.com/it/blog/finestro-review</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tryiro.com/blog/finestro-review"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://tryiro.com/it/blog/finestro-review"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tryiro.com/blog/finestro-review"/>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://tryiro.com/assets/og/finestro-legit-review-it.png</image:loc>
+      <image:title>Finestro: recensioni, prezzi e rimborsi. È affidabile?</image:title>
     </image:image>
   </url>
 </urlset>

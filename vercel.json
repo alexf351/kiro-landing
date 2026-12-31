@@ -1851,6 +1851,14 @@
     {
       "source": "/blog/ai-training-for-employees",
       "destination": "/blog/ai-training-for-employees.html"
+    },
+    {
+      "source": "/de/blog/nexera-review",
+      "destination": "/de/blog/nexera-review.html"
+    },
+    {
+      "source": "/it/blog/finestro-review",
+      "destination": "/it/blog/finestro-review.html"
     }
   ]
 }
