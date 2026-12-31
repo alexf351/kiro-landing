@@ -67,6 +67,8 @@ Each week has one focus, and each day has one five-minute task on real work.
 
 If you want to begin tomorrow, agree on the paste rule, then send one message tonight: “Pick one task you're dreading, ask AI for help with it, and tell us at lunch what it got wrong.” That is the first lesson, and it takes about five minutes.
 
+![Four-week AI training plan: ask clearly, improve the answer, catch mistakes and save repeatable steps.](https://tryiro.com/assets/figures/ai-training-four-week-plan.png)
+
 ## The manager matters more than the material
 
 It's tempting to hand this plan to a training team and move on. Gallup's 2026 research suggests that would be a mistake.
@@ -86,6 +88,8 @@ Try three simple measures instead:
 - **Instructions reused.** At the end of the second month, ask how many of the week four instructions somebody else has used. That tells you whether the learning spread.
 
 Then decide what to do with the time people save. In [BCG's 2026 results](https://web-assets.bcg.com/e7/c7/00d913744cccb1e4f65bbf54fe86/ai-at-work-slideshow-june-2026.pdf), 66% of the frontline employees who use AI regularly said they get limited or no guidance on that. If you don't answer the question, your team will notice.
+
+![Three measures: compare the same short test before and after, count mistakes caught and instructions reused.](https://tryiro.com/assets/figures/ai-training-measure-progress.png)
 
 ## When is an AI workshop the better choice?
 
