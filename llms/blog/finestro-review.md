@@ -7,7 +7,7 @@ app_store: "https://apps.apple.com/app/id6759628066"
 language: en-US
 keywords: ["Finestro review", "is Finestro legit", "Finestro legit", "Finestro scam", "Finestro AI Tools Mastery review", "Finestro price", "Finestro reviews", "Finestro BBB"]
 date_published: "2026-11-21"
-date_modified: "2026-12-31"
+date_modified: "2027-01-01"
 reading_time_minutes: 7
 author: "Alex Furukawa"
 license: "© 2026 Iro AI"
@@ -21,7 +21,7 @@ pillar: "ai-learning-apps"
 
 **Canonical:** https://tryiro.com/blog/finestro-review
 **Published:** 2026-11-21
-**Updated:** 2026-12-31
+**Updated:** 2027-01-01
 **Reading time:** ~7 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
@@ -49,6 +49,8 @@ Several company names appear, which is worth knowing if you ever need to complai
 Support is by email only, at **support@finestro.io**; the terms list no phone or chat. Finestro's terms and refund policy say US law applies, and that consumer protections in your home country still count where they can't be waived.
 
 The iPhone app was released in January 2026, though the web product was taking payments before that, according to customer reviews.
+
+A reviewer of another AI course site has said it is Finestro under a new name. We looked into it: [Is Cortolab the same company as Finestro?](/blog/cortolab-review#who)
 
 ## What you get
 

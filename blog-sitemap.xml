@@ -894,7 +894,7 @@
   </url>
   <url>
     <loc>https://tryiro.com/blog/ai-subscription-traps</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
     <image:image>
@@ -1229,7 +1229,7 @@
   </url>
   <url>
     <loc>https://tryiro.com/blog/skilario-review</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
     <image:image>
@@ -1605,7 +1605,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tryiro.com/blog/finestro-review"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://tryiro.com/it/blog/finestro-review"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://tryiro.com/blog/finestro-review"/>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
     <image:image>
@@ -1851,6 +1851,16 @@
     <image:image>
       <image:loc>https://tryiro.com/assets/og/ai-training-for-employees.png</image:loc>
       <image:title>AI training for employees: a four-week plan that takes five minutes a day</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tryiro.com/blog/cortolab-review</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://tryiro.com/assets/og/cortolab-review.png</image:loc>
+      <image:title>Is Cortolab legit? What it costs and how refunds work</image:title>
     </image:image>
   </url>
   <url>

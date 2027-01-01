@@ -64,7 +64,7 @@ Before you enter a card anywhere, find four things: the **renewal price** (not t
 
 For side-by-side terms, read [Coursiv vs Finestro vs Learnova](/blog/coursiv-vs-finestro-vs-learnova). For who runs each app and what you agree to, see our [Skilario review](/blog/skilario-review), [Jobescape review](/blog/jobescape-review) and [Cosmo review](/blog/cosmo-review). For live classes, our [Outskill review](/blog/outskill-review) covers free workshops, paid programs and refunds. Cosmo, from CodeSignal, is a useful contrast: its courses are free and its paid tier is sold through Apple or Google rather than a web checkout.
 
-**Is Cortolab legit?** Cortolab is a real AI course subscription run by Staroly Inc. It [starts at $9.99 for a week](https://cortolab.app/), then renews at $49.99 every four weeks until you cancel. Its homepage promises refunds within 30 days, unless you have already earned a certificate, but its [Refund Policy page](https://cortolab.app/refund-policy) didn't include that rule when we read it on January 1, 2027. All seven of its [Trustpilot reviews](https://www.trustpilot.com/review/cortolab.app) were one star that day. If you sign up anyway, save a copy of the refund promise and the renewal date first.
+**[Is Cortolab legit?](/blog/cortolab-review)** Cortolab is a real AI course subscription run by Staroly Inc. It [starts at $9.99 for a week](https://cortolab.app/), then renews at $49.99 every four weeks until you cancel. Its homepage promises refunds within 30 days, unless you have already earned a certificate, but its [Refund Policy page](https://cortolab.app/refund-policy) didn't include that rule when we read it on January 1, 2027. All seven of its [Trustpilot reviews](https://www.trustpilot.com/review/cortolab.app) were one star that day. If you sign up anyway, save a copy of the refund promise and the renewal date first.
 
 ## How to cancel and get your money back
 
@@ -195,6 +195,7 @@ For direct comparisons, see Iro AI vs [Coursiv](/blog/iro-ai-vs-coursiv), [Learn
 - [Is BeFreed shutting down? Key dates, saving your data, and what to use instead](https://tryiro.com/blog/befreed-shutting-down) — BeFreed is closing. Key dates (accounts close from Jan 13, 2027), how to export your data, what happens to paid plans, and the best BeFreed alternatives.
 - [Claude Academy vs OpenAI Academy vs Google: which free AI course should you take first?](https://tryiro.com/blog/claude-academy-vs-openai-academy) — Claude Academy, OpenAI Academy and Google's AI courses compared: cost, length, badges and which to take first, plus how to practice so the course sticks.
 - [Is Outskill legit? What it costs and how refunds work](https://tryiro.com/blog/outskill-review) — Outskill is a real company with free AI workshops. What the paid programs cost, how the refund rules work, and what to check before you buy.
+- [Is Cortolab legit? What it costs and how refunds work](https://tryiro.com/blog/cortolab-review) — Cortolab is a real AI course subscription, but its refund policy page leaves out the 30-day promise on its homepage. Prices, complaints and how to cancel.
 
 ## FAQ
 

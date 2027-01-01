@@ -3,6 +3,7 @@ import { illustrations } from './illustrations.mjs';
 // The lines, palette, layout and marks are art-directed separately for each article.
 // Coordinates are centers on a 1200 × 630 canvas. Text and logos are never generated.
 export const covers = {
+  'cortolab-review': ['lilac', ['CortoLab', 'Prices &', 'refunds'], 'lens', 'CortoLab'],
   'finestro-legit-review-it': ['peach', ['Finestro è', 'affidabile?'], 'lens', 'Finestro'],
   'nexera-legit-review-de': ['lilac', ['Ist Nexera', 'seriös?'], 'lens', 'Nexera'],
   'ai-training-for-employees': ['violet', ['AI training', 'for employees'], 'calendar'],
