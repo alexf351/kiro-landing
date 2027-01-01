@@ -155,9 +155,9 @@ The asset list below the previews links both sizes of each replacement WebP and 
 - Previous cover and social artwork — [ai-student-discounts-og.jpg](https://github.com/alexf351/kiro-landing/blob/7d1200dfe1fb2c4d6b50d2928e1614ce69c9f153/assets/hero/ai-student-discounts-og.jpg) and [ai-student-discounts-640.webp](https://github.com/alexf351/kiro-landing/blob/7d1200dfe1fb2c4d6b50d2928e1614ce69c9f153/assets/hero/ai-student-discounts-640.webp), [ai-student-discounts-1000.webp](https://github.com/alexf351/kiro-landing/blob/7d1200dfe1fb2c4d6b50d2928e1614ce69c9f153/assets/hero/ai-student-discounts-1000.webp), [ai-student-discounts-1400.webp](https://github.com/alexf351/kiro-landing/blob/7d1200dfe1fb2c4d6b50d2928e1614ce69c9f153/assets/hero/ai-student-discounts-1400.webp), [ai-student-discounts-1000.jpg](https://github.com/alexf351/kiro-landing/blob/7d1200dfe1fb2c4d6b50d2928e1614ce69c9f153/assets/hero/ai-student-discounts-1000.jpg)
 - New cover — [student-ai-discounts.png](../../assets/og/student-ai-discounts.png), [640w WebP](../../assets/hero/student-ai-discounts-640.webp), [1200w WebP](../../assets/hero/student-ai-discounts-1200.webp)
 - Blog thumbnail — [ai-student-discounts-640.webp](https://github.com/alexf351/kiro-landing/blob/7d1200dfe1fb2c4d6b50d2928e1614ce69c9f153/assets/hero/ai-student-discounts-640.webp), [ai-student-discounts-1000.jpg](https://github.com/alexf351/kiro-landing/blob/7d1200dfe1fb2c4d6b50d2928e1614ce69c9f153/assets/hero/ai-student-discounts-1000.jpg) → new 640w cover and PNG fallback
-- student-ai-offer-eligibility — No previous figure → [WEBP](../../assets/figures/student-ai-offer-eligibility.webp) / [PNG](../../assets/figures/student-ai-offer-eligibility.png)
+- student-ai-offers-2027 — No previous figure → [WEBP](../../assets/figures/student-ai-offers-2027.webp) / [PNG](../../assets/figures/student-ai-offers-2027.png)
 
-<img src="../../assets/figures/student-ai-offer-eligibility.png" width="460" alt="Student ai offer eligibility"/>
+<img src="../../assets/figures/student-ai-offers-2027.png" width="460" alt="Student ai offers 2027"/>
 
 
 ### [/duolingo-for-ai](https://tryiro.com/duolingo-for-ai)
