@@ -1,7 +1,8 @@
 {
-  "title": "The Iro Path Library: Learn Any AI Skill by Doing | Iro AI",
-  "metaDescription": "Browse all 50 Iro AI path guides: hands-on five-minute lessons for ChatGPT, Claude, prompting, AI agents, and AI for your job. Real practice, not theory.",
+  "title": "Personalized AI Learning Paths: Pick One or Make Your Own | Iro AI",
+  "metaDescription": "Find an AI learning path for your tool, skill or job, or turn a topic, link, screenshot or PDF into your own. One full lesson a day is free.",
   "keywords": [
+    "personalized AI learning paths",
     "AI learning paths",
     "learn AI by doing",
     "AI courses app",
@@ -12,13 +13,37 @@
   "h1": "Every way to get good at AI — one library.",
   "lede": "Pick a tool, a skill, or your exact job. Each path is a short set of five-minute lessons that make you practice — write real prompts, judge AI output, and build habits — instead of just watching. One full lesson a day, free.",
   "note": "On iPhone and the web now. Android is in development — join the waitlist on the home page. Prefer desktop? Iro also runs at app.tryiro.com.",
-  "answer": "The Iro Path Library is a directory of every learning path in the Iro AI app. Each path teaches one AI tool, skill, or job use-case through short, hands-on lessons with instant feedback — the active-practice method that beats passive video courses. You can start any path free, and Iro can also generate a custom path on almost any topic you type in.",
+  "answer": "The Iro Path Library is a set of 50 guides to learning AI with the Iro app. Each guide covers one AI tool, skill, or job use-case, and the app teaches through short, hands-on lessons with instant feedback, which builds more skill than watching videos. You can start any built-in path free, and with Super Iro you can also make a custom path on almost any topic you type in.",
   "answerBullets": [
     "Learn a tool — ChatGPT, Claude, Gemini, Perplexity and more.",
     "Build a skill — prompting, AI agents, automation, productivity, creative AI.",
     "Apply it to your job — founders, sales, marketers, PMs, recruiters, and more.",
     "Every path is five-minute lessons with real exercises and feedback, not lectures."
   ],
+  "personal": {
+    "heading": "Personalized AI learning paths",
+    "intro": "Iro is an AI learning app where you can follow a path that fits what you want to learn, or make one about almost any topic. There are three ways to get a path that suits you:",
+    "ways": [
+      {
+        "title": "1. Take the free AI IQ test",
+        "text": "It has 10 questions, takes about four minutes and shows which topic to work on first.",
+        "href": "/quiz",
+        "link": "Take the test"
+      },
+      {
+        "title": "2. Start from your job",
+        "text": "The library has 20 job guides, including sales, HR, marketing, finance and product management.",
+        "href": "#cat-jobs",
+        "link": "See the job guides"
+      },
+      {
+        "title": "3. Make your own",
+        "text": "Type a topic, or add a link, a screenshot or a PDF. Iro turns it into short, hands-on lessons. This is called Custom Paths, and it’s part of Super Iro."
+      }
+    ],
+    "outro": "Every built-in path is open, so you can switch whenever you like. One full lesson a day is free.",
+    "note": "The 50 guides below are web pages, each about one tool, skill or job. The Iro app itself has 36 built-in paths, so not every guide has a path with the same name."
+  },
   "categories": [
     {
       "id": "tools",
@@ -44,7 +69,15 @@
   "faq": [
     {
       "q": "What is the Iro Path Library?",
-      "a": "It's a directory of every learning path inside the Iro AI app. Each path teaches one AI tool, skill, or job use-case through short, hands-on lessons with feedback. Every path is open, you get one full lesson a day, free, and Super Iro removes the limits."
+      "a": "It's a set of 50 guides to learning AI with the Iro app, sorted by tool, skill, and job. The app itself has 36 built-in paths, taught through short, hands-on lessons with feedback. Every path is open, you get one full lesson a day, free, and Super Iro removes the limits."
+    },
+    {
+      "q": "Does Iro have personalized learning paths?",
+      "a": "Yes. The free AI IQ test shows which topic to work on first, 20 guides each cover a job, and Custom Paths turn your own topic, link, screenshot or PDF into lessons. Custom Paths need Super Iro, which is $59.99 a year or $9.99 a month."
+    },
+    {
+      "q": "Can I make a learning path from a PDF?",
+      "a": "Yes. With Super Iro you can add a PDF and get a set of short, hands-on lessons based on it. You can also start from a link, a screenshot or a topic you type."
     },
     {
       "q": "Do I have to pay to start a path?",
@@ -60,7 +93,7 @@
     },
     {
       "q": "Is there an Android app?",
-      "a": "Android is in active development. Iro is iOS-only for now, but you can join the Android waitlist on the home page, and in the meantime Iro runs in any browser at app.tryiro.com — your progress carries into the app when it lands."
+      "a": "There’s no Android app yet. On Android, you can use Iro in your browser at app.tryiro.com."
     }
   ],
   "ctaHeading": "Stop reading about AI. Start practicing.",
@@ -210,5 +243,6 @@
       "t": "Become AI fluent",
       "d": "The four levels of AI fluency and how to climb them."
     }
-  ]
+  ],
+  "dateModified": "2027-01-01"
 }
