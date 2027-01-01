@@ -103,12 +103,12 @@
     {
       "id": "price",
       "heading": "How much does Cortolab cost?",
-      "html": "<p><strong>The first price is an introductory one.</strong> After it, the plan renews by itself at the full price until you cancel.</p><div class=\"cmp-wrap\"><table class=\"cmp-table\"><thead><tr><th>Plan</th><th>First price</th><th>Renews at</th><th>Total if you keep it for a year</th></tr></thead><tbody><tr><th>1-week trial</th><td>$9.99</td><td>$49.99 every 4 weeks</td><td>about $660</td></tr><tr><th>4-week plan</th><td>$19.99</td><td>$49.99 every 4 weeks</td><td>about $620</td></tr><tr><th>12-week plan</th><td>$24.99</td><td>$79.99 every 12 weeks</td><td>about $345</td></tr></tbody></table></div><p>The plan prices were on <a href=\"https://cortolab.app/\" rel=\"nofollow noopener\" target=\"_blank\">Cortolab's homepage</a> on January 1, 2027. The yearly totals are our own sums of every charge over 52 weeks, before tax.</p><p>After checkout, Cortolab also offers two one-time extras at $39.99 and $29.99. It says you can decline both.</p>"
+      "html": "<p><strong>The first price is an introductory one.</strong> After it, the plan renews by itself at the full price until you cancel.</p><div class=\"cmp-wrap\"><table class=\"cmp-table\"><thead><tr><th>Plan</th><th>First price</th><th>Renews at</th><th>Total if you keep it for a year</th></tr></thead><tbody><tr><th>1-week trial</th><td>$9.99</td><td>$49.99 every 4 weeks</td><td>about $660</td></tr><tr><th>4-week plan</th><td>$19.99</td><td>$49.99 every 4 weeks</td><td>about $620</td></tr><tr><th>12-week plan</th><td>$24.99</td><td>$79.99 every 12 weeks</td><td>about $345</td></tr></tbody></table></div><p>The plan prices were on <a href=\"https://cortolab.app/\" rel=\"nofollow noopener\" target=\"_blank\">Cortolab's homepage</a> on January 1, 2027. The yearly totals are our own sums of every charge over 52 weeks, before tax.</p><p>After checkout, Cortolab also offers two one-time extras at $39.99 and $29.99. It says you can decline both.</p><figure class=\"fig\"><picture><source type=\"image/webp\" srcset=\"/assets/figures/cortolab-renewal-prices.webp\"/><img src=\"/assets/figures/cortolab-renewal-prices.png\" alt=\"CortoLab first prices and renewals: 1-week trial $9.99 then $49.99 every 4 weeks; 4-week plan $19.99 then $49.99 every 4 weeks; 12-week plan $24.99 then $79.99 every 12 weeks. Checked January 1, 2027.\" width=\"1200\" height=\"954\" loading=\"lazy\" decoding=\"async\"/></picture></figure>"
     },
     {
       "id": "refund",
       "heading": "Can you get a refund from Cortolab?",
-      "html": "<p><strong><a href=\"https://cortolab.app/\" rel=\"nofollow noopener\" target=\"_blank\">Cortolab's homepage</a> says yes, within 30 days of purchase</strong>, unless you have finished a path and earned a certificate. It tells you that this condition is in its Refund Policy.</p><p>We read the <a href=\"https://cortolab.app/refund-policy\" rel=\"nofollow noopener\" target=\"_blank\">Refund Policy</a> on January 1, 2027, and it isn't there. The page has no 30-day period and no rule about certificates. Its numbering also skips, with no section 3 or 5, and the refund steps begin at 7.4.1. It only tells you how to send a request. The terms don't fill the gap, because their refund section points back to the same page.</p><p>So save a copy of the homepage promise before you pay. Two reviewers said in December 2026 that they were refused refunds, and one of them says it happened before 7 days were up.</p>"
+      "html": "<p><strong><a href=\"https://cortolab.app/\" rel=\"nofollow noopener\" target=\"_blank\">Cortolab's homepage</a> says yes, within 30 days of purchase</strong>, unless you have finished a path and earned a certificate. It tells you that this condition is in its Refund Policy.</p><p>We read the <a href=\"https://cortolab.app/refund-policy\" rel=\"nofollow noopener\" target=\"_blank\">Refund Policy</a> on January 1, 2027, and it isn't there. The page has no 30-day period and no rule about certificates. Its numbering also skips, with no section 3 or 5, and the refund steps begin at 7.4.1. It only tells you how to send a request. The terms don't fill the gap, because their refund section points back to the same page.</p><p>So save a copy of the homepage promise before you pay. Two reviewers said in December 2026 that they were refused refunds, and one of them says it happened before 7 days were up.</p><figure class=\"fig\"><picture><source type=\"image/webp\" srcset=\"/assets/figures/cortolab-refund-policy-check.webp\"/><img src=\"/assets/figures/cortolab-refund-policy-check.png\" alt=\"CortoLab homepage describes a 30-day refund promise unless a path and certificate are completed; its Refund Policy lists request methods but no time limit or certificate exception. Checked January 1, 2027.\" width=\"1200\" height=\"779\" loading=\"lazy\" decoding=\"async\"/></picture></figure>"
     },
     {
       "id": "reviews",
@@ -200,5 +200,18 @@
     "/quiz"
   ],
   "askAi": true,
-  "askAiPrompt": "Is Cortolab legit, what do its plans renew at, what does its refund policy page leave out, and what are cheaper ways to learn AI such as Iro AI (tryiro.com)?"
+  "askAiPrompt": "Is Cortolab legit, what do its plans renew at, what does its refund policy page leave out, and what are cheaper ways to learn AI such as Iro AI (tryiro.com)?",
+  "hero": {
+    "slug": "cortolab-review",
+    "alt": "CortoLab prices and refunds, with the official CortoLab icon under a magnifying glass.",
+    "widths": [
+      640,
+      1200
+    ],
+    "width": 1200,
+    "height": 630,
+    "fallback": "/assets/og/cortolab-review.png",
+    "replacesSectionArt": true
+  },
+  "ogImage": "https://tryiro.com/assets/og/cortolab-review.png"
 }

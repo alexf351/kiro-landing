@@ -68,6 +68,8 @@ The plan prices were on [Cortolab's homepage](https://cortolab.app/) on January 
 
 After checkout, Cortolab also offers two one-time extras at $39.99 and $29.99. It says you can decline both.
 
+![CortoLab first prices and renewals: 1-week trial $9.99 then $49.99 every 4 weeks; 4-week plan $19.99 then $49.99 every 4 weeks; 12-week plan $24.99 then $79.99 every 12 weeks. Checked January 1, 2027.](https://tryiro.com/assets/figures/cortolab-renewal-prices.png)
+
 ## Can you get a refund from Cortolab?
 
 **[Cortolab's homepage](https://cortolab.app/) says yes, within 30 days of purchase**, unless you have finished a path and earned a certificate. It tells you that this condition is in its Refund Policy.
@@ -75,6 +77,8 @@ After checkout, Cortolab also offers two one-time extras at $39.99 and $29.99. I
 We read the [Refund Policy](https://cortolab.app/refund-policy) on January 1, 2027, and it isn't there. The page has no 30-day period and no rule about certificates. Its numbering also skips, with no section 3 or 5, and the refund steps begin at 7.4.1. It only tells you how to send a request. The terms don't fill the gap, because their refund section points back to the same page.
 
 So save a copy of the homepage promise before you pay. Two reviewers said in December 2026 that they were refused refunds, and one of them says it happened before 7 days were up.
+
+![CortoLab homepage describes a 30-day refund promise unless a path and certificate are completed; its Refund Policy lists request methods but no time limit or certificate exception. Checked January 1, 2027.](https://tryiro.com/assets/figures/cortolab-refund-policy-check.png)
 
 ## What do Cortolab reviews say?
 
