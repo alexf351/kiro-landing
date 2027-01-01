@@ -126,7 +126,7 @@ A short course on the tool you actually use, such as OpenAI Academy for ChatGPT 
 
 - [Are AI certifications worth it?](https://tryiro.com/blog/are-ai-certifications-worth-it)
 - [Iro vs traditional online AI courses](https://tryiro.com/ai-course-alternative)
-- [How to learn AI in 2026](https://tryiro.com/how-to-learn-ai)
+- [How to learn AI in 2027](https://tryiro.com/how-to-learn-ai)
 
 ## About the author
 
