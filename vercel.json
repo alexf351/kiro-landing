@@ -1859,6 +1859,10 @@
     {
       "source": "/it/blog/finestro-review",
       "destination": "/it/blog/finestro-review.html"
+    },
+    {
+      "source": "/blog/cortolab-review",
+      "destination": "/blog/cortolab-review.html"
     }
   ]
 }

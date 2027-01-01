@@ -733,6 +733,10 @@
       "destination": "/blog/ai-training-for-employees.html"
     },
     {
+      "source": "/blog/cortolab-review",
+      "destination": "/blog/cortolab-review.html"
+    },
+    {
       "source": "/de/blog/apps-like-duolingo-for-ai",
       "destination": "/de/blog/apps-like-duolingo-for-ai.html"
     },

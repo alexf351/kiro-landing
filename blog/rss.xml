@@ -9,7 +9,7 @@
     <description>Short, practical writing on AI fluency, prompting, AI tools, and the active-practice method that beats endless video courses.</description>
     <language>en-US</language>
     <atom:link href="https://tryiro.com/blog/rss.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Thu, 31 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 00:00:00 GMT</lastBuildDate>
     <generator>tryiro.com</generator>
     <copyright>© 2026 Iro AI</copyright>
     <image>
@@ -1591,6 +1591,15 @@
       <dc:creator>Iro AI</dc:creator>
       <category>AI fluency</category>
       <description>A free four-week AI training plan for any team. One shared task a day, what to measure, and when a workshop is the better choice.</description>
+    </item>
+    <item>
+      <title>Is Cortolab legit? What it costs and how refunds work</title>
+      <link>https://tryiro.com/blog/cortolab-review</link>
+      <guid isPermaLink="true">https://tryiro.com/blog/cortolab-review</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+      <dc:creator>Iro AI</dc:creator>
+      <category>AI fluency</category>
+      <description>Cortolab is a real AI course subscription, but its refund policy page leaves out the 30-day promise on its homepage. Prices, complaints and how to cancel.</description>
     </item>
   </channel>
 </rss>

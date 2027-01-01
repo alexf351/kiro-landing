@@ -5,7 +5,7 @@
   <link rel="self" href="https://tryiro.com/blog/atom.xml" type="application/atom+xml"/>
   <link rel="alternate" href="https://tryiro.com/blog" type="text/html"/>
   <id>https://tryiro.com/blog/atom.xml</id>
-  <updated>2026-12-31T00:00:00Z</updated>
+  <updated>2027-01-01T00:00:00Z</updated>
   <rights>© 2026 Iro AI</rights>
   <author><name>Iro AI</name><uri>https://tryiro.com</uri></author>
   <icon>https://tryiro.com/assets/favicon-64.png</icon>
@@ -814,7 +814,7 @@
     <title>How to spot an AI app subscription trap before you pay</title>
     <id>https://tryiro.com/blog/ai-subscription-traps</id>
     <link href="https://tryiro.com/blog/ai-subscription-traps"/>
-    <updated>2026-12-23T00:00:00Z</updated>
+    <updated>2027-01-01T00:00:00Z</updated>
     <published>2026-08-06T00:00:00Z</published>
     <author><name>Iro AI</name></author>
     <category term="AI fluency"/>
@@ -1144,7 +1144,7 @@
     <title>Is Skilario legit? An honest review of the price, refunds and reviews</title>
     <id>https://tryiro.com/blog/skilario-review</id>
     <link href="https://tryiro.com/blog/skilario-review"/>
-    <updated>2026-12-01T00:00:00Z</updated>
+    <updated>2027-01-01T00:00:00Z</updated>
     <published>2026-09-28T00:00:00Z</published>
     <author><name>Iro AI</name></author>
     <category term="AI fluency"/>
@@ -1514,7 +1514,7 @@
     <title>Finestro review: is Finestro legit, and what does it cost?</title>
     <id>https://tryiro.com/blog/finestro-review</id>
     <link href="https://tryiro.com/blog/finestro-review"/>
-    <updated>2026-12-31T00:00:00Z</updated>
+    <updated>2027-01-01T00:00:00Z</updated>
     <published>2026-11-21T00:00:00Z</published>
     <author><name>Iro AI</name></author>
     <category term="AI learning apps"/>
@@ -1759,5 +1759,15 @@
     <author><name>Iro AI</name></author>
     <category term="AI fluency"/>
     <summary>The simplest way to train employees on AI is one shared five-minute task a day for four weeks. Here's the plan, what to agree on first, and what to measure.</summary>
+  </entry>
+  <entry>
+    <title>Is Cortolab legit? What it costs and how refunds work</title>
+    <id>https://tryiro.com/blog/cortolab-review</id>
+    <link href="https://tryiro.com/blog/cortolab-review"/>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <published>2027-01-01T00:00:00Z</published>
+    <author><name>Iro AI</name></author>
+    <category term="AI fluency"/>
+    <summary>Short answer: Cortolab is a real subscription that teaches ChatGPT, Claude and other AI tools, and its site names the company behind it. We would be careful before paying, because the renewal price is up to five times the first one and the refund promise on its homepage is missing from its Refund Policy page.</summary>
   </entry>
 </feed>

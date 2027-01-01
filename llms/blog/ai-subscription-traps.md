@@ -7,7 +7,7 @@ app_store: "https://apps.apple.com/app/id6759628066"
 language: en-US
 keywords: ["AI app subscription trap", "AI learning app scam", "is this AI app a scam", "AI subscription cancel", "quiz funnel subscription", "AI app refund policy"]
 date_published: "2026-08-06"
-date_modified: "2026-12-23"
+date_modified: "2027-01-01"
 reading_time_minutes: 7
 author: "Alex Furukawa"
 license: "© 2026 Iro AI"
@@ -21,7 +21,7 @@ pillar: "ai-learning-apps"
 
 **Canonical:** https://tryiro.com/blog/ai-subscription-traps
 **Published:** 2026-08-06
-**Updated:** 2026-12-23
+**Updated:** 2027-01-01
 **Reading time:** ~7 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
@@ -39,7 +39,7 @@ Put the sign-up flows of several AI learning apps side by side and the same stru
 
 - **A quiz.** Ten or so questions about your job, your goals and your confidence, producing a personalised plan with your name on it.
 - **A cheap first period.** Usually a few dollars for a week, presented as the headline number.
-- **A larger recurring charge** once that period ends.
+- **A larger recurring charge** once that period ends. [Cortolab's renewal prices](/blog/cortolab-review#price), for example, are up to five times the first payment.
 - **Refund conditions set at sign-up** that are easy to skim past and hard to satisfy later.
 
 Two of these apps ship under names built on the same phrase, _AI Tools Mastery_, from unrelated developers.

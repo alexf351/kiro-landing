@@ -25,7 +25,7 @@
     "AI app refund policy"
   ],
   "datePublished": "2026-08-06",
-  "dateModified": "2026-12-23",
+  "dateModified": "2027-01-01",
   "readingTime": 7,
   "articleSection": "AI fluency",
   "feedCategory": "AI fluency",
@@ -65,7 +65,7 @@
     {
       "id": "pattern",
       "heading": "The pattern, in four steps",
-      "html": "<p>Put the sign-up flows of several AI learning apps side by side and the same structure appears each time:</p><ol><li><strong>A quiz.</strong> Ten or so questions about your job, your goals and your confidence, producing a personalised plan with your name on it.</li><li><strong>A cheap first period.</strong> Usually a few dollars for a week, presented as the headline number.</li><li><strong>A larger recurring charge</strong> once that period ends.</li><li><strong>Refund conditions set at sign-up</strong> that are easy to skim past and hard to satisfy later.</li></ol><p>Two of these apps ship under names built on the same phrase, <em>AI Tools Mastery</em>, from unrelated developers.</p><p>This page is about the mechanics rather than the brands. Learn the shape and you can evaluate the next one on your own.</p><figure class=\"fig\"><picture><source type=\"image/webp\" srcset=\"/assets/figures/ai-trial-renewal-check.webp\"/><img src=\"/assets/figures/ai-trial-renewal-check.png\" alt=\"Before starting a trial. Find the introductory price. Check what you will pay at renewal. Look up the next billing date. Find where to cancel.\" width=\"1200\" height=\"575\" loading=\"lazy\" decoding=\"async\"/></picture></figure>"
+      "html": "<p>Put the sign-up flows of several AI learning apps side by side and the same structure appears each time:</p><ol><li><strong>A quiz.</strong> Ten or so questions about your job, your goals and your confidence, producing a personalised plan with your name on it.</li><li><strong>A cheap first period.</strong> Usually a few dollars for a week, presented as the headline number.</li><li><strong>A larger recurring charge</strong> once that period ends. <a href=\"/blog/cortolab-review#price\">Cortolab's renewal prices</a>, for example, are up to five times the first payment.</li><li><strong>Refund conditions set at sign-up</strong> that are easy to skim past and hard to satisfy later.</li></ol><p>Two of these apps ship under names built on the same phrase, <em>AI Tools Mastery</em>, from unrelated developers.</p><p>This page is about the mechanics rather than the brands. Learn the shape and you can evaluate the next one on your own.</p><figure class=\"fig\"><picture><source type=\"image/webp\" srcset=\"/assets/figures/ai-trial-renewal-check.webp\"/><img src=\"/assets/figures/ai-trial-renewal-check.png\" alt=\"Before starting a trial. Find the introductory price. Check what you will pay at renewal. Look up the next billing date. Find where to cancel.\" width=\"1200\" height=\"575\" loading=\"lazy\" decoding=\"async\"/></picture></figure>"
     },
     {
       "id": "quiz",
