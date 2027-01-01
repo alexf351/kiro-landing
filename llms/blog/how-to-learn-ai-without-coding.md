@@ -127,7 +127,7 @@ Probably closer than you fear. In our early data the average score on a basic AI
 
 ## Read next
 
-- [How to learn AI in 2026: the full step-by-step plan](https://tryiro.com/how-to-learn-ai)
+- [How to learn AI in 2027: the full step-by-step plan](https://tryiro.com/how-to-learn-ai)
 - [What is an LLM? Large language models explained simply](https://tryiro.com/blog/what-is-an-llm)
 - [The 30-day AI plan for complete beginners](https://tryiro.com/blog/ai-for-beginners-30-day-plan)
 - [Take the free AI IQ test](https://tryiro.com/quiz)

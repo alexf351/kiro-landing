@@ -4,7 +4,7 @@ canonical_url: "https://tryiro.com/blog/ai-learning-apps"
 site: "Iro AI"
 site_url: "https://tryiro.com"
 language: en-US
-last_updated: "2026-12-31"
+last_updated: "2027-01-01"
 keywords: ["AI learning apps", "best app to learn AI", "AI learning app reviews", "Coursiv alternatives", "how to cancel Coursiv", "Duolingo for AI", "AI app subscription refund", "how to choose an AI learning app"]
 author: "Iro AI"
 license: "© 2026 Iro AI"
@@ -16,7 +16,7 @@ type: "content-pillar"
 > Honest reviews and head-to-heads for apps like Coursiv, Brilliant and Duolingo, plus how to cancel, get a refund, and pick an app that actually teaches you AI.
 
 **Canonical:** https://tryiro.com/blog/ai-learning-apps
-**Last updated:** 2026-12-31
+**Last updated:** 2027-01-01
 
 This hub collects everything we've written about AI learning apps: honest reviews, alternatives pages, head-to-head comparisons, and step-by-step guides to cancelling and getting refunds from apps like Coursiv, Finestro and Skilario.
 
@@ -63,6 +63,8 @@ None of this is illegal, and these are real apps with real content. The terms ar
 Before you enter a card anywhere, find four things: the **renewal price** (not the intro price), the **renewal date**, **where cancelling happens** (your phone settings or a support inbox), and **what the refund policy requires of you**. The full walkthrough is in [how to spot an AI app subscription trap](/blog/ai-subscription-traps).
 
 For side-by-side terms, read [Coursiv vs Finestro vs Learnova](/blog/coursiv-vs-finestro-vs-learnova). For who runs each app and what you agree to, see our [Skilario review](/blog/skilario-review), [Jobescape review](/blog/jobescape-review) and [Cosmo review](/blog/cosmo-review). For live classes, our [Outskill review](/blog/outskill-review) covers free workshops, paid programs and refunds. Cosmo, from CodeSignal, is a useful contrast: its courses are free and its paid tier is sold through Apple or Google rather than a web checkout.
+
+**Is Cortolab legit?** Cortolab is a real AI course subscription run by Staroly Inc. It [starts at $9.99 for a week](https://cortolab.app/), then renews at $49.99 every four weeks until you cancel. Its homepage promises refunds within 30 days, unless you have already earned a certificate, but its [Refund Policy page](https://cortolab.app/refund-policy) didn't include that rule when we read it on January 1, 2027. All seven of its [Trustpilot reviews](https://www.trustpilot.com/review/cortolab.app) were one star that day. If you sign up anyway, save a copy of the refund promise and the renewal date first.
 
 ## How to cancel and get your money back
 
@@ -203,6 +205,10 @@ It depends on your goal. To get better at using tools like ChatGPT and Claude, p
 ### Is Coursiv legit?
 
 Yes. Coursiv is a real company shipping a real app, and plenty of people finish its challenge and are happy with it. The common complaint is about subscription mechanics: a quiz-led web funnel, an intro price that renews at a higher recurring charge, and a refund policy that only covers a purchase you have not used, within 14 days.
+
+### Is Cortolab legit?
+
+Cortolab is a real AI course subscription run by Staroly Inc. It starts at $9.99 for a week, then renews at $49.99 every four weeks until you cancel. Its homepage promises refunds within 30 days, unless you have already earned a certificate, but its Refund Policy page didn't include that rule when we read it on January 1, 2027. All seven of its Trustpilot reviews were one star that day.
 
 ### How do I cancel an AI learning app subscription?
 
