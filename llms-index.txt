@@ -105,7 +105,7 @@ ai iq test by iro ai          https://tryiro.com/llms/quiz.md
 vibe coding course            https://tryiro.com/llms/vibe-coding-course.md
 
 ## Blog (markdown mirrors)
-# 182 post and pillar mirrors, generated
+# 183 post and pillar mirrors, generated
 ai agents explained           https://tryiro.com/llms/blog/ai-agents-explained.md
 ai agents vs. automation      https://tryiro.com/llms/blog/ai-agents-vs-automation.md
 ai agents and automation      https://tryiro.com/llms/blog/ai-agents.md
@@ -124,9 +124,10 @@ ai for teachers               https://tryiro.com/llms/blog/ai-for-teachers.md
 ai learning app for professi  https://tryiro.com/llms/blog/ai-learning-app-for-professionals.md
 ai learning apps              https://tryiro.com/llms/blog/ai-learning-apps.md
 7 ai skills to learn in 2027  https://tryiro.com/llms/blog/ai-skills-to-learn-in-2027.md
-ai student discounts in 2026  https://tryiro.com/llms/blog/ai-student-discounts.md
+ai student discounts in 2027  https://tryiro.com/llms/blog/ai-student-discounts.md
 ai subscription traps         https://tryiro.com/llms/blog/ai-subscription-traps.md
 ai models explained           https://tryiro.com/llms/blog/ai-tools.md
+ai training for employees     https://tryiro.com/llms/blog/ai-training-for-employees.md
 ai trends in 2026             https://tryiro.com/llms/blog/ai-trends-2026.md
 ai vs machine learning        https://tryiro.com/llms/blog/ai-vs-machine-learning.md
 air canada chatbot case       https://tryiro.com/llms/blog/air-canada-chatbot-case.md

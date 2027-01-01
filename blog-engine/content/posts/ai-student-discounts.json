@@ -2,26 +2,29 @@
   "slug": "ai-student-discounts",
   "order": 74,
   "pillar": "ai-comparisons",
-  "title": "AI student discounts in 2026: what's actually free (and what isn't)",
-  "metaTitle": "AI Student Discounts in 2026: What's Actually Free",
-  "lede": "Gemini gives verified students a year of Pro free. ChatGPT and Claude give students nothing. Here's the honest list, and why that matters less than it sounds.",
+  "title": "AI student discounts in 2027: what's still free, and what ended",
+  "metaTitle": "AI Student Discounts in 2027: What's Still Free",
+  "lede": "GitHub Copilot is still free for students, Perplexity is $10 a month, and Google's free year has ended. Here's every offer we could confirm on the provider's own page.",
   "keyTakeaways": [
-    "The biggest real offer: verified US college students get up to 12 months of Google AI Pro free (Gemini 3.1 Pro-level access, premium NotebookLM, and 2TB of storage), verified through SheerID.",
-    "ChatGPT has no student discount in 2026. The 2025 promotion ended and OpenAI has not replaced it.",
-    "Claude has no individual student discount either. Claude for Education is sold to universities, so most students have no institutional access.",
-    "GitHub Copilot is free for verified students, with unlimited completions and premium model access — the strongest offer if you write code."
+    "GitHub Copilot is the best free AI offer for students in 2027. It costs nothing once GitHub verifies you, and it's for coding.",
+    "Perplexity costs verified students $10 a month, and Microsoft 365 Personal with Copilot is 50% off.",
+    "Google's free year of AI Pro had to be redeemed by December 31, 2026. What's left is a student bundle of AI Pro and YouTube Premium.",
+    "ChatGPT Plus and Claude Pro have no student price for individuals. ChatGPT's last student offer closed on October 31, 2026."
   ],
-  "description": "Every AI student discount that actually exists in 2026: Gemini's 12 months free, GitHub Copilot for students, and why ChatGPT and Claude offer students nothing.",
+  "description": "Which AI tools give students a discount in 2027? Copilot is free, Perplexity is $10 a month, and Google's free year has ended. Each offer checked.",
   "keywords": [
     "AI student discounts",
+    "AI student discounts 2027",
     "ChatGPT student discount",
     "Gemini student free",
     "Claude student discount",
-    "free AI for students",
-    "GitHub Copilot student"
+    "Perplexity student discount",
+    "Muse AI student discount",
+    "GitHub Copilot student",
+    "free AI for students"
   ],
   "datePublished": "2026-07-28",
-  "dateModified": "2026-08-06",
+  "dateModified": "2027-01-01",
   "readingTime": 6,
   "articleSection": "AI tools",
   "feedCategory": "AI tools",
@@ -38,59 +41,68 @@
     },
     {
       "href": "#list",
-      "label": "The verified list"
+      "label": "Every student offer"
+    },
+    {
+      "href": "#claimed",
+      "label": "If you claimed Google's free year"
     },
     {
       "href": "#free",
-      "label": "Why free tiers matter more"
+      "label": "Try the free plans first"
     },
     {
       "href": "#stack",
-      "label": "A student stack that costs $0"
+      "label": "A student setup that costs $0"
     }
   ],
   "sections": [
     {
       "id": "answer",
       "heading": "The short answer",
-      "html": "<p><strong>Only two major AI student offers are genuinely worth claiming in 2026: Google gives verified US college students up to 12 months of AI Pro free, and GitHub Copilot is free for verified students.</strong> ChatGPT and Claude offer students nothing: no individual discount from either.</p><p>Before you feel short-changed by that: the free tiers of both improved substantially in 2026, and for the overwhelming majority of study work they are enough. The student-discount question turns out to matter much less than it looks.</p><p class=\"note\">Offers verified as of 28 July 2026. Student programmes change and lapse frequently. Confirm on the provider's own page before planning around one.</p>"
+      "html": "<p><strong>The best free AI offer for students in 2027 is GitHub Copilot, which costs nothing once GitHub verifies you.</strong> Perplexity costs verified students $10 a month, and Microsoft 365 Personal with Copilot is half price. Google's free year of AI Pro had to be redeemed by December 31, 2026. ChatGPT and Claude have no student price for individuals.</p><p class=\"note\">Offers checked on January 1, 2027. Student offers change often, so confirm on the provider's own page before you plan around one.</p>"
     },
     {
       "id": "list",
-      "heading": "The verified list",
-      "html": "<div class=\"cmp-wrap\"><table class=\"cmp-table\"><thead><tr><th>Tool</th><th>Student offer</th><th>What you get</th><th>Catch</th></tr></thead><tbody><tr><td><strong>Google Gemini</strong></td><td>Up to 12 months of AI Pro free</td><td>Gemini 3.1 Pro-level access, premium NotebookLM features, 2TB Google One storage</td><td>Verified US college students; verification runs through SheerID</td></tr><tr><td><strong>GitHub Copilot</strong></td><td>Free for verified students</td><td>Unlimited completions and premium model access via the Copilot Student plan</td><td>Requires student verification; most useful if you actually code</td></tr><tr><td><strong>ChatGPT</strong></td><td>None</td><td>—</td><td>The 2025 student promotion ended and has not been replaced</td></tr><tr><td><strong>Claude</strong></td><td>None for individuals</td><td>Claude for Education exists but is sold to universities</td><td>Only helps if your institution has bought it; most have not</td></tr></tbody></table></div><p>Gemini's offer is the outlier in value. Twelve months of a frontier-tier assistant plus 2TB of storage is a real amount of money, and NotebookLM in particular is genuinely well-suited to coursework: it grounds its answers in documents you upload, which is exactly the behaviour you want when working from lecture notes and set readings.</p><figure class=\"fig\"><picture><source type=\"image/webp\" srcset=\"/assets/figures/student-ai-offer-eligibility.webp\"/><img src=\"/assets/figures/student-ai-offer-eligibility.png\" alt=\"Google AI Pro offers up to 12 months free for verified US college students. GitHub Copilot is free for verified students. ChatGPT and Claude have no individual student discount. Check current terms.\" width=\"1200\" height=\"850\" loading=\"lazy\" decoding=\"async\"/></picture></figure>"
+      "heading": "Every AI student offer we could confirm",
+      "html": "<div class=\"cmp-wrap\"><table class=\"cmp-table\"><thead><tr><th>Tool</th><th>Student offer</th><th>Who can get it</th><th>Good to know</th></tr></thead><tbody><tr><td><strong><a href=\"https://docs.github.com/en/copilot/get-started/plans\">GitHub Copilot</a></strong></td><td>Free</td><td>Students verified by GitHub Education</td><td>For coding. It chooses the AI model for you, and usage has a limit</td></tr><tr><td><strong><a href=\"https://chatgpt.com/codex/students/\">OpenAI Codex</a></strong></td><td>$100 in credits, once</td><td>University students in the US and Canada</td><td>For coding. Credits last 12 months</td></tr><tr><td><strong><a href=\"https://www.perplexity.ai/students\">Perplexity</a></strong></td><td>$10 a month</td><td>Verified students</td><td>Gets you the Pro plan</td></tr><tr><td><strong><a href=\"https://www.microsoft.com/en-us/microsoft-365/college-student-pricing\">Microsoft 365 Personal</a></strong></td><td>50% off: $4.99 a month in the US</td><td>College and university students</td><td>Word, Excel and PowerPoint with Copilot, which has usage limits</td></tr><tr><td><strong><a href=\"https://support.google.com/googleone/answer/17422238\">Google AI Pro with YouTube Premium</a></strong></td><td>Discounted bundle: $8.99 a month in the US</td><td>College students in 88 countries, including the US</td><td>Lasts up to 4 years while you're a student</td></tr><tr><td><strong>ChatGPT Plus</strong></td><td>None now</td><td>Nobody right now</td><td>The last offer closed October 31, 2026</td></tr><tr><td><strong>Claude Pro</strong></td><td>None for individuals</td><td>Nobody right now</td><td>Some universities buy access for everyone</td></tr></tbody></table></div><p>Each of the first five asks you to prove you're a student. The Microsoft and Google plans renew by themselves and move to the full price when your student status ends, so put that date in your calendar.</p><figure class=\"fig\"><picture><source type=\"image/webp\" srcset=\"/assets/figures/student-ai-offers-2027.webp\"/><img src=\"/assets/figures/student-ai-offers-2027.png\" alt=\"AI student offers in 2027. GitHub Copilot is free for verified students. Perplexity is $10 a month. Microsoft 365 Personal is 50% off. Google AI Pro's free year ended December 31, 2026. ChatGPT Plus and Claude Pro have no student price for individuals.\" width=\"1200\" height=\"1092\" loading=\"lazy\" decoding=\"async\"/></picture></figure>"
+    },
+    {
+      "id": "claimed",
+      "heading": "What if I claimed Google's free year?",
+      "html": "<p>You keep it. Your 12 months started on the day you redeemed it, according to <a href=\"https://one.google.com/offer/studentoffer8\">Google's offer terms</a>. Google then charges $19.99 a month for AI Pro in the US, so set a reminder to cancel if you don't want to keep it.</p><p>Students outside the US were offered a free year of the smaller AI Plus plan, with the same December 31, 2026 deadline. Google also lists a student price for AI Pro outside the US on <a href=\"https://support.google.com/googleone/answer/17422238\">its student help page</a>.</p>"
     },
     {
       "id": "free",
-      "heading": "Why the free tiers matter more than the discounts",
-      "html": "<p>The interesting development of 2026 is not the discounts. It is that the free tiers got good enough that paying became optional for most student work.</p><ul><li><strong>ChatGPT's free tier</strong> now runs on GPT-5.5, which covers essay drafting, homework help, and explanation comfortably.</li><li><strong>Claude's free tier</strong> gained Projects, Artifacts, web search, file uploads, and memory in early 2026, running on Claude Sonnet 4.6. File uploads alone cover a lot of study workflow.</li><li><strong>Meta's Muse Spark</strong> is free outright, with no tier at all to upgrade to.</li></ul><p>Put bluntly: a student in 2026 who pays for nothing still has access to capabilities that were frontier-tier eighteen months ago. The honest advice is to exhaust the free tiers first and only pay when you hit a specific wall (usage limits during finals, or a feature you actually need) rather than subscribing because a discount made it feel cheap.</p>"
+      "heading": "Try the free plans before any discount",
+      "html": "<p>A discount is only worth having if you need the paid plan, and many students don't. ChatGPT, Claude and Gemini all have free plans that can explain a topic, quiz you and give feedback on a draft. Muse, Meta's AI agent, is also <a href=\"https://www.meta.com/help/subscriptions/1021145227643680/\">free with a usage limit</a>, though it isn't available everywhere yet.</p><p>Use the free plans first. Pay when you keep hitting a limit you can name, such as running out of messages in exam week, and not because a discount makes the price look small.</p>"
     },
     {
       "id": "stack",
-      "heading": "A student stack that costs nothing",
-      "html": "<p>If you want a practical setup with no spend:</p><ul><li><strong>Claim the Gemini offer</strong> if you are a verified US college student. Twelve free months of a Pro tier is the single best-value thing on this list, and NotebookLM handles reading-heavy courses well.</li><li><strong>Claim Copilot</strong> if you write code. Free, unlimited completions, premium models.</li><li><strong>Use ChatGPT or Claude free</strong> for everything else, and get in the habit of running the same question through two of them. Where they disagree is where you should look closely. That habit teaches you more about AI reliability than any tutorial.</li><li><strong>Keep a document of prompts that worked.</strong> The reusable asset from all of this is not a subscription; it is knowing how to ask.</li></ul><p>One caution worth stating, because student AI use is where it bites hardest: none of these tools are reliable on facts, and the confident tone is not evidence. Anything going into graded work needs verification against a real source. The skill that separates students who benefit from AI from students who get burned by it is not tool access; it is knowing which outputs to trust and which to check.</p><p>That skill fits the $0 stack too: Iro's <a href=\"/free-ai-learning-app\">free AI learning app</a> tier opens every path and gives you one full lesson a day, free, with no card required.</p><p>And it is the one thing here that transfers after graduation, when nobody is offering you a discount at all.</p>"
+      "heading": "A student setup that costs nothing",
+      "html": "<p>If you don't want to spend anything:</p><ul><li><strong>Claim Copilot</strong> if you write code. It's the one offer here that's free for as long as GitHub can verify you.</li><li><strong>Claim the Codex credits</strong> too, if you study at a university in the US or Canada.</li><li><strong>Use ChatGPT, Claude or Gemini free</strong> for everything else. Ask two of them the same question, and look closely at the places where they disagree.</li><li><strong>Keep a document of prompts that worked.</strong> You'll use them again next term, whichever tool you're on.</li></ul><p>None of these tools is reliable on facts, and a confident tone isn't evidence. Check anything that goes into graded work against a real source.</p><p>Knowing what to ask and what to check is a skill you can practice for free as well. Iro's <a href=\"/free-ai-learning-app\">free AI learning app</a> tier opens every path and gives you one full lesson a day, free, with no card required. It works on iPhone and the web.</p>"
     }
   ],
   "faq": [
     {
-      "q": "Is there a ChatGPT student discount in 2026?",
-      "a": "No. OpenAI ran a student promotion in 2025 but it ended and has not been replaced. Students can still use the free ChatGPT tier, which runs on GPT-5.5 and handles most studying, essay drafting, and homework help."
+      "q": "Is Google Gemini free for students in 2027?",
+      "a": "The free version is open to everyone. The free year of Google AI Pro for US students had to be redeemed by December 31, 2026. Google also lists a student bundle of AI Pro and YouTube Premium, and a student price for AI Pro outside the US."
     },
     {
-      "q": "Do students get Gemini free?",
-      "a": "Yes. Verified US college students get up to 12 months of Google AI Pro free, which includes Gemini 3.1 Pro-level access, premium NotebookLM features, and 2TB of Google One storage. Verification is handled through SheerID."
+      "q": "Does ChatGPT have a student discount in 2027?",
+      "a": "Not for ChatGPT Plus. An offer of four free months for US students closed on October 31, 2026. US and Canadian university students can still claim $100 in Codex credits, which are for coding."
     },
     {
-      "q": "Is there a Claude student discount?",
-      "a": "Not for individuals. Anthropic offers Claude for Education, but it is sold to universities rather than to students directly, so it only helps if your institution has purchased it. Claude's free tier improved in early 2026 and now includes Projects, Artifacts, web search, file uploads, and memory."
+      "q": "Does Claude have a student discount?",
+      "a": "Not for individuals. Claude for Education is sold to universities, so check whether yours has it."
     },
     {
-      "q": "What is the best free AI tool for students?",
-      "a": "For most coursework, the free tiers of ChatGPT and Claude are sufficient. If you qualify for Google's student offer, twelve months of AI Pro with NotebookLM is the strongest value available. For programming students, GitHub Copilot is free with student verification."
+      "q": "Does Muse have a student discount?",
+      "a": "We didn't find one when we checked on January 1, 2027. Muse has a free plan you can start with, and its paid plans are $20 and $100 a month."
     },
     {
-      "q": "Should students pay for an AI subscription?",
-      "a": "Usually not straight away. The 2026 free tiers cover the majority of study work, so the sensible approach is to exhaust them first and pay only when you hit a specific limit (usage caps during exam periods, or a feature you genuinely need) rather than subscribing because a discount made it seem cheap."
+      "q": "Which AI has the best student discount?",
+      "a": "GitHub Copilot if you write code, because it's free. For research and reading, compare Perplexity at $10 a month with the free versions of ChatGPT, Claude and Gemini first."
     }
   ],
   "readNext": [
@@ -126,5 +138,6 @@
     "height": 630,
     "fallback": "/assets/og/student-ai-discounts.png"
   },
-  "ogImage": "https://tryiro.com/assets/og/student-ai-discounts.png"
+  "ogImage": "https://tryiro.com/assets/og/student-ai-discounts.png",
+  "notice": "<strong>Updated for 2027.</strong> We rechecked every offer at the source on January 1, 2027. Google's free year of AI Pro and ChatGPT's four free months of Plus have both closed. Perplexity, Microsoft 365, OpenAI Codex and Google's YouTube bundle are new to this list."
 }

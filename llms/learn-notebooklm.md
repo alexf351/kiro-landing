@@ -130,7 +130,7 @@ Much less than a general chatbot, because it works from your sources and cites t
 
 ## Read next
 
-- [AI student discounts in 2026](https://tryiro.com/blog/ai-student-discounts)
+- [AI student discounts in 2027](https://tryiro.com/blog/ai-student-discounts)
 - [The best AI tools for students](https://tryiro.com/blog/best-ai-tools-for-students)
 
 ---
