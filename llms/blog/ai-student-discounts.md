@@ -62,6 +62,8 @@ Each of the first five asks you to prove you're a student. The Microsoft and Goo
 
 You keep it. Your 12 months started on the day you redeemed it, according to [Google's offer terms](https://one.google.com/offer/studentoffer8). Google then charges $19.99 a month for AI Pro in the US, so set a reminder to cancel if you don't want to keep it.
 
+Haven't claimed it? [Google's student page](https://gemini.google/students/) still showed a claim button when we checked on January 1, but the small print on the same page gives December 31, 2026 as the last day.
+
 Students outside the US were offered a free year of the smaller AI Plus plan, with the same December 31, 2026 deadline. Google also lists a student price for AI Pro outside the US on [its student help page](https://support.google.com/googleone/answer/17422238).
 
 ## Try the free plans before any discount

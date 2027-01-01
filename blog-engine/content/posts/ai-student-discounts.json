@@ -70,7 +70,7 @@
     {
       "id": "claimed",
       "heading": "What if I claimed Google's free year?",
-      "html": "<p>You keep it. Your 12 months started on the day you redeemed it, according to <a href=\"https://one.google.com/offer/studentoffer8\">Google's offer terms</a>. Google then charges $19.99 a month for AI Pro in the US, so set a reminder to cancel if you don't want to keep it.</p><p>Students outside the US were offered a free year of the smaller AI Plus plan, with the same December 31, 2026 deadline. Google also lists a student price for AI Pro outside the US on <a href=\"https://support.google.com/googleone/answer/17422238\">its student help page</a>.</p>"
+      "html": "<p>You keep it. Your 12 months started on the day you redeemed it, according to <a href=\"https://one.google.com/offer/studentoffer8\">Google's offer terms</a>. Google then charges $19.99 a month for AI Pro in the US, so set a reminder to cancel if you don't want to keep it.</p><p>Haven't claimed it? <a href=\"https://gemini.google/students/\">Google's student page</a> still showed a claim button when we checked on January 1, but the small print on the same page gives December 31, 2026 as the last day.</p><p>Students outside the US were offered a free year of the smaller AI Plus plan, with the same December 31, 2026 deadline. Google also lists a student price for AI Pro outside the US on <a href=\"https://support.google.com/googleone/answer/17422238\">its student help page</a>.</p>"
     },
     {
       "id": "free",
