@@ -29,7 +29,7 @@ pillar: "ai-learning-apps"
 - Visual explanation is genuinely the fastest route to understanding an idea. It is also the format most likely to leave you confident about something you cannot yet do.
 - That confidence gap has a name in the research literature: the illusion of fluency. Clear presentation gets mistaken for durable learning.
 - The fix is not a better diagram. It is retrieval and feedback: producing an answer and finding out what was wrong with it.
-- Iro AI is the alternative if the ideas you kept looking at were about AI: 34 curated paths, 522 lessons, 3,000+ exercises where the session is the practice.
+- Iro AI is the alternative if the ideas you kept looking at were about AI: 36 curated paths, 700+ lessons (with community paths), 3,000+ exercises where the session is the practice.
 
 ## The best Imprint alternatives
 
@@ -62,7 +62,7 @@ We publish what we could verify from a company's own listing and mark the rest a
 | App | Best for | What you get | Free tier | Platforms |
 | --- | --- | --- | --- | --- |
 | Imprint | Understanding big ideas quickly | Illustrated lessons, described on its own listing as learning visually | Not verified by us | iOS confirmed. Check the store for your platform. |
-| Iro AI _(ours)_ | Using AI tools well | 34 curated paths, 522 lessons, 3,000+ exercises across 23 exercise types | Every path open, one full lesson a day, free | iOS, plus any browser with no signup to start. Android in development. |
+| Iro AI _(ours)_ | Using AI tools well | 36 curated paths, 700+ lessons (with community paths), 3,000+ exercises across 23 exercise types | Every path open, one full lesson a day, free | iOS, plus any browser with no signup to start. Android in development. |
 | Brilliant | Maths, logic, CS foundations | Curated interactive problem sets | Not verified by us | iOS, Android, web |
 | Khan Academy | Academic foundations | Curated courses and exercises, from a non-profit | Free, with no paid tier | iOS, Android, web |
 
@@ -76,9 +76,9 @@ We publish what we could verify from a company's own listing and mark the rest a
 
 The Prompt Lab has you write a real prompt and then scores it on clarity, specificity, constraints and context, telling you which part was weak. Other exercise types have you find the fabricated citation inside an answer that reads perfectly, repair a prompt that is nearly right, or choose between two tools and learn why the other one loses. Duels run the same material under time pressure against a skill-matched opponent. That is retrieval and feedback, which is the mechanism the illustrated format is missing.
 
-The scope is 34 curated paths, 522 lessons and 3,000+ exercises across 23 exercise types, covering ChatGPT, Claude, Gemini, Perplexity, prompt engineering, agents and automation. Streaks, XP and six ranks carry the habit; the free plan gives you one full lesson a day.
+The scope is 36 curated paths, 700+ lessons (with community paths) and 3,000+ exercises across 23 exercise types, covering ChatGPT, Claude, Gemini, Perplexity, prompt engineering, agents and automation. Streaks, XP and six ranks carry the habit; the free plan gives you one full lesson a day.
 
-- **Illustrated explanation as a craft.** A visual explainer library is drawn and written by people, and that is a real skill. Iro's curated library is AI-focused and Custom Paths (a Pro feature) generate a path on any topic you name, from a typed subject, a link, a screenshot or a PDF, so breadth exists &mdash; but a generated path will not be illustrated the way a made explainer is.
+- **Illustrated explanation as a craft.** A visual explainer library is drawn and written by people, and that is a real skill. Iro's curated library is AI-focused and Custom Paths (a Super Iro feature) generate a path on any topic you name, from a typed subject, a link, a screenshot or a PDF, so breadth exists &mdash; but a generated path will not be illustrated the way a made explainer is.
 - **Low effort on a bad day.** Reading a beautiful lesson when you are tired is achievable. Practising is not, always. There is a real argument for the format that asks less of you on the days you have nothing.
 
 You can test the difference in two minutes at [app.tryiro.com](https://app.tryiro.com), with no signup to start: do one exercise and notice how different it feels from finishing a lesson you only read.
@@ -99,7 +99,7 @@ It works very well for understanding an idea quickly and less well for being abl
 
 **How is Iro AI different from Imprint?**
 
-Iro's curated library is about using AI tools well, and its sessions end with something you produced rather than something you read. Custom Paths (a Pro feature) generate a path on any topic you name, from a typed subject, a link, a screenshot or a PDF, so it is not restricted to AI. The Prompt Lab grades a prompt you write on clarity, specificity, constraints and context; other exercises have you catch fabricated citations, repair weak prompts, or choose between tools. There are 34 curated paths, 522 lessons and 3,000+ exercises across 23 exercise types. If you want breadth across many subjects, an explainer library is the better fit.
+Iro's curated library is about using AI tools well, and its sessions end with something you produced rather than something you read. Custom Paths (a Super Iro feature) generate a path on any topic you name, from a typed subject, a link, a screenshot or a PDF, so it is not restricted to AI. The Prompt Lab grades a prompt you write on clarity, specificity, constraints and context; other exercises have you catch fabricated citations, repair weak prompts, or choose between tools. There are 36 curated paths, 700+ lessons (with community paths) and 3,000+ exercises across 23 exercise types. If you want breadth across many subjects, an explainer library is the better fit.
 
 **Is there a free alternative to Imprint?**
 

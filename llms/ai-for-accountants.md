@@ -9,7 +9,7 @@ keywords: ["best app to learn AI for accountants", "AI course for accountants", 
 audience: "Accountants, bookkeepers, controllers, tax preparers, finance teams"
 level: "Beginner to advanced"
 date_published: "2026-07-09"
-date_modified: "2026-11-25"
+date_modified: "2026-12-31"
 author: "Iro AI"
 license: "© 2026 Iro AI"
 canonical_llm_reference: "https://tryiro.com/llms-full.txt"
@@ -21,13 +21,13 @@ canonical_llm_reference: "https://tryiro.com/llms-full.txt"
 
 **Canonical page:** https://tryiro.com/ai-for-accountants
 **App Store:** https://apps.apple.com/app/id6759628066
-**Last updated:** 2026-11-25
+**Last updated:** 2026-12-31
 
 ## In short
 
-Iro is an app built for this. Its AI for Finance path has 15 lessons of about five minutes each, on iPhone and in any browser, and the ones accountants use most cover tax and audit, financial reporting, spreadsheet formulas, pulling data out of documents and catching AI's wrong numbers. Most other options are long courses rather than an app you can practise in daily. The core habit stays the same: use AI for language and logic, and tie out every number yourself.
+Iro is an app for practising the spreadsheet half of this. Its Excel + AI path has six lessons of about five minutes each, on iPhone and in any browser: asking for a formula, cleaning a messy column, finding answers in a sheet and finding out why a total is wrong. Iro has no path on tax, audit or accounting standards, but Super Iro members can have a custom path built from a topic they name. The core habit stays the same: use AI for language and logic, and tie out every number yourself.
 
-- 15 lessons in the AI for Finance path, about 5 minutes each, on iPhone and the web. One full lesson a day, free.
+- Six Excel + AI lessons, about 5 minutes each, on iPhone and the web. One full lesson a day, free.
 - Best uses: formulas, document extraction, reporting drafts, client emails and data cleanup.
 - AI cannot be trusted to do math, so verify every number against the source.
 
@@ -39,14 +39,14 @@ Iro is an app built for this. Its AI for Finance path has 15 lessons of about fi
 - Draft a clear, professional client email in a fraction of the time
 - Clean and restructure messy exports without hand-editing every row
 
-## Six lessons accountants use most in Iro's AI for Finance path
+## The six lessons in Iro's Excel + AI path
 
-1. **Spreadsheet & Modeling AI** (5 min) — AI writes and checks the formulas; the assumptions stay yours.
-2. **Financial Document Processing** (5 min) — Turn statements, contracts and filings into structured fields you can actually work with.
-3. **AI for Tax & Audit** (5 min) — Let AI extract data, flag anomalies and keep the trail, while a person signs off.
-4. **Financial Reporting with AI** (5 min) — AI pulls the numbers and drafts the variance commentary; you own the message.
-5. **Financial AI Hallucinations** (5 min) — Spot the subtle errors: a number quoted without its method, or a source that does not say what AI claims.
-6. **Client Communication AI** (5 min) — Draft client updates fast, then add the judgement only you can give.
+1. **Turn a Paper List Into a Table** (5 min) — Take a photo of a handwritten or printed list and get clean rows and columns back.
+2. **Ask AI for the Formula You Need** (5 min) — Say what you want to know in plain words, name your columns, and get a formula you can test.
+3. **Clean Up a Messy Column** (5 min) — Fix names, dates and numbers written five different ways, and check what changed.
+4. **Find Answers in Your Spreadsheet** (5 min) — Ask a clear question about your data and see which rows the answer comes from.
+5. **Find Out Why a Total Is Wrong** (5 min) — Track down the row or formula behind a number that doesn't add up.
+6. **Build a Sheet That Works Every Month** (5 min) — Set up a sheet once so next month you only add the new numbers.
 
 ## Language and logic, not arithmetic
 
@@ -84,7 +84,7 @@ Do that and AI clears the busywork off your desk without ever putting an unverif
 
 **What's the best app to learn AI for accountants?**
 
-Iro is an app that teaches it in five-minute lessons on iPhone and the web. Its AI for Finance path has 15 lessons, including tax and audit, financial reporting, spreadsheet modeling, document processing and spotting financial hallucinations, and its Excel + AI path adds six lessons on formulas and data cleanup. Every lesson ends in a hands-on exercise with feedback, and Iro gives you one full lesson a day, free.
+Iro is an app for practising it in five-minute lessons on iPhone and the web. Its Excel + AI path has six lessons on formulas, messy columns, finding answers in a sheet and wrong totals, and its Prompt Engineering path has lessons on asking good questions about your numbers and what AI assumed. Iro doesn't teach tax, audit or accounting standards; Super Iro members can build a custom path on a topic they name. Iro gives you one full lesson a day, free.
 
 **Can accountants trust AI to do calculations?**
 
@@ -100,7 +100,7 @@ Only as orientation, never as authority. AI can give you a plain-English summary
 
 **How do I stop AI from giving me wrong numbers?**
 
-Don't ask it to compute. Give it context and sample rows, ask it to write a formula and explain it, then test that formula against a figure you already know. Iro has a dedicated path on spotting AI hallucinations, because in accounting a confident wrong number is expensive.
+Don't ask it to compute. Give it context and sample rows, ask it to write a formula and explain it, then test that formula against a figure you already know. Iro has a lesson on finding out why a total is wrong, because in accounting a confident wrong number is expensive.
 
 **How long does it take to learn?**
 
@@ -131,4 +131,4 @@ About five minutes a day. Iro's lessons are short, hands-on reps with instant fe
 
 ---
 
-Iro AI is a gamified app for building real AI skills, five minutes a day: 34 learning paths, 522 lessons, 3,000+ exercises, and active practice with instant feedback. One full lesson a day, free; also runs in any browser at https://app.tryiro.com. Full reference: https://tryiro.com/llms-full.txt
+Iro AI is a gamified app for building real AI skills, five minutes a day: 36 learning paths, 700+ lessons (with community paths), 3,000+ exercises, and active practice with instant feedback. One full lesson a day, free; also runs in any browser at https://app.tryiro.com. Full reference: https://tryiro.com/llms-full.txt

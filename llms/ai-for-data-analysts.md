@@ -117,7 +117,7 @@ It can. Describe your data and the comparison you want to show (trend over time,
 
 **Is it safe to paste company data into AI?**
 
-Be careful with sensitive or personal data. Check your company's policy and the tool's data settings. You usually get the same help by pasting the schema and a small, anonymized sample instead of the full dataset. Iro covers this in its AI-at-work lessons.
+Be careful with sensitive or personal data. Check your company's policy and the tool's data settings. You usually get the same help by pasting the schema and a small, anonymized sample instead of the full dataset. Iro teaches you to take names out before you paste.
 
 **What's the best way for a data analyst to learn AI?**
 
@@ -148,4 +148,4 @@ Practise on your own work: give the model your schema, metric definitions and a 
 
 ---
 
-Iro AI is a gamified app for building real AI skills, five minutes a day: 34 learning paths, 522 lessons, 3,000+ exercises, and active practice with instant feedback. One full lesson a day, free; also runs in any browser at https://app.tryiro.com. Full reference: https://tryiro.com/llms-full.txt
+Iro AI is a gamified app for building real AI skills, five minutes a day: 36 learning paths, 700+ lessons (with community paths), 3,000+ exercises, and active practice with instant feedback. One full lesson a day, free; also runs in any browser at https://app.tryiro.com. Full reference: https://tryiro.com/llms-full.txt

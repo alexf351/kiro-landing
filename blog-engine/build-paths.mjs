@@ -319,7 +319,7 @@ function buildPage(p, allBySlug, siblings = []) {
   const cover = p.hero
     ? `<picture class="hero-art"><source type="image/webp" srcset="${p.hero.widths.map(w => `/assets/hero/${p.hero.slug}-${w}.webp ${w}w`).join(', ')}" sizes="(max-width: 900px) calc(100vw - 40px), 480px"/><img src="${p.hero.fallback}" width="${p.hero.width}" height="${p.hero.height}" alt="${esc(p.hero.alt)}" fetchpriority="high" decoding="async"/></picture>`
     : '';
-  const hero = `${cover ? '<section class="hero hero-split"><div class="hero-copy">' : '<section class="hero">'}<p class="eyebrow">${esc(p.eyebrow)}</p><h1>${esc(p.h1)}</h1><p>${esc(p.lede)}</p><p class="byline-top">By <a href="${AU.url}" rel="author">${esc(AU.name)}</a>, ${esc(AU.jobTitle)} · Last updated <time datetime="${dateM}">${enDate(dateM)}</time></p>${pills ? `<div class="pill-list">${pills}</div>` : ''}<div class="cta-row"><a class="btn" href="${CTA_UTM(p.slug, 'hero')}" data-cta="app_store">Download Iro free</a><a class="btn secondary" href="/quiz">Take the AI IQ test</a></div><p class="note">On iPhone and the web now. Android is in development. Join the waitlist on the home page. One full lesson a day, free; on iPhone, the optional Pro upgrade is managed through Apple. Prefer your desktop? Iro also runs in your browser at <a href="https://app.tryiro.com">app.tryiro.com</a>.</p>${cover ? '</div>' + cover : ''}</section>`;
+  const hero = `${cover ? '<section class="hero hero-split"><div class="hero-copy">' : '<section class="hero">'}<p class="eyebrow">${esc(p.eyebrow)}</p><h1>${esc(p.h1)}</h1><p>${esc(p.lede)}</p><p class="byline-top">By <a href="${AU.url}" rel="author">${esc(AU.name)}</a>, ${esc(AU.jobTitle)} · Last updated <time datetime="${dateM}">${enDate(dateM)}</time></p>${pills ? `<div class="pill-list">${pills}</div>` : ''}<div class="cta-row"><a class="btn" href="${CTA_UTM(p.slug, 'hero')}" data-cta="app_store">Download Iro free</a><a class="btn secondary" href="/quiz">Take the AI IQ test</a></div><p class="note">On iPhone and the web now. Android is in development. Join the waitlist on the home page. One full lesson a day, free; on iPhone, the optional Super Iro upgrade is managed through Apple. Prefer your desktop? Iro also runs in your browser at <a href="https://app.tryiro.com">app.tryiro.com</a>.</p>${cover ? '</div>' + cover : ''}</section>`;
 
   const answer = `<div class="answer"><div class="box"><p class="lbl">The short version</p><p>${esc(p.tldr.answer)}</p><ul>${p.tldr.bullets.map((b) => `<li>${esc(b)}</li>`).join('')}</ul></div></div>`;
 
@@ -447,10 +447,13 @@ function buildHub(hub, pages) {
     : '';
   const hero = `<section class="hero hero-split"><div class="hero-copy"><p class="eyebrow">${esc(hub.eyebrow)}</p><h1>${esc(hub.h1)}</h1><p>${esc(hub.lede)}</p><div class="cta-row"><a class="btn" href="${CTA_UTM('paths', 'hero')}" data-cta="app_store">Download Iro free</a><a class="btn secondary" href="/quiz">Take the AI IQ test</a></div><p class="note">${esc(hub.note)}</p></div>${heroArt}</section>`;
   const answer = `<div class="answer"><div class="box"><p class="lbl">What is this?</p><p>${esc(hub.answer)}</p><ul>${hub.answerBullets.map((b) => `<li>${esc(b)}</li>`).join('')}</ul></div></div>`;
+  // "Personalized paths" section: three ways to get a path that fits, as cards.
+  const pz = hub.personal;
+  const personal = pz ? `<section class="content personal" id="personalized-paths"><h2>${esc(pz.heading)}</h2><p>${esc(pz.intro)}</p><div class="grid">${pz.ways.map((w) => `<div class="card"><h3>${esc(w.title)}</h3><p>${esc(w.text)}</p>${w.href ? `<p><a href="${w.href}">${esc(w.link)}</a></p>` : ''}</div>`).join('')}</div><p>${esc(pz.outro)}</p><p class="note">${esc(pz.note)}</p></section>\n` : '';
   const faq = `<section class="faq"><h2>Questions people ask</h2>${hub.faq.map((f, i) => `<details${i === 0 ? ' open' : ''}><summary>${esc(f.q)}</summary><p>${esc(f.a)}</p></details>`).join('')}</section>`;
   const ctaband = `<div class="ctaband"><div class="box"><h2>${esc(hub.ctaHeading)}</h2><p>${esc(hub.ctaBody)}</p><div class="cta-row"><a class="btn" href="${CTA_UTM('paths', 'footer')}" data-cta="app_store">Download Iro free</a><a class="btn secondary" href="/quiz">Take the AI IQ test</a></div></div></div>`;
 
-  const body = '<body><div class="page">\n' + NAV + '\n' + crumb + '\n<main>\n' + hero + '\n' + answer + '\n<div class="hub-cats">\n' + jump + '\n' + cats + '\n</div>\n' + faq + '\n' + ctaband + '\n</main>\n' + FOOTER + '\n' + libScript + '\n</div></body></html>\n';
+  const body = '<body><div class="page">\n' + NAV + '\n' + crumb + '\n<main>\n' + hero + '\n' + answer + '\n' + personal + '<div class="hub-cats">\n' + jump + '\n' + cats + '\n</div>\n' + faq + '\n' + ctaband + '\n</main>\n' + FOOTER + '\n' + libScript + '\n</div></body></html>\n';
   const preload = heroArt ? `<link rel="preload" as="image" type="image/webp" imagesrcset="/assets/hero/paths-hub-640.webp 640w, /assets/hero/paths-hub-1000.webp 1000w, /assets/hero/paths-hub-1400.webp 1400w" imagesizes="(max-width: 900px) calc(100vw - 40px), 520px" fetchpriority="high"/>` : '';
   return { html: H.replace('</head>', preload + '</head>') + body, count: totalCount };
 }
@@ -602,7 +605,7 @@ ${readNext}
 
 ---
 
-Iro AI is a gamified app for building real AI skills, five minutes a day: 34 learning paths, 522 lessons, 3,000+ exercises, and active practice with instant feedback. One full lesson a day, free; also runs in any browser at https://app.tryiro.com. Full reference: ${D}/llms-full.txt
+Iro AI is a gamified app for building real AI skills, five minutes a day: 36 learning paths, 700+ lessons (with community paths), 3,000+ exercises, and active practice with instant feedback. One full lesson a day, free; also runs in any browser at https://app.tryiro.com. Full reference: ${D}/llms-full.txt
 `;
 }
 
@@ -649,7 +652,7 @@ for (const p of pages) lastmodOf[p.slug] = p.dateModified || p.datePublished || 
 lastmodOf['paths'] = pages.reduce((m, p) => {
   const d = p.dateModified || p.datePublished || cfg.buildDate;
   return d > m ? d : m;
-}, cfg.buildDate);
+}, hub.dateModified || cfg.buildDate);
 const sitemapEntries = ['paths'].concat(pages.map((p) => p.slug))
   .map((slug) => `  <url><loc>${url(slug)}</loc><lastmod>${lastmodOf[slug]}</lastmod><changefreq>monthly</changefreq><priority>${slug === 'paths' ? '0.9' : '0.8'}</priority></url>`)
   .join('\n');

@@ -4,7 +4,7 @@ canonical_url: "https://tryiro.com/blog/ai-learning-apps"
 site: "Iro AI"
 site_url: "https://tryiro.com"
 language: en-US
-last_updated: "2026-12-26"
+last_updated: "2027-01-01"
 keywords: ["AI learning apps", "best app to learn AI", "AI learning app reviews", "Coursiv alternatives", "how to cancel Coursiv", "Duolingo for AI", "AI app subscription refund", "how to choose an AI learning app"]
 author: "Iro AI"
 license: "© 2026 Iro AI"
@@ -16,7 +16,7 @@ type: "content-pillar"
 > Honest reviews and head-to-heads for apps like Coursiv, Brilliant and Duolingo, plus how to cancel, get a refund, and pick an app that actually teaches you AI.
 
 **Canonical:** https://tryiro.com/blog/ai-learning-apps
-**Last updated:** 2026-12-26
+**Last updated:** 2027-01-01
 
 This hub collects everything we've written about AI learning apps: honest reviews, alternatives pages, head-to-head comparisons, and step-by-step guides to cancelling and getting refunds from apps like Coursiv, Finestro and Skilario.
 
@@ -63,6 +63,8 @@ None of this is illegal, and these are real apps with real content. The terms ar
 Before you enter a card anywhere, find four things: the **renewal price** (not the intro price), the **renewal date**, **where cancelling happens** (your phone settings or a support inbox), and **what the refund policy requires of you**. The full walkthrough is in [how to spot an AI app subscription trap](/blog/ai-subscription-traps).
 
 For side-by-side terms, read [Coursiv vs Finestro vs Learnova](/blog/coursiv-vs-finestro-vs-learnova). For who runs each app and what you agree to, see our [Skilario review](/blog/skilario-review), [Jobescape review](/blog/jobescape-review) and [Cosmo review](/blog/cosmo-review). For live classes, our [Outskill review](/blog/outskill-review) covers free workshops, paid programs and refunds. Cosmo, from CodeSignal, is a useful contrast: its courses are free and its paid tier is sold through Apple or Google rather than a web checkout.
+
+**[Is Cortolab legit?](/blog/cortolab-review)** Cortolab is a real AI course subscription run by Staroly Inc. It [starts at $9.99 for a week](https://cortolab.app/), then renews at $49.99 every four weeks until you cancel. Its homepage promises refunds within 30 days, unless you have already earned a certificate, but its [Refund Policy page](https://cortolab.app/refund-policy) didn't include that rule when we read it on January 1, 2027. All seven of its [Trustpilot reviews](https://www.trustpilot.com/review/cortolab.app) were one star that day. If you sign up anyway, save a copy of the refund promise and the renewal date first.
 
 ## How to cancel and get your money back
 
@@ -117,7 +119,7 @@ The longer version, with the six things that predict whether you'll stick with a
 
 Iro AI publishes this hub and makes one of the apps in it, so weigh this section accordingly. Iro is a gamified practice app for one subject: using AI tools well. In five-minute lessons you write real prompts and get told which part was weak, catch made-up citations, and choose between tools, with streaks, ranks and timed duels keeping the habit going. It runs on iPhone and in the browser.
 
-On billing, every [learning path](/paths) is open and you get one full lesson a day, free. On iPhone, Pro is billed through the App Store, so cancelling is the two-tap route above, and there's no cheap intro week that jumps to a higher price.
+On billing, every [learning path](/paths) is open and you get one full lesson a day, free. On iPhone, Super Iro is billed through the App Store, so cancelling is the two-tap route above, and there's no cheap intro week that jumps to a higher price.
 
 Pick something else if you want to:
 
@@ -151,7 +153,7 @@ For direct comparisons, see Iro AI vs [Coursiv](/blog/iro-ai-vs-coursiv), [Learn
 - [Apps like Duolingo, but for AI (2027 picks)](https://tryiro.com/blog/apps-like-duolingo-for-ai) — Looking for a Duolingo-style app to learn AI? Here are the best gamified, practice-first ways to build AI skills 5 minutes a day — and why the model works.
 - [Coursiv vs Learnova: which AI learning app is worth it in 2026?](https://tryiro.com/blog/coursiv-vs-learnova) — An honest Coursiv vs Learnova comparison for 2026: how the two AI learning apps differ on teaching style, pricing and free access, plus a third option.
 - [Does Duolingo teach AI?](https://tryiro.com/blog/does-duolingo-teach-ai) — Does Duolingo teach AI? No. It covers languages, math, and music. Here's what Duolingo actually teaches, and the best Duolingo-style way to learn AI instead.
-- [The best Headway alternatives in 2026](https://tryiro.com/blog/headway-alternatives) — Headway Premium runs $12.99 to $89.99 after a trial. Apps like Headway compared: Blinkist (one free title a day), Iro AI for AI skills, free Khan Academy.
+- [The best Headway alternatives in 2026](https://tryiro.com/blog/headway-alternatives) — Headway gives one free summary a day; Premium is $89.99 a year. Apps like Headway compared: Blinkist, Iro AI for AI skills and free Khan Academy.
 - [How to choose an AI learning app](https://tryiro.com/blog/how-to-choose-an-ai-learning-app) — A buyer's guide to choosing an AI learning app in 2026 — the six things that actually matter: active practice, coverage, price, level, habit design, and proof.
 - [The best Kinnu alternatives in 2026](https://tryiro.com/blog/kinnu-alternatives) — Looking for a Kinnu alternative? Kinnu runs both a general-knowledge app and an exam-prep platform. What to switch to for each: Iro AI, Brilliant, Khan Academy.
 - [The best Morso alternatives in 2026](https://tryiro.com/blog/morso-alternatives) — Morso.app is a free AI learning app for any topic. If you want depth on one subject instead: Iro AI for AI skills, Brilliant for maths, free Khan Academy.
@@ -175,7 +177,7 @@ For direct comparisons, see Iro AI vs [Coursiv](/blog/iro-ai-vs-coursiv), [Learn
 - [The best Nexera alternatives in 2026](https://tryiro.com/blog/nexera-alternatives) — Looking for a Nexera alternative? Compare Iro AI, Khan Academy, Elements of AI, Coursera, Sololearn and Brilliant by how they teach, what is free and how you pay.
 - [How to cancel Jobescape and ask for a refund](https://tryiro.com/blog/cancel-jobescape) — How to cancel a Jobescape subscription on the website, iPhone or Android, the 24-hour cutoff to beat, and how to ask Jobescape or Apple for a refund.
 - [Cosmo alternatives: 7 apps to try instead of CodeSignal's Cosmo](https://tryiro.com/blog/cosmo-alternatives) — The best Cosmo alternatives in 2026: Iro AI for AI tools, DataCamp and Sololearn for coding, Brilliant for how AI works, plus prices and who each one suits.
-- [Iro AI vs Cosmo: which app should you use to learn AI?](https://tryiro.com/blog/iro-ai-vs-cosmo) — Iro AI vs Cosmo compared: what each app teaches, how lessons work, Cosmo+ vs Iro Pro pricing, platforms, and which to pick if you want to learn AI.
+- [Iro AI vs Cosmo: which app should you use to learn AI?](https://tryiro.com/blog/iro-ai-vs-cosmo) — Iro AI vs Cosmo compared: what each app teaches, how lessons work, Cosmo+ vs Super Iro pricing, platforms, and which to pick if you want to learn AI.
 - [The best Jobescape alternatives in 2026](https://tryiro.com/blog/jobescape-alternatives) — The best Jobescape alternatives in 2026: Iro AI for daily practice, Google AI Essentials for a certificate, free picks like OpenAI Academy, and honest pricing.
 - [DataCamp alternatives for learning AI without coding](https://tryiro.com/blog/datacamp-alternatives) — The best DataCamp alternatives for learning AI as a beginner or non-coder: Iro AI, OpenAI Academy, Elements of AI, Google AI Essentials and more, with prices.
 - [Iro vs Jobescape: which AI learning app is worth it?](https://tryiro.com/blog/iro-ai-vs-jobescape) — Iro vs Jobescape compared honestly: how each teaches AI, real prices, how cancelling and refunds work, and where Jobescape is the better pick.
@@ -186,13 +188,14 @@ For direct comparisons, see Iro AI vs [Coursiv](/blog/iro-ai-vs-coursiv), [Learn
 - [Is there an app that turns a YouTube video or PDF into a short course?](https://tryiro.com/blog/turn-youtube-video-or-pdf-into-a-course) — Yes: Iro's Custom Paths turn a YouTube video, PDF or web page into a short course of 3 to 7 lessons, on iPhone and the web. What it reads and what it costs.
 - [Uxcel review: what its AI courses teach, what Pro costs, refund terms](https://tryiro.com/blog/uxcel-review) — Is Uxcel worth it for learning AI? Who makes it, what its AI courses teach, Uxcel Pro prices, refund terms, ratings and who it suits best.
 - [The best Uxcel alternatives in 2026](https://tryiro.com/blog/uxcel-alternatives) — Looking for a Uxcel alternative? Compare Iro AI, Interaction Design Foundation, Coursera, Cosmo, Enki and Elements of AI by what they teach and cost.
-- [Iro AI vs Uxcel: which app should you use to learn AI?](https://tryiro.com/blog/iro-ai-vs-uxcel) — Iro AI vs Uxcel compared: what each app teaches about AI, how lessons work, Uxcel Pro vs Iro Pro pricing, platforms and which to pick.
+- [Iro AI vs Uxcel: which app should you use to learn AI?](https://tryiro.com/blog/iro-ai-vs-uxcel) — Iro AI vs Uxcel compared: what each app teaches about AI, how lessons work, Uxcel Pro vs Super Iro pricing, platforms and which to pick.
 - [Enki review: what it teaches, what it costs, and its AI coach](https://tryiro.com/blog/enki-review) — Is Enki worth it? Our Enki app review covers what it teaches, its AI coach, generative AI content, prices, free trial and who it suits.
 - [The best Enki alternatives in 2026](https://tryiro.com/blog/enki-alternatives) — Looking for an Enki alternative? Compare Iro AI, Sololearn, Mimo, Codecademy, DataCamp, Brilliant and freeCodeCamp by what they teach and cost.
-- [Iro AI vs Enki: which app should you use to learn AI?](https://tryiro.com/blog/iro-ai-vs-enki) — Iro AI vs Enki compared: what each app teaches, coding vs AI tools, lesson format, Enki vs Iro Pro pricing, platforms and which to pick.
+- [Iro AI vs Enki: which app should you use to learn AI?](https://tryiro.com/blog/iro-ai-vs-enki) — Iro AI vs Enki compared: what each app teaches, coding vs AI tools, lesson format, Enki vs Super Iro pricing, platforms and which to pick.
 - [Is BeFreed shutting down? Key dates, saving your data, and what to use instead](https://tryiro.com/blog/befreed-shutting-down) — BeFreed is closing. Key dates (accounts close from Jan 13, 2027), how to export your data, what happens to paid plans, and the best BeFreed alternatives.
 - [Claude Academy vs OpenAI Academy vs Google: which free AI course should you take first?](https://tryiro.com/blog/claude-academy-vs-openai-academy) — Claude Academy, OpenAI Academy and Google's AI courses compared: cost, length, badges and which to take first, plus how to practice so the course sticks.
 - [Is Outskill legit? What it costs and how refunds work](https://tryiro.com/blog/outskill-review) — Outskill is a real company with free AI workshops. What the paid programs cost, how the refund rules work, and what to check before you buy.
+- [Is Cortolab legit? What it costs and how refunds work](https://tryiro.com/blog/cortolab-review) — Cortolab is a real AI course subscription, but its refund policy page leaves out the 30-day promise on its homepage. Prices, complaints and how to cancel.
 
 ## FAQ
 
@@ -203,6 +206,10 @@ It depends on your goal. To get better at using tools like ChatGPT and Claude, p
 ### Is Coursiv legit?
 
 Yes. Coursiv is a real company shipping a real app, and plenty of people finish its challenge and are happy with it. The common complaint is about subscription mechanics: a quiz-led web funnel, an intro price that renews at a higher recurring charge, and a refund policy that only covers a purchase you have not used, within 14 days.
+
+### Is Cortolab legit?
+
+Cortolab is a real AI course subscription run by Staroly Inc. It starts at $9.99 for a week, then renews at $49.99 every four weeks until you cancel. Its homepage promises refunds within 30 days, unless you have already earned a certificate, but its Refund Policy page didn't include that rule when we read it on January 1, 2027. All seven of its Trustpilot reviews were one star that day.
 
 ### How do I cancel an AI learning app subscription?
 

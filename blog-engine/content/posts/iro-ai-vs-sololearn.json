@@ -7,8 +7,8 @@
   "lede": "Both are mobile apps that teach prompting through short, hands-on lessons. They differ in depth, platforms and price. Here is the honest comparison.",
   "keyTakeaways": [
     "Sololearn's Learn AI app and Iro AI both teach prompting and AI tools through short lessons with practice, not coding.",
-    "Iro AI has a larger AI-only curriculum (34 paths, 522 lessons) and a web app; Sololearn's Learn AI is an iOS app with a built-in prompting playground.",
-    "On the US App Store, Sololearn's paid plan for Learn AI is $34.99 a month; Iro AI Pro is $9.99 a month or $49.99 a year.",
+    "Iro AI has a larger AI-only curriculum (36 paths, 700+ lessons (with community paths)) and a web app; Sololearn's Learn AI is an iOS app with a built-in prompting playground.",
+    "On the US App Store, Sololearn's paid plan for Learn AI is $34.99 a month; Super Iro is $9.99 a month or $59.99 a year.",
     "If you also want to learn to code, Sololearn's main app covers that and Iro does not."
   ],
   "description": "Iro AI vs Sololearn's Learn AI app: what each teaches, how lessons work, platforms and US prices, and who each one is for. An honest comparison.",
@@ -63,7 +63,7 @@
     {
       "id": "at-a-glance",
       "heading": "At a glance",
-      "html": "<div class=\"cmp-wrap\"><table class=\"cmp-table\"><thead><tr><th></th><th>Iro AI</th><th>Sololearn Learn AI</th></tr></thead><tbody><tr><th>What it teaches</th><td>Prompting, ChatGPT, Claude, Gemini, Perplexity, agents and AI for work</td><td>Prompting and generative AI tools, per its App Store listing</td></tr><tr><th>Format</th><td>5-minute lessons on a path map, 3,000+ exercises across 23 exercise types, streaks, ranks and duels</td><td>Bite-sized micro-lessons and a hands-on playground with instant feedback</td></tr><tr><th>Curriculum size</th><td>34 paths, 522 lessons</td><td><span class=\"unv\">Not verified by us</span></td></tr><tr><th>Free tier</th><td>Every path open, one full lesson a day, free</td><td>Free to download, with in-app purchases</td></tr><tr><th>Paid plan (US)</th><td>Pro: $9.99/month or $49.99/year, 7-day trial</td><td>MAX Monthly $34.99 or MAX Weekly $11.99</td></tr><tr><th>Platforms</th><td>iPhone, plus a web app at app.tryiro.com. Android in development.</td><td>iPhone, iPad and Apple Vision. Android: <span class=\"unv\">Not verified by us</span></td></tr><tr><th>Also teaches coding</th><td>No</td><td>Sololearn's separate main app does</td></tr></tbody></table></div><p class=\"note\"><strong>About the blank cells.</strong> Anything marked \"not verified by us\" is something we could not confirm from the provider's own page at the time of writing. Prices are US list prices as each provider's own page showed them on October 30, 2026; they change, so check the page before you enter a card, on any option here, including ours.</p>"
+      "html": "<div class=\"cmp-wrap\"><table class=\"cmp-table\"><thead><tr><th></th><th>Iro AI</th><th>Sololearn Learn AI</th></tr></thead><tbody><tr><th>What it teaches</th><td>Prompting, ChatGPT, Claude, Gemini, Perplexity, agents and AI for work</td><td>Prompting and generative AI tools, per its App Store listing</td></tr><tr><th>Format</th><td>5-minute lessons on a path map, 3,000+ exercises across 23 exercise types, streaks, ranks and duels</td><td>Bite-sized micro-lessons and a hands-on playground with instant feedback</td></tr><tr><th>Curriculum size</th><td>36 paths, 700+ lessons (with community paths)</td><td><span class=\"unv\">Not verified by us</span></td></tr><tr><th>Free tier</th><td>Every path open, one full lesson a day, free</td><td>Free to download, with in-app purchases</td></tr><tr><th>Paid plan (US)</th><td>Super Iro: $9.99/month or $59.99/year, 7-day trial</td><td>MAX Monthly $34.99 or MAX Weekly $11.99</td></tr><tr><th>Platforms</th><td>iPhone, plus a web app at app.tryiro.com. Android in development.</td><td>iPhone, iPad and Apple Vision. Android: <span class=\"unv\">Not verified by us</span></td></tr><tr><th>Also teaches coding</th><td>No</td><td>Sololearn's separate main app does</td></tr></tbody></table></div><p class=\"note\"><strong>About the blank cells.</strong> Anything marked \"not verified by us\" is something we could not confirm from the provider's own page at the time of writing. Prices are US list prices as each provider's own page showed them on October 30, 2026; they change, so check the page before you enter a card, on any option here, including ours.</p>"
     },
     {
       "id": "sololearn",
@@ -73,7 +73,7 @@
     {
       "id": "iro",
       "heading": "What Iro AI is for",
-      "html": "<p>Iro AI does one subject in more depth: using AI well at work and in daily life. There are 34 learning paths and 522 lessons, with named paths for ChatGPT, Claude, Gemini, Copilot and Perplexity, plus judgment skills like spotting hallucinations and improving weak outputs. Every lesson is about five minutes and built around exercises where you write and fix real prompts.</p><p>Every path is open on the free tier. Pro adds unlimited Custom Paths, more Image Lab use and more, for $9.99 a month or $49.99 a year. It runs on iPhone and in the browser at <a href=\"https://app.tryiro.com\">app.tryiro.com</a>, with progress synced between the two. There is no Android app yet.</p><p>We make Iro, so weigh this section accordingly. The table above uses each app's own listing for its facts.</p>"
+      "html": "<p>Iro AI does one subject in more depth: using AI well at work and in daily life. There are 36 learning paths and 700+ lessons (with community paths), with named paths for ChatGPT, Claude, Gemini, Copilot and Perplexity, plus judgment skills like spotting hallucinations and improving weak outputs. Every lesson is about five minutes and built around exercises where you write and fix real prompts.</p><p>Every path is open on the free tier. Super Iro adds unlimited Custom Paths, more Image Lab use and more, for $9.99 a month or $59.99 a year. It runs on iPhone and in the browser at <a href=\"https://app.tryiro.com\">app.tryiro.com</a>, with progress synced between the two. There is no Android app yet.</p><p>We make Iro, so weigh this section accordingly. The table above uses each app's own listing for its facts.</p>"
     },
     {
       "id": "choose",
@@ -106,7 +106,7 @@
     },
     {
       "q": "Is Iro AI cheaper than Sololearn?",
-      "a": "On the US App Store, yes. Iro AI Pro is $9.99 a month or $49.99 a year, and Sololearn's MAX Monthly for the Learn AI app is $34.99. Both are free to start."
+      "a": "On the US App Store, yes. Super Iro is $9.99 a month or $59.99 a year, and Sololearn's MAX Monthly for the Learn AI app is $34.99. Both are free to start."
     },
     {
       "q": "Can I use Iro AI or Sololearn Learn AI on a computer?",

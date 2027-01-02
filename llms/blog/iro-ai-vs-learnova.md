@@ -66,7 +66,7 @@ Learnova and Iro AI agree that practice matters. The difference is emphasis. Lea
 
 Everything is organized into focused paths, [ChatGPT](/learn-chatgpt), [Claude](/learn-claude), [Gemini](/learn-gemini), and more, and you can start with the [free AI IQ test](/quiz) to find your weak spots first. If you're brand new, the [30-day AI plan](/blog/ai-for-beginners-30-day-plan) is the place to begin.
 
-Practice-first only works if there is enough of it, so here is the volume: **34 paths, 522 lessons and 3,000+ exercises across 23 exercise types**. That covers ChatGPT, Claude, Gemini, Perplexity, Grok, Copilot, prompting, agents, automation and AI for specific jobs. The Prompt Lab grades real prompts against a live model, Ask Iro coaches by chat or voice, and Custom Paths turns any topic, or a TikTok, YouTube or Reddit link, any web page, a post shared straight from TikTok or Instagram, a screenshot or a PDF, into a path of its own.
+Practice-first only works if there is enough of it, so here is the volume: **36 paths, 700+ lessons (with community paths) and 3,000+ exercises across 23 exercise types**. That covers ChatGPT, Claude, Gemini, Perplexity, Grok, Copilot, prompting, agents, automation and AI for specific jobs. The Prompt Lab grades real prompts against a live model, Ask Iro coaches by chat or voice, and Custom Paths turns any topic, or a TikTok, YouTube or Reddit link, any web page, a post shared straight from TikTok or Instagram, a screenshot or a PDF, into a path of its own.
 
 ## Pricing, honestly
 
@@ -74,7 +74,7 @@ Both apps let you start without paying, which is the right way to do it.
 
 **Learnova** uses a tiered model: a free basic plan with limited access, plus premium subscriptions that unlock the full content and tools. That's a fair structure. Just check exactly what the free tier includes and what the premium plan renews at.
 
-**Iro AI** keeps it to one number: Pro is **$49.99 a year** (about **$4.17 a month**) with a **7-day free trial**, on top of the always-free AI IQ test. One plan, one renewal, easy to reason about.
+**Iro AI** keeps it to one number: Super Iro is **$59.99 a year** (about **$5 a month**) with a **7-day free trial**, on top of the always-free AI IQ test. One plan, one renewal, easy to reason about.
 
 Third-party prices and ratings here are US figures at the time of writing and change without notice. Last reviewed August 2026.
 
@@ -95,11 +95,11 @@ Yes. Learnova is a course-style app with quizzes and a playground, while Iro AI 
 
 **How much does Learnova cost vs Iro AI?**
 
-Learnova uses a tiered model, a free basic plan plus premium subscriptions; check current terms for exact prices. Iro AI Pro is $49.99 a year (about $4.17 a month) with a 7-day free trial, plus a free AI IQ test.
+Learnova uses a tiered model, a free basic plan plus premium subscriptions; check current terms for exact prices. Super Iro is $59.99 a year (about $5 a month) with a 7-day free trial, plus a free AI IQ test.
 
 **Do both apps have a free version?**
 
-Yes. Learnova offers a limited free basic tier, and Iro AI offers a free AI IQ test you can take without signing up, plus a 7-day free trial of Pro.
+Yes. Learnova offers a limited free basic tier, and Iro AI offers a free AI IQ test you can take without signing up, plus a 7-day free trial of Super Iro.
 
 **Which app helps AI skills stick better?**
 

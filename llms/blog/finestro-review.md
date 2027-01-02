@@ -7,7 +7,7 @@ app_store: "https://apps.apple.com/app/id6759628066"
 language: en-US
 keywords: ["Finestro review", "is Finestro legit", "Finestro legit", "Finestro scam", "Finestro AI Tools Mastery review", "Finestro price", "Finestro reviews", "Finestro BBB"]
 date_published: "2026-11-21"
-date_modified: "2026-12-23"
+date_modified: "2027-01-01"
 reading_time_minutes: 7
 author: "Alex Furukawa"
 license: "© 2026 Iro AI"
@@ -21,14 +21,14 @@ pillar: "ai-learning-apps"
 
 **Canonical:** https://tryiro.com/blog/finestro-review
 **Published:** 2026-11-21
-**Updated:** 2026-12-23
+**Updated:** 2027-01-01
 **Reading time:** ~7 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
 ## TL;DR
 
 - Finestro is legit in the sense that matters: a real, working app with published terms, rated 4.7 on both the App Store and Google Play and 4.5 on Trustpilot.
-- Where you buy changes the price. The US App Store lists $8.99 a month or $59.99 a year. Users who bought on the website report a one-week trial of about $10, then about $49.99 a month.
+- Where you buy changes the price. The US App Store lists $8.99 a month or $59.99 a year. Users who bought on the website report a one-week trial of about $10, then about $59.99 a month.
 - Finestro's terms say the trial converts to a paid subscription automatically, and web plans must be cancelled before the billing period ends. Deleting the app does not cancel.
 - The Better Business Bureau rates Finestro F, citing failure to respond to complaints: 24 in the past year, 23 unanswered when we checked on December 23, 2026. Most describe charges after cancelling.
 - If you want it, buy through the App Store or Google Play: it is cheaper there, and you cancel in your phone settings.
@@ -37,19 +37,20 @@ pillar: "ai-learning-apps"
 
 **Yes, Finestro is a legitimate app, with a billing problem worth knowing about.** It teaches beginners to use AI tools such as ChatGPT and Gemini in short lessons, it is well rated by most people who use it, and it publishes full terms. The risk is on the web checkout: a cheap trial that converts to a much higher monthly charge, and a pattern of complaints from people who say they were charged after cancelling.
 
-Everything here comes from Finestro's App Store and Google Play listings, its Terms of Use, Subscription Terms and Refund Policy (the last two dated October 29, 2026), Trustpilot and the Better Business Bureau, all checked November 21, 2026. The BBB profile and App Store listing were rechecked December 23, 2026. We make a competing app, so weigh our view accordingly.
+Everything here comes from Finestro's App Store and Google Play listings, its Terms of Use, Subscription Terms and Refund Policy (the last two dated October 29, 2026), Trustpilot and the Better Business Bureau, all checked November 21, 2026. The BBB profile and App Store listing were rechecked December 23, 2026, and the terms and policies December 31, 2026. We make a competing app, so weigh our view accordingly.
 
 ## Who makes Finestro
 
 Several company names appear, which is worth knowing if you ever need to complain or recognise a charge:
 
-- **APPLYFT LTD** is the developer and seller on the App Store and Google Play. Its Google Play listing gives an address in Limassol, Cyprus.
-- **VELRIO LIMITED**, a Cyprus company, is named in the Terms of Use as the publisher of the service and the party you contract with.
+- **APPLYFT LTD**, a company registered in Cyprus (HE 461540, Limassol), operates Finestro. It is the party you contract with in the Terms of Service, and the developer and seller on the App Store and Google Play.
 - **Findmy LLC** and **GSMT CORP**, both Delaware companies, are named as possible merchants of record for web purchases, so a web charge may show one of those names rather than Finestro's.
 
-The addresses do not all match: the terms, the website footer and the BBB file give different ones for these entities. Support is by email only, at **support@finestro.io**; the terms list no phone or chat. Cyprus law governs the refund policy.
+Support is by email only, at **support@finestro.io**; the terms list no phone or chat. Finestro's terms and refund policy say US law applies, and that consumer protections in your home country still count where they can't be waived.
 
 The iPhone app was released in January 2026, though the web product was taking payments before that, according to customer reviews.
+
+A reviewer of another AI course site has said it is Finestro under a new name. We looked into it: [Is Cortolab the same company as Finestro?](/blog/cortolab-review#who)
 
 ## What you get
 
@@ -69,7 +70,7 @@ Finestro's own pages make no income promises: the homepage talks about practical
 This is the most useful thing to know before you pay, because the two routes are priced very differently.
 
 - **US App Store:** Monthly Premium **$8.99**, Yearly Premium **$59.99**.
-- **Website:** Finestro does not publish web prices on a page we could read. Customers who bought on the web report a **one-week trial of about $10, then about $49.99 a month**, and complaints filed with the BBB cite a range of amounts. Treat these as user reports, not list prices.
+- **Website:** Finestro does not publish web prices on a page we could read. Customers who bought on the web report a **one-week trial of about $10, then about $59.99 a month**, and complaints filed with the BBB cite a range of amounts. Treat these as user reports, not list prices.
 
 Finestro's Subscription Terms say a one-week introductory trial, free or discounted, **converts automatically to a paid subscription** unless you cancel before it ends. On the web, you cancel with the Cancel Subscription option in your account profile or by email, and either must arrive before the end of the current billing period. The terms also say **deleting the app does not cancel** your subscription.
 
@@ -87,7 +88,7 @@ Finestro's Refund Policy, last updated October 29, 2026, says:
 - EU, UK and Swiss customers have a 14-day withdrawal right, minus a proportional amount for service already provided;
 - you must contact Finestro before filing a chargeback, and a granted chargeback ends your account.
 
-One inconsistency: a later section points customers outside the EU to a no-refund rule in the earlier section, but that earlier section describes case-by-case review. If you ask for a refund, quote the case-by-case wording and, if you were charged after cancelling, attach your dated cancellation proof, since that is the case the policy says it will fix. Step-by-step instructions are in [how to cancel Finestro and request a refund](/blog/cancel-finestro).
+One inconsistency: Finestro's Terms of Service call purchases generally non-refundable, while the Refund Policy describes case-by-case review. The policy says it takes priority on refunds. If you ask for a refund, quote the case-by-case wording and, if you were charged after cancelling, attach your dated cancellation proof, since that is the case the policy says it will fix. Step-by-step instructions are in [how to cancel Finestro and request a refund](/blog/cancel-finestro).
 
 ## What the reviews and complaints say
 
@@ -112,13 +113,13 @@ These are customer accounts, not findings, and most users have no complaint. But
 
 ## The alternative we make
 
-Iro AI is our app, so weigh this accordingly. If you want to get good with AI tools in a few minutes a day, Iro does it by practice: you write real prompts and get them graded, fix weak outputs, and keep the habit with streaks, ranks and duels. It has **34 learning paths, 522 lessons and 3,000+ exercises across 23 exercise types**.
+Iro AI is our app, so weigh this accordingly. If you want to get good with AI tools in a few minutes a day, Iro does it by practice: you write real prompts and get them graded, fix weak outputs, and keep the habit with streaks, ranks and duels. It has **36 learning paths, 700+ lessons (with community paths) and 3,000+ exercises across 23 exercise types**.
 
-Iro gives you **one full lesson a day, free**, with every path open. Pro is **$9.99 a month or $49.99 a year**, one price with no intro rate that steps up later, and the annual plan includes a 7-day free trial. On iPhone it is billed by Apple, so you cancel anytime in Settings in two taps. There is no web trial that converts to a higher rate. To be fair on price, Finestro's App Store monthly plan ($8.99) is a dollar cheaper than Iro's monthly; Iro's yearly plan ($49.99) is $10 cheaper than Finestro's. See the full side-by-side in [Iro vs Finestro](/blog/iro-ai-vs-finestro), or more options in [the best Finestro alternatives](/blog/finestro-alternatives).
+Iro gives you **one full lesson a day, free**, with every path open. Super Iro is **$9.99 a month or $59.99 a year**, one price with no intro rate that steps up later, and the annual plan includes a 7-day free trial. On iPhone it is billed by Apple, so you cancel anytime in Settings in two taps. There is no web trial that converts to a higher rate. To be fair on price, Finestro's App Store monthly plan ($8.99) is a dollar cheaper than Iro's monthly; the yearly plans cost the same, $59.99. See the full side-by-side in [Iro vs Finestro](/blog/iro-ai-vs-finestro), or more options in [the best Finestro alternatives](/blog/finestro-alternatives).
 
 ## Sources
 
-Finestro's US App Store and Google Play listings, its homepage, Terms of Use, Subscription Terms and Refund Policy (October 29, 2026), its Trustpilot page and its Better Business Bureau profile, all read November 21, 2026, with the App Store listing and Better Business Bureau profile read again December 23, 2026. Web trial pricing is from customer reports on review sites, not from Finestro. Policies and prices change, so check the current version before you rely on a detail here.
+Finestro's US App Store and Google Play listings, its homepage, Terms of Use, Subscription Terms and Refund Policy (October 29, 2026), its Trustpilot page and its Better Business Bureau profile, all read November 21, 2026, with the App Store listing and Better Business Bureau profile read again December 23, 2026, and the terms and policies December 31, 2026. Web trial pricing is from customer reports on review sites, not from Finestro. Policies and prices change, so check the current version before you rely on a detail here.
 
 ## FAQ
 
@@ -132,11 +133,11 @@ Nothing we found suggests a scam: it is a working app with real content. The con
 
 **How much does Finestro cost?**
 
-On the US App Store, $8.99 a month or $59.99 a year. Finestro does not publish web prices; customers who bought on the website report a one-week trial of about $10, then about $49.99 a month.
+On the US App Store, $8.99 a month or $59.99 a year. Finestro does not publish web prices; customers who bought on the website report a one-week trial of about $10, then about $59.99 a month.
 
 **Who owns Finestro?**
 
-APPLYFT LTD is the developer and seller on the App Store and Google Play. Finestro's Terms of Use name VELRIO LIMITED, a Cyprus company, as the publisher, with Findmy LLC and GSMT CORP as possible merchants of record for web purchases.
+APPLYFT LTD is the developer and seller on the App Store and Google Play. Its Terms of Service name the same Cyprus company as the operator, with Findmy LLC and GSMT CORP as possible merchants of record for web purchases.
 
 **Can I get a refund from Finestro?**
 

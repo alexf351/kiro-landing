@@ -7,7 +7,7 @@ app_store: "https://apps.apple.com/app/id6759628066"
 language: en-US
 keywords: ["AI app subscription trap", "AI learning app scam", "is this AI app a scam", "AI subscription cancel", "quiz funnel subscription", "AI app refund policy"]
 date_published: "2026-08-06"
-date_modified: "2026-12-23"
+date_modified: "2027-01-01"
 reading_time_minutes: 7
 author: "Alex Furukawa"
 license: "© 2026 Iro AI"
@@ -21,7 +21,7 @@ pillar: "ai-learning-apps"
 
 **Canonical:** https://tryiro.com/blog/ai-subscription-traps
 **Published:** 2026-08-06
-**Updated:** 2026-12-23
+**Updated:** 2027-01-01
 **Reading time:** ~7 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
@@ -39,7 +39,7 @@ Put the sign-up flows of several AI learning apps side by side and the same stru
 
 - **A quiz.** Ten or so questions about your job, your goals and your confidence, producing a personalised plan with your name on it.
 - **A cheap first period.** Usually a few dollars for a week, presented as the headline number.
-- **A larger recurring charge** once that period ends.
+- **A larger recurring charge** once that period ends. [Cortolab's renewal prices](/blog/cortolab-review#price), for example, are up to five times the first payment.
 - **Refund conditions set at sign-up** that are easy to skim past and hard to satisfy later.
 
 Two of these apps ship under names built on the same phrase, _AI Tools Mastery_, from unrelated developers.
@@ -91,9 +91,9 @@ Before you enter a card into any AI app, ours included, find these four things. 
 - **Where cancelling happens.** Phone settings, or an email to support?
 - **What the refund policy requires of you.** Not whether one exists. What you must have done to qualify.
 
-Since we are asking you to apply this to us: **Iro AI is our app.** You get [one full lesson a day, free](/free-ai-learning-app), all 34 paths are open, and Pro is $49.99 a year with a 7-day trial or $9.99 a month. In the iPhone app it is billed by Apple, so cancelling is the two-tap route. There is no discounted intro week that converts to a higher rate. Check those claims against our App Store listing before you believe them.
+Since we are asking you to apply this to us: **Iro AI is our app.** You get [one full lesson a day, free](/free-ai-learning-app), all 36 paths are open, and Super Iro is $59.99 a year with a 7-day trial or $9.99 a month. In the iPhone app it is billed by Apple, so cancelling is the two-tap route. There is no discounted intro week that converts to a higher rate. Check those claims against our App Store listing before you believe them.
 
-And since we are asking you to apply the four checks to us, the product behind them: **34 paths, 522 lessons and 3,000+ exercises across 23 exercise types**, Prompt Lab, Ask Iro, an Image Lab, duels, Custom Paths and certificates, with every path open on the free tier so you can test the claim before paying.
+And since we are asking you to apply the four checks to us, the product behind them: **36 paths, 700+ lessons (with community paths) and 3,000+ exercises across 23 exercise types**, Prompt Lab, Ask Iro, an Image Lab, duels, Custom Paths and certificates, with every path open on the free tier so you can test the claim before paying.
 
 Third-party prices and ratings here are US figures at the time of writing and change without notice. Last reviewed August 2026.
 

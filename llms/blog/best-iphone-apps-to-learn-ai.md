@@ -56,7 +56,7 @@ Lesson formats, free tiers, ratings, prices and devices come from each app's own
 
 ## Why pick Iro AI for daily practice?
 
-**Iro AI is a five-minute AI learning game.** Each lesson has you write and fix real prompts and spot hallucinations, with streaks, XP, ranks, a Daily Challenge and timed duels to keep the habit going. It has 34 learning paths and 522 lessons, including paths for ChatGPT, Claude, Gemini and Cursor and for using AI at work. Every path is open, and you get one full lesson a day, free. Pro is $9.99 a month or $49.99 a year, and you can cancel anytime in your Apple settings.
+**Iro AI is a five-minute AI learning game.** Each lesson has you write and fix real prompts and spot hallucinations, with streaks, XP, ranks, a Daily Challenge and timed duels to keep the habit going. It has 36 learning paths and 700+ lessons (with community paths), including paths for ChatGPT, Claude, Gemini and Cursor and for using AI at work. Every path is open, and you get one full lesson a day, free. Super Iro is $9.99 a month or $59.99 a year, and you can cancel anytime in your Apple settings.
 
 **Pick something else if** you want an accredited certificate, a long video course, or the math behind models. Iro is on iPhone and in any browser at app.tryiro.com, with no Android app yet.
 
@@ -74,7 +74,7 @@ Lesson formats, free tiers, ratings, prices and devices come from each app's own
 
 Most AI learning apps are free to download and charge for a subscription inside the app. These are the prices the US App Store showed on December 12, 2026:
 
-- **Iro AI:** $9.99 a month or $49.99 a year, plus one full lesson a day, free.
+- **Iro AI:** $9.99 a month or $59.99 a year, plus one full lesson a day, free.
 - **Nexera:** $9.99 a month, or $59.99 to $69.99 a year, with a $7.99 weekly plan too.
 - **EWA: Learn AI Skills:** $19.99 a month for Premium, $29.99 for Max.
 - **Learn AI by Sololearn:** $34.99 a month or $11.99 a week for MAX.

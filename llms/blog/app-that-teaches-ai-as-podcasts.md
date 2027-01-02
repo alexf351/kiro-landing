@@ -28,7 +28,7 @@ pillar: "ai-learning-apps"
 
 - Iro plays any lesson as a 2 to 3 minute podcast episode, with two hosts, Sam and Ava, talking it through.
 - Each episode sits next to a five-minute hands-on lesson, so you listen first and then practise.
-- Lesson podcasts are part of Iro Pro; without it you still get one full lesson a day, free, on iPhone and the web.
+- Lesson podcasts are part of Super Iro; without it you still get one full lesson a day, free, on iPhone and the web.
 - Listening alone builds awareness. The skill comes from practising on real tasks straight after.
 
 ## The short answer
@@ -46,7 +46,7 @@ That pairing is the point. You can listen on a walk or a commute, then practise 
 
 ## What you can listen to
 
-Iro has 34 learning paths and 522 lessons, and any lesson can be an episode. Paths include tool courses for [ChatGPT](/learn-chatgpt), [Claude](/learn-claude), [Gemini](/learn-gemini), [Microsoft Copilot](/learn-copilot), [Perplexity](/learn-perplexity) and [Cursor](/learn-cursor), a 30-lesson [prompt engineering](/prompt-engineering-app) path, a 33-lesson AI Foundations path for complete beginners, and role paths for [marketing](/ai-for-marketing), [managers](/ai-for-managers), [finance](/ai-for-finance) and more.
+Iro has 36 learning paths and 700+ lessons (with community paths), and any lesson can be an episode. Paths include tool courses for [ChatGPT](/learn-chatgpt), [Claude](/learn-claude), [Gemini](/learn-gemini), [Microsoft Copilot](/learn-copilot), [Perplexity](/learn-perplexity) and [Grok Build](/learn-cursor), a 34-lesson [prompt engineering](/prompt-engineering-app) path, a 33-lesson AI Foundations path for complete beginners, and role paths for [marketing](/ai-for-marketing), [managers](/ai-for-managers), [finance](/ai-for-finance) and more.
 
 ## Why listening is not enough
 
@@ -56,17 +56,17 @@ So use the episode as the warm-up and the exercise as the workout. Two to three 
 
 ## What it costs
 
-Lesson podcasts are part of Iro Pro, which is $49.99 a year or $9.99 a month, with a 7-day trial. Without Pro, every one of the 34 paths is still open, with one full lesson a day, free.
+Lesson podcasts are part of Super Iro, which is $59.99 a year or $9.99 a month, with a 7-day trial. Without Super Iro, every one of the 36 paths is still open, with one full lesson a day, free.
 
 ## FAQ
 
 **Is there an app that teaches AI skills as short podcast episodes?**
 
-Yes. Iro, on iPhone and the web, can play any of its AI lessons as a two-to-three-minute podcast episode with two hosts, Sam and Ava, followed by a five-minute hands-on exercise with feedback. Lesson podcasts are part of Iro Pro; without it you still get one full lesson a day, free.
+Yes. Iro, on iPhone and the web, can play any of its AI lessons as a two-to-three-minute podcast episode with two hosts, Sam and Ava, followed by a five-minute hands-on exercise with feedback. Lesson podcasts are part of Super Iro; without it you still get one full lesson a day, free.
 
 **Are Iro's lesson podcasts free?**
 
-No. Lesson podcasts are part of Iro Pro, at $49.99 a year or $9.99 a month with a 7-day trial. Without Pro you get one full lesson a day, free, with its exercises.
+No. Lesson podcasts are part of Super Iro, at $59.99 a year or $9.99 a month with a 7-day trial. Without Super Iro you get one full lesson a day, free, with its exercises.
 
 **How long is each episode?**
 

@@ -44,7 +44,7 @@ Active practice beats passive video, every time. You remember what you do, not w
 
 The best app is the one that teaches the tools already open in your browser. If you live in ChatGPT, Claude, and Gemini, a course built around some niche platform you'll never touch is wasted time. Check the actual syllabus, not the marketing. Good coverage means the mainstream chat assistants, prompt technique that transfers across all of them, and ideally the real tasks you do at work: writing, research, analysis, and simple automation.
 
-The price in the ad is almost never the price you pay. This is where people get burned: a "$1 trial" or a steeply discounted intro offer that auto-renews into a much larger recurring charge you've long forgotten about. Before you subscribe to anything, find the renewal terms (the real number, the real interval) and decide against that, not the intro. A fair app tells you plainly. For reference, Iro AI gives you one full lesson a day, free, and Pro is $49.99 a year (about $4.17 a month) with a 7-day free trial, one number, stated up front.
+The price in the ad is almost never the price you pay. This is where people get burned: a "$1 trial" or a steeply discounted intro offer that auto-renews into a much larger recurring charge you've long forgotten about. Before you subscribe to anything, find the renewal terms (the real number, the real interval) and decide against that, not the intro. A fair app tells you plainly. For reference, Iro AI gives you one full lesson a day, free, and Super Iro is $59.99 a year (about $5 a month) with a 7-day free trial, one number, stated up front.
 
 An app pitched above or below your level quietly kills your momentum. A total beginner drowns in an "advanced prompt engineering" track and feels stupid; someone who already uses AI daily gets bored by "what is ChatGPT" and quits. The right app either meets you where you are or adapts as you go. A fast way to find your real starting point is a short diagnostic: our free AI IQ test does exactly this in a few minutes, no signup, and tells you which skills you're actually missing.
 
@@ -88,7 +88,7 @@ Yes, if you pick one that makes you practice and that you actually keep using. T
 
 **Should I use a free or paid AI learning app?**
 
-Start free to test whether you'll actually use it, then pay only if it earns a place in your day. Free tiers are ideal for checking fit and level. Before upgrading, find the renewal price and interval. The intro offer is rarely the ongoing price. Iro AI gives you one full lesson a day, free, and Pro is $49.99 a year (about $4.17 a month) with a 7-day free trial, cancel anytime. See the free AI learning app guide for what to expect.
+Start free to test whether you'll actually use it, then pay only if it earns a place in your day. Free tiers are ideal for checking fit and level. Before upgrading, find the renewal price and interval. The intro offer is rarely the ongoing price. Iro AI gives you one full lesson a day, free, and Super Iro is $59.99 a year (about $5 a month) with a 7-day free trial, cancel anytime. See the free AI learning app guide for what to expect.
 
 **How long until an AI learning app pays off?**
 

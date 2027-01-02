@@ -7,7 +7,7 @@ app_store: "https://apps.apple.com/app/id6759628066"
 language: en-US
 keywords: ["Skilario review", "Skilario reviews", "is Skilario legit", "Skilario scam", "Skilario price", "Skilario app", "Skilario Trustpilot", "Skilario Cherry Entertainment", "What is Skilario", "Skilario reviews and complaints", "skilario.com legit", "Skilaro reviews", "JSPARK STUDIOS charge", "is Skilaro legit", "what is Skilario", "is Skilario worth it", "Skillario", "Skilario charge on credit card", "Skilario refund", "Skilario Reddit", "is Skillario legit"]
 date_published: "2026-09-28"
-date_modified: "2026-12-01"
+date_modified: "2027-01-01"
 reading_time_minutes: 7
 author: "Alex Furukawa"
 license: "© 2026 Iro AI"
@@ -21,7 +21,7 @@ pillar: "ai-learning-apps"
 
 **Canonical:** https://tryiro.com/blog/skilario-review
 **Published:** 2026-09-28
-**Updated:** 2026-12-01
+**Updated:** 2027-01-01
 **Reading time:** ~7 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
@@ -142,9 +142,9 @@ Comparing other AI courses? Here is what we found on [Outskill](/blog/outskill-r
 
 Iro AI is our app, so weigh this accordingly. If what drew you to Skilario was learning to use AI in a few minutes a day, Iro does it by practice rather than reading: you write real prompts in the Prompt Lab and get them scored, learn to spot AI mistakes, and keep the habit going with streaks, ranks and timed duels against a skill-matched opponent.
 
-On price, since that is what brings most people to a review like this: Iro gives you **one full lesson a day, free**. Pro is **$9.99 a month or $49.99 a year**, the annual plan includes a 7-day free trial, and it is billed by Apple in the iPhone app, so cancelling is the same two taps in Settings. That is about half Skilario's App Store monthly price, and $30 a year less on the annual plan. There is no intro rate that converts to a higher one.
+On price, since that is what brings most people to a review like this: Iro gives you **one full lesson a day, free**. Super Iro is **$9.99 a month or $59.99 a year**, the annual plan includes a 7-day free trial, and it is billed by Apple in the iPhone app, so cancelling is the same two taps in Settings. That is about half Skilario's App Store monthly price, and $20 a year less on the annual plan. There is no intro rate that converts to a higher one.
 
-For scale: **34 learning paths, 522 lessons and 3,000+ exercises across 23 exercise types**, covering ChatGPT, Claude, Gemini, Perplexity, prompting, agents and automation, with every path open on the free tier. See [exactly what the free tier includes](/free-ai-learning-app), or take the [four-minute AI rank quiz](/quiz) first. For the wider field, see [the best Skilario alternatives](/blog/skilario-alternatives).
+For scale: **36 learning paths, 700+ lessons (with community paths) and 3,000+ exercises across 23 exercise types**, covering ChatGPT, Claude, Gemini, Perplexity, prompting, agents and automation, with every path open on the free tier. See [exactly what the free tier includes](/free-ai-learning-app), or take the [four-minute AI rank quiz](/quiz) first. For the wider field, see [the best Skilario alternatives](/blog/skilario-alternatives).
 
 ## FAQ
 
@@ -200,6 +200,7 @@ Skilario's terms name JSPARK STUDIOS INC., a Delaware company, as a billing part
 - [How to cancel Coursiv and get your money back](https://tryiro.com/blog/cancel-coursiv)
 - [Cosmo review: CodeSignal's AI tutor app](https://tryiro.com/blog/cosmo-review)
 - [Jobescape review: who runs it and what the refund terms ask](https://tryiro.com/blog/jobescape-review)
+- [Cortolab review: price and refunds](https://tryiro.com/blog/cortolab-review)
 
 ## About the author
 

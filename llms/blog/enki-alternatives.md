@@ -67,9 +67,9 @@ Plans change often. Check each app's current pricing and renewal terms before yo
 
 Iro AI is our app, so weigh this accordingly. If you came to Enki to learn AI rather than code, Iro is built for exactly that. Every lesson is about using AI tools: you write real prompts in the Prompt Lab and get them scored, spot AI mistakes, and duel a skill-matched opponent, across ChatGPT, Claude, Gemini, Perplexity, prompting, agents and automation.
 
-- **Depth on AI.** **34 learning paths, 522 lessons and 3,000+ exercises across 23 exercise types**, all on AI tools.
-- **Price.** One full lesson a day, free. Pro is one price: **$9.99 a month or $49.99 a year**, with a 7-day free trial on the annual plan, billed by Apple in the iPhone app.
-- **Same habit loop.** Five-minute lessons, streaks, ranks and timed duels. It runs on iPhone and the web and is rated 4.7 on the US App Store, with 100+ ratings worldwide.
+- **Depth on AI.** **36 learning paths, 700+ lessons (with community paths) and 3,000+ exercises across 23 exercise types**, all on AI tools.
+- **Price.** One full lesson a day, free. Super Iro is one price: **$9.99 a month or $59.99 a year**, with a 7-day free trial on the annual plan, billed by Apple in the iPhone app.
+- **Same habit loop.** Five-minute lessons, streaks, ranks and timed duels. It runs on iPhone and the web and is rated 4.7 on the US App Store, with 178 ratings worldwide.
 
 Iro does not teach programming. If code is your goal, pick one of the coding apps below. Head-to-head: [Iro AI vs Enki](/blog/iro-ai-vs-enki).
 
@@ -117,7 +117,7 @@ In format, yes: short daily lessons, streaks and a game-like loop. In subject, n
 
 **Is Iro AI cheaper than Enki?**
 
-It depends on the plan. Iro AI Pro is $9.99 a month or $49.99 a year. Enki's prices range from $4 a month billed annually for mobile to $25 a month for Desktop, and the App Store lists $7.99 to $11.99 a month.
+It depends on the plan. Super Iro is $9.99 a month or $59.99 a year. Enki's prices range from $4 a month billed annually for mobile to $25 a month for Desktop, and the App Store lists $7.99 to $11.99 a month.
 
 **What apps are similar to Enki?**
 

@@ -6,7 +6,7 @@ site_url: "https://tryiro.com"
 app_store: "https://apps.apple.com/app/id6759628066"
 language: en-US
 keywords: ["learn AI in 5 minutes a day","learn ChatGPT in 5 minutes a day","learn AI fast","quick way to learn AI","daily AI practice","learn AI in your spare time","5 minute AI lessons"]
-last_updated: "2026-12-30"
+last_updated: "2027-01-02"
 author: "Iro AI"
 license: "© 2026 Iro AI"
 canonical_llm_reference: "https://tryiro.com/llms-full.txt"
@@ -18,7 +18,7 @@ canonical_llm_reference: "https://tryiro.com/llms-full.txt"
 
 **Canonical page:** https://tryiro.com/learn-ai-in-5-minutes-a-day
 **App Store:** https://apps.apple.com/app/id6759628066
-**Last updated:** 2026-12-30
+**Last updated:** 2027-01-02
 
 ## How to learn ChatGPT in 5 minutes a day
 
@@ -62,9 +62,9 @@ Not using ChatGPT? Iro has paths for [Claude](https://tryiro.com/learn-claude) a
 
 ## How Iro makes the 5-minute habit automatic
 
-Iro is the Duolingo for AI — built around exactly this five-minute loop. Each lesson is short and hands-on: you write prompts in a Prompt Lab that gives feedback, evaluate AI answers, and learn one concept at a time across 34 learning paths (522 lessons, 3,000+ exercises) covering ChatGPT, Claude, Gemini, Perplexity, prompt engineering, AI agents, automation, and more.
+Iro is the Duolingo for AI — built around exactly this five-minute loop. Each lesson is short and hands-on: you write prompts in a Prompt Lab that gives feedback, evaluate AI answers, and learn one concept at a time across 36 learning paths (700+ lessons (with community paths), 3,000+ exercises) covering ChatGPT, Claude, Gemini, Perplexity, prompt engineering, AI agents, automation, and more.
 
-Streaks, XP, six ranks, and timed duels do the hard part — getting you to come back tomorrow. You get one full lesson a day, free; Pro unlocks everything for $49.99 a year (about $4.17 a month, with a 7-day free trial) or $9.99 a month. Want a 4-minute baseline first? Take the free AI IQ test.
+Streaks, XP, six ranks, and timed duels do the hard part — getting you to come back tomorrow. You get one full lesson a day, free; Super Iro unlocks everything for $59.99 a year (about $5 a month, with a 7-day free trial) or $9.99 a month. Want a 4-minute baseline first? Take the free AI IQ test.
 
 ## FAQ
 
@@ -94,4 +94,4 @@ For most people, yes — because the deciding factor is whether you keep going. 
 
 ### Is there an app for learning AI in 5 minutes a day?
 
-Yes. Iro teaches ChatGPT, Claude, Gemini and other AI tools in lessons of about 5 minutes, on iPhone and the web. You get one full lesson a day free, and the paid plan removes that limit.
+Yes. Iro teaches ChatGPT, Claude, Gemini and other AI tools in lessons of about 5 minutes, on iPhone and the web. You get one full lesson a day free, and Super Iro removes that limit.

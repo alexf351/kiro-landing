@@ -30,13 +30,13 @@ pillar: "ai-learning-apps"
 - The best NerdSip alternative depends on what you want generated versus taught: Iro AI for AI skills specifically, Kinnu for general knowledge, Brilliant or Khan Academy for foundations, Duolingo for languages.
 - NerdSip's strength is breadth. Type any topic and it builds a course, which nothing on this list does as openly.
 - Try before you install: Iro's web app at app.tryiro.com needs no account or download to start, while NerdSip's browser surface is a read-only library and its interactive app is a mobile install.
-- Iro AI is the closest match for one specific goal, learning to use AI tools well, with 34 curated paths, 522 lessons and 3,000+ exercises rather than generated-on-demand content.
+- Iro AI is the closest match for one specific goal, learning to use AI tools well, with 36 curated paths, 700+ lessons (with community paths) and 3,000+ exercises rather than generated-on-demand content.
 
 ## The best NerdSip alternatives
 
 **Pick by what you actually want to learn.** If it is using AI tools well, Iro AI is the closest alternative: same five-minute format, but a curated curriculum instead of generated courses. If it is general knowledge, Kinnu. If it is the maths and computer science underneath AI, Brilliant or Khan Academy. If it is a language, Duolingo, which is the app everything in this category is modelled on.
 
-What you give up by leaving NerdSip is breadth. Its whole proposition is that you type any topic and get a course back, and none of the alternatives below do that across every subject. Iro AI comes closest with Custom Paths, a Pro feature that generates a path on a topic you name, alongside a curated library about AI specifically.
+What you give up by leaving NerdSip is breadth. Its whole proposition is that you type any topic and get a course back, and none of the alternatives below do that across every subject. Iro AI comes closest with Custom Paths, a Super Iro feature that generates a path on a topic you name, alongside a curated library about AI specifically.
 
 ## Why people look for a NerdSip alternative
 
@@ -55,7 +55,7 @@ Everything in this table is either published by the company or observable in the
 | App | Best for | How content is made | Free tier | Platforms |
 | --- | --- | --- | --- | --- |
 | NerdSip | Any topic, on demand | AI-generated from a topic you type, plus a browsable library of courses other people generated | One full sample course a day, no account needed. No AI generations. | iOS, Android, plus a read-only web library |
-| Iro AI _(ours)_ | Using AI tools well | Curated: 34 paths, 522 lessons, 3,000+ exercises across 23 exercise types, plus Custom Paths generated on a topic you name | Every path open, one full lesson a day, free | iOS, plus any browser with no signup to start. Android in development. |
+| Iro AI _(ours)_ | Using AI tools well | Curated: 36 paths, 700+ lessons (with community paths), 3,000+ exercises across 23 exercise types, plus Custom Paths generated on a topic you name | Every path open, one full lesson a day, free | iOS, plus any browser with no signup to start. Android in development. |
 | Kinnu | General knowledge | Curated pathways across history, science, philosophy and more | Not verified by us | iOS |
 | Brilliant | Maths, logic, CS foundations | Curated interactive problem sets | Not verified by us | iOS, Android, web |
 | Khan Academy | Academic foundations | Curated courses and exercises, from a non-profit | Free, with no paid tier | iOS, Android, web |
@@ -66,13 +66,13 @@ Everything in this table is either published by the company or observable in the
 
 ## Where Iro AI fits, and where it does not
 
-**Iro is the closest alternative if your goal is specifically to get good at using AI.** Same five-minute daily shape as NerdSip, same gamified spine of streaks, XP and ranks, but the content is a curriculum rather than a generator: 34 paths covering ChatGPT, Claude, Gemini, Perplexity, prompt engineering, agents and automation, with 3,000+ exercises across 23 exercise types.
+**Iro is the closest alternative if your goal is specifically to get good at using AI.** Same five-minute daily shape as NerdSip, same gamified spine of streaks, XP and ranks, but the content is a curriculum rather than a generator: 36 paths covering ChatGPT, Claude, Gemini, Perplexity, prompt engineering, agents and automation, with 3,000+ exercises across 23 exercise types.
 
 The practical difference is what happens when you get something wrong. A generated course quizzes you on what it just told you. Iro's Prompt Lab has you write an actual prompt and then tells you which part was weak, scoring it on clarity, specificity, constraints and context. Duels put the same recall under time pressure against a skill-matched opponent.
 
 Being straight about this, because a comparison page that finds no fault with its own author is not worth reading.
 
-- **A public course library you can browse without signing up.** NerdSip's web library lets you read other people's generated courses cold, without an account. Iro has the same idea inside the product &mdash; Community Paths are paths built by other learners &mdash; but they sit behind Pro rather than on the open web, so NerdSip's version works as a shop window in a way ours does not.
+- **A public course library you can browse without signing up.** NerdSip's web library lets you read other people's generated courses cold, without an account. Iro has the same idea inside the product &mdash; Community Paths are paths built by other learners &mdash; but they sit behind Super Iro rather than on the open web, so NerdSip's version works as a shop window in a way ours does not.
 - **Android.** NerdSip is on Google Play. Iro is iOS and web, with Android in development and a waitlist on the home page. If you are on Android today, that decides it.
 
 Iro also runs in any browser at [app.tryiro.com](https://app.tryiro.com), with no signup to start, which is the fastest way to see whether the format suits you.
@@ -91,7 +91,7 @@ And check the renewal price and the cancel path before you enter a card, on any 
 
 **What is the best NerdSip alternative?**
 
-For using AI tools well, Iro AI is the closest match: the same five-minute daily format, but a curated curriculum of 34 paths, 522 lessons and 3,000+ exercises rather than courses generated on request &mdash; and Custom Paths, on Pro, generate on any topic you name, so you keep the generator too. You can start at app.tryiro.com without an account. For general knowledge as a curated library, Kinnu. For maths and computer science foundations, Brilliant or Khan Academy.
+For using AI tools well, Iro AI is the closest match: the same five-minute daily format, but a curated curriculum of 36 paths, 700+ lessons (with community paths) and 3,000+ exercises rather than courses generated on request &mdash; and Custom Paths, on Super Iro, generate on any topic you name, so you keep the generator too. You can start at app.tryiro.com without an account. For general knowledge as a curated library, Kinnu. For maths and computer science foundations, Brilliant or Khan Academy.
 
 **Is NerdSip free?**
 
@@ -99,7 +99,7 @@ There is a free tier, and it is unusually generous as a demo: one complete sampl
 
 **How is Iro AI different from NerdSip?**
 
-Breadth versus depth. NerdSip generates a course on anything you type. Iro's curated library goes deeper on one subject: 34 paths, 522 lessons and 3,000+ hands-on exercises on using AI, plus a Prompt Lab that grades prompts you write and head-to-head duels matched by rating. It generates too, via Custom Paths. Iro also has Custom Paths for generating a path on a topic you name, so the generated format exists, it just sits alongside the curriculum rather than replacing it.
+Breadth versus depth. NerdSip generates a course on anything you type. Iro's curated library goes deeper on one subject: 36 paths, 700+ lessons (with community paths) and 3,000+ hands-on exercises on using AI, plus a Prompt Lab that grades prompts you write and head-to-head duels matched by rating. It generates too, via Custom Paths. Iro also has Custom Paths for generating a path on a topic you name, so the generated format exists, it just sits alongside the curriculum rather than replacing it.
 
 **Does NerdSip have an Android app?**
 

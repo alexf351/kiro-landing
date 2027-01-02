@@ -127,7 +127,7 @@ A chat assistant can draft this from your notes; ask it to separate what the tea
 
 **Then stop.** When new generations stop changing the decision, the board is done. Real typography, layout, brand assets and anything that needs exact color belong in Figma, Illustrator or whatever your team builds in. Stay longer in the generator and you're polishing reference material nobody will ship.
 
-The skill underneath all of this is directing a model precisely: a clear brief, controlled variables, an honest review. Iro teaches it in five-minute daily lessons with instant feedback, and our [AI for designers](/ai-for-designers) page covers ideating directions, image prompts that behave, design briefs and feedback synthesis. Prompt Lab (Pro) scores prompts you write on clarity, specificity, constraints and context. Image Lab is where you try image prompts yourself: three images free, then up to 10 a day on Pro.
+The skill underneath all of this is directing a model precisely: a clear brief, controlled variables, an honest review. Iro teaches it in five-minute daily lessons with instant feedback, and our [AI for designers](/ai-for-designers) page covers ideating directions, image prompts that behave, design briefs and feedback synthesis. Prompt Lab (Super Iro) scores prompts you write on clarity, specificity, constraints and context. Image Lab is where you try image prompts yourself: three images free, then up to 10 a day on Super Iro.
 
 ## FAQ
 

@@ -1,6 +1,6 @@
 {
  "_about": "Translations for the homepage, organized by section. `en` is the English exactly as it appears in index.html; blog-engine/build-i18n.mjs finds it and writes es.html, fr.html, de.html, pt-br.html, it.html and zh-hans.html. When the English changes, the build reports the entry as stale: update `en` and every translation together. Register: tú (es), vous (fr), du (de), você (pt-br, Brazilian Portuguese), tu (it), 你 (zh-hans, Simplified Chinese). AI is IA in es/fr/pt-br/it, KI in de and stays AI in zh-hans, where Duolingo is 多邻国, a prompt is 提示词, ranks are 段位 and duels are 对战. Chinese copy puts a space between Chinese and Latin letters or digits, and in FAQ answers a space on both sides of every link (the schema check compares the answer with the visible text, which gains a space at each tag). Prices stay in USD, written in each locale's number format (9.99 美元 in zh-hans); do not convert them.",
- "dateModified": "2026-12-08",
+ "dateModified": "2026-12-31",
  "locales": {
   "es": {
    "file": "es.html",
@@ -49,7 +49,7 @@
  "protected": [
   "Iro AI — Learn AI Skills",
   "Iro AI",
-  "Iro Pro",
+  "Super Iro",
   "Iro",
   "iro",
   "Ask Iro",
@@ -118,7 +118,11 @@
   "sudo-super-su",
   "Jenny1263",
   "Max Kitsis",
-  "Bkpcsi"
+  "Bkpcsi",
+  "Gemini Notebook",
+  "Grok Build",
+  "Super",
+  "Notebook"
  ],
  "sections": {
   "head": {
@@ -561,13 +565,13 @@
     "zh-hans": "美国 App Store <b>4.7</b> 分"
    },
    "learners": {
-    "en": "<b>3,000+</b> learners",
-    "es": "<b>+3.000</b> estudiantes",
-    "fr": "<b>3 000+</b> apprenants",
-    "de": "<b>3.000+</b> Lernende",
-    "pt-br": "<b>+3.000</b> alunos",
-    "it": "<b>Oltre 3.000</b> studenti",
-    "zh-hans": "<b>3,000+</b> 位学习者"
+    "en": "<b>4,500+</b> learners",
+    "es": "<b>+4.500</b> estudiantes",
+    "fr": "<b>4 500+</b> apprenants",
+    "de": "<b>4.500+</b> Lernende",
+    "pt-br": "<b>+4.500</b> alunos",
+    "it": "<b>Oltre 4.500</b> studenti",
+    "zh-hans": "<b>4,500+</b> 位学习者"
    },
    "freeStart": {
     "en": "One full lesson a day, free",
@@ -844,13 +848,13 @@
     "zh-hans": "沿着路线走"
    },
    "d1": {
-    "en": "Bite-size lessons on a map you can see. There is always one clear next step, across 34 paths and 522 lessons.",
-    "es": "Lecciones breves en un mapa que puedes ver. Siempre hay un siguiente paso claro, en 34 rutas y 522 lecciones.",
-    "fr": "Des leçons courtes sur une carte bien visible. Il y a toujours une prochaine étape claire, sur 34 parcours et 522 leçons.",
-    "de": "Kurze Lektionen auf einer Karte, die du vor dir siehst. Es gibt immer einen klaren nächsten Schritt – über 34 Lernpfade und 522 Lektionen hinweg.",
-    "pt-br": "Lições curtas em um mapa que você enxerga. Sempre há um próximo passo claro, em 34 trilhas e 522 lições.",
-    "it": "Lezioni brevi su una mappa che hai sempre davanti. C’è sempre un passo successivo chiaro, in 34 percorsi e 522 lezioni.",
-    "zh-hans": "短小的课程排在一张看得见的地图上。34 条路径、522 节课，下一步永远清清楚楚。"
+    "en": "Bite-size lessons on a map you can see. There is always one clear next step, across 36 paths and 700+ lessons (with community paths).",
+    "es": "Lecciones breves en un mapa que puedes ver. Siempre hay un siguiente paso claro, en 36 rutas y más de 700 lecciones (con las rutas de la comunidad).",
+    "fr": "Des leçons courtes sur une carte bien visible. Il y a toujours une prochaine étape claire, sur 36 parcours et plus de 700 leçons (avec les parcours de la communauté).",
+    "de": "Kurze Lektionen auf einer Karte, die du vor dir siehst. Es gibt immer einen klaren nächsten Schritt – über 36 Lernpfade und über 700 Lektionen (mit Community-Lernpfaden) hinweg.",
+    "pt-br": "Lições curtas em um mapa que você enxerga. Sempre há um próximo passo claro, em 36 trilhas e mais de 700 lições (com as trilhas da comunidade).",
+    "it": "Lezioni brevi su una mappa che hai sempre davanti. C’è sempre un passo successivo chiaro, in 36 percorsi e oltre 700 lezioni (con i percorsi della community).",
+    "zh-hans": "短小的课程排在一张看得见的地图上。36 条路径、700+ 节课（含社区路径），下一步永远清清楚楚。"
    },
    "c1a": {
     "en": "5 minutes",
@@ -1107,13 +1111,13 @@
     "zh-hans": "图书馆内部：高高的书架和一张摊着书的阅读桌"
    },
    "libKicker": {
-    "en": "Prompt Library <span class=\"ia-pro\">Pro</span>",
-    "es": "Biblioteca de prompts <span class=\"ia-pro\">Pro</span>",
-    "fr": "Bibliothèque de prompts <span class=\"ia-pro\">Pro</span>",
-    "de": "Prompt-Bibliothek <span class=\"ia-pro\">Pro</span>",
-    "pt-br": "Biblioteca de prompts <span class=\"ia-pro\">Pro</span>",
-    "it": "Biblioteca di prompt <span class=\"ia-pro\">Pro</span>",
-    "zh-hans": "提示词库 <span class=\"ia-pro\">Pro</span>"
+    "en": "Prompt Library <span class=\"ia-pro\">Super Iro</span>",
+    "es": "Biblioteca de prompts <span class=\"ia-pro\">Super Iro</span>",
+    "fr": "Bibliothèque de prompts <span class=\"ia-pro\">Super Iro</span>",
+    "de": "Prompt-Bibliothek <span class=\"ia-pro\">Super Iro</span>",
+    "pt-br": "Biblioteca de prompts <span class=\"ia-pro\">Super Iro</span>",
+    "it": "Biblioteca di prompt <span class=\"ia-pro\">Super Iro</span>",
+    "zh-hans": "提示词库 <span class=\"ia-pro\">Super Iro</span>"
    },
    "libH": {
     "en": "Ready-to-use prompts for real work.",
@@ -1224,13 +1228,13 @@
     "zh-hans": "开始训练"
    },
    "note": {
-    "en": "The training grounds are part of Iro Pro.",
-    "es": "El campo de entrenamiento forma parte de Iro Pro.",
-    "fr": "Le terrain d’entraînement fait partie d’Iro Pro.",
-    "de": "Das Trainingsgelände gehört zu Iro Pro.",
-    "pt-br": "O campo de treino faz parte do Iro Pro.",
-    "it": "Il campo di allenamento fa parte di Iro Pro.",
-    "zh-hans": "训练场属于 Iro Pro。"
+    "en": "The training grounds are part of Super Iro.",
+    "es": "El campo de entrenamiento forma parte de Super Iro.",
+    "fr": "Le terrain d’entraînement fait partie de Super Iro.",
+    "de": "Das Trainingsgelände gehört zu Super Iro.",
+    "pt-br": "O campo de treino faz parte do Super Iro.",
+    "it": "Il campo di allenamento fa parte di Super Iro.",
+    "zh-hans": "训练场属于 Super Iro。"
    }
   },
   "tools": {
@@ -1307,13 +1311,13 @@
     "zh-hans": "图像生成"
    },
    "browse": {
-    "en": "Browse all 34 paths →",
-    "es": "Ver las 34 rutas →",
-    "fr": "Voir les 34 parcours →",
-    "de": "Alle 34 Lernpfade ansehen →",
-    "pt-br": "Ver as 34 trilhas →",
-    "it": "Sfoglia tutti i 34 percorsi →",
-    "zh-hans": "浏览全部 34 条路径 →"
+    "en": "Browse all 36 paths →",
+    "es": "Ver las 36 rutas →",
+    "fr": "Voir les 36 parcours →",
+    "de": "Alle 36 Lernpfade ansehen →",
+    "pt-br": "Ver as 36 trilhas →",
+    "it": "Sfoglia tutti i 36 percorsi →",
+    "zh-hans": "浏览全部 36 条路径 →"
    }
   },
   "skills": {
@@ -1363,13 +1367,13 @@
     "zh-hans": "六项技能。<span class=\"accent\">一套专属于你的配置。</span>"
    },
    "sub": {
-    "en": "34 paths, 522 lessons, 3,000+ exercises. <a href=\"/paths\">Browse all paths</a>",
-    "es": "34 rutas, 522 lecciones y más de 3000 ejercicios. <a href=\"/paths\">Ver todas las rutas</a> (en inglés)",
-    "fr": "34 parcours, 522 leçons, plus de 3 000 exercices. <a href=\"/paths\">Voir tous les parcours</a> (en anglais)",
-    "de": "34 Lernpfade, 522 Lektionen, über 3.000 Übungen. <a href=\"/paths\">Alle Lernpfade ansehen</a> (auf Englisch)",
-    "pt-br": "34 trilhas, 522 lições e mais de 3.000 exercícios. <a href=\"/paths\">Ver todas as trilhas</a> (em inglês)",
-    "it": "34 percorsi, 522 lezioni, oltre 3.000 esercizi. <a href=\"/paths\">Sfoglia tutti i percorsi</a> (in inglese)",
-    "zh-hans": "34 条路径、522 节课、3000+ 道练习。<a href=\"/paths\">浏览全部路径</a>（英文）"
+    "en": "36 paths, 700+ lessons (with community paths), 3,000+ exercises. <a href=\"/paths\">Browse all paths</a>",
+    "es": "36 rutas, más de 700 lecciones (con las rutas de la comunidad) y más de 3000 ejercicios. <a href=\"/paths\">Ver todas las rutas</a> (en inglés)",
+    "fr": "36 parcours, plus de 700 leçons (avec les parcours de la communauté), plus de 3 000 exercices. <a href=\"/paths\">Voir tous les parcours</a> (en anglais)",
+    "de": "36 Lernpfade, über 700 Lektionen (mit Community-Lernpfaden), über 3.000 Übungen. <a href=\"/paths\">Alle Lernpfade ansehen</a> (auf Englisch)",
+    "pt-br": "36 trilhas, mais de 700 lições (com as trilhas da comunidade) e mais de 3.000 exercícios. <a href=\"/paths\">Ver todas as trilhas</a> (em inglês)",
+    "it": "36 percorsi, oltre 700 lezioni (con i percorsi della community), oltre 3.000 esercizi. <a href=\"/paths\">Sfoglia tutti i percorsi</a> (in inglese)",
+    "zh-hans": "36 条路径、700+ 节课（含社区路径）、3000+ 道练习。<a href=\"/paths\">浏览全部路径</a>（英文）"
    }
   },
   "showcase": {
@@ -1428,13 +1432,13 @@
     "zh-hans": "Iro App：每日课程路线，沿途有宝箱和任务"
    },
    "altList": {
-    "en": "Iro app: 34 learning paths including ChatGPT and Claude Mastery",
-    "es": "App Iro: 34 rutas de aprendizaje, entre ellas ChatGPT Mastery y Claude Mastery",
-    "fr": "App Iro : 34 parcours, dont ChatGPT Mastery et Claude Mastery",
-    "de": "Iro App: 34 Lernpfade, darunter ChatGPT Mastery und Claude Mastery",
-    "pt-br": "App Iro: 34 trilhas de aprendizagem, entre elas ChatGPT Mastery e Claude Mastery",
-    "it": "App Iro: 34 percorsi di apprendimento, tra cui ChatGPT Mastery e Claude Mastery",
-    "zh-hans": "Iro App：34 条学习路径，包括 ChatGPT Mastery 和 Claude Mastery"
+    "en": "Iro app: 36 learning paths including ChatGPT and Claude Mastery",
+    "es": "App Iro: 36 rutas de aprendizaje, entre ellas ChatGPT Mastery y Claude Mastery",
+    "fr": "App Iro : 36 parcours, dont ChatGPT Mastery et Claude Mastery",
+    "de": "Iro App: 36 Lernpfade, darunter ChatGPT Mastery und Claude Mastery",
+    "pt-br": "App Iro: 36 trilhas de aprendizagem, entre elas ChatGPT Mastery e Claude Mastery",
+    "it": "App Iro: 36 percorsi di apprendimento, tra cui ChatGPT Mastery e Claude Mastery",
+    "zh-hans": "Iro App：36 条学习路径，包括 ChatGPT Mastery 和 Claude Mastery"
    },
    "altMatch": {
     "en": "Iro app: match each AI tool to what it does best",
@@ -1513,13 +1517,13 @@
   },
   "pricing": {
    "mascotAlt": {
-    "en": "Iro in gold Pro form",
-    "es": "Iro en su forma Pro dorada",
-    "fr": "Iro dans sa forme Pro dorée",
-    "de": "Iro in goldener Pro-Form",
-    "pt-br": "Iro na forma Pro dourada",
-    "it": "Iro nella sua forma Pro dorata",
-    "zh-hans": "金色 Pro 形态的 Iro"
+    "en": "Iro in the Super Iro cape",
+    "es": "Iro con la capa de Super Iro",
+    "fr": "Iro avec la cape Super Iro",
+    "de": "Iro im Super-Iro-Umhang",
+    "pt-br": "Iro com a capa do Super Iro",
+    "it": "Iro con il mantello di Super Iro",
+    "zh-hans": "披着 Super Iro 披风的 Iro"
    },
    "cta": {
     "en": "Try 7 days free",
@@ -1531,22 +1535,22 @@
     "zh-hans": "免费试用 7 天"
    },
    "price": {
-    "en": "$49.99 a year after a 7-day free trial, or $9.99 a month. Cancel anytime.",
-    "es": "49,99 US$ al año tras una prueba gratis de 7 días, o 9,99 US$ al mes. Cancela cuando quieras.",
-    "fr": "49,99 $ US par an après un essai gratuit de 7 jours, ou 9,99 $ US par mois. Résiliable à tout moment.",
-    "de": "49,99 US-$ pro Jahr nach einer 7-tägigen Gratis-Testphase oder 9,99 US-$ im Monat. Jederzeit kündbar.",
-    "pt-br": "US$ 49,99 por ano após um teste grátis de 7 dias, ou US$ 9,99 por mês. Cancele quando quiser.",
-    "it": "49,99 USD all’anno dopo una prova gratuita di 7 giorni, oppure 9,99 USD al mese. Disdici quando vuoi.",
-    "zh-hans": "7 天免费试用后每年 49.99 美元，或每月 9.99 美元。可随时取消。"
+    "en": "$59.99 a year after a 7-day free trial, or $9.99 a month. Cancel anytime.",
+    "es": "59,99 US$ al año tras una prueba gratis de 7 días, o 9,99 US$ al mes. Cancela cuando quieras.",
+    "fr": "59,99 $ US par an après un essai gratuit de 7 jours, ou 9,99 $ US par mois. Résiliable à tout moment.",
+    "de": "59,99 US-$ pro Jahr nach einer 7-tägigen Gratis-Testphase oder 9,99 US-$ im Monat. Jederzeit kündbar.",
+    "pt-br": "US$ 59,99 por ano após um teste grátis de 7 dias, ou US$ 9,99 por mês. Cancele quando quiser.",
+    "it": "59,99 USD all’anno dopo una prova gratuita di 7 giorni, oppure 9,99 USD al mese. Disdici quando vuoi.",
+    "zh-hans": "7 天免费试用后每年 59.99 美元，或每月 9.99 美元。可随时取消。"
    },
    "h2": {
-    "en": "Start free. <span class=\"gold-accent\">Go Pro to go faster.</span>",
-    "es": "Empieza gratis. <span class=\"gold-accent\">Con Pro, más rápido.</span>",
-    "fr": "Commencez gratuitement. <span class=\"gold-accent\">Allez plus vite avec Pro.</span>",
-    "de": "Kostenlos starten. <span class=\"gold-accent\">Mit Pro schneller.</span>",
-    "pt-br": "Comece de graça. <span class=\"gold-accent\">Com o Pro, mais rápido.</span>",
-    "it": "Inizia gratis. <span class=\"gold-accent\">Con Pro, più veloce.</span>",
-    "zh-hans": "免费开始。<span class=\"gold-accent\">Pro 让你更快。</span>"
+    "en": "Start free. <span class=\"gold-accent\">Go Super to go faster.</span>",
+    "es": "Empieza gratis. <span class=\"gold-accent\">Con Super Iro, más rápido.</span>",
+    "fr": "Commencez gratuitement. <span class=\"gold-accent\">Allez plus vite avec Super Iro.</span>",
+    "de": "Kostenlos starten. <span class=\"gold-accent\">Mit Super Iro schneller.</span>",
+    "pt-br": "Comece de graça. <span class=\"gold-accent\">Com o Super Iro, mais rápido.</span>",
+    "it": "Inizia gratis. <span class=\"gold-accent\">Con Super Iro, più veloce.</span>",
+    "zh-hans": "免费开始。<span class=\"gold-accent\">Super Iro 让你更快。</span>"
    },
    "free": {
     "en": "Free",
@@ -1576,13 +1580,13 @@
     "zh-hans": "每天免费上一节完整的课"
    },
    "f2": {
-    "en": "All 34 paths open, with 23 exercise types",
-    "es": "Las 34 rutas abiertas, con 23 tipos de ejercicio",
-    "fr": "Les 34 parcours ouverts, avec 23 types d’exercices",
-    "de": "Alle 34 Lernpfade offen, mit 23 Übungsarten",
-    "pt-br": "As 34 trilhas abertas, com 23 tipos de exercício",
-    "it": "Tutti i 34 percorsi aperti, con 23 tipi di esercizio",
-    "zh-hans": "全部 34 条路径都开放，包含 23 种练习类型"
+    "en": "All 36 paths open, with 23 exercise types",
+    "es": "Las 36 rutas abiertas, con 23 tipos de ejercicio",
+    "fr": "Les 36 parcours ouverts, avec 23 types d’exercices",
+    "de": "Alle 36 Lernpfade offen, mit 23 Übungsarten",
+    "pt-br": "As 36 trilhas abertas, com 23 tipos de exercício",
+    "it": "Tutti i 36 percorsi aperti, con 23 tipi di esercizio",
+    "zh-hans": "全部 36 条路径都开放，包含 23 种练习类型"
    },
    "f3": {
     "en": "Streaks, XP, ranks and the weekly league",
@@ -1673,6 +1677,24 @@
     "pt-br": "Comece no seu navegador",
     "it": "Inizia nel tuo browser",
     "zh-hans": "在浏览器中开始"
+   },
+   "podcast": {
+    "en": "Every lesson as a short podcast",
+    "es": "Cada lección como un pódcast corto",
+    "fr": "Chaque leçon en court podcast",
+    "de": "Jede Lektion als kurzer Podcast",
+    "pt-br": "Cada lição como um podcast curto",
+    "it": "Ogni lezione come breve podcast",
+    "zh-hans": "每节课都有简短播客版"
+   },
+   "outfits": {
+    "en": "Outfits for Iro, bought with gems you earn by learning",
+    "es": "Atuendos para Iro, que compras con gemas ganadas aprendiendo",
+    "fr": "Des tenues pour Iro, à acheter avec des gemmes gagnées en apprenant",
+    "de": "Outfits für Iro, gekauft mit Edelsteinen, die du beim Lernen verdienst",
+    "pt-br": "Roupas para o Iro, compradas com gemas que você ganha aprendendo",
+    "it": "Abiti per Iro, da comprare con le gemme che guadagni imparando",
+    "zh-hans": "用学习赚到的宝石为 Iro 买装扮"
    }
   },
   "faq": {
@@ -1695,13 +1717,13 @@
     "zh-hans": "Iro 免费吗？"
    },
    "a1": {
-    "en": "Yes. You get one full lesson a day, free, on iPhone and in your browser at app.tryiro.com. You can earn an extra one by inviting a friend or with gems.<br/><br/>All 34 paths are open, with all 23 exercise types and 10 free Ask Iro questions. Also free are your avatar and its gear, the feed, friends, the weekly league, weekly AI news, streaks, XP and ranks. Iro Pro adds unlimited lessons and practice, podcast mode, the Prompt Lab, the Image Lab, AI Duels, the prompt library, unlimited Ask Iro, unlimited Custom Paths and Community Paths, and certificate claiming.<br/><br/>You can start with a 7-day free trial and upgrade only if you want the unlimited experience. Comparing free options? See how Iro stacks up in our guide to the best <a href=\"/free-ai-learning-app\">free AI learning app</a>.",
-    "es": "Sí. Tienes una lección completa al día, gratis, en iPhone y en tu navegador, en app.tryiro.com. Puedes ganar una más invitando a un amigo o con gemas.<br/><br/>Las 34 rutas están abiertas, con los 23 tipos de ejercicio y 10 preguntas gratis a Ask Iro. También son gratis tu avatar y su equipamiento, el feed, los amigos, la liga semanal, las noticias semanales de IA, las rachas, los XP y los rangos. Iro Pro añade lecciones y práctica ilimitadas, el modo pódcast, el Prompt Lab, el Image Lab, los Duelos de IA, la biblioteca de prompts, Ask Iro ilimitado, rutas personalizadas y de la comunidad ilimitadas, y la posibilidad de reclamar certificados con tu nombre.<br/><br/>Puedes empezar con una prueba gratis de 7 días y pasarte a Pro solo si quieres la experiencia ilimitada.",
-    "fr": "Oui. Vous avez une leçon complète par jour, gratuite, sur iPhone et dans votre navigateur, sur app.tryiro.com. Vous pouvez en gagner une de plus en invitant un ami ou avec des gemmes.<br/><br/>Les 34 parcours sont ouverts, avec les 23 types d’exercices et 10 questions gratuites à Ask Iro. Sont aussi gratuits votre avatar et son équipement, le fil d’actualité, les amis, la ligue hebdomadaire, l’actu IA de la semaine, les séries, l’XP et les rangs. Iro Pro ajoute les leçons et l’entraînement illimités, le mode podcast, le Prompt Lab, l’Image Lab, les Duels IA, la bibliothèque de prompts, Ask Iro en illimité, les parcours personnalisés et de la communauté en illimité, ainsi que les certificats à votre nom.<br/><br/>Vous pouvez commencer par un essai gratuit de 7 jours et ne passer à Pro que si vous voulez l’expérience illimitée.",
-    "de": "Ja. Du bekommst eine komplette Lektion pro Tag, kostenlos, auf dem iPhone und im Browser auf app.tryiro.com. Eine weitere kannst du dir mit einer Freunde-Einladung oder Edelsteinen verdienen.<br/><br/>Alle 34 Lernpfade sind offen, mit allen 23 Übungsarten und 10 kostenlosen Fragen an Ask Iro. Ebenfalls kostenlos sind dein Avatar und seine Ausrüstung, der Feed, Freunde, die Wochenliga, die wöchentlichen KI-News, Streaks, XP und Ränge. Iro Pro bietet unbegrenzte Lektionen und Übungen, den Podcast-Modus, das Prompt Lab, das Image Lab, KI-Duelle, die Prompt-Bibliothek, unbegrenztes Ask Iro, unbegrenzte eigene und Community-Lernpfade sowie Zertifikate auf deinen Namen.<br/><br/>Du kannst mit einer 7-tägigen Gratis-Testphase starten und nur upgraden, wenn du das unbegrenzte Erlebnis willst.",
-    "pt-br": "Sim. Você tem uma lição completa por dia, grátis, no iPhone e no navegador, em app.tryiro.com. Dá para ganhar mais uma convidando um amigo ou com gemas.<br/><br/>As 34 trilhas estão abertas, com os 23 tipos de exercício e 10 perguntas grátis ao Ask Iro. Também são grátis seu avatar e os itens dele, o feed, os amigos, a liga semanal, as notícias semanais de IA, as ofensivas, o XP e os ranks. O Iro Pro adiciona lições e prática ilimitadas, o modo podcast, o Prompt Lab, o Image Lab, os Duelos de IA, a biblioteca de prompts, Ask Iro ilimitado, trilhas personalizadas e da comunidade ilimitadas e o resgate de certificados com seu nome.<br/><br/>Você pode começar com um teste grátis de 7 dias e só assinar se quiser a experiência ilimitada.",
-    "it": "Sì. Hai una lezione completa al giorno, gratis, su iPhone e nel browser, su app.tryiro.com. Puoi guadagnarne un’altra invitando un amico o con le gemme.<br/><br/>Tutti i 34 percorsi sono aperti, con tutti i 23 tipi di esercizio e 10 domande gratis ad Ask Iro. Sono gratis anche il tuo avatar e il suo equipaggiamento, il feed, gli amici, la lega settimanale, le notizie settimanali sull’IA, le serie, gli XP e i gradi. Iro Pro aggiunge lezioni e pratica illimitate, la modalità podcast, il Prompt Lab, l’Image Lab, i Duelli di IA, la libreria di prompt, Ask Iro illimitato, percorsi personalizzati e della community illimitati e la possibilità di riscattare i certificati con il tuo nome.<br/><br/>Puoi iniziare con una prova gratuita di 7 giorni e passare a Pro solo se vuoi l’esperienza illimitata.",
-    "zh-hans": "可以免费使用。你每天能免费上一节完整的课，iPhone 和浏览器（app.tryiro.com）都一样。邀请好友或使用宝石，还能多得一节。<br/><br/>全部 34 条路径都已开放，包含全部 23 种练习类型和 10 次免费的 Ask Iro 提问。你的头像及其装备、动态、好友、每周联赛、每周 AI 新闻、连胜、XP 和段位也都免费。Iro Pro 额外提供无限课程和练习、播客模式、Prompt Lab、Image Lab、AI 对战、提示词库、无限次 Ask Iro、无限自定义路径和社区路径，以及证书认领。<br/><br/>你可以先免费试用 7 天，只有想要无限体验时再升级。在比较免费选项？看看 Iro 在我们的 <a href=\"/free-ai-learning-app\">免费 AI 学习 App</a> 指南（英文）中表现如何。"
+    "en": "Yes. You get one full lesson a day, free, on iPhone and in your browser at app.tryiro.com. You can get an extra one with gems.<br/><br/>All 36 paths are open, with all 23 exercise types and 10 free Ask Iro questions. Also free are your avatar and its gear, the feed, friends, the weekly league, weekly AI news, streaks, XP and ranks. Super Iro adds unlimited lessons and practice, podcast mode, the Prompt Lab, the Image Lab, AI Duels, the prompt library, unlimited Ask Iro, unlimited Custom Paths and Community Paths, and certificate claiming.<br/><br/>You can start with a 7-day free trial and upgrade only if you want the unlimited experience. Comparing free options? See how Iro stacks up in our guide to the best <a href=\"/free-ai-learning-app\">free AI learning app</a>.",
+    "es": "Sí. Tienes una lección completa al día, gratis, en iPhone y en tu navegador, en app.tryiro.com. Puedes conseguir una más con gemas.<br/><br/>Las 36 rutas están abiertas, con los 23 tipos de ejercicio y 10 preguntas gratis a Ask Iro. También son gratis tu avatar y su equipamiento, el feed, los amigos, la liga semanal, las noticias semanales de IA, las rachas, los XP y los rangos. Super Iro añade lecciones y práctica ilimitadas, el modo pódcast, el Prompt Lab, el Image Lab, los Duelos de IA, la biblioteca de prompts, Ask Iro ilimitado, rutas personalizadas y de la comunidad ilimitadas, y la posibilidad de reclamar certificados con tu nombre.<br/><br/>Puedes empezar con una prueba gratis de 7 días y pasarte a Super Iro solo si quieres la experiencia ilimitada.",
+    "fr": "Oui. Vous avez une leçon complète par jour, gratuite, sur iPhone et dans votre navigateur, sur app.tryiro.com. Vous pouvez en obtenir une de plus avec des gemmes.<br/><br/>Les 36 parcours sont ouverts, avec les 23 types d’exercices et 10 questions gratuites à Ask Iro. Sont aussi gratuits votre avatar et son équipement, le fil d’actualité, les amis, la ligue hebdomadaire, l’actu IA de la semaine, les séries, l’XP et les rangs. Super Iro ajoute les leçons et l’entraînement illimités, le mode podcast, le Prompt Lab, l’Image Lab, les Duels IA, la bibliothèque de prompts, Ask Iro en illimité, les parcours personnalisés et de la communauté en illimité, ainsi que les certificats à votre nom.<br/><br/>Vous pouvez commencer par un essai gratuit de 7 jours et ne passer à Super Iro que si vous voulez l’expérience illimitée.",
+    "de": "Ja. Du bekommst eine komplette Lektion pro Tag, kostenlos, auf dem iPhone und im Browser auf app.tryiro.com. Eine weitere bekommst du mit Edelsteinen.<br/><br/>Alle 36 Lernpfade sind offen, mit allen 23 Übungsarten und 10 kostenlosen Fragen an Ask Iro. Ebenfalls kostenlos sind dein Avatar und seine Ausrüstung, der Feed, Freunde, die Wochenliga, die wöchentlichen KI-News, Streaks, XP und Ränge. Super Iro bietet unbegrenzte Lektionen und Übungen, den Podcast-Modus, das Prompt Lab, das Image Lab, KI-Duelle, die Prompt-Bibliothek, unbegrenztes Ask Iro, unbegrenzte eigene und Community-Lernpfade sowie Zertifikate auf deinen Namen.<br/><br/>Du kannst mit einer 7-tägigen Gratis-Testphase starten und nur upgraden, wenn du das unbegrenzte Erlebnis willst.",
+    "pt-br": "Sim. Você tem uma lição completa por dia, grátis, no iPhone e no navegador, em app.tryiro.com. Dá para conseguir mais uma com gemas.<br/><br/>As 36 trilhas estão abertas, com os 23 tipos de exercício e 10 perguntas grátis ao Ask Iro. Também são grátis seu avatar e os itens dele, o feed, os amigos, a liga semanal, as notícias semanais de IA, as ofensivas, o XP e os ranks. O Super Iro adiciona lições e prática ilimitadas, o modo podcast, o Prompt Lab, o Image Lab, os Duelos de IA, a biblioteca de prompts, Ask Iro ilimitado, trilhas personalizadas e da comunidade ilimitadas e o resgate de certificados com seu nome.<br/><br/>Você pode começar com um teste grátis de 7 dias e só assinar se quiser a experiência ilimitada.",
+    "it": "Sì. Hai una lezione completa al giorno, gratis, su iPhone e nel browser, su app.tryiro.com. Puoi averne un’altra con le gemme.<br/><br/>Tutti i 36 percorsi sono aperti, con tutti i 23 tipi di esercizio e 10 domande gratis ad Ask Iro. Sono gratis anche il tuo avatar e il suo equipaggiamento, il feed, gli amici, la lega settimanale, le notizie settimanali sull’IA, le serie, gli XP e i gradi. Super Iro aggiunge lezioni e pratica illimitate, la modalità podcast, il Prompt Lab, l’Image Lab, i Duelli di IA, la libreria di prompt, Ask Iro illimitato, percorsi personalizzati e della community illimitati e la possibilità di riscattare i certificati con il tuo nome.<br/><br/>Puoi iniziare con una prova gratuita di 7 giorni e passare a Super Iro solo se vuoi l’esperienza illimitata.",
+    "zh-hans": "可以免费使用。你每天能免费上一节完整的课，iPhone 和浏览器（app.tryiro.com）都一样。使用宝石还能多得一节。<br/><br/>全部 36 条路径都已开放，包含全部 23 种练习类型和 10 次免费的 Ask Iro 提问。你的头像及其装备、动态、好友、每周联赛、每周 AI 新闻、连胜、XP 和段位也都免费。Super Iro 额外提供无限课程和练习、播客模式、Prompt Lab、Image Lab、AI 对战、提示词库、无限次 Ask Iro、无限自定义路径和社区路径，以及证书认领。<br/><br/>你可以先免费试用 7 天，只有想要无限体验时再升级。在比较免费选项？看看 Iro 在我们的 <a href=\"/free-ai-learning-app\">免费 AI 学习 App</a> 指南（英文）中表现如何。"
    },
    "q2": {
     "en": "Do I need any AI experience?",
@@ -1803,13 +1825,13 @@
     "zh-hans": "Iro 涵盖哪些 AI 主题？"
    },
    "a7": {
-    "en": "Iro covers 34 paths across four tracks: Tool Mastery, Creative &amp; Coding, Work &amp; Career, and Core Skills. You will train on ChatGPT, Claude, Gemini, Grok, Microsoft Copilot, Perplexity, NotebookLM, Cursor, DeepSeek, Suno and ElevenLabs, plus image and video generation, vibe coding, job hunting, making money with AI, business, marketing, finance, managers, healthcare, AI foundations, prompt engineering, agents, automation, and AI tools. The full app includes 522 lessons, 3,000+ exercises, weekly news, daily challenges, and timed duels.",
-    "es": "Iro cubre 34 rutas en cuatro itinerarios: Dominio de herramientas, Creatividad y código, Trabajo y carrera, y Habilidades básicas. Entrenarás con ChatGPT, Claude, Gemini, Grok, Microsoft Copilot, Perplexity, NotebookLM, Cursor, DeepSeek, Suno y ElevenLabs, además de generación de imágenes y video, vibe coding, búsqueda de empleo, ganar dinero con IA, negocios, marketing, finanzas, liderazgo de equipos, salud, fundamentos de IA, ingeniería de prompts, agentes, automatización y herramientas de IA. La app completa incluye 522 lecciones, más de 3.000 ejercicios, noticias semanales, retos diarios y duelos cronometrados.",
-    "fr": "Iro couvre 34 parcours répartis en quatre filières : Maîtrise des outils, Création et code, Travail et carrière, Compétences de base. Vous vous entraînerez sur ChatGPT, Claude, Gemini, Grok, Microsoft Copilot, Perplexity, NotebookLM, Cursor, DeepSeek, Suno et ElevenLabs, mais aussi sur la génération d’images et de vidéos, le vibe coding, la recherche d’emploi, l’art de gagner de l’argent avec l’IA, le business, le marketing, la finance, le management, la santé, les fondamentaux de l’IA, le prompt engineering, les agents, l’automatisation et les outils d’IA. L’app complète compte 522 leçons, plus de 3 000 exercices, des actus hebdomadaires, des défis quotidiens et des duels chronométrés.",
-    "de": "Iro umfasst 34 Lernpfade in vier Bereichen: Tool-Beherrschung, Kreativ &amp; Coding, Job &amp; Karriere und Grundlagen. Du trainierst mit ChatGPT, Claude, Gemini, Grok, Microsoft Copilot, Perplexity, NotebookLM, Cursor, DeepSeek, Suno und ElevenLabs, dazu Bild- und Videogenerierung, Vibe Coding, Jobsuche, Geldverdienen mit KI, Business, Marketing, Finanzen, Führung, Gesundheitswesen, KI-Grundlagen, Prompt Engineering, Agenten, Automatisierung und KI-Tools. Die komplette App bietet 522 Lektionen, über 3.000 Übungen, wöchentliche News, tägliche Challenges und Duelle auf Zeit.",
-    "pt-br": "O Iro cobre 34 trilhas em quatro eixos: Domínio de ferramentas, Criatividade e código, Trabalho e carreira, e Habilidades essenciais. Você vai treinar com ChatGPT, Claude, Gemini, Grok, Microsoft Copilot, Perplexity, NotebookLM, Cursor, DeepSeek, Suno e ElevenLabs, além de geração de imagens e vídeo, vibe coding, busca de emprego, ganhar dinheiro com IA, negócios, marketing, finanças, gestão de equipes, saúde, fundamentos de IA, engenharia de prompt, agentes, automação e ferramentas de IA. O app completo inclui 522 lições, mais de 3.000 exercícios, notícias semanais, desafios diários e duelos cronometrados.",
-    "it": "Iro offre 34 percorsi divisi in quattro aree: Padronanza degli strumenti, Creatività e codice, Lavoro e carriera, e Competenze di base. Ti allenerai con ChatGPT, Claude, Gemini, Grok, Microsoft Copilot, Perplexity, NotebookLM, Cursor, DeepSeek, Suno ed ElevenLabs, oltre a generazione di immagini e video, vibe coding, ricerca di lavoro, guadagnare con l’IA, business, marketing, finanza, gestione di team, sanità, basi dell’IA, prompt engineering, agenti, automazione e strumenti di IA. L’app completa include 522 lezioni, oltre 3.000 esercizi, notizie settimanali, sfide quotidiane e duelli a tempo.",
-    "zh-hans": "Iro 有 34 条路径，分为四个方向：工具精通、创意与编程、工作与职业、核心技能。你会练习使用 ChatGPT、Claude、Gemini、Grok、Microsoft Copilot、Perplexity、NotebookLM、Cursor、DeepSeek、Suno 和 ElevenLabs，还有图像和视频生成、氛围编程、求职、用 AI 赚钱、商业、营销、金融、团队管理、医疗、AI 基础、提示词工程、智能体、自动化和 AI 工具。完整 App 包含 522 节课、3,000+ 道练习、每周新闻、每日挑战和限时对战。"
+    "en": "Iro covers 36 paths across four tracks: Tool Mastery, Creative &amp; Coding, Work &amp; Career, and Core Skills. You will train on ChatGPT, Claude, Gemini, Grok, Microsoft Copilot, Perplexity, Gemini Notebook, Grok Build, DeepSeek, Suno and ElevenLabs, plus image and video generation, vibe coding, job hunting, making money with AI, business, marketing, finance, managers, healthcare, AI foundations, prompt engineering, agents, automation, and AI tools. The full app includes 700+ lessons (with community paths), 3,000+ exercises, weekly news, daily challenges, and timed duels.",
+    "es": "Iro cubre 36 rutas en cuatro itinerarios: Dominio de herramientas, Creatividad y código, Trabajo y carrera, y Habilidades básicas. Entrenarás con ChatGPT, Claude, Gemini, Grok, Microsoft Copilot, Perplexity, Gemini Notebook, Grok Build, DeepSeek, Suno y ElevenLabs, además de generación de imágenes y video, vibe coding, búsqueda de empleo, ganar dinero con IA, negocios, marketing, finanzas, liderazgo de equipos, salud, fundamentos de IA, ingeniería de prompts, agentes, automatización y herramientas de IA. La app completa incluye más de 700 lecciones (con las rutas de la comunidad), más de 3.000 ejercicios, noticias semanales, retos diarios y duelos cronometrados.",
+    "fr": "Iro couvre 36 parcours répartis en quatre filières : Maîtrise des outils, Création et code, Travail et carrière, Compétences de base. Vous vous entraînerez sur ChatGPT, Claude, Gemini, Grok, Microsoft Copilot, Perplexity, Gemini Notebook, Grok Build, DeepSeek, Suno et ElevenLabs, mais aussi sur la génération d’images et de vidéos, le vibe coding, la recherche d’emploi, l’art de gagner de l’argent avec l’IA, le business, le marketing, la finance, le management, la santé, les fondamentaux de l’IA, le prompt engineering, les agents, l’automatisation et les outils d’IA. L’app complète compte plus de 700 leçons (avec les parcours de la communauté), plus de 3 000 exercices, des actus hebdomadaires, des défis quotidiens et des duels chronométrés.",
+    "de": "Iro umfasst 36 Lernpfade in vier Bereichen: Tool-Beherrschung, Kreativ &amp; Coding, Job &amp; Karriere und Grundlagen. Du trainierst mit ChatGPT, Claude, Gemini, Grok, Microsoft Copilot, Perplexity, Gemini Notebook, Grok Build, DeepSeek, Suno und ElevenLabs, dazu Bild- und Videogenerierung, Vibe Coding, Jobsuche, Geldverdienen mit KI, Business, Marketing, Finanzen, Führung, Gesundheitswesen, KI-Grundlagen, Prompt Engineering, Agenten, Automatisierung und KI-Tools. Die komplette App bietet über 700 Lektionen (mit Community-Lernpfaden), über 3.000 Übungen, wöchentliche News, tägliche Challenges und Duelle auf Zeit.",
+    "pt-br": "O Iro cobre 36 trilhas em quatro eixos: Domínio de ferramentas, Criatividade e código, Trabalho e carreira, e Habilidades essenciais. Você vai treinar com ChatGPT, Claude, Gemini, Grok, Microsoft Copilot, Perplexity, Gemini Notebook, Grok Build, DeepSeek, Suno e ElevenLabs, além de geração de imagens e vídeo, vibe coding, busca de emprego, ganhar dinheiro com IA, negócios, marketing, finanças, gestão de equipes, saúde, fundamentos de IA, engenharia de prompt, agentes, automação e ferramentas de IA. O app completo inclui mais de 700 lições (com as trilhas da comunidade), mais de 3.000 exercícios, notícias semanais, desafios diários e duelos cronometrados.",
+    "it": "Iro offre 36 percorsi divisi in quattro aree: Padronanza degli strumenti, Creatività e codice, Lavoro e carriera, e Competenze di base. Ti allenerai con ChatGPT, Claude, Gemini, Grok, Microsoft Copilot, Perplexity, Gemini Notebook, Grok Build, DeepSeek, Suno ed ElevenLabs, oltre a generazione di immagini e video, vibe coding, ricerca di lavoro, guadagnare con l’IA, business, marketing, finanza, gestione di team, sanità, basi dell’IA, prompt engineering, agenti, automazione e strumenti di IA. L’app completa include oltre 700 lezioni (con i percorsi della community), oltre 3.000 esercizi, notizie settimanali, sfide quotidiane e duelli a tempo.",
+    "zh-hans": "Iro 有 36 条路径，分为四个方向：工具精通、创意与编程、工作与职业、核心技能。你会练习使用 ChatGPT、Claude、Gemini、Grok、Microsoft Copilot、Perplexity、Gemini Notebook、Grok Build、DeepSeek、Suno 和 ElevenLabs，还有图像和视频生成、氛围编程、求职、用 AI 赚钱、商业、营销、金融、团队管理、医疗、AI 基础、提示词工程、智能体、自动化和 AI 工具。完整 App 包含 700+ 节课（含社区路径）、3,000+ 道练习、每周新闻、每日挑战和限时对战。"
    },
    "q8": {
     "en": "Is Iro the Duolingo for AI?",
@@ -3111,13 +3133,13 @@
     "zh-hans": "精通 ChatGPT 和 Claude"
    },
    "toolsD": {
-    "en": "Thirty-four guided paths across core AI skills and tool mastery. Pick one and watch the bar fill.",
-    "es": "Treinta y cuatro rutas guiadas de habilidades básicas de IA y dominio de herramientas. Elige una y mira cómo se llena la barra.",
-    "fr": "Trente-quatre parcours guidés, des compétences IA de base à la maîtrise des outils. Choisissez-en un et regardez la barre se remplir.",
-    "de": "Vierunddreißig geführte Lernpfade zu KI-Grundlagen und Tool-Beherrschung. Wähl einen aus und sieh zu, wie sich der Balken füllt.",
-    "pt-br": "Trinta e quatro trilhas guiadas de habilidades essenciais de IA e domínio de ferramentas. Escolha uma e veja a barra encher.",
-    "it": "Trentaquattro percorsi guidati tra competenze di base di IA e padronanza degli strumenti. Scegline uno e guarda la barra riempirsi.",
-    "zh-hans": "34 条引导路径，覆盖核心 AI 技能和工具精通。选一条，看着进度条一点点填满。"
+    "en": "Thirty-six guided paths across core AI skills and tool mastery. Pick one and watch the bar fill.",
+    "es": "Treinta y seis rutas guiadas de habilidades básicas de IA y dominio de herramientas. Elige una y mira cómo se llena la barra.",
+    "fr": "Trente-six parcours guidés, des compétences IA de base à la maîtrise des outils. Choisissez-en un et regardez la barre se remplir.",
+    "de": "Sechsunddreißig geführte Lernpfade zu KI-Grundlagen und Tool-Beherrschung. Wähl einen aus und sieh zu, wie sich der Balken füllt.",
+    "pt-br": "Trinta e seis trilhas guiadas de habilidades essenciais de IA e domínio de ferramentas. Escolha uma e veja a barra encher.",
+    "it": "Trentasei percorsi guidati tra competenze di base di IA e padronanza degli strumenti. Scegline uno e guarda la barra riempirsi.",
+    "zh-hans": "36 条引导路径，覆盖核心 AI 技能和工具精通。选一条，看着进度条一点点填满。"
    },
    "toolsB1": {
     "en": "Master ChatGPT, Claude, Gemini, Perplexity",
@@ -3435,22 +3457,22 @@
     "zh-hans": "赢得 AI 证书"
    },
    "certD": {
-    "en": "Finish a path and earn a certificate with its own credential ID. Claim it with your name on Pro and post it to LinkedIn.",
-    "es": "Termina una ruta y consigue un certificado con su propio ID de credencial. Reclámalo con tu nombre en Pro y publícalo en LinkedIn.",
-    "fr": "Terminez un parcours et obtenez un certificat avec son propre identifiant. Réclamez-le à votre nom avec Pro et publiez-le sur LinkedIn.",
-    "de": "Schließ einen Lernpfad ab und verdiene ein Zertifikat mit eigener Credential-ID. Stell es mit Pro auf deinen Namen aus und teile es auf LinkedIn.",
-    "pt-br": "Conclua uma trilha e ganhe um certificado com ID de credencial próprio. Resgate com seu nome no Pro e publique no LinkedIn.",
-    "it": "Completa un percorso e ottieni un certificato con il suo ID credenziale. Riscattalo con il tuo nome con Pro e pubblicalo su LinkedIn.",
+    "en": "Finish a path and earn a certificate with its own credential ID. Claim it with your name with Super Iro and post it to LinkedIn.",
+    "es": "Termina una ruta y consigue un certificado con su propio ID de credencial. Reclámalo con tu nombre con Super Iro y publícalo en LinkedIn.",
+    "fr": "Terminez un parcours et obtenez un certificat avec son propre identifiant. Réclamez-le à votre nom avec Super Iro et publiez-le sur LinkedIn.",
+    "de": "Schließ einen Lernpfad ab und verdiene ein Zertifikat mit eigener Credential-ID. Stell es mit Super Iro auf deinen Namen aus und teile es auf LinkedIn.",
+    "pt-br": "Conclua uma trilha e ganhe um certificado com ID de credencial próprio. Resgate com seu nome com o Super Iro e publique no LinkedIn.",
+    "it": "Completa un percorso e ottieni un certificato con il suo ID credenziale. Riscattalo con il tuo nome con Super Iro e pubblicalo su LinkedIn.",
     "zh-hans": "完成一条路径，就能获得带专属证书编号的证书。用 Pro 以你的名字认领，并发布到 LinkedIn。"
    },
    "certB1": {
-    "en": "A certificate for every one of the 34 paths",
-    "es": "Un certificado para cada una de las 34 rutas",
-    "fr": "Un certificat pour chacun des 34 parcours",
-    "de": "Ein Zertifikat für jeden der 34 Lernpfade",
-    "pt-br": "Um certificado para cada uma das 34 trilhas",
-    "it": "Un certificato per ognuno dei 34 percorsi",
-    "zh-hans": "34 条路径，每条都有证书"
+    "en": "A certificate for every one of the 36 paths",
+    "es": "Un certificado para cada una de las 36 rutas",
+    "fr": "Un certificat pour chacun des 36 parcours",
+    "de": "Ein Zertifikat für jeden der 36 Lernpfade",
+    "pt-br": "Um certificado para cada uma das 36 trilhas",
+    "it": "Un certificato per ognuno dei 36 percorsi",
+    "zh-hans": "36 条路径，每条都有证书"
    },
    "certB2": {
     "en": "A unique credential ID on every certificate",
@@ -3462,12 +3484,12 @@
     "zh-hans": "每张证书都有唯一的证书编号"
    },
    "certB3": {
-    "en": "Earned free by finishing a path; claim it with your name on Pro",
-    "es": "Se consigue gratis al terminar una ruta; reclámalo con tu nombre en Pro",
-    "fr": "Obtenu gratuitement en terminant un parcours ; à votre nom avec Pro",
-    "de": "Kostenlos durch Abschluss eines Lernpfads, mit Pro auf deinen Namen",
-    "pt-br": "Conquistado de graça ao concluir uma trilha; resgate com seu nome no Pro",
-    "it": "Si ottiene gratis completando un percorso; riscattalo con il tuo nome con Pro",
+    "en": "Earned free by finishing a path; claim it with your name with Super Iro",
+    "es": "Se consigue gratis al terminar una ruta; reclámalo con tu nombre con Super Iro",
+    "fr": "Obtenu gratuitement en terminant un parcours ; à votre nom avec Super Iro",
+    "de": "Kostenlos durch Abschluss eines Lernpfads, mit Super Iro auf deinen Namen",
+    "pt-br": "Conquistado de graça ao concluir uma trilha; resgate com seu nome com o Super Iro",
+    "it": "Si ottiene gratis completando un percorso; riscattalo con il tuo nome con Super Iro",
     "zh-hans": "完成路径即可免费获得；用 Pro 以你的名字认领"
    },
    "certB4": {
@@ -3572,40 +3594,40 @@
     "zh-hans": "Iro AI：通过引导式路径和每天 5 分钟的课程，掌握真正有用的 AI 工具（ChatGPT、Claude、Gemini、Perplexity、AI 编程、图像和视频生成等）。"
    },
    "freeOffer": {
-    "en": "Free with optional Pro upgrade",
-    "es": "Gratis, con mejora opcional a Pro",
-    "fr": "Gratuit, avec passage à Pro en option",
-    "de": "Kostenlos, mit optionalem Pro-Upgrade",
-    "pt-br": "Grátis, com upgrade opcional para o Pro",
-    "it": "Gratis, con upgrade facoltativo a Pro",
+    "en": "Free with optional Super Iro upgrade",
+    "es": "Gratis, con mejora opcional a Super Iro",
+    "fr": "Gratuit, avec passage à Super Iro en option",
+    "de": "Kostenlos, mit optionalem Upgrade auf Super Iro",
+    "pt-br": "Grátis, com upgrade opcional para o Super Iro",
+    "it": "Gratis, con upgrade facoltativo a Super Iro",
     "zh-hans": "免费使用，可选升级 Pro"
    },
    "annualName": {
-    "en": "Pro Annual",
-    "es": "Pro Anual",
-    "fr": "Pro annuel",
-    "de": "Pro jährlich",
-    "pt-br": "Pro Anual",
-    "it": "Pro Annuale",
-    "zh-hans": "Pro 年度会员"
+    "en": "Super Iro Annual",
+    "es": "Super Iro Anual",
+    "fr": "Super Iro annuel",
+    "de": "Super Iro jährlich",
+    "pt-br": "Super Iro Anual",
+    "it": "Super Iro Annuale",
+    "zh-hans": "Super Iro 年度会员"
    },
    "annualDesc": {
-    "en": "$49.99 a year (about $4.17 a month). Includes a 7-day free trial.",
-    "es": "49,99 US$ al año (unos 4,17 US$ al mes). Incluye una prueba gratis de 7 días.",
-    "fr": "49,99 $ US par an (environ 4,17 $ US par mois). Essai gratuit de 7 jours inclus.",
-    "de": "49,99 US-$ pro Jahr (etwa 4,17 US-$ im Monat). Mit 7-tägiger Gratis-Testphase.",
-    "pt-br": "US$ 49,99 por ano (cerca de US$ 4,17 por mês). Inclui um teste grátis de 7 dias.",
-    "it": "49,99 USD all’anno (circa 4,17 USD al mese). Include una prova gratuita di 7 giorni.",
-    "zh-hans": "每年 49.99 美元（约合每月 4.17 美元）。含 7 天免费试用。"
+    "en": "$59.99 a year (about $5 a month). Includes a 7-day free trial.",
+    "es": "59,99 US$ al año (unos 5 US$ al mes). Incluye una prueba gratis de 7 días.",
+    "fr": "59,99 $ US par an (environ 5 $ US par mois). Essai gratuit de 7 jours inclus.",
+    "de": "59,99 US-$ pro Jahr (etwa 5 US-$ im Monat). Mit 7-tägiger Gratis-Testphase.",
+    "pt-br": "US$ 59,99 por ano (cerca de US$ 5 por mês). Inclui um teste grátis de 7 dias.",
+    "it": "59,99 USD all’anno (circa 5 USD al mese). Include una prova gratuita di 7 giorni.",
+    "zh-hans": "每年 59.99 美元（约合每月 5 美元）。含 7 天免费试用。"
    },
    "monthlyName": {
-    "en": "Pro Monthly",
-    "es": "Pro Mensual",
-    "fr": "Pro mensuel",
-    "de": "Pro monatlich",
-    "pt-br": "Pro Mensal",
-    "it": "Pro Mensile",
-    "zh-hans": "Pro 月度会员"
+    "en": "Super Iro Monthly",
+    "es": "Super Iro Mensual",
+    "fr": "Super Iro mensuel",
+    "de": "Super Iro monatlich",
+    "pt-br": "Super Iro Mensal",
+    "it": "Super Iro Mensile",
+    "zh-hans": "Super Iro 月度会员"
    },
    "monthlyDesc": {
     "en": "$9.99 a month. Cancel anytime.",
@@ -3617,22 +3639,22 @@
     "zh-hans": "每月 9.99 美元，可随时取消。"
    },
    "appDesc": {
-    "en": "Iro AI is the gamified microlearning app for AI. Learn AI tools, prompting, and skills in 5 minutes a day through lessons, head-to-head duels, and hands-on practice. 34 learning paths, 3,000+ exercises across ChatGPT, Claude, Gemini, Perplexity, and more.",
-    "es": "Iro AI es la app de microaprendizaje gamificado para la IA. Aprende herramientas de IA, prompts y habilidades en 5 minutos al día con lecciones, duelos cara a cara y práctica real. 34 rutas de aprendizaje y más de 3.000 ejercicios con ChatGPT, Claude, Gemini, Perplexity y más.",
-    "fr": "Iro AI est l’app de micro-apprentissage ludique dédiée à l’IA. Apprenez les outils d’IA, les prompts et les compétences clés en 5 minutes par jour grâce à des leçons, des duels en face-à-face et de la pratique concrète. 34 parcours et plus de 3 000 exercices sur ChatGPT, Claude, Gemini, Perplexity et d’autres.",
-    "de": "Iro AI ist die spielerische Microlearning-App für KI. Lerne KI-Tools, Prompting und wichtige Skills in 5 Minuten am Tag – mit Lektionen, Duellen und praktischen Übungen. 34 Lernpfade und über 3.000 Übungen zu ChatGPT, Claude, Gemini, Perplexity und mehr.",
-    "pt-br": "O Iro AI é o app de microaprendizagem gamificada para IA. Aprenda ferramentas de IA, prompts e habilidades em 5 minutos por dia com lições, duelos cara a cara e prática de verdade. 34 trilhas de aprendizagem e mais de 3.000 exercícios com ChatGPT, Claude, Gemini, Perplexity e mais.",
-    "it": "Iro AI è l’app di microlearning gamificato per l’IA. Impara strumenti di IA, prompt e competenze in 5 minuti al giorno con lezioni, duelli testa a testa e pratica reale. 34 percorsi di apprendimento e oltre 3.000 esercizi su ChatGPT, Claude, Gemini, Perplexity e altro.",
-    "zh-hans": "Iro AI 是一款游戏化的 AI 微学习 App。通过课程、一对一对战和动手实践，每天 5 分钟学会 AI 工具、提示词和相关技能。34 条学习路径，3,000+ 道练习，涵盖 ChatGPT、Claude、Gemini、Perplexity 等。"
+    "en": "Iro AI is the gamified microlearning app for AI. Learn AI tools, prompting, and skills in 5 minutes a day through lessons, head-to-head duels, and hands-on practice. 36 learning paths, 3,000+ exercises across ChatGPT, Claude, Gemini, Perplexity, and more.",
+    "es": "Iro AI es la app de microaprendizaje gamificado para la IA. Aprende herramientas de IA, prompts y habilidades en 5 minutos al día con lecciones, duelos cara a cara y práctica real. 36 rutas de aprendizaje y más de 3.000 ejercicios con ChatGPT, Claude, Gemini, Perplexity y más.",
+    "fr": "Iro AI est l’app de micro-apprentissage ludique dédiée à l’IA. Apprenez les outils d’IA, les prompts et les compétences clés en 5 minutes par jour grâce à des leçons, des duels en face-à-face et de la pratique concrète. 36 parcours et plus de 3 000 exercices sur ChatGPT, Claude, Gemini, Perplexity et d’autres.",
+    "de": "Iro AI ist die spielerische Microlearning-App für KI. Lerne KI-Tools, Prompting und wichtige Skills in 5 Minuten am Tag – mit Lektionen, Duellen und praktischen Übungen. 36 Lernpfade und über 3.000 Übungen zu ChatGPT, Claude, Gemini, Perplexity und mehr.",
+    "pt-br": "O Iro AI é o app de microaprendizagem gamificada para IA. Aprenda ferramentas de IA, prompts e habilidades em 5 minutos por dia com lições, duelos cara a cara e prática de verdade. 36 trilhas de aprendizagem e mais de 3.000 exercícios com ChatGPT, Claude, Gemini, Perplexity e mais.",
+    "it": "Iro AI è l’app di microlearning gamificato per l’IA. Impara strumenti di IA, prompt e competenze in 5 minuti al giorno con lezioni, duelli testa a testa e pratica reale. 36 percorsi di apprendimento e oltre 3.000 esercizi su ChatGPT, Claude, Gemini, Perplexity e altro.",
+    "zh-hans": "Iro AI 是一款游戏化的 AI 微学习 App。通过课程、一对一对战和动手实践，每天 5 分钟学会 AI 工具、提示词和相关技能。36 条学习路径，3,000+ 道练习，涵盖 ChatGPT、Claude、Gemini、Perplexity 等。"
    },
    "annualTrial": {
-    "en": "Pro Annual with 7-day free trial",
-    "es": "Pro Anual con 7 días de prueba gratis",
-    "fr": "Pro annuel avec essai gratuit de 7 jours",
-    "de": "Pro jährlich mit 7 Tagen Gratis-Test",
-    "pt-br": "Pro Anual com 7 dias de teste grátis",
-    "it": "Pro Annuale con 7 giorni di prova gratuita",
-    "zh-hans": "Pro 年度会员，含 7 天免费试用"
+    "en": "Super Iro Annual with 7-day free trial",
+    "es": "Super Iro Anual con 7 días de prueba gratis",
+    "fr": "Super Iro annuel avec essai gratuit de 7 jours",
+    "de": "Super Iro jährlich mit 7 Tagen Gratis-Test",
+    "pt-br": "Super Iro Anual com 7 dias de teste grátis",
+    "it": "Super Iro Annuale con 7 giorni di prova gratuita",
+    "zh-hans": "Super Iro 年度会员，含 7 天免费试用"
    },
    "f1": {
     "en": "Ask Iro, a personal AI coach that draws charts, searches the web, remembers you and quizzes you on any topic",
@@ -3662,13 +3684,13 @@
     "zh-hans": "与水平相当的对手进行一对一 AI 对战"
    },
    "f4": {
-    "en": "34 learning paths covering ChatGPT, Claude, Gemini, AI agents, and more",
-    "es": "34 rutas de aprendizaje sobre ChatGPT, Claude, Gemini, agentes de IA y más",
-    "fr": "34 parcours sur ChatGPT, Claude, Gemini, les agents IA et plus",
-    "de": "34 Lernpfade zu ChatGPT, Claude, Gemini, KI-Agenten und mehr",
-    "pt-br": "34 trilhas de aprendizagem sobre ChatGPT, Claude, Gemini, agentes de IA e mais",
-    "it": "34 percorsi di apprendimento su ChatGPT, Claude, Gemini, agenti di IA e altro",
-    "zh-hans": "34 条学习路径，涵盖 ChatGPT、Claude、Gemini、AI 智能体等"
+    "en": "36 learning paths covering ChatGPT, Claude, Gemini, AI agents, and more",
+    "es": "36 rutas de aprendizaje sobre ChatGPT, Claude, Gemini, agentes de IA y más",
+    "fr": "36 parcours sur ChatGPT, Claude, Gemini, les agents IA et plus",
+    "de": "36 Lernpfade zu ChatGPT, Claude, Gemini, KI-Agenten und mehr",
+    "pt-br": "36 trilhas de aprendizagem sobre ChatGPT, Claude, Gemini, agentes de IA e mais",
+    "it": "36 percorsi di apprendimento su ChatGPT, Claude, Gemini, agenti di IA e altro",
+    "zh-hans": "36 条学习路径，涵盖 ChatGPT、Claude、Gemini、AI 智能体等"
    },
    "f5": {
     "en": "3,000+ hands-on exercises across 23 exercise types",
@@ -4004,13 +4026,13 @@
     "zh-hans": "Iro AI 学习路径"
    },
    "listDesc": {
-    "en": "34 learning paths across four tracks (Tool Mastery, Creative & Coding, Work & Career, Core Skills) inside the Iro AI iOS app.",
-    "es": "34 rutas de aprendizaje en cuatro itinerarios (Dominio de herramientas, Creatividad y código, Trabajo y carrera, Habilidades básicas) dentro de la app Iro AI para iOS.",
-    "fr": "34 parcours répartis en quatre filières (Maîtrise des outils, Création et code, Travail et carrière, Compétences de base) dans l’app iOS Iro AI.",
-    "de": "34 Lernpfade in vier Bereichen (Tool-Beherrschung, Kreativ & Coding, Job & Karriere, Grundlagen) in der Iro AI App für iOS.",
-    "pt-br": "34 trilhas de aprendizagem em quatro eixos (Domínio de ferramentas, Criatividade e código, Trabalho e carreira, Habilidades essenciais) dentro do app Iro AI para iOS.",
-    "it": "34 percorsi di apprendimento in quattro aree (Padronanza degli strumenti, Creatività e codice, Lavoro e carriera, Competenze di base) nell’app Iro AI per iOS.",
-    "zh-hans": "Iro AI iOS App 中的 34 条学习路径，分为四个方向（工具精通、创意与编程、工作与职业、核心技能）。"
+    "en": "36 learning paths across four tracks (Tool Mastery, Creative & Coding, Work & Career, Core Skills) inside the Iro AI iOS app.",
+    "es": "36 rutas de aprendizaje en cuatro itinerarios (Dominio de herramientas, Creatividad y código, Trabajo y carrera, Habilidades básicas) dentro de la app Iro AI para iOS.",
+    "fr": "36 parcours répartis en quatre filières (Maîtrise des outils, Création et code, Travail et carrière, Compétences de base) dans l’app iOS Iro AI.",
+    "de": "36 Lernpfade in vier Bereichen (Tool-Beherrschung, Kreativ & Coding, Job & Karriere, Grundlagen) in der Iro AI App für iOS.",
+    "pt-br": "36 trilhas de aprendizagem em quatro eixos (Domínio de ferramentas, Criatividade e código, Trabalho e carreira, Habilidades essenciais) dentro do app Iro AI para iOS.",
+    "it": "36 percorsi di apprendimento in quattro aree (Padronanza degli strumenti, Creatività e codice, Lavoro e carriera, Competenze di base) nell’app Iro AI per iOS.",
+    "zh-hans": "Iro AI iOS App 中的 36 条学习路径，分为四个方向（工具精通、创意与编程、工作与职业、核心技能）。"
    },
    "beginners": {
     "en": "AI learning app for beginners",
@@ -4031,13 +4053,13 @@
     "zh-hans": "Iro AI 实用 AI 能力课程体系"
    },
    "courseDesc": {
-    "en": "A mobile-first AI learning curriculum with 34 paths, 522 lessons, 3,000+ exercises, Prompt Lab practice, timed duels, XP, streaks, and ranks.",
-    "es": "Un programa de aprendizaje de IA pensado para dispositivos móviles, con 34 rutas, 522 lecciones, más de 3.000 ejercicios, práctica en el Prompt Lab, duelos cronometrados, XP, rachas y rangos.",
-    "fr": "Un programme d’apprentissage de l’IA pensé pour le mobile : 34 parcours, 522 leçons, plus de 3 000 exercices, entraînement dans le Prompt Lab, duels chronométrés, XP, séries et rangs.",
-    "de": "Ein Mobile-first-KI-Lehrplan mit 34 Lernpfaden, 522 Lektionen, über 3.000 Übungen, Prompt-Lab-Training, Duellen auf Zeit, XP, Streaks und Rängen.",
-    "pt-br": "Um currículo de aprendizagem de IA pensado para o celular, com 34 trilhas, 522 lições, mais de 3.000 exercícios, prática no Prompt Lab, duelos cronometrados, XP, ofensivas e ranks.",
-    "it": "Un programma di apprendimento dell’IA pensato per lo smartphone, con 34 percorsi, 522 lezioni, oltre 3.000 esercizi, pratica nel Prompt Lab, duelli a tempo, XP, serie e gradi.",
-    "zh-hans": "一套移动优先的 AI 学习课程体系，包含 34 条路径、522 节课、3,000+ 道练习、Prompt Lab 练习、限时对战、XP、连胜和段位。"
+    "en": "A mobile-first AI learning curriculum with 36 paths, 700+ lessons (with community paths), 3,000+ exercises, Prompt Lab practice, timed duels, XP, streaks, and ranks.",
+    "es": "Un programa de aprendizaje de IA pensado para dispositivos móviles, con 36 rutas, más de 700 lecciones (con las rutas de la comunidad), más de 3.000 ejercicios, práctica en el Prompt Lab, duelos cronometrados, XP, rachas y rangos.",
+    "fr": "Un programme d’apprentissage de l’IA pensé pour le mobile : 36 parcours, plus de 700 leçons (avec les parcours de la communauté), plus de 3 000 exercices, entraînement dans le Prompt Lab, duels chronométrés, XP, séries et rangs.",
+    "de": "Ein Mobile-first-KI-Lehrplan mit 36 Lernpfaden, über 700 Lektionen (mit Community-Lernpfaden), über 3.000 Übungen, Prompt-Lab-Training, Duellen auf Zeit, XP, Streaks und Rängen.",
+    "pt-br": "Um currículo de aprendizagem de IA pensado para o celular, com 36 trilhas, mais de 700 lições (com as trilhas da comunidade), mais de 3.000 exercícios, prática no Prompt Lab, duelos cronometrados, XP, ofensivas e ranks.",
+    "it": "Un programma di apprendimento dell’IA pensato per lo smartphone, con 36 percorsi, oltre 700 lezioni (con i percorsi della community), oltre 3.000 esercizi, pratica nel Prompt Lab, duelli a tempo, XP, serie e gradi.",
+    "zh-hans": "一套移动优先的 AI 学习课程体系，包含 36 条路径、700+ 节课（含社区路径）、3,000+ 道练习、Prompt Lab 练习、限时对战、XP、连胜和段位。"
    },
    "level": {
     "en": "Beginner to advanced",

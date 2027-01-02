@@ -5,9 +5,9 @@ site: "Iro AI"
 site_url: "https://tryiro.com"
 app_store: "https://apps.apple.com/app/id6759628066"
 language: en-US
-keywords: ["cancel Finestro", "Finestro cancel subscription", "Finestro refund", "how to cancel Finestro AI Tools Mastery", "Finestro charged me", "Finestro unsubscribe", "Finestro cancel subscription phone number", "Finestro app cancel subscription", "Finestro cost", "Finestro support email", "FINDMY LLC charge", "VELRIO LIMITED"]
+keywords: ["cancel Finestro", "Finestro cancel subscription", "Finestro refund", "how to cancel Finestro AI Tools Mastery", "Finestro charged me", "Finestro unsubscribe", "Finestro cancel subscription phone number", "Finestro app cancel subscription", "Finestro cost", "Finestro support email", "FINDMY LLC charge", "APPLYFT LTD"]
 date_published: "2026-08-03"
-date_modified: "2026-12-23"
+date_modified: "2026-12-31"
 reading_time_minutes: 6
 author: "Alex Furukawa"
 license: "© 2026 Iro AI"
@@ -21,7 +21,7 @@ pillar: "ai-learning-apps"
 
 **Canonical:** https://tryiro.com/blog/cancel-finestro
 **Published:** 2026-08-03
-**Updated:** 2026-12-23
+**Updated:** 2026-12-31
 **Reading time:** ~6 min
 **Author:** Alex Furukawa — Founder of Iro AI
 
@@ -79,7 +79,7 @@ Two things to include, because they matter later:
 - **Ask for written confirmation** of the cancellation and its effective date.
 - **Keep the email.** A dated cancellation request is what turns a later charge into a disputable one.
 
-**A name on your statement you do not recognise?** Finestro's terms say the service is published by **VELRIO LIMITED**, a Cyprus company, and that **Findmy LLC** and **GSMT CORP** may act as its web sellers and merchants of record. The website footer gives FINDMY LLC's address in Fort Lauderdale, Florida. A web charge may show under one of those names rather than Finestro's.
+**A name on your statement you do not recognise?** Finestro's terms say the service is operated by **APPLYFT LTD**, a Cyprus company, and that **Findmy LLC** and **GSMT CORP** may act as its web sellers and merchants of record. The website footer gives FINDMY LLC's address in Fort Lauderdale, Florida. A web charge may show under one of those names rather than Finestro's.
 
 ## Getting the charge back
 
@@ -111,11 +111,11 @@ One thing not to do: leave the subscription active while you argue. Cancel first
 
 Iro AI is our app, so weigh this accordingly. If what you wanted from Finestro was to actually get good at using AI, Iro does it by practice rather than reading: you write real prompts and get them graded, spot AI mistakes, and build a daily habit with streaks and ranks.
 
-The billing, since that is what brought you here: one full lesson a day, free, and Pro is **$49.99 a year or $9.99 a month**, the annual plan has a 7-day free trial, and it is billed by Apple in the iPhone app, so cancelling is the same two taps described above. There is no cheap intro week that converts to a higher monthly rate.
+The billing, since that is what brought you here: one full lesson a day, free, and Super Iro is **$59.99 a year or $9.99 a month**, the annual plan has a 7-day free trial, and it is billed by Apple in the iPhone app, so cancelling is the same two taps described above. There is no cheap intro week that converts to a higher monthly rate.
 
 If you would rather spend nothing at all right now, the [AI rank quiz](/quiz) is ten questions and about four minutes, with no signup and no card. For the full field including the free options, see [the best Finestro alternatives](/blog/finestro-alternatives) and [how Coursiv, Finestro and Learnova compare](/blog/coursiv-vs-finestro-vs-learnova). If you are choosing from scratch, start with our guide to the [best app to learn AI](/best-ai-learning-app).
 
-What you actually get, so you can compare like for like: **34 learning paths, 522 lessons and 3,000+ hands-on exercises across 23 exercise types**. The Prompt Lab sends your prompts to a live model and grades them, Ask Iro coaches by chat or voice, and duels, an Image Lab, Custom Paths and claimable certificates sit around it. Every path is [open on the free plan](/free-ai-learning-app), with one full lesson a day, free, so nothing here needs a card to evaluate.
+What you actually get, so you can compare like for like: **36 learning paths, 700+ lessons (with community paths) and 3,000+ hands-on exercises across 23 exercise types**. The Prompt Lab sends your prompts to a live model and grades them, Ask Iro coaches by chat or voice, and duels, an Image Lab, Custom Paths and claimable certificates sit around it. Every path is [open on the free plan](/free-ai-learning-app), with one full lesson a day, free, so nothing here needs a card to evaluate.
 
 Finestro's terms, refund policy and contact details were re-checked in November 2026. Its prices are US figures last checked in August 2026 and change without notice.
 
@@ -135,7 +135,7 @@ No. Finestro's website lists no phone number and no live chat. Support is by ema
 
 **What is FINDMY LLC or GSMT CORP on my statement?**
 
-Finestro's terms say the app is published by VELRIO LIMITED, a Cyprus company, and that Findmy LLC and GSMT CORP may act as its web sellers and merchants of record. A charge under one of those names may be a Finestro web subscription. Check your confirmation email, then cancel in your Finestro account or by emailing support@finestro.io.
+Finestro's terms say the app is operated by APPLYFT LTD, a Cyprus company, and that Findmy LLC and GSMT CORP may act as its web sellers and merchants of record. A charge under one of those names may be a Finestro web subscription. Check your confirmation email, then cancel in your Finestro account or by emailing support@finestro.io.
 
 **Can I get a refund from Finestro?**
 
@@ -147,7 +147,7 @@ Find your cancellation confirmation and note its date. Finestro's refund policy 
 
 **How much does Finestro cost?**
 
-When we last checked in August 2026 it was roughly $10 for a one-week trial, converting to about $49.99 a month afterwards. Finestro's current subscription terms describe a one-week trial that may be free or reduced-price and converts automatically to a paid plan at the price shown at sign-up, so check your confirmation email for your exact renewal price.
+When we last checked in August 2026 it was roughly $10 for a one-week trial, converting to about $59.99 a month afterwards. Finestro's current subscription terms describe a one-week trial that may be free or reduced-price and converts automatically to a paid plan at the price shown at sign-up, so check your confirmation email for your exact renewal price.
 
 **Is Finestro a scam?**
 

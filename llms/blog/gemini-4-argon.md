@@ -119,7 +119,7 @@ If you're choosing between ChatGPT, Claude and Gemini, Argon narrows the gap at 
 
 What doesn't change is the skill on your side. A stronger model is better at guessing what you meant, but a clear brief still beats a vague one. And the better the model, the more convincing its wrong answers look. Writing a specific prompt, checking an answer before you use it, and knowing when a task deserves the heavy model all carry over to whatever Google ships next.
 
-If you want to build that on purpose, [Iro's Gemini path](/learn-gemini) teaches it in five-minute lessons, and the app's drills include spotting the hallucination in a confident answer and setting a 0 to 100 trust dial on it. Pro adds the Prompt Lab, which scores your own prompts on clarity, specificity, constraints and context. For the free version of the habit, start with [how to spot an AI hallucination](/blog/spot-ai-hallucinations).
+If you want to build that on purpose, [Iro's Gemini path](/learn-gemini) teaches it in five-minute lessons, and the app's drills include spotting the hallucination in a confident answer and setting a 0 to 100 trust dial on it. Super Iro adds the Prompt Lab, which scores your own prompts on clarity, specificity, constraints and context. For the free version of the habit, start with [how to spot an AI hallucination](/blog/spot-ai-hallucinations).
 
 ## FAQ
 

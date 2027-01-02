@@ -93,7 +93,7 @@ Practice actively on real tasks a few minutes every day, get fast feedback, and 
 
 ## Read next
 
-- [How to learn AI in 2026: the full plan](https://tryiro.com/how-to-learn-ai)
+- [How to learn AI in 2027: the full plan](https://tryiro.com/how-to-learn-ai)
 - [How to learn AI without coding](https://tryiro.com/blog/how-to-learn-ai-without-coding)
 - [The 30-day AI plan for beginners](https://tryiro.com/blog/ai-for-beginners-30-day-plan)
 - [Take the free AI IQ test](https://tryiro.com/quiz)

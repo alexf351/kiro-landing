@@ -70,7 +70,7 @@ Same rules, different wrapper. Copilot in Microsoft 365 is a chat model wired in
 
 ## Build the habit (a few minutes a day)
 
-Using AI at work becomes second nature the same way any skill does: short, daily, real practice. Pick one task a day to run through AI, notice what worked, and adjust. In two to three weeks it stops being a novelty and becomes part of how you work. That's [AI fluency](/blog/what-is-ai-fluency).
+Using AI at work becomes second nature the same way any skill does: short, daily, real practice. Pick one task a day to run through AI, notice what worked, and adjust. In two to three weeks it stops being a novelty and becomes part of how you work. That's [AI fluency](/blog/what-is-ai-fluency). Running this with a whole team? Use our [four-week AI training plan for employees](/blog/ai-training-for-employees).
 
 If you want a structured path tailored to your role (marketing, finance, management, and more), Iro AI turns these habits into five-minute daily exercises with feedback. See [AI for work](/ai-for-work), compare options in our guide to the [best AI learning app for professionals](/blog/ai-learning-app-for-professionals), or check where you stand with the free [AI IQ test](/quiz).
 

@@ -122,7 +122,7 @@ These are individual accounts, and Trustpilot says it doesn't fact-check reviews
 
 - **Free official courses:** Anthropic and OpenAI both run free AI courses, and Google has short intro ones. Start with our [comparison of the three academies](/blog/claude-academy-vs-openai-academy).
 - **A structured course:** our list of the [best prompt engineering courses](/blog/best-prompt-engineering-courses) covers free and paid picks.
-- **Short daily practice:** Iro AI, the app we make, teaches prompting through 5-minute lessons and exercises on iPhone and the web. You get [one full lesson a day, free](/free-ai-learning-app), and Pro is $9.99 a month or $49.99 a year. Iro has no live teacher and no classmates, so choose a cohort if you need those.
+- **Short daily practice:** Iro AI, the app we make, teaches prompting through 5-minute lessons and exercises on iPhone and the web. You get [one full lesson a day, free](/free-ai-learning-app), and Super Iro is $9.99 a month or $59.99 a year. Iro has no live teacher and no classmates, so choose a cohort if you need those.
 
 Still deciding between the two formats? Read [AI learning app vs AI bootcamp](/blog/ai-app-vs-ai-bootcamp).
 
@@ -167,7 +167,7 @@ Outskill's terms name Sisinty Private Limited, with a registered office in Odish
 
 **What is a cheaper alternative to Outskill?**
 
-Anthropic's and OpenAI's own AI courses are free. For daily practice, Iro AI, the app we make, gives you one full lesson a day, free, with Pro at $9.99 a month.
+Anthropic's and OpenAI's own AI courses are free. For daily practice, Iro AI, the app we make, gives you one full lesson a day, free, with Super Iro at $9.99 a month.
 
 ## Read next
 

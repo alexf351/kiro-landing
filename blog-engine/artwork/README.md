@@ -65,6 +65,8 @@ These local inputs are excluded from deployment. The Iro mark is the existing Ro
 
 Other publisher assets
 
+- [CortoLab](https://cortolab.app/favicon.svg), unmodified SVG from the publisher website header's favicon link.
+
 - [Outskill](https://www.outskill.com/fav.avif), official site icon converted to PNG and resized to 512 px.
 
 - [Midjourney](https://www.midjourney.com/public/apple-touch-icon.png)
