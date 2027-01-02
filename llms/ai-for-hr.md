@@ -41,7 +41,7 @@ HR teams get the most from AI by using it to draft and structure the written wor
 
 ## Iro lessons that help with HR work
 
-Iro doesn't have a separate HR path. These six lessons from its other paths fit HR work best. Each takes about five minutes and ends in a hands-on exercise. Super Iro members can also build a custom path on a HR topic they name.
+Iro doesn't have a separate HR path. These six lessons from its other paths fit HR work best. Each takes about five minutes and ends in a hands-on exercise. Super Iro members can also build a custom path on an HR topic they name.
 
 1. **Write a Fair Review of Someone's Work** (5 min) — Collect notes from the whole year and let AI show you where you have nothing. From the AI for Managers path.
 2. **Prepare a Talk About a Missed Deadline** (5 min) — Let AI play the other person, so you can try your sentences before the real talk. From the AI for Managers path.
