@@ -6,7 +6,7 @@ site_url: "https://tryiro.com"
 app_store: "https://apps.apple.com/app/id6759628066"
 language: en-US
 keywords: ["AI marketing"]
-last_updated: "2026-11-25"
+last_updated: "2027-01-02"
 author: "Iro AI"
 license: "© 2026 Iro AI"
 canonical_llm_reference: "https://tryiro.com/llms-full.txt"
@@ -14,11 +14,11 @@ canonical_llm_reference: "https://tryiro.com/llms-full.txt"
 
 # Learn AI for marketing without generic prompts.
 
-> Iro helps marketers practice AI workflows for audience research, positioning, briefs, content ideas, and quality control in short sessions.
+> Iro helps marketers practice using AI for first lines, posts, slideshows, customers' own words and reading their numbers, in short sessions.
 
 **Canonical page:** https://tryiro.com/ai-for-marketing
 **App Store:** https://apps.apple.com/app/id6759628066
-**Last updated:** 2026-11-25
+**Last updated:** 2027-01-02
 
 ## What's a good app for marketers to learn AI tools?
 
@@ -30,19 +30,20 @@ Iro starts from marketing tasks, and the same app has full paths for ChatGPT, Cl
 
 ## Who Iro is for
 
-- **For:** marketers who want to use ChatGPT, Claude and Gemini for research, positioning, briefs and content without getting generic copy back.
-- **What it fixes:** vague prompts that produce copy anyone could have written. You practice giving the model audience, offer, channel and tone, then critiquing what comes back.
-- **Not a fit if:** you want a course on marketing strategy itself, training on ad-platform AI features, or a tool that writes and publishes content for you.
+- **For:** marketers who want to use ChatGPT, Claude and Gemini for posts, slideshows and content without getting generic copy back.
+- **What it fixes:** vague prompts that produce copy anyone could have written. You practice asking for real choices, using your customers' own words and checking what worked.
+- **Not a fit if:** you want lessons on campaign briefs, competitor research or marketing strategy itself, training on ad-platform AI features, or a tool that writes and publishes content for you.
 
 ## Why marketers need AI fluency
 
 AI can accelerate marketing work, but vague prompts often create generic copy. The marketing skill is knowing what context matters: audience, offer, differentiation, channel, tone, and success criteria.
 ## Marketing skills Iro reinforces
 
-- Prompting for audience-specific content.
-- Generating and evaluating campaign angles.
-- Turning research into messaging and briefs.
-- Using AI as a collaborator while keeping human judgment.
+- Writing first lines that make people stop.
+- Finding the words your customers use.
+- Turning comments and voice messages into posts.
+- Making a slideshow and reusing the format that worked.
+- Asking AI what your numbers say.
 
 ## What's the best way for a marketer to learn AI?
 
@@ -54,7 +55,7 @@ AI can accelerate marketing work, but vague prompts often create generic copy. T
 4. **Quality control.** Spot generic phrasing and invented claims, and ask for specific revisions.
 5. **One reusable workflow.** Save the prompt sequence you use every week.
 
-Iro turns these into five-minute exercises where you write or fix the prompt and get feedback. It doesn't teach marketing strategy, run your ad platforms or publish content for you.
+Iro's 12 marketing lessons cover the content side: first lines, posts, slideshows, customers' own words and your numbers. It has no lessons on briefs or competitor research. It doesn't teach marketing strategy, run your ad platforms or publish content for you.
 
 ## FAQ
 

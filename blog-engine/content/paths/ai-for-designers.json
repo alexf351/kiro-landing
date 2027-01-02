@@ -15,7 +15,7 @@
     "AI for UX designers",
     "how designers use AI"
   ],
-  "lede": "AI won't design for you, but it will get you to the good idea faster, if you can direct it. Iro teaches designers the skills that matter: ideating concepts, writing image-generation prompts that actually produce what you pictured, drafting UX copy and briefs, and turning messy feedback into clear direction. Five minutes at a time.",
+  "lede": "AI won't design for you, but it will get you to the good idea faster, if you can direct it. This guide covers the skills that matter: ideating concepts, writing image-generation prompts that actually produce what you pictured, drafting UX copy and briefs, and turning messy feedback into clear direction. Iro's AI Image Generation path lets you practice the image part, five minutes at a time.",
   "pills": [
     "Concept ideation",
     "Image prompts",
@@ -28,11 +28,12 @@
   "level": "Beginner to advanced",
   "audience": "Product, UX, visual, and brand designers, plus creative directors and design-curious builders",
   "teaches": [
-    "Using AI for concept ideation",
-    "Writing controllable image-generation prompts",
-    "Drafting UX and placeholder copy",
-    "Synthesizing design feedback with AI",
-    "Writing design briefs and specs faster"
+    "Turning a picture into a prompt",
+    "Using a style without copying",
+    "Describing light in an image prompt",
+    "Choosing the right shape for a picture",
+    "Changing one part of an AI image",
+    "Checking words inside an AI image"
   ],
   "tldr": {
     "answer": "Designers get the most from AI by treating it as a fast, tireless collaborator for the parts around the pixels: generating concept directions, turning vague image ideas into controllable prompts, drafting UX and placeholder copy, synthesizing scattered feedback, and writing briefs. The single highest-leverage skill is prompt control: describing subject, style, composition, lighting, and constraints precisely enough that the model produces what you actually pictured.",
@@ -42,7 +43,7 @@
       "AI drafts and explores directions; taste, craft, and the final call stay yours."
     ]
   },
-  "outcomesHeading": "What you'll be able to do",
+  "outcomesHeading": "What this guide helps you do",
   "outcomes": [
     "Generate a dozen concept directions for a brief in minutes",
     "Write image-generation prompts that control subject, style, composition, and lighting",
@@ -50,31 +51,38 @@
     "Turn a pile of conflicting feedback into a clear, prioritized list",
     "Draft a design brief or spec that a stakeholder can actually sign off on"
   ],
+  "lessonsHeading": "Lessons for designers in Iro's AI Image Generation path",
+  "lessonsIntro": "Iro doesn't have a separate path for designers, but its AI Image Generation path has 15 lessons. These six fit design work best. Each takes about five minutes and ends in a hands-on exercise. Super Iro members can also build a custom path on a design topic they name, such as UX copy or design briefs, which Iro has no lessons on.",
   "lessons": [
     {
-      "t": "Ideate directions, not final art",
+      "t": "Turn a Picture You Like Into a Prompt",
       "dur": "5 min",
-      "blurb": "Use AI to widen the concept space fast: moods, metaphors, and directions you can then design for real."
+      "blurb": "Have AI describe a picture, then use that text to make one like it."
     },
     {
-      "t": "Image prompts that behave",
-      "dur": "6 min",
-      "blurb": "The anatomy of a controllable prompt: subject, style, composition, lighting, and hard constraints."
+      "t": "Use a Style Without Copying",
+      "dur": "5 min",
+      "blurb": "Work out what a few posters have in common, such as few colors, thick lines and empty space."
     },
     {
-      "t": "Copy that isn't lorem ipsum",
+      "t": "Say Where the Light Comes From",
       "dur": "5 min",
-      "blurb": "Draft realistic UX microcopy, empty states, and error messages so your mockups test true."
+      "blurb": "Change only the light and see how the mood of a picture changes."
     },
     {
-      "t": "Synthesize the feedback pile",
+      "t": "Choose the Right Shape for a Picture",
       "dur": "5 min",
-      "blurb": "Turn ten conflicting Slack comments into a prioritized, de-duplicated list of actual changes."
+      "blurb": "Name the place people will see it, from a tall phone screen to a wide banner."
     },
     {
-      "t": "Briefs and specs, faster",
+      "t": "Change One Thing, Keep the Rest",
       "dur": "5 min",
-      "blurb": "Draft a design brief with goals, audience, constraints, and success criteria in minutes."
+      "blurb": "Fix the one part that's wrong instead of starting over."
+    },
+    {
+      "t": "Words on a Poster",
+      "dur": "5 min",
+      "blurb": "See why AI misspells words inside a picture, and check them before it goes out."
     }
   ],
   "practice": {
@@ -184,10 +192,10 @@
     }
   ],
   "llmsBlurb": "How designers use AI for concept ideation, controllable image prompts, UX copy, feedback synthesis, and briefs — while taste stays human.",
-  "ctaHeading": "Practice the designer's AI playbook.",
-  "ctaBody": "Iro turns these moves into five-minute exercises with feedback — so writing a controllable image prompt or synthesizing feedback becomes a rep you've already done.",
+  "ctaHeading": "Practice image prompts in Iro.",
+  "ctaBody": "Iro's AI Image Generation path turns describing light, shape and style, and fixing one part of a picture, into five-minute lessons with feedback.",
   "datePublished": "2026-07-09",
-  "dateModified": "2026-08-18",
+  "dateModified": "2027-01-02",
   "hero": {
     "slug": "ai-for-designers-guide",
     "alt": "AI for designers. Illustrated with a stack of landscape prints.",

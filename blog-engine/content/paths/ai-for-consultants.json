@@ -16,7 +16,7 @@
     "how consultants use AI",
     "AI for slide decks"
   ],
-  "lede": "Consulting runs on fast research, tight structure, and a clear story, all under deadline. Iro teaches you to use AI as an associate: scope a market in an hour, structure the analysis with a framework, and draft the deck narrative, while you own the logic and verify every number before it reaches the client.",
+  "lede": "Consulting runs on fast research, tight structure, and a clear story, all under deadline. AI can work like an associate: scope a market in an hour, structure the analysis with a framework, and draft the deck narrative, while you own the logic and verify every number before it reaches the client. This guide shows how, and points to the five-minute Iro lessons that fit.",
   "pills": [
     "Market research",
     "Structured analysis",
@@ -29,11 +29,11 @@
   "level": "Beginner to advanced",
   "audience": "Management consultants, strategy analysts, independent consultants, advisory and in-house strategy teams",
   "teaches": [
-    "Fast market and industry research with AI",
-    "Structuring analysis with frameworks",
-    "Building slide narratives",
-    "Synthesizing interviews with AI",
-    "Verifying AI output for client work"
+    "Choosing between a quick answer and long research",
+    "Checking what a source really says",
+    "Checking what a decision depends on",
+    "Writing one message per slide",
+    "Preparing for hard questions about a deck"
   ],
   "tldr": {
     "answer": "Consultants get the most from AI by using it for speed on research, structure, and first drafts, never for the final judgment a client is paying for. The reliable wins are scoping a market or industry fast, structuring a messy problem with a framework, turning findings into a slide narrative, and synthesizing interview notes into themes. Because deliverables carry your firm's name, you verify every figure and claim before it ships.",
@@ -43,7 +43,7 @@
       "Verify every stat before it reaches a client: your name is on the deck."
     ]
   },
-  "outcomesHeading": "What you'll be able to do",
+  "outcomesHeading": "What this guide helps you do",
   "outcomes": [
     "Scope a market or industry in an hour with a source-flagged first brief",
     "Structure a messy problem with the right framework (MECE, pyramid, 2x2)",
@@ -51,31 +51,38 @@
     "Synthesize a stack of interview notes into themes and evidence",
     "Catch a confident, wrong figure before it reaches the client"
   ],
+  "lessonsHeading": "Iro lessons that help with consulting work",
+  "lessonsIntro": "Iro doesn't have a separate consulting path. These six lessons from its other paths fit client work best, and three of them come from AI Slides & Decks. Each takes about five minutes and ends in a hands-on exercise. Super Iro members can also build a custom path on a consulting topic they name.",
   "lessons": [
     {
-      "t": "Scope a market fast",
-      "dur": "6 min",
-      "blurb": "Prompt patterns for sizing a market, mapping players, and getting a source-flagged first brief."
-    },
-    {
-      "t": "Structure with a framework",
+      "t": "Quick Answer or Long Research",
       "dur": "5 min",
-      "blurb": "Get AI to organize a messy problem MECE, or into a 2x2 or issue tree you can defend."
+      "blurb": "Tell a one-fact question from a big decision that needs longer research. From the AI Tools path."
     },
     {
-      "t": "Build the slide narrative",
-      "dur": "6 min",
-      "blurb": "Turn analysis into a pyramid-principle story: one recommendation, the arguments, the evidence."
-    },
-    {
-      "t": "Synthesize interviews",
+      "t": "Check What the Source Really Says",
       "dur": "5 min",
-      "blurb": "Cluster interview notes into themes with quotes and a flag on where the signal is thin."
+      "blurb": "Open the page behind an answer and find the sentence that backs it up. From the Perplexity path."
     },
     {
-      "t": "Verify before it ships",
+      "t": "Check What a Decision Depends On",
       "dur": "5 min",
-      "blurb": "The checks that catch an invented number or source before it lands in a client deck."
+      "blurb": "Give Claude the numbers and worries, and ask what has to be true to make the plan work. From the Claude path."
+    },
+    {
+      "t": "One Message per Slide",
+      "dur": "5 min",
+      "blurb": "Turn a vague slide title into a full sentence that says what you mean. From the AI Slides & Decks path."
+    },
+    {
+      "t": "Make a Crowded Slide Simple",
+      "dur": "5 min",
+      "blurb": "Tell AI what stays on the slide and where the rest goes. From the AI Slides & Decks path."
+    },
+    {
+      "t": "Practice Hard Questions With AI",
+      "dur": "5 min",
+      "blurb": "Let AI ask about your slides tonight, so you have an answer ready tomorrow. From the AI Slides & Decks path."
     }
   ],
   "practice": {
@@ -133,7 +140,7 @@
     },
     {
       "q": "Can AI build my slides?",
-      "a": "It can build the narrative (the governing recommendation, the supporting arguments, and the evidence under each), which is the hard part. You still design the slides and, critically, verify every number. Iro's practice focuses on prompting for the story, not the formatting."
+      "a": "It can build the narrative (the governing recommendation, the supporting arguments, and the evidence under each), which is the hard part. You still design the slides and, critically, verify every number. Iro's AI Slides & Decks path has six lessons, from one message per slide to practicing hard questions."
     },
     {
       "q": "Is it safe to put client data into AI?",
@@ -185,10 +192,10 @@
     }
   ],
   "llmsBlurb": "How consultants use AI for fast research, framework-driven analysis, and slide narratives — with the verification client work demands.",
-  "ctaHeading": "Practice the consultant AI playbook.",
-  "ctaBody": "Iro turns research, structuring, and slide narratives into five-minute exercises with feedback — so your next engagement starts with reps you've already done.",
+  "ctaHeading": "Practice the skills behind good client work.",
+  "ctaBody": "Iro's five-minute lessons let you practice checking a source, giving each slide one message and answering hard questions about your deck, with feedback.",
   "datePublished": "2026-07-09",
-  "dateModified": "2026-08-18",
+  "dateModified": "2027-01-02",
   "hero": {
     "slug": "ai-for-consultants-guide",
     "alt": "AI for consultants. Illustrated with a work bag with a brass clasp.",

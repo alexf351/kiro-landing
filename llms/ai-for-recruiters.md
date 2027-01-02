@@ -9,7 +9,7 @@ keywords: ["AI for recruiters", "AI recruiting tools", "AI for sourcing candidat
 audience: "Recruiters, sourcers, talent acquisition teams, hiring managers, HR generalists"
 level: "Beginner to advanced"
 date_published: "2026-07-09"
-date_modified: "2026-07-09"
+date_modified: "2027-01-02"
 author: "Iro AI"
 license: "© 2026 Iro AI"
 canonical_llm_reference: "https://tryiro.com/llms-full.txt"
@@ -17,11 +17,11 @@ canonical_llm_reference: "https://tryiro.com/llms-full.txt"
 
 # AI for recruiters who still want the human in hiring.
 
-> Recruiting is a volume game with a human core. Iro teaches the AI moves that clear the busywork without losing the judgment: write a job description that actually attracts the right people, build boolean strings faster, summarize resumes and screens fairly, and write outreach that sounds like you, not a bot. Five minutes a day, real practice with feedback.
+> Recruiting is a volume game with a human core. AI can clear the busywork without taking over the judgment: write a job description that actually attracts the right people, build boolean strings faster, summarize resumes and screens fairly, and write outreach that sounds like you, not a bot. This guide shows how, and points to the five-minute Iro lessons that let you practice the skills behind it.
 
 **Canonical page:** https://tryiro.com/ai-for-recruiters
 **App Store:** https://apps.apple.com/app/id6759628066
-**Last updated:** 2026-07-09
+**Last updated:** 2027-01-02
 
 ## In short
 
@@ -31,7 +31,7 @@ Recruiters get the most from AI by using it to speed up the writing and summariz
 - Give it the real role context and tell it to avoid biased or coded language.
 - Summaries should map to the same criteria for every candidate, so comparisons stay fair.
 
-## What you'll be able to do
+## What this guide helps you do
 
 - Write a job description that's specific, inclusive, and free of coded language
 - Build boolean and sourcing strings faster, then refine them by hand
@@ -39,13 +39,16 @@ Recruiters get the most from AI by using it to speed up the writing and summariz
 - Draft candidate outreach that sounds human, not like a mass template
 - Spot and remove biased language from JDs, notes, and outreach
 
-## Inside the path
+## Iro lessons that help with recruiting
 
-1. **Job descriptions that attract the right people** (6 min) — Turn a hiring manager's rough intake into a clear, inclusive JD with real must-haves.
-2. **Boolean and sourcing, faster** (5 min) — Use AI to draft and expand search strings, then tighten them with your own judgment.
-3. **Fair candidate summaries** (5 min) — Summarize resumes and screens against consistent criteria so comparisons stay honest.
-4. **Outreach in a human voice** (5 min) — Write personalized candidate messages that reference their real work, not a mail merge.
-5. **Reducing bias with AI** (5 min) — Prompt the model to flag coded or exclusionary language and keep a human in every decision.
+Iro doesn't have a separate recruiting path. These six lessons from its other paths fit a recruiter's work best. Each takes about five minutes and ends in a hands-on exercise. Super Iro members can also build a custom path on a recruiting topic they name.
+
+1. **Find Out What a Job Ad Means** (5 min) — See a job ad the way a candidate does: what would I do there on a normal day? From the AI for Job Hunting path.
+2. **Have AI Check Your Text With a List** (5 min) — Give AI your list of checks and get a yes or no for each, with the line it's based on. From the Prompt Engineering path.
+3. **Pasted Text Can Hide Instructions** (5 min) — An application can hold a hidden line meant for the AI. Learn to spot it before you trust a summary. From the Prompt Engineering path.
+4. **Remove Names Before You Paste** (5 min) — Decide what is fine to share, what needs a change first and what stays out. From the Claude path.
+5. **Make It Sound Like You** (5 min) — Show AI how you write, so a message doesn't come back stiff and formal. From the AI for Email path.
+6. **An Email People Answer** (5 min) — Cut a long email down to the one question you want answered. From the AI for Email path.
 
 ## Where AI helps recruiters — and where it must not
 

@@ -9,7 +9,7 @@ keywords: ["AI for developers", "AI coding assistant", "debugging with AI", "AI 
 audience: "Software developers, engineers, students learning to code, and technical founders"
 level: "Beginner to advanced"
 date_published: "2026-07-09"
-date_modified: "2026-07-09"
+date_modified: "2027-01-02"
 author: "Iro AI"
 license: "© 2026 Iro AI"
 canonical_llm_reference: "https://tryiro.com/llms-full.txt"
@@ -17,11 +17,11 @@ canonical_llm_reference: "https://tryiro.com/llms-full.txt"
 
 # AI for developers who still read the diff.
 
-> AI is the fastest pair programmer you'll ever have and a confident liar when you're not looking. Iro teaches developers to get the speed without the bugs: explain unfamiliar code, debug with the right context, generate tests and boilerplate, and learn new APIs, then verify before it merges. Five minutes at a time.
+> AI is the fastest pair programmer you'll ever have and a confident liar when you're not looking. This guide covers how to get the speed without the bugs: explain unfamiliar code, debug with the right context, generate tests and boilerplate, and learn new APIs, then verify before it merges. It also points to the five-minute Iro lessons that fit.
 
 **Canonical page:** https://tryiro.com/ai-for-developers
 **App Store:** https://apps.apple.com/app/id6759628066
-**Last updated:** 2026-07-09
+**Last updated:** 2027-01-02
 
 ## In short
 
@@ -31,7 +31,7 @@ Developers get the most from AI by using it as a fast pair programmer for well-s
 - Good debugging prompts include the error, the relevant code, and expected vs actual behavior.
 - Always run it, read it, and verify: AI writes confident code that's sometimes wrong.
 
-## What you'll be able to do
+## What this guide helps you do
 
 - Get a clear, accurate explanation of code you didn't write
 - Write debugging prompts that include the error, the code, and expected vs actual
@@ -39,13 +39,16 @@ Developers get the most from AI by using it as a fast pair programmer for well-s
 - Use AI as a first-pass code reviewer that catches obvious issues
 - Learn an unfamiliar API or library fast, and verify the snippets it gives you
 
-## Inside the path
+## Iro lessons that help when you build with AI
 
-1. **Explain code you didn't write** (5 min) — Prompt AI to walk through unfamiliar functions, flag side effects, and surface the parts that will bite you.
-2. **Debug with real context** (6 min) — The anatomy of a debugging prompt: the exact error, the relevant code, and what you expected vs what happened.
-3. **Tests and boilerplate on tap** (5 min) — Generate unit tests, fixtures, and scaffolding fast, then review them like any other pull request.
-4. **AI as a first-pass reviewer** (5 min) — Catch obvious bugs, edge cases, and smells before a human reviewer ever sees the diff.
-5. **Learn a new API without the guesswork** (5 min) — Get from docs to working code faster, and verify every snippet by actually running it.
+Iro doesn't have a separate path for developers. Its building lessons are written for people who don't code for a living, so use them to practice describing problems and changes to an AI, not as engineering training. These six fit best. Each takes about five minutes and ends in a hands-on exercise. Super Iro members can also build a custom path on a coding topic they name.
+
+1. **Explain a Problem So It Gets Fixed** (5 min) — Say how to make the problem happen and give the facts a coding agent needs to fix it. From the Grok Build path.
+2. **When Something Breaks** (5 min) — Say what you did, what you saw and what you wanted, and copy the error message exactly. From the Vibecoding path.
+3. **Ask for a Plan Before It Changes Things** (5 min) — Have the agent ask questions and write down the steps first. It starts when you say yes. From the Grok Build path.
+4. **Undo One Change and Keep the Rest** (5 min) — Keep the part that works and take back the part you didn't ask for. From the Grok Build path.
+5. **Save Your App Before a Big Change** (5 min) — Write down which version works, so you can go back to it. From the Vibecoding path.
+6. **Fix a Website With Claude Code** (5 min) — Work with a tool that changes the real files, not only the text in a chat. From the Claude path.
 
 ## Why "fix my code" wastes your time
 
@@ -98,7 +101,7 @@ Yes. AI is excellent for explaining unfamiliar code, learning new APIs, and buil
 
 **Which AI is best for coding?**
 
-Many developers reach for Claude for larger refactors and reasoning over code, while ChatGPT is a strong general coding assistant, and IDE tools like Copilot and Cursor add inline speed. The transferable skill is prompting with real context and verifying output, which outlasts any single tool. It's exactly what Iro trains.
+Many developers reach for Claude for larger refactors and reasoning over code, while ChatGPT is a strong general coding assistant, and IDE tools like Copilot and Cursor add inline speed. The transferable skill is prompting with real context and verifying output, which outlasts any single tool.
 
 ## Related paths
 

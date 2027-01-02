@@ -9,7 +9,7 @@ keywords: ["AI for consultants", "AI for consulting", "AI consulting tools", "Ch
 audience: "Management consultants, strategy analysts, independent consultants, advisory and in-house strategy teams"
 level: "Beginner to advanced"
 date_published: "2026-07-09"
-date_modified: "2026-08-18"
+date_modified: "2027-01-02"
 author: "Iro AI"
 license: "© 2026 Iro AI"
 canonical_llm_reference: "https://tryiro.com/llms-full.txt"
@@ -17,11 +17,11 @@ canonical_llm_reference: "https://tryiro.com/llms-full.txt"
 
 # Use AI to research, structure, and draft faster.
 
-> Consulting runs on fast research, tight structure, and a clear story, all under deadline. Iro teaches you to use AI as an associate: scope a market in an hour, structure the analysis with a framework, and draft the deck narrative, while you own the logic and verify every number before it reaches the client.
+> Consulting runs on fast research, tight structure, and a clear story, all under deadline. AI can work like an associate: scope a market in an hour, structure the analysis with a framework, and draft the deck narrative, while you own the logic and verify every number before it reaches the client. This guide shows how, and points to the five-minute Iro lessons that fit.
 
 **Canonical page:** https://tryiro.com/ai-for-consultants
 **App Store:** https://apps.apple.com/app/id6759628066
-**Last updated:** 2026-08-18
+**Last updated:** 2027-01-02
 
 ## In short
 
@@ -31,7 +31,7 @@ Consultants get the most from AI by using it for speed on research, structure, a
 - Give AI a role, a framework, and the audience; you own the logic and the numbers.
 - Verify every stat before it reaches a client: your name is on the deck.
 
-## What you'll be able to do
+## What this guide helps you do
 
 - Scope a market or industry in an hour with a source-flagged first brief
 - Structure a messy problem with the right framework (MECE, pyramid, 2x2)
@@ -39,13 +39,16 @@ Consultants get the most from AI by using it for speed on research, structure, a
 - Synthesize a stack of interview notes into themes and evidence
 - Catch a confident, wrong figure before it reaches the client
 
-## Inside the path
+## Iro lessons that help with consulting work
 
-1. **Scope a market fast** (6 min) — Prompt patterns for sizing a market, mapping players, and getting a source-flagged first brief.
-2. **Structure with a framework** (5 min) — Get AI to organize a messy problem MECE, or into a 2x2 or issue tree you can defend.
-3. **Build the slide narrative** (6 min) — Turn analysis into a pyramid-principle story: one recommendation, the arguments, the evidence.
-4. **Synthesize interviews** (5 min) — Cluster interview notes into themes with quotes and a flag on where the signal is thin.
-5. **Verify before it ships** (5 min) — The checks that catch an invented number or source before it lands in a client deck.
+Iro doesn't have a separate consulting path. These six lessons from its other paths fit client work best, and three of them come from AI Slides & Decks. Each takes about five minutes and ends in a hands-on exercise. Super Iro members can also build a custom path on a consulting topic they name.
+
+1. **Quick Answer or Long Research** (5 min) — Tell a one-fact question from a big decision that needs longer research. From the AI Tools path.
+2. **Check What the Source Really Says** (5 min) — Open the page behind an answer and find the sentence that backs it up. From the Perplexity path.
+3. **Check What a Decision Depends On** (5 min) — Give Claude the numbers and worries, and ask what has to be true to make the plan work. From the Claude path.
+4. **One Message per Slide** (5 min) — Turn a vague slide title into a full sentence that says what you mean. From the AI Slides & Decks path.
+5. **Make a Crowded Slide Simple** (5 min) — Tell AI what stays on the slide and where the rest goes. From the AI Slides & Decks path.
+6. **Practice Hard Questions With AI** (5 min) — Let AI ask about your slides tonight, so you have an answer ready tomorrow. From the AI Slides & Decks path.
 
 ## Why AI fits consulting — and its one big risk
 
@@ -121,7 +124,7 @@ Name the framework. Ask it to organize your findings MECE, into an issue tree, a
 
 **Can AI build my slides?**
 
-It can build the narrative (the governing recommendation, the supporting arguments, and the evidence under each), which is the hard part. You still design the slides and, critically, verify every number. Iro's practice focuses on prompting for the story, not the formatting.
+It can build the narrative (the governing recommendation, the supporting arguments, and the evidence under each), which is the hard part. You still design the slides and, critically, verify every number. Iro's AI Slides & Decks path has six lessons, from one message per slide to practicing hard questions.
 
 **Is it safe to put client data into AI?**
 

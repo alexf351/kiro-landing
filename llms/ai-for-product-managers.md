@@ -9,7 +9,7 @@ keywords: ["AI for product managers", "AI for PMs", "AI product management", "Ch
 audience: "Product managers, associate PMs, product owners, founders wearing the product hat"
 level: "Beginner to advanced"
 date_published: "2026-07-09"
-date_modified: "2026-07-09"
+date_modified: "2027-01-02"
 author: "Iro AI"
 license: "© 2026 Iro AI"
 canonical_llm_reference: "https://tryiro.com/llms-full.txt"
@@ -17,11 +17,11 @@ canonical_llm_reference: "https://tryiro.com/llms-full.txt"
 
 # AI for product managers who ship.
 
-> The PM job is synthesis: turning a pile of feedback, data, and stakeholder opinions into one clear decision. Iro teaches you to use AI as a research and drafting partner (cluster feedback into themes, draft the PRD, tear down a competitor) while you keep the judgment and the roadmap.
+> The PM job is synthesis: turning a pile of feedback, data, and stakeholder opinions into one clear decision. AI can be your research and drafting partner (cluster feedback into themes, draft the PRD, tear down a competitor) while you keep the judgment and the roadmap. This guide shows how, and points to the five-minute Iro lessons that fit.
 
 **Canonical page:** https://tryiro.com/ai-for-product-managers
 **App Store:** https://apps.apple.com/app/id6759628066
-**Last updated:** 2026-07-09
+**Last updated:** 2027-01-02
 
 ## In short
 
@@ -31,7 +31,7 @@ Product managers get the most from AI by using it for synthesis and first drafts
 - Give AI the raw material and a structure; you keep the prioritization calls.
 - Make the model flag what it's inferring, since thin signal shouldn't drive a roadmap.
 
-## What you'll be able to do
+## What this guide helps you do
 
 - Cluster a pile of raw user feedback into named, counted themes
 - Draft a PRD or spec from your notes in minutes, not hours
@@ -39,13 +39,16 @@ Product managers get the most from AI by using it for synthesis and first drafts
 - Turn a messy analysis into a stakeholder update people actually read
 - Catch when AI is inventing a theme or a competitor feature
 
-## Inside the path
+## Iro lessons that help with product work
 
-1. **Feedback to themes** (6 min) — The prompt pattern that clusters raw reviews, tickets, and interviews into counted, named themes.
-2. **Draft the PRD** (6 min) — Turn your notes and constraints into a first-draft PRD you edit: problem, goals, scope, risks.
-3. **Tear down a competitor** (5 min) — Get past marketing copy to real feature gaps, positioning, and where you can win.
-4. **Prioritize with a framework** (5 min) — Use AI to score options against RICE or your own criteria, then make the call yourself.
-5. **The stakeholder update** (5 min) — Turn a week of noise into a crisp update: decisions, progress, risks, and asks.
+Iro doesn't have a separate product management path. These six lessons from its other paths fit a PM's work best. Each takes about five minutes and ends in a hands-on exercise. Super Iro members can also build a custom path on a product topic they name.
+
+1. **Use Your Customers' Own Words** (5 min) — Have AI search public posts and reviews for the exact sentences people write about their problem. From the AI for Marketing path.
+2. **Turn Messy Notes Into a Clear List** (5 min) — Put the facts from hard-to-read meeting notes into a list, a table or a message. From the AI Foundations path.
+3. **Watch Five People Use Your App** (5 min) — Give each tester one task, say nothing and see where they get stuck. From the Vibecoding path.
+4. **Ask What It Assumed** (5 min) — Ask how AI got its answer, so a guess doesn't pass for a finding. From the Prompt Engineering path.
+5. **Check What a Decision Depends On** (5 min) — Ask what has to be true for a plan to work before you commit to it. From the Claude path.
+6. **Ask Why Your Plan Could Fail** (5 min) — Pretend the plan has already failed and ask AI what happened. From the Prompt Engineering path.
 
 ## Why AI fits the PM job so well
 
@@ -93,7 +96,7 @@ No, and it shouldn't. AI can score options against a framework like RICE and sur
 
 **How do I stop AI from inventing competitor features?**
 
-Ask it to flag uncertainty and say where a claim comes from, then verify anything you'd act on against the actual product or docs. For teardowns especially, a confident wrong detail can send your roadmap the wrong way. Iro has a full path on spotting hallucinations.
+Ask it to flag uncertainty and say where a claim comes from, then verify anything you'd act on against the actual product or docs. For teardowns especially, a confident wrong detail can send your roadmap the wrong way. Iro's AI Foundations path has lessons on why AI makes things up and on checking the links under an answer.
 
 **Do I need to be technical to use AI as a PM?**
 

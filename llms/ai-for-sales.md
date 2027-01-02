@@ -9,7 +9,7 @@ keywords: ["AI for sales", "AI sales prospecting", "AI cold outreach", "AI for s
 audience: "Account executives, SDRs and BDRs, sales managers, founders who sell"
 level: "Beginner to advanced"
 date_published: "2026-07-09"
-date_modified: "2026-11-06"
+date_modified: "2027-01-02"
 author: "Iro AI"
 license: "© 2026 Iro AI"
 canonical_llm_reference: "https://tryiro.com/llms-full.txt"
@@ -17,11 +17,11 @@ canonical_llm_reference: "https://tryiro.com/llms-full.txt"
 
 # AI for sales reps who want more real conversations.
 
-> Quota doesn't care how busy you are. Iro teaches the AI moves that give a rep real leverage: research a prospect in minutes, write outreach they actually reply to, walk into every discovery call prepared, and turn messy call notes into a clean CRM update. Five minutes a day, real practice with feedback.
+> Quota doesn't care how busy you are. AI can give a rep real leverage: research a prospect in minutes, write outreach they actually reply to, walk into every discovery call prepared, and turn messy call notes into a clean CRM update. This guide shows how, and points to the five-minute Iro lessons that let you practice the skills behind it, with feedback.
 
 **Canonical page:** https://tryiro.com/ai-for-sales
 **App Store:** https://apps.apple.com/app/id6759628066
-**Last updated:** 2026-11-06
+**Last updated:** 2027-01-02
 
 ## In short
 
@@ -34,10 +34,10 @@ Salespeople get the most from AI by using it to prepare, not to blast. The highe
 ## Who Iro is for
 
 - **For:** Sales reps and account executives who want to use ChatGPT, Claude or Perplexity to prepare better, in about five minutes a day.
-- **What it fixes:** Generic AI outreach that buyers ignore. You practice prospect research, personalized first touches, discovery prep and objection rehearsal, with feedback.
-- **Not a fit if:** you want a tool that sends sequences or writes into your CRM, you need a full sales methodology course, or your team needs an admin dashboard.
+- **What it fixes:** Generic AI outreach that buyers ignore. You practice checking sources, writing short emails, preparing for a meeting and rehearsing a hard talk, with feedback.
+- **Not a fit if:** you want a tool that sends sequences or writes into your CRM, you need a full sales course (Iro has no separate sales path), or your team needs an admin dashboard.
 
-## What will you be able to do with AI in sales?
+## What does this guide help you do with AI in sales?
 
 - Research a prospect and their company in a few minutes, not half an hour
 - Write first-touch outreach tied to something specific about the account
@@ -45,13 +45,16 @@ Salespeople get the most from AI by using it to prepare, not to blast. The highe
 - Rehearse tough objections before you're live on the call
 - Turn a messy call recording or notes into a clean CRM update and next steps
 
-## What's inside the AI for sales path?
+## Which Iro lessons help with sales work?
 
-1. **Research a prospect in five minutes** (5 min) — Prompt patterns that pull the account's context, likely pain, and a hook worth opening with.
-2. **Outreach that isn't spam** (6 min) — Write short, personalized first-touch messages with one observation, one outcome, and one ask.
-3. **Walk into discovery prepared** (5 min) — Use AI to draft discovery questions and a hypothesis about what this buyer actually needs.
-4. **Rehearse objections before the call** (5 min) — Turn AI into a skeptical prospect and practice handling price, timing, and 'we already use X.'
-5. **Notes to CRM in one pass** (5 min) — Convert raw call notes into a structured summary, next steps, and a clean CRM update.
+Iro doesn't have a separate sales path. These six lessons from its other paths fit sales work best. Each takes about five minutes and ends in a hands-on exercise. Super Iro members can also build a custom path on a sales topic they name.
+
+1. **Check What the Source Really Says** (5 min) — Open the page behind an answer and find the sentence that backs it up, before you repeat it to a buyer. From the Perplexity path.
+2. **Use Your Customers' Own Words** (5 min) — Have AI search public posts and reviews for the exact sentences people write about their problem. From the AI for Marketing path.
+3. **An Email People Answer** (5 min) — Cut a long email down to the one question you want answered. From the AI for Email path.
+4. **Ready for a Meeting in Ten Minutes** (5 min) — Turn a pile of files and emails into half a page of notes you can read on the way. From the Claude path.
+5. **Practice a Hard Talk Out Loud** (5 min) — Let Claude play an unhappy customer in voice mode, so you've said your answers once before the real talk. From the Claude path.
+6. **Meeting Notes When You Took None** (5 min) — Tell AI what you remember in any order and let it ask for the rest. From the AI for Productivity path.
 
 ## What's the best way for a salesperson to learn AI?
 
@@ -65,7 +68,7 @@ A sensible order to learn it in:
 - **Rehearse objections.** Have the model play a skeptical buyer on price, timing and "we already use X."
 - **Clean up notes.** Turn call notes into a CRM-ready summary and next steps.
 
-**Where Iro fits, and where it doesn't.** Iro turns each of those steps into a five-minute exercise where you pick or write the prompt and get feedback. It does not connect to your CRM, send email for you or teach a sales methodology, so pair it with the process your team already runs.
+**Where Iro fits, and where it doesn't.** Iro has five-minute lessons on the skills under those steps: checking a source, writing an email people answer, getting ready for a meeting, rehearsing a hard talk and writing up notes. They aren't written for sales only, and there is no separate sales path. Iro does not connect to your CRM, send email for you or teach a sales methodology, so pair it with the process your team already runs.
 
 ## Why does most AI sales outreach get ignored?
 
@@ -122,7 +125,7 @@ No. Buyers still buy from people they trust, and AI can't build that relationshi
 
 **What's the best way for a salesperson to learn AI?**
 
-Practise on your own pipeline a few minutes a day rather than in a one-off workshop: research one account and verify the facts, write short first touches with one observation and one ask, prep discovery questions, rehearse objections with the model as a skeptical buyer, and turn call notes into CRM updates. Iro drills these as five-minute exercises with feedback; it does not connect to your CRM or send email.
+Practise on your own pipeline a few minutes a day rather than in a one-off workshop: research one account and verify the facts, write short first touches with one observation and one ask, prep discovery questions, rehearse objections with the model as a skeptical buyer, and turn call notes into CRM updates. Iro has five-minute lessons on the skills underneath, such as checking a source, writing an email people answer and rehearsing a hard talk. It has no separate sales path, and it does not connect to your CRM or send email.
 
 ## Related paths
 

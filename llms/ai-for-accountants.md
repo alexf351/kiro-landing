@@ -9,7 +9,7 @@ keywords: ["best app to learn AI for accountants", "AI course for accountants", 
 audience: "Accountants, bookkeepers, controllers, tax preparers, finance teams"
 level: "Beginner to advanced"
 date_published: "2026-07-09"
-date_modified: "2026-12-31"
+date_modified: "2027-01-02"
 author: "Iro AI"
 license: "© 2026 Iro AI"
 canonical_llm_reference: "https://tryiro.com/llms-full.txt"
@@ -17,11 +17,11 @@ canonical_llm_reference: "https://tryiro.com/llms-full.txt"
 
 # AI for accountants who still have to tie out.
 
-> Accounting runs on numbers that have to be right, and AI is a confident guesser, so it can't be your calculator. What it can be is a fast assistant that writes and explains a tricky formula, turns dense guidance into a plain-English summary, drafts the client email, and helps you clean messy data. Iro teaches you where AI saves real time and where you tie out the numbers yourself.
+> Accounting runs on numbers that have to be right, and AI is a confident guesser, so it can't be your calculator. What it can be is a fast assistant that writes and explains a tricky formula, turns dense guidance into a plain-English summary, drafts the client email, and helps you clean messy data. This guide shows where AI saves real time and where you tie out the numbers yourself, and Iro's Excel + AI path lets you practice the spreadsheet half.
 
 **Canonical page:** https://tryiro.com/ai-for-accountants
 **App Store:** https://apps.apple.com/app/id6759628066
-**Last updated:** 2026-12-31
+**Last updated:** 2027-01-02
 
 ## In short
 

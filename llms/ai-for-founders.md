@@ -9,7 +9,7 @@ keywords: ["AI for founders", "AI for startups", "AI tools for founders", "how f
 audience: "Startup founders, solo founders, indie hackers, early-stage operators"
 level: "Beginner to advanced"
 date_published: "2026-07-09"
-date_modified: "2026-08-18"
+date_modified: "2027-01-02"
 author: "Iro AI"
 license: "© 2026 Iro AI"
 canonical_llm_reference: "https://tryiro.com/llms-full.txt"
@@ -17,11 +17,11 @@ canonical_llm_reference: "https://tryiro.com/llms-full.txt"
 
 # AI for founders who need to move fast.
 
-> You don't have a team of ten. You have you. Iro turns AI into your force multiplier: research a market in an hour, draft the deck, unblock the code, and answer support without hiring for it. Learn the moves that actually save time, five minutes at a time.
+> You don't have a team of ten. You have you. AI can be your force multiplier: research a market in an hour, draft the deck, unblock the code, and answer support without hiring for it. This guide covers the moves that actually save time, and Iro's AI for Business path lets you practice the basics, five minutes at a time.
 
 **Canonical page:** https://tryiro.com/ai-for-founders
 **App Store:** https://apps.apple.com/app/id6759628066
-**Last updated:** 2026-08-18
+**Last updated:** 2027-01-02
 
 ## In short
 
@@ -31,7 +31,7 @@ Founders get the most from AI by treating it as a tireless junior teammate: give
 - Always give the model context a new hire would need, then check its work.
 - The skill that compounds is prompting judgment, not collecting magic prompts.
 
-## What you'll be able to do
+## What this guide helps you do
 
 - Research a market, competitor, or customer segment in under an hour
 - Turn a rough idea into a first-draft landing page, email, or deck
@@ -39,13 +39,16 @@ Founders get the most from AI by treating it as a tireless junior teammate: give
 - Spot when AI output is confident but wrong, before it costs you
 - Build a repeatable AI workflow for the tasks you do every week
 
-## Inside the path
+## Lessons for founders in Iro's AI for Business path
 
-1. **AI as your first hire** (5 min) — Where AI genuinely saves a founder time, plus the jobs you should never fully hand off.
-2. **Research a market in an hour** (6 min) — Prompt patterns for sizing a market, mapping competitors, and finding customer pain.
-3. **First drafts that don't sound like a robot** (5 min) — Get usable copy for your site, emails, and deck by giving the model your voice and constraints.
-4. **Pressure-test your own thinking** (5 min) — Use AI as a skeptical advisor: red-team your pitch, pricing, and assumptions.
-5. **Build your founder AI workflow** (5 min) — Turn your weekly repetitive tasks into a set of reusable prompts and checks.
+Iro's AI for Business path has 15 lessons about starting and running a small business with AI. These six fit founders best. Each takes about five minutes and ends in a hands-on exercise. Super Iro members can also build a custom path on a founder topic they name, such as fundraising, which Iro has no lessons on.
+
+1. **Would Anybody Pay for It?** (5 min) — Get past "great idea!" by asking people about what they already did.
+2. **Compare Businesses Near You** (5 min) — Have AI search the web and put your competitors in a table with links you can check.
+3. **Say What You Sell** (5 min) — Write one sentence a stranger understands: what you do, for whom, and what is different afterwards.
+4. **Find Your Price** (5 min) — Work out what the job costs you, what others charge and what it's worth to the customer.
+5. **Your First Ten Customers** (5 min) — Start with ten people close to you, each with a short message of their own.
+6. **Let Repeat Jobs Run by Themselves** (5 min) — Do a job by hand three times, write down the steps, then let AI do the ones that never change.
 
 ## Why founders get uneven results from AI
 
@@ -125,7 +128,7 @@ It shouldn't. AI is excellent for first drafts and for pressure-testing your thi
 
 **How do I stop AI from making things up in research?**
 
-Ask it to flag uncertainty, request sources, and verify any number or claim you'd act on. Iro has a full path on spotting hallucinations, because for founders a confident wrong answer is expensive.
+Ask it to flag uncertainty, request sources, and verify any number or claim you'd act on. Iro's AI Foundations path has lessons on why AI makes things up and on checking the links under an answer, because for founders a confident wrong answer is expensive.
 
 **How much time does this take to learn?**
 

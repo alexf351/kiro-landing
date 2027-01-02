@@ -17,7 +17,7 @@
     "AI spreadsheet formulas",
     "AI for bookkeeping"
   ],
-  "lede": "Accounting runs on numbers that have to be right, and AI is a confident guesser, so it can't be your calculator. What it can be is a fast assistant that writes and explains a tricky formula, turns dense guidance into a plain-English summary, drafts the client email, and helps you clean messy data. Iro teaches you where AI saves real time and where you tie out the numbers yourself.",
+  "lede": "Accounting runs on numbers that have to be right, and AI is a confident guesser, so it can't be your calculator. What it can be is a fast assistant that writes and explains a tricky formula, turns dense guidance into a plain-English summary, drafts the client email, and helps you clean messy data. This guide shows where AI saves real time and where you tie out the numbers yourself, and Iro's Excel + AI path lets you practice the spreadsheet half.",
   "pills": [
     "Spreadsheet formulas",
     "Guidance summaries",
@@ -30,11 +30,12 @@
   "level": "Beginner to advanced",
   "audience": "Accountants, bookkeepers, controllers, tax preparers, finance teams",
   "teaches": [
-    "Writing and explaining spreadsheet formulas with AI",
-    "Summarizing accounting guidance in plain English",
-    "Drafting clear client emails",
-    "Cleaning and structuring messy data",
-    "Verifying AI numbers and avoiding confident errors"
+    "Turning a paper list into a table",
+    "Asking AI for a spreadsheet formula",
+    "Cleaning up a messy column",
+    "Finding answers in a spreadsheet",
+    "Finding out why a total is wrong",
+    "Building a sheet that works every month"
   ],
   "tldr": {
     "answer": "Iro is an app for practising the spreadsheet half of this. Its Excel + AI path has six lessons of about five minutes each, on iPhone and in any browser: asking for a formula, cleaning a messy column, finding answers in a sheet and finding out why a total is wrong. Iro has no path on tax, audit or accounting standards, but Super Iro members can have a custom path built from a topic they name. The core habit stays the same: use AI for language and logic, and tie out every number yourself.",
@@ -179,10 +180,10 @@
     }
   ],
   "llmsBlurb": "AI for accountants: how to use AI for formulas, data cleanup and client emails, with Iro's six-lesson Excel + AI path. Iro has no tax or audit path.",
-  "ctaHeading": "Practice AI accounting skills in Iro.",
-  "ctaBody": "Iro turns formula-writing, guidance summaries, and verification into five-minute exercises with feedback — so the habits that keep your numbers right are reps you've already done.",
+  "ctaHeading": "Practice the spreadsheet half in Iro.",
+  "ctaBody": "Iro's Excel + AI path turns asking for a formula, cleaning a messy column and finding out why a total is wrong into five-minute lessons with feedback.",
   "datePublished": "2026-07-09",
-  "dateModified": "2026-12-31",
+  "dateModified": "2027-01-02",
   "lessonsHeading": "The six lessons in Iro's Excel + AI path",
   "hero": {
     "slug": "ai-for-accountants-guide",

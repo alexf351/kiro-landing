@@ -6,7 +6,7 @@ site_url: "https://tryiro.com"
 app_store: "https://apps.apple.com/app/id6759628066"
 language: en-US
 keywords: ["healthcare", "clinical AI literacy"]
-last_updated: "2026-11-25"
+last_updated: "2027-01-02"
 author: "Iro AI"
 license: "© 2026 Iro AI"
 canonical_llm_reference: "https://tryiro.com/llms-full.txt"
@@ -14,11 +14,11 @@ canonical_llm_reference: "https://tryiro.com/llms-full.txt"
 
 # AI fluency for healthcare work.
 
-> Iro teaches clinicians, students, and healthcare operators how to use AI tools — ChatGPT, Claude, Gemini, Perplexity — for research, drafting, and admin support, with a clear-eyed view of limits. Iro is not medical advice.
+> Learn to use ChatGPT, Claude, Gemini and Perplexity for plain-language letters, patient notices and visit preparation, with a clear view of the limits. Not medical advice.
 
 **Canonical page:** https://tryiro.com/ai-for-healthcare
 **App Store:** https://apps.apple.com/app/id6759628066
-**Last updated:** 2026-11-25
+**Last updated:** 2027-01-02
 
 ## How can nurses learn to use AI at work? Is there an app for that?
 
@@ -35,14 +35,17 @@ Healthcare AI use is high-context and high-stakes. The same tools that can summa
 Iro is not medical advice and is not a replacement for clinical training, professional medical education, or your organization's compliance, privacy, and patient-safety policies.
 ## What you practice in Iro
 
-- Summarizing literature, guidelines, and patient education materials.
-- Drafting referral letters, follow-up plans, and patient-facing language.
-- Catching hallucinations in dosages, drug names, contraindications, and citations.
-- Using AI for administrative work (scheduling, intake, documentation prompts).
-- Understanding when AI should not be used in a clinical workflow.
+- Putting a medical letter into plain words.
+- Planning the ten minutes you get with a doctor.
+- Writing a notice patients understand, without any patient data.
+- Staying calm with an upset visitor at the front desk.
+- Preparing for a family member's appointment.
+
+Iro has no lessons on summarizing clinical literature, checking dosages or charting.
+
 ## Who this is for
 
-The healthcare path is built for clinicians, residents, medical students, nurses, allied-health professionals, and healthcare operators who handle research, documentation, or patient-facing comms. It pairs well with AI for managers and prompt engineering.
+The healthcare path is for people who work at a clinic, above all at the front desk or with patient letters and notices, and for patients and the relatives who go with them. It pairs well with AI for managers and prompt engineering.
 
 ## FAQ
 
@@ -62,7 +65,7 @@ Not in the way Iro itself works — Iro is a learning app. For any real clinical
 No. It builds practical AI fluency on top of, not instead of, formal training and your organization's policies.
 
 **Which AI tools does the healthcare path cover?**  
-Skills transfer across ChatGPT, Claude, Gemini, and Perplexity, plus general AI workflow patterns useful in research and documentation.
+The lessons work with any general assistant, such as ChatGPT, Claude, Gemini or Perplexity. They don't cover clinical scribes or charting tools.
 
 ## Related
 

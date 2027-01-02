@@ -9,7 +9,7 @@ keywords: ["AI for data analysts", "AI for data analysis", "ChatGPT for SQL", "A
 audience: "Data analysts, business and BI analysts, analytics engineers, ops and finance analysts who live in SQL and spreadsheets"
 level: "Beginner to advanced"
 date_published: "2026-07-09"
-date_modified: "2026-11-06"
+date_modified: "2027-01-02"
 author: "Iro AI"
 license: "© 2026 Iro AI"
 canonical_llm_reference: "https://tryiro.com/llms-full.txt"
@@ -17,11 +17,11 @@ canonical_llm_reference: "https://tryiro.com/llms-full.txt"
 
 # Use AI to write SQL, clean data, and explain results.
 
-> A data analyst's day is SQL, spreadsheets, cleanup, and explaining the answer to people who don't speak SQL. AI can write the query, fix the formula, and translate a result into plain English, as long as you give it the schema and check its work. Iro teaches the prompts and the sanity checks so the numbers you ship are right.
+> A data analyst's day is SQL, spreadsheets, cleanup, and explaining the answer to people who don't speak SQL. AI can write the query, fix the formula, and translate a result into plain English, as long as you give it the schema and check its work. This guide covers the prompts and the sanity checks, and Iro's five-minute lessons let you practice the spreadsheet and checking side.
 
 **Canonical page:** https://tryiro.com/ai-for-data-analysts
 **App Store:** https://apps.apple.com/app/id6759628066
-**Last updated:** 2026-11-06
+**Last updated:** 2027-01-02
 
 ## In short
 
@@ -33,11 +33,11 @@ AI is a strong pair for data analysts: describe the result and give it your sche
 
 ## Who Iro is for
 
-- **For:** Data analysts who want AI to write and fix SQL and formulas, clean data and explain results, without shipping wrong numbers.
-- **What it fixes:** Queries that run but answer the wrong question. You practice giving the model your schema, checking its output and explaining results to non-technical readers.
-- **Not a fit if:** you want to learn Python, statistics or machine learning (DataCamp or Coursera fit better), or you need a tool that runs queries on your own data.
+- **For:** Data analysts who want to practice getting formulas, clean columns and checked numbers out of AI, in about five minutes a day.
+- **What it fixes:** Numbers that look right and aren't. You practice describing your columns, asking which rows AI used and finding out why a total is wrong.
+- **Not a fit if:** you want lessons on SQL, Python, statistics or machine learning (DataCamp or Coursera fit better), or you need a tool that runs queries on your own data.
 
-## What you'll be able to do
+## What this guide helps you do
 
 - Turn a plain-English question into working SQL against your schema
 - Debug a query that errors or quietly returns the wrong numbers
@@ -45,13 +45,16 @@ AI is a strong pair for data analysts: describe the result and give it your sche
 - Explain a result in plain English for a non-technical stakeholder
 - Choose the right chart and sanity-check a number before you ship it
 
-## Inside the path
+## Iro lessons that help with data work
 
-1. **Describe the query, give the schema** (6 min) — The prompt pattern that turns a question into correct SQL: table names, types, and a sample row.
-2. **Debug a broken query** (5 min) — Paste the query, the error or the wrong result, and your schema; get a fix you understand.
-3. **Formulas without the fight** (5 min) — Get the exact spreadsheet formula for a real column layout, with the edge cases handled.
-4. **Explain it in plain English** (5 min) — Turn a result into a clear takeaway for a stakeholder who doesn't read SQL.
-5. **Sanity-check before you ship** (5 min) — The quick tests that catch a query that runs but silently answers the wrong question.
+Iro doesn't have a data analyst path, and it has no SQL lessons. These six lessons from its other paths cover spreadsheets, checking numbers and showing results. Each takes about five minutes and ends in a hands-on exercise. Super Iro members can also build a custom path on a data topic they name.
+
+1. **Ask AI for the Formula You Need** (5 min) — Say what's in each column and what you want to know, and get a formula you can test. From the Excel + AI path.
+2. **Clean Up a Messy Column** (5 min) — Show AI one clean row and let it do the others. From the Excel + AI path.
+3. **Find Out Why a Total Is Wrong** (5 min) — Track down the old number typed into a formula when no error message shows. From the Excel + AI path.
+4. **Ask Good Questions About Your Numbers** (5 min) — Say what each column means and what you want to decide, then ask which rows AI used. From the Prompt Engineering path.
+5. **Check the Numbers AI Gives You** (5 min) — Let AI turn receipts into a table, then check its math. From the AI Foundations path.
+6. **A Chart, a Photo or Only Words?** (5 min) — Pick what a slide needs to make your point. From the AI Slides & Decks path.
 
 ## The best way for a data analyst to learn AI
 
@@ -65,7 +68,7 @@ A sensible order to learn it in:
 - **Pick the chart.** Say what comparison the reader needs to see.
 - **Build a checking habit.** Row counts, totals and a spot-checked row before anything ships.
 
-**Where Iro fits, and where it doesn't.** Iro drills these as five-minute exercises with feedback. It does not run queries on your data or connect to your warehouse, and it is not a data science course: for Python, statistics or building models, DataCamp or Coursera fit better.
+**Where Iro fits, and where it doesn't.** Iro has five-minute lessons on the spreadsheet and checking side: formulas, messy columns, wrong totals and questions about your numbers. It has no SQL lessons. It does not run queries on your data or connect to your warehouse, and it is not a data science course: for SQL courses, Python, statistics or building models, DataCamp or Coursera fit better.
 
 ## Why AI is a great pair for data work — and where it lies
 
@@ -121,7 +124,7 @@ Be careful with sensitive or personal data. Check your company's policy and the 
 
 **What's the best way for a data analyst to learn AI?**
 
-Practise on your own work: give the model your schema, metric definitions and a sample row, have it write or fix the SQL or formula, then check row counts and totals before anything ships. Learn explaining results and choosing charts next. Iro drills these as five-minute exercises with feedback; for Python, statistics or machine learning, DataCamp or Coursera fit better.
+Practise on your own work: give the model your schema, metric definitions and a sample row, have it write or fix the SQL or formula, then check row counts and totals before anything ships. Learn explaining results and choosing charts next. Iro has five-minute lessons on formulas, messy columns and wrong totals, but none on SQL; for SQL, Python, statistics or machine learning, DataCamp or Coursera fit better.
 
 ## Related paths
 

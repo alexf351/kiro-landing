@@ -16,7 +16,7 @@
     "ChatGPT for recruiters",
     "AI recruiting prompts"
   ],
-  "lede": "Recruiting is a volume game with a human core. Iro teaches the AI moves that clear the busywork without losing the judgment: write a job description that actually attracts the right people, build boolean strings faster, summarize resumes and screens fairly, and write outreach that sounds like you, not a bot. Five minutes a day, real practice with feedback.",
+  "lede": "Recruiting is a volume game with a human core. AI can clear the busywork without taking over the judgment: write a job description that actually attracts the right people, build boolean strings faster, summarize resumes and screens fairly, and write outreach that sounds like you, not a bot. This guide shows how, and points to the five-minute Iro lessons that let you practice the skills behind it.",
   "pills": [
     "Job descriptions",
     "Boolean & sourcing",
@@ -29,11 +29,11 @@
   "level": "Beginner to advanced",
   "audience": "Recruiters, sourcers, talent acquisition teams, hiring managers, HR generalists",
   "teaches": [
-    "Writing job descriptions with AI",
-    "Building boolean and sourcing queries",
-    "Summarizing resumes and screens fairly",
-    "Writing human-voiced candidate outreach",
-    "Reducing bias in AI-assisted hiring"
+    "Reading a job ad the way a candidate does",
+    "Checking a text against a list with AI",
+    "Spotting hidden instructions in pasted text",
+    "Removing names before pasting",
+    "Writing messages in your own voice"
   ],
   "tldr": {
     "answer": "Recruiters get the most from AI by using it to speed up the writing and summarizing, not to make hiring decisions. The strongest uses are drafting clear, inclusive job descriptions, building boolean and sourcing queries, summarizing resumes and screen notes against consistent criteria, and writing candidate outreach in a genuinely human voice. Give the model role context and explicit fairness instructions, and always keep a human in the decision.",
@@ -43,7 +43,7 @@
       "Summaries should map to the same criteria for every candidate, so comparisons stay fair."
     ]
   },
-  "outcomesHeading": "What you'll be able to do",
+  "outcomesHeading": "What this guide helps you do",
   "outcomes": [
     "Write a job description that's specific, inclusive, and free of coded language",
     "Build boolean and sourcing strings faster, then refine them by hand",
@@ -51,31 +51,38 @@
     "Draft candidate outreach that sounds human, not like a mass template",
     "Spot and remove biased language from JDs, notes, and outreach"
   ],
+  "lessonsHeading": "Iro lessons that help with recruiting",
+  "lessonsIntro": "Iro doesn't have a separate recruiting path. These six lessons from its other paths fit a recruiter's work best. Each takes about five minutes and ends in a hands-on exercise. Super Iro members can also build a custom path on a recruiting topic they name.",
   "lessons": [
     {
-      "t": "Job descriptions that attract the right people",
-      "dur": "6 min",
-      "blurb": "Turn a hiring manager's rough intake into a clear, inclusive JD with real must-haves."
+      "t": "Find Out What a Job Ad Means",
+      "dur": "5 min",
+      "blurb": "See a job ad the way a candidate does: what would I do there on a normal day? From the AI for Job Hunting path."
     },
     {
-      "t": "Boolean and sourcing, faster",
+      "t": "Have AI Check Your Text With a List",
       "dur": "5 min",
-      "blurb": "Use AI to draft and expand search strings, then tighten them with your own judgment."
+      "blurb": "Give AI your list of checks and get a yes or no for each, with the line it's based on. From the Prompt Engineering path."
     },
     {
-      "t": "Fair candidate summaries",
+      "t": "Pasted Text Can Hide Instructions",
       "dur": "5 min",
-      "blurb": "Summarize resumes and screens against consistent criteria so comparisons stay honest."
+      "blurb": "An application can hold a hidden line meant for the AI. Learn to spot it before you trust a summary. From the Prompt Engineering path."
     },
     {
-      "t": "Outreach in a human voice",
+      "t": "Remove Names Before You Paste",
       "dur": "5 min",
-      "blurb": "Write personalized candidate messages that reference their real work, not a mail merge."
+      "blurb": "Decide what is fine to share, what needs a change first and what stays out. From the Claude path."
     },
     {
-      "t": "Reducing bias with AI",
+      "t": "Make It Sound Like You",
       "dur": "5 min",
-      "blurb": "Prompt the model to flag coded or exclusionary language and keep a human in every decision."
+      "blurb": "Show AI how you write, so a message doesn't come back stiff and formal. From the AI for Email path."
+    },
+    {
+      "t": "An Email People Answer",
+      "dur": "5 min",
+      "blurb": "Cut a long email down to the one question you want answered. From the AI for Email path."
     }
   ],
   "practice": {
@@ -169,10 +176,10 @@
     }
   ],
   "llmsBlurb": "How recruiters use AI to write JDs, source candidates, summarize screens fairly, and reach out in a human voice.",
-  "ctaHeading": "Practice the recruiting AI playbook.",
-  "ctaBody": "Iro turns JD writing, sourcing, fair summaries, and human-voiced outreach into five-minute reps with feedback — so the AI speeds up your work without taking over the judgment.",
+  "ctaHeading": "Practice the skills behind good recruiting.",
+  "ctaBody": "Iro's five-minute lessons let you practice checking a text against a list, taking names out before you paste and writing messages people answer, with feedback.",
   "datePublished": "2026-07-09",
-  "dateModified": "2026-07-09",
+  "dateModified": "2027-01-02",
   "hero": {
     "slug": "ai-for-recruiters-guide",
     "alt": "Recruiting with AI. Illustrated with an envelope with a check mark.",
