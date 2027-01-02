@@ -15,7 +15,7 @@
     "AI legal document summary",
     "AI for attorneys"
   ],
-  "lede": "AI won't practice law for you, and it will happily invent a case that doesn't exist. Used well, though, it's the fastest paralegal you've ever had: it reads a 60-page agreement in seconds, drafts a first-pass clause, and turns dense statute into plain English. Iro teaches you to get that advantage safely: AI drafts and summarizes, and you stay responsible for the law.",
+  "lede": "AI won't practice law for you, and it will happily invent a case that doesn't exist. Used well, though, it's the fastest paralegal you've ever had: it reads a 60-page agreement in seconds, drafts a first-pass clause, and turns dense statute into plain English. This guide shows how to get that advantage safely, with the five-minute Iro lessons that fit: AI drafts and summarizes, and you stay responsible for the law.",
   "pills": [
     "Document summaries",
     "First-draft clauses",
@@ -28,11 +28,12 @@
   "level": "Beginner to advanced",
   "audience": "Lawyers, paralegals, in-house counsel, law students, legal operations",
   "teaches": [
-    "Summarizing long legal documents with AI",
-    "Drafting first-pass clauses and correspondence",
-    "Explaining legal concepts in plain language",
-    "Verifying AI citations and spotting invented case law",
-    "Prompting for scope and uncertainty flags"
+    "Asking a question about a long document",
+    "Comparing two versions of a contract",
+    "Finding the rules that apply to a case",
+    "Telling what AI read from what it guessed",
+    "Understanding why AI makes things up",
+    "Removing names before pasting"
   ],
   "tldr": {
     "answer": "Lawyers get the most from AI by using it to summarize, draft, and explain, never to be the final authority on the law. It reads long documents and returns plain-English summaries, produces first-pass clauses and client emails, and gives you a research starting point, but every citation, case name, and legal conclusion has to be verified against a real source before it leaves your desk. This is a productivity tool, not legal advice.",
@@ -42,7 +43,7 @@
       "AI drafts; the lawyer verifies and stays responsible for the advice."
     ]
   },
-  "outcomesHeading": "What you'll be able to do",
+  "outcomesHeading": "What this guide helps you do",
   "outcomes": [
     "Summarize a long contract or filing into plain-English bullet points with the key risks flagged",
     "Draft a first-pass clause, letter, or client email you can then edit and own",
@@ -50,31 +51,38 @@
     "Write prompts that constrain scope and force the model to flag its own uncertainty",
     "Catch invented citations and hallucinated case law before they ever reach a filing"
   ],
+  "lessonsHeading": "Iro lessons that help with legal work",
+  "lessonsIntro": "Iro doesn't have a separate legal path, and its lessons don't teach law. These six lessons from its other paths fit document work best. Each takes about five minutes and ends in a hands-on exercise. Super Iro members can also build a custom path on a legal topic they name.",
   "lessons": [
     {
-      "t": "Summarize without missing the risk",
-      "dur": "6 min",
-      "blurb": "Prompt patterns for turning long agreements and filings into plain-English summaries that surface the clauses that matter."
-    },
-    {
-      "t": "First-draft clauses and correspondence",
+      "t": "Ask a Question About a Long Document",
       "dur": "5 min",
-      "blurb": "Get usable first drafts of clauses, engagement letters, and client emails by giving the model your constraints and voice."
+      "blurb": "Put the long text first and your question at the end, the order the makers of Claude and Gemini recommend. From the Prompt Engineering path."
     },
     {
-      "t": "Explain the law in plain English",
+      "t": "What Changed in Your New Contract?",
       "dur": "5 min",
-      "blurb": "Translate statute, jargon, and dense provisions into something a client or junior can follow."
+      "blurb": "Give Claude the old contract and the new one, and ask what changed. From the Claude path."
     },
     {
-      "t": "The hallucinated-citation trap",
-      "dur": "6 min",
-      "blurb": "Why AI invents realistic-looking case names and how to make verification a non-negotiable step."
-    },
-    {
-      "t": "Research starting points, not answers",
+      "t": "Find the Rules That Apply to You",
       "dur": "5 min",
-      "blurb": "Use AI to map issues and generate leads to check, then confirm every one against a real source."
+      "blurb": "Ask what a 40-page set of rules means for one case, with page numbers you can check. From the Claude path."
+    },
+    {
+      "t": "What Claude Read and What It Guessed",
+      "dur": "5 min",
+      "blurb": "Ask where each sentence comes from: what it read, what it guessed and what it doesn't know. From the Claude path."
+    },
+    {
+      "t": "Why AI Makes Things Up",
+      "dur": "5 min",
+      "blurb": "See how AI writes one likely word after another, which is why an invented citation looks real. From the AI Foundations path."
+    },
+    {
+      "t": "Remove Names Before You Paste",
+      "dur": "5 min",
+      "blurb": "Decide what is fine to share, what needs a change first and what stays out. From the Claude path."
     }
   ],
   "practice": {
@@ -124,11 +132,11 @@
     },
     {
       "q": "Why does AI make up case law?",
-      "a": "Language models predict plausible-sounding text, not verified facts. When you ask for supporting authority, they generate citations that fit the pattern of real ones (right format, realistic names) without checking that the case exists. That's why several lawyers have been sanctioned for filing AI-invented cases. Iro has a full path on spotting these hallucinations."
+      "a": "Language models predict plausible-sounding text, not verified facts. When you ask for supporting authority, they generate citations that fit the pattern of real ones (right format, realistic names) without checking that the case exists. That's why several lawyers have been sanctioned for filing AI-invented cases. Iro's AI Foundations path has lessons on why AI makes things up and on checking the links under an answer."
     },
     {
       "q": "Does using AI count as giving legal advice?",
-      "a": "No. Iro teaches AI as a productivity skill (summarizing, drafting, and explaining), not as a source of legal counsel. The lawyer remains responsible for every judgment, and nothing the model produces should reach a client or court without professional review and verification."
+      "a": "No. Iro teaches AI as an everyday skill, such as asking about a long document or comparing two contracts, not as a source of legal counsel. The lawyer remains responsible for every judgment, and nothing the model produces should reach a client or court without professional review and verification."
     },
     {
       "q": "How long does it take to learn?",
@@ -172,10 +180,10 @@
     }
   ],
   "llmsBlurb": "How lawyers use AI to summarize documents, draft clauses, and explain the law — with a hard rule on verifying every citation.",
-  "ctaHeading": "Practice AI legal skills in Iro.",
-  "ctaBody": "Iro turns document summaries, first drafts, and citation checks into five-minute exercises with feedback — so the safe habits are reps you've already done, not lessons you learn in a filing.",
+  "ctaHeading": "Practice careful document work in Iro.",
+  "ctaBody": "Iro's five-minute lessons let you practice asking about a long document, comparing two contracts and telling what AI read from what it guessed, with feedback.",
   "datePublished": "2026-07-09",
-  "dateModified": "2026-07-09",
+  "dateModified": "2027-01-02",
   "hero": {
     "slug": "ai-for-lawyers-guide",
     "alt": "AI for lawyers. Illustrated with a balance scale.",

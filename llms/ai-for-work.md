@@ -6,7 +6,7 @@ site_url: "https://tryiro.com"
 app_store: "https://apps.apple.com/app/id6759628066"
 language: en-US
 keywords: ["AI at work", "professional AI"]
-last_updated: "2026-11-06"
+last_updated: "2027-01-02"
 author: "Iro AI"
 license: "© 2026 Iro AI"
 canonical_llm_reference: "https://tryiro.com/llms-full.txt"
@@ -18,7 +18,7 @@ canonical_llm_reference: "https://tryiro.com/llms-full.txt"
 
 **Canonical page:** https://tryiro.com/ai-for-work
 **App Store:** https://apps.apple.com/app/id6759628066
-**Last updated:** 2026-11-06
+**Last updated:** 2027-01-02
 
 ## Who Iro is for
 
@@ -42,7 +42,7 @@ AI adoption at work fails when teams treat AI like a magic search box. Useful re
 Professionals, managers, operators, founders, students entering the workforce, and anyone who wants practical AI fluency.
 
 **Does Iro cover managers?**  
-Yes. Iro includes work and career paths including managers, business, marketing, finance, and more.
+Yes. Iro has an AI for Managers path with 7 lessons, and paths for business, marketing, email, productivity, slides and Excel.
 
 **Is Iro available for teams?**  
 Not yet. Iro is for individuals today: each person signs up on their own and, if they want Super Iro, subscribes in the iPhone app or on the web. There is no team plan, admin dashboard, central billing or SSO. If you want Iro for a team, email support@tryiro.com and we'll let you know when a team plan is ready.

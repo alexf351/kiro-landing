@@ -9,7 +9,7 @@ keywords: ["AI for HR", "AI for human resources", "how HR uses ChatGPT", "AI job
 audience: "HR generalists, recruiters, people ops, talent teams, HR business partners"
 level: "Beginner to advanced"
 date_published: "2026-07-09"
-date_modified: "2026-07-09"
+date_modified: "2027-01-02"
 author: "Iro AI"
 license: "© 2026 Iro AI"
 canonical_llm_reference: "https://tryiro.com/llms-full.txt"
@@ -17,11 +17,11 @@ canonical_llm_reference: "https://tryiro.com/llms-full.txt"
 
 # AI for HR, without the bias or the leaks.
 
-> HR work is writing-heavy and sensitive at the same time: the job descriptions, policies, and messages you draft affect real people and carry real risk. AI can take the blank page off your plate: it drafts the JD, the policy, the onboarding doc, and helps you find a fair, human tone for hard conversations. Iro teaches you to use it while guarding against two things AI won't guard for you: bias and confidentiality.
+> HR work is writing-heavy and sensitive at the same time: the job descriptions, policies, and messages you draft affect real people and carry real risk. AI can take the blank page off your plate: it drafts the JD, the policy, the onboarding doc, and helps you find a fair, human tone for hard conversations. This guide shows how to use it while guarding against two things AI won't guard for you, bias and confidentiality, and points to the five-minute Iro lessons that fit.
 
 **Canonical page:** https://tryiro.com/ai-for-hr
 **App Store:** https://apps.apple.com/app/id6759628066
-**Last updated:** 2026-07-09
+**Last updated:** 2027-01-02
 
 ## In short
 
@@ -31,7 +31,7 @@ HR teams get the most from AI by using it to draft and structure the written wor
 - Ask AI to flag biased or exclusionary wording, and never let it screen candidates.
 - Keep employee names, PII, and confidential data out of general AI tools.
 
-## What you'll be able to do
+## What this guide helps you do
 
 - Draft an inclusive job description with biased or exclusionary wording flagged for you
 - Turn a policy outline into a clear first draft written for the people who'll read it
@@ -39,13 +39,16 @@ HR teams get the most from AI by using it to draft and structure the written wor
 - Summarize feedback and survey comments without amplifying one loud voice
 - Find the right tone for a sensitive message before you have to send it
 
-## Inside the path
+## Iro lessons that help with HR work
 
-1. **Inclusive job descriptions** (6 min) — Draft JDs that fit the role and the audience, and have AI flag wording that could deter qualified candidates.
-2. **Policies people can actually read** (5 min) — Turn a rough outline into a clear, plain-English policy draft written for the employees it affects.
-3. **Fair interview question banks** (5 min) — Generate role-relevant, consistent questions and screen out ones that invite bias.
-4. **Summarize feedback fairly** (6 min) — Condense survey comments and reviews into balanced themes instead of the loudest quote.
-5. **Tone for sensitive comms** (5 min) — Get the wording right for hard conversations while keeping names and private details out of the tool.
+Iro doesn't have a separate HR path. These six lessons from its other paths fit HR work best. Each takes about five minutes and ends in a hands-on exercise. Super Iro members can also build a custom path on a HR topic they name.
+
+1. **Write a Fair Review of Someone's Work** (5 min) — Collect notes from the whole year and let AI show you where you have nothing. From the AI for Managers path.
+2. **Prepare a Talk About a Missed Deadline** (5 min) — Let AI play the other person, so you can try your sentences before the real talk. From the AI for Managers path.
+3. **Put Your Team's AI Rules on One Page** (5 min) — Write a few clear rules before somebody pastes the salary list into a chat. From the AI Tools path.
+4. **Have AI Read It as Your Reader** (5 min) — Say who will read your text and what they look for, then see what they'd miss. From the Prompt Engineering path.
+5. **Get a New Coworker Ready to Start** (5 min) — Put your guides in one notebook and make what a new person needs at each point. From the Gemini Notebook path.
+6. **Remove Names Before You Paste** (5 min) — Decide what is fine to share, what needs a change first and what stays out. From the Claude path.
 
 ## AI drafts the words; a person owns the decisions
 
@@ -97,7 +100,7 @@ No. Keep names, PII, health information, compensation, and investigation details
 
 **How long does it take to learn?**
 
-About five minutes a day. Iro's lessons are short, hands-on reps with instant feedback, so you build the prompting, bias-check, and confidentiality habits without setting aside study time.
+About five minutes a day. Iro's lessons are short, hands-on reps with instant feedback, so you build habits like taking names out before you paste without setting aside study time.
 
 ## Related paths
 

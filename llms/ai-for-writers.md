@@ -9,7 +9,7 @@ keywords: ["AI for writers", "AI writing tools", "using AI to write", "AI editor
 audience: "Writers, copywriters, content marketers, journalists, bloggers, and authors"
 level: "Beginner to advanced"
 date_published: "2026-07-09"
-date_modified: "2026-08-18"
+date_modified: "2027-01-02"
 author: "Iro AI"
 license: "© 2026 Iro AI"
 canonical_llm_reference: "https://tryiro.com/llms-full.txt"
@@ -17,11 +17,11 @@ canonical_llm_reference: "https://tryiro.com/llms-full.txt"
 
 # AI for writers who want to keep their voice.
 
-> The best writers don't ask AI to write for them. They ask it to unblock them. Iro teaches you to use AI where it genuinely helps: cracking outlines and angles, stress-testing a draft like a tough editor, and spinning up headline options, all while the sentences stay yours. Five minutes at a time.
+> The best writers don't ask AI to write for them. They ask it to unblock them. This guide covers where AI genuinely helps: cracking outlines and angles, stress-testing a draft like a tough editor, and spinning up headline options, all while the sentences stay yours. It also points to the five-minute Iro lessons that fit.
 
 **Canonical page:** https://tryiro.com/ai-for-writers
 **App Store:** https://apps.apple.com/app/id6759628066
-**Last updated:** 2026-08-18
+**Last updated:** 2027-01-02
 
 ## In short
 
@@ -31,7 +31,7 @@ Writers get the most from AI by using it for the scaffolding around the writing 
 - AI is a better editor than ghostwriter: ask it to critique against criteria, not to rewrite.
 - Great writing stays human; AI just clears the runway so you can write faster.
 
-## What you'll be able to do
+## What this guide helps you do
 
 - Break a blank page with ten angles and a working outline in minutes
 - Turn AI into a demanding editor that critiques instead of rewriting
@@ -39,13 +39,16 @@ Writers get the most from AI by using it for the scaffolding around the writing 
 - Generate 20 headline or subject-line variations and pick the sharpest
 - Use AI on the draft without letting it flatten your voice
 
-## Inside the path
+## Iro lessons that help writers
 
-1. **Kill the blank page** (5 min) — Prompt AI for angles, hooks, and a working outline so you start writing from something, not nothing.
-2. **AI as your toughest editor** (6 min) — Ask for a criteria-based critique (clarity, structure, weak verbs) that tells you what to fix without touching your words.
-3. **Research without hallucinations** (5 min) — Gather background and quotes fast, then verify every claim before it lands in your piece.
-4. **Headlines and hooks that land** (5 min) — Generate and rank dozens of title and opening-line variations, then sharpen the winner yourself.
-5. **Keep your voice** (5 min) — Feed the model your style so its suggestions sound like edits, not a personality transplant.
+Iro doesn't have a separate path for writers. These six lessons from its other paths fit writing work best. Each takes about five minutes and ends in a hands-on exercise. Super Iro members can also build a custom path on a writing topic they name.
+
+1. **Never Start With a Blank Page** (5 min) — Give AI three points and ask for a rough draft, because fixing a bad draft is easier than starting. From the AI for Productivity path.
+2. **Have AI Read It as Your Reader** (5 min) — Say who will read your text and what they look for, and get that reader's view of it. From the Prompt Engineering path.
+3. **Check the Links Under an Answer** (5 min) — Let AI read ten pages, then check one yourself and have it write "not said" where it found nothing. From the AI Foundations path.
+4. **First Lines That Make People Stop** (5 min) — Ask for ten first lines of different kinds, so you have a real choice. From the AI for Marketing path.
+5. **Get AI to Write the Way You Do** (5 min) — Have AI describe your style from three messages you wrote, then save those lines and use them again. From the Prompt Engineering path.
+6. **Fix Your Text but Keep Your Words** (5 min) — Ask for the mistakes to be fixed and for a list of what changed. From the Claude path.
 
 ## Why "write my article" is the wrong ask
 
@@ -127,7 +130,7 @@ Yes, and it's often more useful as an editor than a writer. Ask it to critique a
 
 **How do I stop AI from inventing facts and quotes in research?**
 
-Treat every AI research output as a lead, not a source. Ask it to flag uncertainty and cite where a claim comes from, then verify any fact, statistic, or quote before it goes in your piece. Iro has a full path on spotting hallucinations, because a fabricated quote in your byline is your problem, not the model's.
+Treat every AI research output as a lead, not a source. Ask it to flag uncertainty and cite where a claim comes from, then verify any fact, statistic, or quote before it goes in your piece. Iro's AI Foundations path has lessons on why AI makes things up and on checking the links under an answer, because a fabricated quote in your byline is your problem, not the model's.
 
 **Which AI is best for writing?**
 

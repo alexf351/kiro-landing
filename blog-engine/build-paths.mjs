@@ -326,7 +326,7 @@ function buildPage(p, allBySlug, siblings = []) {
   const T = !!p.toc;
   const outcomes = `<section><h2${h2id(T, 'outcomes')}>${esc(p.outcomesHeading || 'What you\'ll be able to do')}</h2><ul class="outcomes">${p.outcomes.map((o) => `<li>${esc(o)}</li>`).join('')}</ul></section>`;
 
-  const lessons = `<section><h2${h2id(T, 'inside')}>${esc(p.lessonsHeading || 'Inside the path')}</h2><p>A focused set of five-minute lessons. Each one ends with a hands-on exercise, not a quiz you can guess.</p><ol class="lessons">${p.lessons.map((l) => `<li class="lesson"><span class="n"></span><div><h3>${esc(l.t)} <span class="dur">${esc(l.dur)}</span></h3><p>${esc(l.blurb)}</p></div></li>`).join('')}</ol></section>`;
+  const lessons = `<section><h2${h2id(T, 'inside')}>${esc(p.lessonsHeading || 'Inside the path')}</h2><p>${esc(p.lessonsIntro || 'A focused set of five-minute lessons. Each one ends with a hands-on exercise, not a quiz you can guess.')}</p><ol class="lessons">${p.lessons.map((l) => `<li class="lesson"><span class="n"></span><div><h3>${esc(l.t)} <span class="dur">${esc(l.dur)}</span></h3><p>${esc(l.blurb)}</p></div></li>`).join('')}</ol></section>`;
 
   const pr = p.practice;
   const opts = pr.options
@@ -542,7 +542,7 @@ function renderPathMd(p, siblings = []) {
     ? `## ${p.outcomesHeading || "What you'll be able to do"}\n\n${p.outcomes.map((o) => `- ${inlineMd(o)}`).join('\n')}\n`
     : '';
   const lessons = (p.lessons || []).length
-    ? `## ${p.lessonsHeading || 'Inside the path'}\n\n${p.lessons.map((l, i) => `${i + 1}. **${inlineMd(l.t)}** (${l.dur}) — ${inlineMd(l.blurb)}`).join('\n')}\n`
+    ? `## ${p.lessonsHeading || 'Inside the path'}\n\n${p.lessonsIntro ? inlineMd(p.lessonsIntro) + '\n\n' : ''}${p.lessons.map((l, i) => `${i + 1}. **${inlineMd(l.t)}** (${l.dur}) — ${inlineMd(l.blurb)}`).join('\n')}\n`
     : '';
   const practice = p.practice
     ? `## Sample practice exercise\n\n**Type:** ${inlineMd(p.practice.type)}\n\n**Scenario:** ${inlineMd(p.practice.scenario)}\n\n**Task:** ${inlineMd(p.practice.task)}\n\n${(p.practice.options || [])

@@ -16,7 +16,7 @@
     "AI help desk",
     "AI support prompts"
   ],
-  "lede": "Support is speed and empathy under pressure. Iro teaches the AI moves that clear the queue without cutting corners: draft replies in your brand voice, summarize a 40-message ticket in seconds, spin up macros and help-doc drafts, and triage what to escalate. The one rule the model must never break: it doesn't make up policy. Five minutes a day, real practice with feedback.",
+  "lede": "Support is speed and empathy under pressure. AI can help you clear the queue without cutting corners: draft replies in your brand voice, summarize a 40-message ticket in seconds, spin up macros and help-doc drafts, and triage what to escalate. The one rule the model must never break: it doesn't make up policy. This guide shows how, and points to the five-minute Iro lessons that let you practice the skills behind it.",
   "pills": [
     "Brand-voice replies",
     "Ticket summaries",
@@ -29,11 +29,12 @@
   "level": "Beginner to advanced",
   "audience": "Support agents, customer service reps, CX and success teams, support leads",
   "teaches": [
-    "Drafting replies in a brand voice",
-    "Summarizing long support tickets",
-    "Building macros and help-doc drafts",
-    "Triaging and escalating with AI",
-    "Keeping AI from inventing policy"
+    "Drafting replies to everyday customer questions",
+    "Saving how you answer customers as reusable instructions",
+    "Testing a request before relying on it",
+    "Editing a reply without losing your words",
+    "Rehearsing a talk with an unhappy customer",
+    "Understanding why AI makes things up"
   ],
   "tldr": {
     "answer": "Support teams get the most from AI by using it to draft and summarize, while keeping every factual claim grounded in real policy. The strongest uses are writing replies in your brand voice, summarizing long tickets, generating macros and help-doc drafts, and triaging what to escalate. The non-negotiable rule: when the model doesn't know the policy or the account detail, it must say so and flag for a human, never guess.",
@@ -43,7 +44,7 @@
       "The most important skill is teaching AI to say 'I don't have that policy, flag it' instead of inventing one."
     ]
   },
-  "outcomesHeading": "What you'll be able to do",
+  "outcomesHeading": "What this guide helps you do",
   "outcomes": [
     "Draft a support reply that matches your brand voice and the customer's tone",
     "Summarize a long, multi-message ticket into the facts and the ask",
@@ -51,31 +52,38 @@
     "Triage a ticket and decide what to escalate, and to whom",
     "Get AI to flag missing policy instead of confidently making it up"
   ],
+  "lessonsHeading": "Iro lessons that help with customer support",
+  "lessonsIntro": "Iro doesn't have a separate customer support path. These six lessons from its other paths fit support work best. Each takes about five minutes and ends in a hands-on exercise. Super Iro members can also build a custom path on a support topic they name.",
   "lessons": [
     {
-      "t": "Replies in your brand voice",
-      "dur": "6 min",
-      "blurb": "Give the model voice examples and tone rules so drafts sound like your team, not a robot."
+      "t": "Answer Every Message",
+      "dur": "5 min",
+      "blurb": "Start with the questions that come in every day. AI drafts, you read it and press send. From the AI for Business path."
     },
     {
-      "t": "Summarize a messy ticket",
+      "t": "Save Your Rules as a Skill",
       "dur": "5 min",
-      "blurb": "Condense a 40-message thread into the customer's problem, what's been tried, and the ask."
+      "blurb": "Customers ask the same things every week, so save how you answer them, like notes for a new coworker. From the Claude path."
     },
     {
-      "t": "Macros and help docs, fast",
+      "t": "Test a Request With Three Examples",
       "dur": "5 min",
-      "blurb": "Turn your best replies into reusable macros and first-draft help-center articles."
+      "blurb": "Try a request that sorts customer emails on a normal one, a strange one and an empty one before you rely on it. From the Prompt Engineering path."
     },
     {
-      "t": "Triage and escalation",
+      "t": "Fix Your Text but Keep Your Words",
       "dur": "5 min",
-      "blurb": "Use AI to classify urgency and route tickets while you keep the judgment call."
+      "blurb": "Clean up an apology to a customer and see exactly what changed. From the Claude path."
     },
     {
-      "t": "Never invent policy",
+      "t": "Practice a Hard Talk Out Loud",
       "dur": "5 min",
-      "blurb": "The most important support skill: make the model flag what it doesn't know instead of guessing."
+      "blurb": "Let Claude play an unhappy customer in voice mode before you face the real one. From the Claude path."
+    },
+    {
+      "t": "Why AI Makes Things Up",
+      "dur": "5 min",
+      "blurb": "See why a made-up answer sounds as sure as a real one, which is how invented policy gets sent. From the AI Foundations path."
     }
   ],
   "practice": {
@@ -117,7 +125,7 @@
   "faq": [
     {
       "q": "What's the best AI tool for customer support?",
-      "a": "The tool matters less than the workflow and the grounding. A general model like ChatGPT or Claude can draft replies, summarize tickets, and write macros, and many help desks now build AI in directly. The durable skill is prompting it to stay grounded in real policy and to flag what it doesn't know, which is exactly what Iro trains, tool-agnostically."
+      "a": "The tool matters less than the workflow and the grounding. A general model like ChatGPT or Claude can draft replies, summarize tickets, and write macros, and many help desks now build AI in directly. The durable skill is prompting it to stay grounded in real policy and to flag what it doesn't know, whichever tool you use."
     },
     {
       "q": "Can AI write customer support replies?",
@@ -173,10 +181,10 @@
     }
   ],
   "llmsBlurb": "How support teams use AI to draft on-brand replies, summarize tickets, build macros, and triage — without inventing policy.",
-  "ctaHeading": "Practice the support AI playbook.",
-  "ctaBody": "Iro turns brand-voice replies, ticket summaries, and the never-invent-policy habit into five-minute reps with feedback — so AI speeds up your queue without making promises you can't keep.",
+  "ctaHeading": "Practice the skills behind good support.",
+  "ctaBody": "Iro's five-minute lessons let you practice answering everyday messages, saving how you answer them and staying calm with an unhappy customer, with feedback.",
   "datePublished": "2026-07-09",
-  "dateModified": "2026-07-09",
+  "dateModified": "2027-01-02",
   "hero": {
     "slug": "ai-for-customer-support-guide",
     "alt": "AI for customer support. Illustrated with two speech bubbles.",

@@ -508,7 +508,7 @@ Human-readable version of this section: https://tryiro.com/editorial-policy
 - [AI for finance](https://tryiro.com/ai-for-finance): AI fluency for finance work. Not financial advice.
 - [AI for managers](https://tryiro.com/ai-for-managers): Leading AI-assisted teams.
 - [AI for healthcare](https://tryiro.com/ai-for-healthcare): AI fluency for healthcare contexts. Not medical advice.
-- [AI job hunting](https://tryiro.com/ai-job-hunting): Resumes, applications, outreach, interview prep with AI.
+- [AI job hunting](https://tryiro.com/ai-job-hunting): Job ads, resumes, cover letters, interview practice and asking for more pay with AI.
 - [AI learning app for beginners](https://tryiro.com/ai-learning-app-for-beginners): Start-from-zero AI learning.
 - [Learn AI on iPhone](https://tryiro.com/learn-ai-on-iphone): Mobile AI learning on iOS.
 - [How to learn AI](https://tryiro.com/how-to-learn-ai): A simple 5-step, 30-day plan to learn AI in 2027.

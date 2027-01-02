@@ -9,7 +9,7 @@ keywords: ["AI for designers", "AI design tools", "image generation prompts", "A
 audience: "Product, UX, visual, and brand designers, plus creative directors and design-curious builders"
 level: "Beginner to advanced"
 date_published: "2026-07-09"
-date_modified: "2026-08-18"
+date_modified: "2027-01-02"
 author: "Iro AI"
 license: "© 2026 Iro AI"
 canonical_llm_reference: "https://tryiro.com/llms-full.txt"
@@ -17,11 +17,11 @@ canonical_llm_reference: "https://tryiro.com/llms-full.txt"
 
 # AI for designers who want control, not chaos.
 
-> AI won't design for you, but it will get you to the good idea faster, if you can direct it. Iro teaches designers the skills that matter: ideating concepts, writing image-generation prompts that actually produce what you pictured, drafting UX copy and briefs, and turning messy feedback into clear direction. Five minutes at a time.
+> AI won't design for you, but it will get you to the good idea faster, if you can direct it. This guide covers the skills that matter: ideating concepts, writing image-generation prompts that actually produce what you pictured, drafting UX copy and briefs, and turning messy feedback into clear direction. Iro's AI Image Generation path lets you practice the image part, five minutes at a time.
 
 **Canonical page:** https://tryiro.com/ai-for-designers
 **App Store:** https://apps.apple.com/app/id6759628066
-**Last updated:** 2026-08-18
+**Last updated:** 2027-01-02
 
 ## In short
 
@@ -31,7 +31,7 @@ Designers get the most from AI by treating it as a fast, tireless collaborator f
 - Image quality lives or dies on prompt control: subject, style, composition, lighting, constraints.
 - AI drafts and explores directions; taste, craft, and the final call stay yours.
 
-## What you'll be able to do
+## What this guide helps you do
 
 - Generate a dozen concept directions for a brief in minutes
 - Write image-generation prompts that control subject, style, composition, and lighting
@@ -39,13 +39,16 @@ Designers get the most from AI by treating it as a fast, tireless collaborator f
 - Turn a pile of conflicting feedback into a clear, prioritized list
 - Draft a design brief or spec that a stakeholder can actually sign off on
 
-## Inside the path
+## Lessons for designers in Iro's AI Image Generation path
 
-1. **Ideate directions, not final art** (5 min) — Use AI to widen the concept space fast: moods, metaphors, and directions you can then design for real.
-2. **Image prompts that behave** (6 min) — The anatomy of a controllable prompt: subject, style, composition, lighting, and hard constraints.
-3. **Copy that isn't lorem ipsum** (5 min) — Draft realistic UX microcopy, empty states, and error messages so your mockups test true.
-4. **Synthesize the feedback pile** (5 min) — Turn ten conflicting Slack comments into a prioritized, de-duplicated list of actual changes.
-5. **Briefs and specs, faster** (5 min) — Draft a design brief with goals, audience, constraints, and success criteria in minutes.
+Iro doesn't have a separate path for designers, but its AI Image Generation path has 15 lessons. These six fit design work best. Each takes about five minutes and ends in a hands-on exercise. Super Iro members can also build a custom path on a design topic they name, such as UX copy or design briefs, which Iro has no lessons on.
+
+1. **Turn a Picture You Like Into a Prompt** (5 min) — Have AI describe a picture, then use that text to make one like it.
+2. **Use a Style Without Copying** (5 min) — Work out what a few posters have in common, such as few colors, thick lines and empty space.
+3. **Say Where the Light Comes From** (5 min) — Change only the light and see how the mood of a picture changes.
+4. **Choose the Right Shape for a Picture** (5 min) — Name the place people will see it, from a tall phone screen to a wide banner.
+5. **Change One Thing, Keep the Rest** (5 min) — Fix the one part that's wrong instead of starting over.
+6. **Words on a Poster** (5 min) — See why AI misspells words inside a picture, and check them before it goes out.
 
 ## Why designers get random results from image AI
 

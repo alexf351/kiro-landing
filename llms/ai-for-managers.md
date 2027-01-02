@@ -6,7 +6,7 @@ site_url: "https://tryiro.com"
 app_store: "https://apps.apple.com/app/id6759628066"
 language: en-US
 keywords: ["managers", "team leads"]
-last_updated: "2026-11-25"
+last_updated: "2027-01-02"
 author: "Iro AI"
 license: "© 2026 Iro AI"
 canonical_llm_reference: "https://tryiro.com/llms-full.txt"
@@ -14,11 +14,11 @@ canonical_llm_reference: "https://tryiro.com/llms-full.txt"
 
 # AI fluency for team leads and managers.
 
-> Iro teaches managers how to plan, lead, and review AI-assisted work — set expectations, evaluate outputs, design safer workflows, and coach a team that uses AI confidently.
+> An app to learn AI as a manager: Iro teaches it in 7 five-minute lessons on iPhone and web, from hard talks to fair reviews and late projects.
 
 **Canonical page:** https://tryiro.com/ai-for-managers
 **App Store:** https://apps.apple.com/app/id6759628066
-**Last updated:** 2026-11-25
+**Last updated:** 2027-01-02
 
 ## What's the best app to learn AI for managers?
 
@@ -32,17 +32,18 @@ Courses like AI For Everyone explain what AI can do over a few hours of video. I
 
 Managers do not just need to use AI — they need to evaluate it, set expectations around it, and design workflows that combine humans and AI safely. Without that, teams either underuse AI (slow) or overuse it (risky).
 
-Iro's manager path teaches the operating-system around AI: when to use it, how to review it, how to staff it, and how to coach people who use it.
+Iro's AI for Managers path covers the people side: using AI to prepare hard talks, hand over work, end meetings with a decision and write fair reviews. For checking AI's work and setting team rules, lessons in other Iro paths fit.
 ## What you practice in Iro
 
-- Defining team standards for prompt quality and output review.
-- Reading AI-generated work skeptically — without micromanaging.
-- Choosing the right model for the job across ChatGPT, Claude, Gemini, and Perplexity.
-- Designing review steps and approvals for high-stakes AI work.
-- Coaching reports who are over- or under-using AI tools.
+- Rehearsing a talk about a missed deadline, with AI playing your teammate.
+- Handing over a job so people know what they can decide without you.
+- Turning a meeting topic into a question the team can answer.
+- Writing a fair review from notes across the whole year.
+- Replanning a short-staffed week and getting a late project back on track.
+- Putting your team's AI rules on one page (AI Tools path) and checking AI's work with a checklist (AI Foundations path).
 ## Who this is for
 
-The manager path is built for engineering managers, product managers, marketing leads, operations leaders, founders, and anyone responsible for a team's output. It pairs well with AI for work and AI agents.
+The manager path is for anyone who leads a team and still has their own work to do, whatever the field. It pairs well with AI for work and AI agents.
 
 ## FAQ
 
@@ -56,13 +57,13 @@ At one five-minute lesson a day, Iro's 7-lesson AI for Managers path takes a wee
 No. The manager path is written for technical and non-technical leads.
 
 **Will Iro tell me which AI tool to buy?**  
-Iro teaches evaluation frameworks rather than recommending specific procurement. You'll be better at comparing tools after the path.
+No. Iro's AI Tools path has lessons on choosing your AI apps and checking an app before you sign up, but it won't tell you what your company should buy.
 
 **Is this an AI ethics course?**  
 Not formally. Iro covers responsible use in plain language — review, accountability, and safer defaults — without an academic frame.
 
 **How is this different from AI for work?**  
-AI for work is for individual contributors. AI for managers focuses on team-level standards, review, and workflow design.
+AI for work is a guide for individual contributors. The AI for Managers path is about leading people: hard talks, handovers, meetings, reviews and late projects.
 
 ## Related
 

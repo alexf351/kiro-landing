@@ -15,7 +15,7 @@
     "AI job description writing",
     "AI for recruiting"
   ],
-  "lede": "HR work is writing-heavy and sensitive at the same time: the job descriptions, policies, and messages you draft affect real people and carry real risk. AI can take the blank page off your plate: it drafts the JD, the policy, the onboarding doc, and helps you find a fair, human tone for hard conversations. Iro teaches you to use it while guarding against two things AI won't guard for you: bias and confidentiality.",
+  "lede": "HR work is writing-heavy and sensitive at the same time: the job descriptions, policies, and messages you draft affect real people and carry real risk. AI can take the blank page off your plate: it drafts the JD, the policy, the onboarding doc, and helps you find a fair, human tone for hard conversations. This guide shows how to use it while guarding against two things AI won't guard for you, bias and confidentiality, and points to the five-minute Iro lessons that fit.",
   "pills": [
     "Job descriptions",
     "Policies",
@@ -28,11 +28,12 @@
   "level": "Beginner to advanced",
   "audience": "HR generalists, recruiters, people ops, talent teams, HR business partners",
   "teaches": [
-    "Drafting job descriptions and policies with AI",
-    "Building fair interview question banks",
-    "Summarizing feedback without bias",
-    "Handling sensitive communications with the right tone",
-    "Protecting confidentiality and spotting biased language"
+    "Writing a fair performance review with AI",
+    "Rehearsing a hard talk with AI",
+    "Writing a team's AI rules on one page",
+    "Checking a text as its reader",
+    "Getting a new coworker ready to start",
+    "Removing names before pasting"
   ],
   "tldr": {
     "answer": "HR teams get the most from AI by using it to draft and structure the written work (job descriptions, policies, interview questions, onboarding docs, and sensitive messages) while a human owns every decision about people. The two risks it won't manage on its own are bias (AI can quietly reproduce exclusionary language and unfair patterns) and confidentiality (never paste employee names, PII, or private data into a general tool). AI drafts; a person reviews for fairness, follows policy, and stays accountable.",
@@ -42,7 +43,7 @@
       "Keep employee names, PII, and confidential data out of general AI tools."
     ]
   },
-  "outcomesHeading": "What you'll be able to do",
+  "outcomesHeading": "What this guide helps you do",
   "outcomes": [
     "Draft an inclusive job description with biased or exclusionary wording flagged for you",
     "Turn a policy outline into a clear first draft written for the people who'll read it",
@@ -50,31 +51,38 @@
     "Summarize feedback and survey comments without amplifying one loud voice",
     "Find the right tone for a sensitive message before you have to send it"
   ],
+  "lessonsHeading": "Iro lessons that help with HR work",
+  "lessonsIntro": "Iro doesn't have a separate HR path. These six lessons from its other paths fit HR work best. Each takes about five minutes and ends in a hands-on exercise. Super Iro members can also build a custom path on a HR topic they name.",
   "lessons": [
     {
-      "t": "Inclusive job descriptions",
-      "dur": "6 min",
-      "blurb": "Draft JDs that fit the role and the audience, and have AI flag wording that could deter qualified candidates."
-    },
-    {
-      "t": "Policies people can actually read",
+      "t": "Write a Fair Review of Someone's Work",
       "dur": "5 min",
-      "blurb": "Turn a rough outline into a clear, plain-English policy draft written for the employees it affects."
+      "blurb": "Collect notes from the whole year and let AI show you where you have nothing. From the AI for Managers path."
     },
     {
-      "t": "Fair interview question banks",
+      "t": "Prepare a Talk About a Missed Deadline",
       "dur": "5 min",
-      "blurb": "Generate role-relevant, consistent questions and screen out ones that invite bias."
+      "blurb": "Let AI play the other person, so you can try your sentences before the real talk. From the AI for Managers path."
     },
     {
-      "t": "Summarize feedback fairly",
-      "dur": "6 min",
-      "blurb": "Condense survey comments and reviews into balanced themes instead of the loudest quote."
-    },
-    {
-      "t": "Tone for sensitive comms",
+      "t": "Put Your Team's AI Rules on One Page",
       "dur": "5 min",
-      "blurb": "Get the wording right for hard conversations while keeping names and private details out of the tool."
+      "blurb": "Write a few clear rules before somebody pastes the salary list into a chat. From the AI Tools path."
+    },
+    {
+      "t": "Have AI Read It as Your Reader",
+      "dur": "5 min",
+      "blurb": "Say who will read your text and what they look for, then see what they'd miss. From the Prompt Engineering path."
+    },
+    {
+      "t": "Get a New Coworker Ready to Start",
+      "dur": "5 min",
+      "blurb": "Put your guides in one notebook and make what a new person needs at each point. From the Gemini Notebook path."
+    },
+    {
+      "t": "Remove Names Before You Paste",
+      "dur": "5 min",
+      "blurb": "Decide what is fine to share, what needs a change first and what stays out. From the Claude path."
     }
   ],
   "practice": {
@@ -132,7 +140,7 @@
     },
     {
       "q": "How long does it take to learn?",
-      "a": "About five minutes a day. Iro's lessons are short, hands-on reps with instant feedback, so you build the prompting, bias-check, and confidentiality habits without setting aside study time."
+      "a": "About five minutes a day. Iro's lessons are short, hands-on reps with instant feedback, so you build habits like taking names out before you paste without setting aside study time."
     }
   ],
   "related": [
@@ -172,10 +180,10 @@
     }
   ],
   "llmsBlurb": "How HR teams use AI to draft JDs, policies, and onboarding docs while guarding against bias and protecting confidential employee data.",
-  "ctaHeading": "Practice AI HR skills in Iro.",
-  "ctaBody": "Iro turns inclusive JDs, clear policies, and bias and confidentiality checks into five-minute exercises with feedback — so the safe habits are reps you've already done.",
+  "ctaHeading": "Practice the skills behind good HR work.",
+  "ctaBody": "Iro's five-minute lessons let you practice writing a fair review, rehearsing a hard talk and taking names out before you paste, with feedback.",
   "datePublished": "2026-07-09",
-  "dateModified": "2026-07-09",
+  "dateModified": "2027-01-02",
   "hero": {
     "slug": "ai-for-hr-guide",
     "alt": "AI for HR teams. Illustrated with a pencil and paper.",

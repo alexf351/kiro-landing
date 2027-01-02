@@ -15,7 +15,7 @@
     "AI editor",
     "how writers use ChatGPT"
   ],
-  "lede": "The best writers don't ask AI to write for them. They ask it to unblock them. Iro teaches you to use AI where it genuinely helps: cracking outlines and angles, stress-testing a draft like a tough editor, and spinning up headline options, all while the sentences stay yours. Five minutes at a time.",
+  "lede": "The best writers don't ask AI to write for them. They ask it to unblock them. This guide covers where AI genuinely helps: cracking outlines and angles, stress-testing a draft like a tough editor, and spinning up headline options, all while the sentences stay yours. It also points to the five-minute Iro lessons that fit.",
   "pills": [
     "Outlines & angles",
     "AI as editor",
@@ -28,11 +28,12 @@
   "level": "Beginner to advanced",
   "audience": "Writers, copywriters, content marketers, journalists, bloggers, and authors",
   "teaches": [
-    "Using AI to outline and find angles",
-    "Prompting AI to critique a draft",
-    "AI-assisted research for writers",
-    "Generating headline and hook variations",
-    "Keeping your voice while using AI"
+    "Getting past a blank page with AI",
+    "Having AI read a text as its reader",
+    "Checking the links under an answer",
+    "Writing first lines",
+    "Getting AI to write in your style",
+    "Fixing a text without losing your words"
   ],
   "tldr": {
     "answer": "Writers get the most from AI by using it for the scaffolding around the writing (outlines, angles, research, critique, and headline variations), not to generate the prose itself. The blank page dies fastest when you ask AI for ten possible angles or a working outline, then write the draft in your own words and hand it back for a tough, criteria-based edit.",
@@ -42,7 +43,7 @@
       "Great writing stays human; AI just clears the runway so you can write faster."
     ]
   },
-  "outcomesHeading": "What you'll be able to do",
+  "outcomesHeading": "What this guide helps you do",
   "outcomes": [
     "Break a blank page with ten angles and a working outline in minutes",
     "Turn AI into a demanding editor that critiques instead of rewriting",
@@ -50,31 +51,38 @@
     "Generate 20 headline or subject-line variations and pick the sharpest",
     "Use AI on the draft without letting it flatten your voice"
   ],
+  "lessonsHeading": "Iro lessons that help writers",
+  "lessonsIntro": "Iro doesn't have a separate path for writers. These six lessons from its other paths fit writing work best. Each takes about five minutes and ends in a hands-on exercise. Super Iro members can also build a custom path on a writing topic they name.",
   "lessons": [
     {
-      "t": "Kill the blank page",
+      "t": "Never Start With a Blank Page",
       "dur": "5 min",
-      "blurb": "Prompt AI for angles, hooks, and a working outline so you start writing from something, not nothing."
+      "blurb": "Give AI three points and ask for a rough draft, because fixing a bad draft is easier than starting. From the AI for Productivity path."
     },
     {
-      "t": "AI as your toughest editor",
-      "dur": "6 min",
-      "blurb": "Ask for a criteria-based critique (clarity, structure, weak verbs) that tells you what to fix without touching your words."
+      "t": "Have AI Read It as Your Reader",
+      "dur": "5 min",
+      "blurb": "Say who will read your text and what they look for, and get that reader's view of it. From the Prompt Engineering path."
     },
     {
-      "t": "Research without hallucinations",
+      "t": "Check the Links Under an Answer",
       "dur": "5 min",
-      "blurb": "Gather background and quotes fast, then verify every claim before it lands in your piece."
+      "blurb": "Let AI read ten pages, then check one yourself and have it write \"not said\" where it found nothing. From the AI Foundations path."
     },
     {
-      "t": "Headlines and hooks that land",
+      "t": "First Lines That Make People Stop",
       "dur": "5 min",
-      "blurb": "Generate and rank dozens of title and opening-line variations, then sharpen the winner yourself."
+      "blurb": "Ask for ten first lines of different kinds, so you have a real choice. From the AI for Marketing path."
     },
     {
-      "t": "Keep your voice",
+      "t": "Get AI to Write the Way You Do",
       "dur": "5 min",
-      "blurb": "Feed the model your style so its suggestions sound like edits, not a personality transplant."
+      "blurb": "Have AI describe your style from three messages you wrote, then save those lines and use them again. From the Prompt Engineering path."
+    },
+    {
+      "t": "Fix Your Text but Keep Your Words",
+      "dur": "5 min",
+      "blurb": "Ask for the mistakes to be fixed and for a list of what changed. From the Claude path."
     }
   ],
   "practice": {
@@ -136,7 +144,7 @@
     },
     {
       "q": "How do I stop AI from inventing facts and quotes in research?",
-      "a": "Treat every AI research output as a lead, not a source. Ask it to flag uncertainty and cite where a claim comes from, then verify any fact, statistic, or quote before it goes in your piece. Iro has a full path on spotting hallucinations, because a fabricated quote in your byline is your problem, not the model's."
+      "a": "Treat every AI research output as a lead, not a source. Ask it to flag uncertainty and cite where a claim comes from, then verify any fact, statistic, or quote before it goes in your piece. Iro's AI Foundations path has lessons on why AI makes things up and on checking the links under an answer, because a fabricated quote in your byline is your problem, not the model's."
     },
     {
       "q": "Which AI is best for writing?",
@@ -180,10 +188,10 @@
     }
   ],
   "llmsBlurb": "How writers use AI for outlines, angles, research, critique, and headlines — while keeping the prose and the voice human.",
-  "ctaHeading": "Practice the writer's AI playbook.",
-  "ctaBody": "Iro turns these moves into five-minute exercises with feedback — so beating the blank page and running a tough edit becomes a rep you've already done.",
+  "ctaHeading": "Practice writing with AI.",
+  "ctaBody": "Iro's five-minute lessons let you practice getting past a blank page, having AI read a draft as your reader and fixing a text without losing your words, with feedback.",
   "datePublished": "2026-07-09",
-  "dateModified": "2026-08-18",
+  "dateModified": "2027-01-02",
   "hero": {
     "slug": "ai-for-writers-guide",
     "alt": "Beat writer’s block with AI. Illustrated with a pencil and paper.",

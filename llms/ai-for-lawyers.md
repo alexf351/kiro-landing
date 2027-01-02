@@ -9,7 +9,7 @@ keywords: ["AI for lawyers", "AI for legal work", "how lawyers use ChatGPT", "AI
 audience: "Lawyers, paralegals, in-house counsel, law students, legal operations"
 level: "Beginner to advanced"
 date_published: "2026-07-09"
-date_modified: "2026-07-09"
+date_modified: "2027-01-02"
 author: "Iro AI"
 license: "© 2026 Iro AI"
 canonical_llm_reference: "https://tryiro.com/llms-full.txt"
@@ -17,11 +17,11 @@ canonical_llm_reference: "https://tryiro.com/llms-full.txt"
 
 # AI for lawyers who can't afford to be wrong.
 
-> AI won't practice law for you, and it will happily invent a case that doesn't exist. Used well, though, it's the fastest paralegal you've ever had: it reads a 60-page agreement in seconds, drafts a first-pass clause, and turns dense statute into plain English. Iro teaches you to get that advantage safely: AI drafts and summarizes, and you stay responsible for the law.
+> AI won't practice law for you, and it will happily invent a case that doesn't exist. Used well, though, it's the fastest paralegal you've ever had: it reads a 60-page agreement in seconds, drafts a first-pass clause, and turns dense statute into plain English. This guide shows how to get that advantage safely, with the five-minute Iro lessons that fit: AI drafts and summarizes, and you stay responsible for the law.
 
 **Canonical page:** https://tryiro.com/ai-for-lawyers
 **App Store:** https://apps.apple.com/app/id6759628066
-**Last updated:** 2026-07-09
+**Last updated:** 2027-01-02
 
 ## In short
 
@@ -31,7 +31,7 @@ Lawyers get the most from AI by using it to summarize, draft, and explain, never
 - Never trust AI-generated case law or citations: models invent them confidently.
 - AI drafts; the lawyer verifies and stays responsible for the advice.
 
-## What you'll be able to do
+## What this guide helps you do
 
 - Summarize a long contract or filing into plain-English bullet points with the key risks flagged
 - Draft a first-pass clause, letter, or client email you can then edit and own
@@ -39,13 +39,16 @@ Lawyers get the most from AI by using it to summarize, draft, and explain, never
 - Write prompts that constrain scope and force the model to flag its own uncertainty
 - Catch invented citations and hallucinated case law before they ever reach a filing
 
-## Inside the path
+## Iro lessons that help with legal work
 
-1. **Summarize without missing the risk** (6 min) — Prompt patterns for turning long agreements and filings into plain-English summaries that surface the clauses that matter.
-2. **First-draft clauses and correspondence** (5 min) — Get usable first drafts of clauses, engagement letters, and client emails by giving the model your constraints and voice.
-3. **Explain the law in plain English** (5 min) — Translate statute, jargon, and dense provisions into something a client or junior can follow.
-4. **The hallucinated-citation trap** (6 min) — Why AI invents realistic-looking case names and how to make verification a non-negotiable step.
-5. **Research starting points, not answers** (5 min) — Use AI to map issues and generate leads to check, then confirm every one against a real source.
+Iro doesn't have a separate legal path, and its lessons don't teach law. These six lessons from its other paths fit document work best. Each takes about five minutes and ends in a hands-on exercise. Super Iro members can also build a custom path on a legal topic they name.
+
+1. **Ask a Question About a Long Document** (5 min) — Put the long text first and your question at the end, the order the makers of Claude and Gemini recommend. From the Prompt Engineering path.
+2. **What Changed in Your New Contract?** (5 min) — Give Claude the old contract and the new one, and ask what changed. From the Claude path.
+3. **Find the Rules That Apply to You** (5 min) — Ask what a 40-page set of rules means for one case, with page numbers you can check. From the Claude path.
+4. **What Claude Read and What It Guessed** (5 min) — Ask where each sentence comes from: what it read, what it guessed and what it doesn't know. From the Claude path.
+5. **Why AI Makes Things Up** (5 min) — See how AI writes one likely word after another, which is why an invented citation looks real. From the AI Foundations path.
+6. **Remove Names Before You Paste** (5 min) — Decide what is fine to share, what needs a change first and what stays out. From the Claude path.
 
 ## Where AI helps a lawyer — and where it's dangerous
 
@@ -91,11 +94,11 @@ The safest, highest-value uses are ones you can check against a document you alr
 
 **Why does AI make up case law?**
 
-Language models predict plausible-sounding text, not verified facts. When you ask for supporting authority, they generate citations that fit the pattern of real ones (right format, realistic names) without checking that the case exists. That's why several lawyers have been sanctioned for filing AI-invented cases. Iro has a full path on spotting these hallucinations.
+Language models predict plausible-sounding text, not verified facts. When you ask for supporting authority, they generate citations that fit the pattern of real ones (right format, realistic names) without checking that the case exists. That's why several lawyers have been sanctioned for filing AI-invented cases. Iro's AI Foundations path has lessons on why AI makes things up and on checking the links under an answer.
 
 **Does using AI count as giving legal advice?**
 
-No. Iro teaches AI as a productivity skill (summarizing, drafting, and explaining), not as a source of legal counsel. The lawyer remains responsible for every judgment, and nothing the model produces should reach a client or court without professional review and verification.
+No. Iro teaches AI as an everyday skill, such as asking about a long document or comparing two contracts, not as a source of legal counsel. The lawyer remains responsible for every judgment, and nothing the model produces should reach a client or court without professional review and verification.
 
 **How long does it take to learn?**
 
